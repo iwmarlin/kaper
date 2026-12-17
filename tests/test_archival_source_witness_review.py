@@ -29,7 +29,7 @@ class ArchivalSourceWitnessReviewTests(unittest.TestCase):
         self.assertEqual(m["externalUrl"], s["primaryUrl"])
         self.assertIn("adult baptism", m["publicCaption"])
         self.assertEqual(s["date"], "1920")
-        self.assertEqual(self.events["TE0005"]["dateStart"], "1920-07-17")
+        self.assertEqual(self.events["TE0005"]["dateStart"], "1920-07-14")
         self.assertEqual(m["assetPath"], "assets/images/timeline/metryka-kapera-150-u-920.png")
         self.assertEqual(m["rightsStatus"], "provider_terms")
 

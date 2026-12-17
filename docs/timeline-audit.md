@@ -102,3 +102,25 @@ its Source (Lindstedt, `SRC0490`) and its place, Wilcza 29 (`PL007`), the
 address in the university and police papers of 1920. The address of
 `TE0045` redirects to `TE0005`. The chronology has 55 events, and every
 one has an image.
+
+## Dates checked against the University of Warsaw file, 17 December 2026
+
+Four events had taken their dates from the manuscript of Iwona Lindstedt's
+*Beyond the Prologue* (`SRC0490`). Read against photographs of the student
+file itself (Archiwum Uniwersytetu Warszawskiego, RP 6854, `SRC0110`) and the
+parish extract it holds, five readings were wrong and are corrected:
+
+| Event | Was | Is | Where it is seen in the file |
+| --- | --- | --- | --- |
+| `TE0044` | resolution of 18 October 1919 | 30 October 1919 | Admission card, winter semester 1919: “przyjęty”, signed by Cybichowski on 18 X 1919, then “Uchwałą Komisji imatrykulacyjnej z 30.X.19 r. podanie odrzucone na 1 semestr” |
+| `TE0004`, `TE0044` | matriculation 6 February 1920 | 6 May 1920 | Album sheet, “Data imatrykulacji 6/V 1920”; record book, “imatrykulowany 6 maja 1920” |
+| `TE0005` | baptism 17 July 1920 | 14 July 1920 | Parish register, entry 482, and the extract of 21 April 1925: “ochrzczon dnia 14 miesiąca Lipca roku 1920” |
+| `TE0012` | legal-historical examination 5 April 1922 | 5 July 1922 | Album sheet, “Warszawa, dn. 5/VII 1922” |
+| `TE0012` | judicial examination 14 February 1925 | 14 March 1925 | Record book, stamp L. 730, “d. 14/III 1925” |
+| `TE0012` | diploma no. 924, 13 June 1925 | no. 727, 27 March 1925 | Stamp on the admission card for 1924/25: “Dyplom Wydziału prawnego № 727 z dn. 27 marca 1925 r.”, collected in June 1925; the number is the least legible figure |
+
+The political examination of 30 April 1923 and the Certificate of Departure
+no. 944 of 26 May 1925 were confirmed as recorded. The police certificate of
+21 April 1920 is no. 26528, not 26598, but the number was not in the data.
+`TE0024` already named *Der Adjutant des Zaren*, the film the clipping of
+14 February 1929 names. The article remains cited beside the file.
