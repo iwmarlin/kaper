@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1389,
+  "count": 1405,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -26289,6 +26289,337 @@
         "SRC0292",
         "SRC0465"
       ]
+    },
+    {
+      "id": "CON-S240-C-P009",
+      "role": "composer",
+      "certainty": "probable",
+      "workIds": [
+        "W-S240"
+      ],
+      "sourceIds": [
+        "SRC1033"
+      ],
+      "nameAsPrinted": "Henryk Chwast",
+      "personIds": [
+        "P009"
+      ],
+      "scopeNote": "Credited to Henryk Chwast, a name documented for Kaper in Warsaw; no document of the time found here names Kaper for this song.",
+      "sortOrder": 10,
+      "nameVariantIds": [
+        "PNV0011"
+      ],
+      "evidenceContext": [
+        "online_catalogue"
+      ]
+    },
+    {
+      "id": "CON-S240-L-P003",
+      "role": "lyricist",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S240"
+      ],
+      "sourceIds": [
+        "SRC1033"
+      ],
+      "nameAsPrinted": "Andrzej Włast",
+      "personIds": [
+        "P003"
+      ],
+      "sortOrder": 20,
+      "evidenceContext": [
+        "online_catalogue"
+      ]
+    },
+    {
+      "id": "CON-S240-LAB-ORG132",
+      "role": "record_label",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S240"
+      ],
+      "sourceIds": [
+        "SRC1033"
+      ],
+      "nameAsPrinted": "Syrena-Electro",
+      "organizationIds": [
+        "ORG132"
+      ],
+      "displayCredit": "Issuing label",
+      "sortOrder": 60,
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "scopeNote": "Issued the Adam Aston recording as Syrena-Electro 9295."
+    },
+    {
+      "id": "CON-S241-C-P009",
+      "role": "composer",
+      "certainty": "probable",
+      "workIds": [
+        "W-S241"
+      ],
+      "sourceIds": [
+        "SRC1035",
+        "SRC1034"
+      ],
+      "nameAsPrinted": "Henryk Chwast",
+      "personIds": [
+        "P009"
+      ],
+      "scopeNote": "Credited to Henryk Chwast, a name documented for Kaper in Warsaw; no document of the time found here names Kaper for this song.",
+      "sortOrder": 10,
+      "nameVariantIds": [
+        "PNV0011"
+      ],
+      "evidenceContext": [
+        "online_catalogue"
+      ]
+    },
+    {
+      "id": "CON-S241-L-P003",
+      "role": "lyricist",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S241"
+      ],
+      "sourceIds": [
+        "SRC1035",
+        "SRC1034"
+      ],
+      "nameAsPrinted": "Andrzej Włast",
+      "personIds": [
+        "P003"
+      ],
+      "sortOrder": 20,
+      "evidenceContext": [
+        "online_catalogue"
+      ]
+    },
+    {
+      "id": "CON-S241-CON-P119",
+      "role": "conductor",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S241"
+      ],
+      "sourceIds": [
+        "SRC1034"
+      ],
+      "nameAsPrinted": "Henryk Gold",
+      "personIds": [
+        "P119"
+      ],
+      "sortOrder": 40,
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "scopeNote": "Conducted the Columbia dance orchestra on the Adam Aston recording, Columbia DM 1606."
+    },
+    {
+      "id": "CON-S241-LAB-ORG132",
+      "role": "record_label",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S241"
+      ],
+      "sourceIds": [
+        "SRC1035"
+      ],
+      "nameAsPrinted": "Syrena-Electro",
+      "organizationIds": [
+        "ORG132"
+      ],
+      "displayCredit": "Issuing label",
+      "sortOrder": 60,
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "scopeNote": "Issued the Tadeusz Faliszewski recording as Syrena-Electro 3851."
+    },
+    {
+      "id": "CON-S241-LAB-ORG151",
+      "role": "record_label",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S241"
+      ],
+      "sourceIds": [
+        "SRC1034"
+      ],
+      "nameAsPrinted": "Columbia",
+      "organizationIds": [
+        "ORG151"
+      ],
+      "displayCredit": "Issuing label",
+      "sortOrder": 61,
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "scopeNote": "Issued the Adam Aston recording as Columbia DM 1606."
+    },
+    {
+      "id": "CON-S242-C-P009",
+      "role": "composer",
+      "certainty": "probable",
+      "workIds": [
+        "W-S242"
+      ],
+      "sourceIds": [
+        "SRC1036"
+      ],
+      "nameAsPrinted": "Henryk Chwast",
+      "personIds": [
+        "P009"
+      ],
+      "scopeNote": "Credited to Henryk Chwast, a name documented for Kaper in Warsaw. The catalogue also gives the piece as from the film Rio Rita, so the credit may not mean composition.",
+      "sortOrder": 10,
+      "nameVariantIds": [
+        "PNV0011"
+      ],
+      "evidenceContext": [
+        "online_catalogue"
+      ]
+    },
+    {
+      "id": "CON-S242-CON-P119",
+      "role": "conductor",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S242"
+      ],
+      "sourceIds": [
+        "SRC1036"
+      ],
+      "nameAsPrinted": "Henryk Gold",
+      "personIds": [
+        "P119"
+      ],
+      "sortOrder": 40,
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "scopeNote": "Conducted the Syrena-Rekord dance orchestra on Syrena-Electro 6521."
+    },
+    {
+      "id": "CON-S242-LAB-ORG132",
+      "role": "record_label",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S242"
+      ],
+      "sourceIds": [
+        "SRC1036"
+      ],
+      "nameAsPrinted": "Syrena-Electro",
+      "organizationIds": [
+        "ORG132"
+      ],
+      "displayCredit": "Issuing label",
+      "sortOrder": 60,
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "scopeNote": "Issued the recording as Syrena-Electro 6521."
+    },
+    {
+      "id": "CON-S243-C-P009",
+      "role": "composer",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S243"
+      ],
+      "sourceIds": [
+        "SRC1037"
+      ],
+      "nameAsPrinted": "Bronisław Kaper",
+      "personIds": [
+        "P009"
+      ],
+      "sortOrder": 10,
+      "evidenceContext": [
+        "online_catalogue"
+      ]
+    },
+    {
+      "id": "CON-S243-C-P077",
+      "role": "composer",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S243"
+      ],
+      "sourceIds": [
+        "SRC1037"
+      ],
+      "nameAsPrinted": "Walter Jurmann",
+      "personIds": [
+        "P077"
+      ],
+      "sortOrder": 11,
+      "evidenceContext": [
+        "online_catalogue"
+      ]
+    },
+    {
+      "id": "CON-S243-L-P003",
+      "role": "lyricist",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S243"
+      ],
+      "sourceIds": [
+        "SRC1037"
+      ],
+      "nameAsPrinted": "Andrzej Włast",
+      "personIds": [
+        "P003"
+      ],
+      "sortOrder": 20,
+      "evidenceContext": [
+        "online_catalogue"
+      ]
+    },
+    {
+      "id": "CON-S243-CON-P119",
+      "role": "conductor",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S243"
+      ],
+      "sourceIds": [
+        "SRC1037"
+      ],
+      "nameAsPrinted": "Henryk Gold",
+      "personIds": [
+        "P119"
+      ],
+      "sortOrder": 40,
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "scopeNote": "Conducted the Columbia orchestra on Columbia DM 1619."
+    },
+    {
+      "id": "CON-S243-LAB-ORG151",
+      "role": "record_label",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S243"
+      ],
+      "sourceIds": [
+        "SRC1037"
+      ],
+      "nameAsPrinted": "Columbia",
+      "organizationIds": [
+        "ORG151"
+      ],
+      "displayCredit": "Issuing label",
+      "sortOrder": 60,
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "scopeNote": "Issued the Tola Mankiewiczówna recording as Columbia DM 1619, matrix WJ.269."
     }
   ]
 }

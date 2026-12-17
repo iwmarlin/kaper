@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 213,
+  "count": 214,
   "records": [
     {
       "id": "REL0001",
@@ -3852,6 +3852,27 @@
       ],
       "sourceIds": [
         "SRC0999"
+      ]
+    },
+    {
+      "id": "REL0227",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "Wer weint heut’ aus Liebe Tränen?",
+      "direction": "source_to_target",
+      "publicNote": "Lindstedt identifies “Ja mam dobre serce!” as the Polish version of “Wer weint heut’ aus Liebe Tränen?”. The record catalogue credits the music to Kaper and Jurmann but names no German original.",
+      "certainty": "probable",
+      "sourceWorkIds": [
+        "W-S243"
+      ],
+      "targetWorkIds": [
+        "W-S033"
+      ],
+      "personIds": [
+        "P003"
+      ],
+      "sourceIds": [
+        "SRC0490",
+        "SRC1037"
       ]
     }
   ]

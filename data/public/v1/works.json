@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 308,
+  "count": 312,
   "records": [
     {
       "id": "W-F001",
@@ -2986,6 +2986,7 @@
       "publicNote": "The original “Cocktails” cover lists ten transcriptions in two booklets, five in each, and credits “Transcriptions by Dr. B. Kaper.” “Fiesta (Bianca),” published in 1932 under the heading “Ein neuer Cocktail,” is a later associated issue and therefore appears under Related works rather than in the original contents.",
       "publicScope": "standalone_page",
       "sourceIds": [
+        "SRC1032",
         "SRC0227",
         "SRC0789"
       ],
@@ -3435,6 +3436,7 @@
       "certainty": "confirmed",
       "publicScope": "standalone_page",
       "sourceIds": [
+        "SRC1032",
         "SRC0227",
         "SRC0511"
       ],
@@ -3474,6 +3476,7 @@
       "certainty": "confirmed",
       "publicScope": "standalone_page",
       "sourceIds": [
+        "SRC1032",
         "SRC0002",
         "SRC0227",
         "SRC0512"
@@ -3525,6 +3528,7 @@
       "certainty": "confirmed",
       "publicScope": "standalone_page",
       "sourceIds": [
+        "SRC1032",
         "SRC0227",
         "SRC0513"
       ],
@@ -3564,6 +3568,7 @@
       "certainty": "confirmed",
       "publicScope": "standalone_page",
       "sourceIds": [
+        "SRC1032",
         "SRC0227",
         "SRC0514"
       ],
@@ -3603,6 +3608,7 @@
       "certainty": "confirmed",
       "publicScope": "standalone_page",
       "sourceIds": [
+        "SRC1032",
         "SRC0227",
         "SRC0515"
       ],
@@ -5000,7 +5006,8 @@
       "relationIds": [
         "REL0011",
         "REL0139",
-        "REL0154"
+        "REL0154",
+        "REL0227"
       ],
       "songIds": [
         "S033"
@@ -13702,6 +13709,160 @@
         "european"
       ],
       "publicNote": "Swedish version by Per Silja, printed beside the Danish and German words in Alfred Thorsing’s Copenhagen edition of 1933; a second copy describes the song as from “En sång till dig”, the Swedish title of Ein Lied für Dich."
+    },
+    {
+      "id": "W-S240",
+      "title": "Bez ciebie żyć",
+      "slug": "bez-ciebie-zyc",
+      "sortTitle": "Bez ciebie żyć",
+      "workType": "Song",
+      "year": 1934,
+      "period": "european",
+      "certainty": "probable",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1033"
+      ],
+      "contributionIds": [
+        "CON-S240-C-P009",
+        "CON-S240-L-P003",
+        "CON-S240-LAB-ORG132"
+      ],
+      "songIds": [
+        "S240"
+      ],
+      "periods": [
+        "european"
+      ],
+      "publicNote": "Recorded by Adam Aston on Syrena-Electro 9295 (1934), with the music credited to Henryk Chwast, one of the names under which Kaper appears in Warsaw, and the words to Andrzej Włast.",
+      "nameVariantIds": [
+        "PNV0011"
+      ],
+      "personIds": [
+        "P009",
+        "P003"
+      ],
+      "organizationIds": [
+        "ORG132"
+      ]
+    },
+    {
+      "id": "W-S241",
+      "title": "Mały boy",
+      "slug": "maly-boy",
+      "sortTitle": "Mały boy",
+      "workType": "Song",
+      "year": 1932,
+      "period": "european",
+      "certainty": "probable",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1035",
+        "SRC1034"
+      ],
+      "contributionIds": [
+        "CON-S241-C-P009",
+        "CON-S241-L-P003",
+        "CON-S241-CON-P119",
+        "CON-S241-LAB-ORG132",
+        "CON-S241-LAB-ORG151"
+      ],
+      "songIds": [
+        "S241"
+      ],
+      "periods": [
+        "european"
+      ],
+      "publicNote": "Recorded by Tadeusz Faliszewski on Syrena-Electro 3851 (1932) and by Adam Aston on Columbia DM 1606, with the music credited to Henryk Chwast, one of the names under which Kaper appears in Warsaw, and the words to Andrzej Włast.",
+      "nameVariantIds": [
+        "PNV0011"
+      ],
+      "personIds": [
+        "P009",
+        "P003",
+        "P119"
+      ],
+      "organizationIds": [
+        "ORG132",
+        "ORG151"
+      ]
+    },
+    {
+      "id": "W-S242",
+      "title": "Mio Celito",
+      "slug": "mio-celito",
+      "sortTitle": "Mio Celito",
+      "workType": "Song",
+      "year": 1930,
+      "period": "european",
+      "certainty": "probable",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1036"
+      ],
+      "contributionIds": [
+        "CON-S242-C-P009",
+        "CON-S242-CON-P119",
+        "CON-S242-LAB-ORG132"
+      ],
+      "songIds": [
+        "S242"
+      ],
+      "periods": [
+        "european"
+      ],
+      "publicNote": "Recorded by the Syrena-Rekord dance orchestra under Henryk Gold on Syrena-Electro 6521 (1930), with the music credited to Henryk Chwast alone. The catalogue also describes the piece as from the film Rio Rita, which does not fit Kaper’s authorship; Chwast may stand here for the arranger or for the holder of the Polish rights.",
+      "nameVariantIds": [
+        "PNV0011"
+      ],
+      "personIds": [
+        "P009",
+        "P119"
+      ],
+      "organizationIds": [
+        "ORG132"
+      ]
+    },
+    {
+      "id": "W-S243",
+      "title": "Ja mam dobre serce!",
+      "slug": "ja-mam-dobre-serce",
+      "sortTitle": "Ja mam dobre serce!",
+      "workType": "Song",
+      "year": 1932,
+      "period": "european",
+      "certainty": "confirmed",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1037",
+        "SRC0490"
+      ],
+      "contributionIds": [
+        "CON-S243-C-P009",
+        "CON-S243-C-P077",
+        "CON-S243-L-P003",
+        "CON-S243-CON-P119",
+        "CON-S243-LAB-ORG151"
+      ],
+      "songIds": [
+        "S243"
+      ],
+      "periods": [
+        "european"
+      ],
+      "publicNote": "Polish song with words by Andrzej Włast, recorded by Tola Mankiewiczówna with the Columbia orchestra under Henryk Gold on Columbia DM 1619, with the music credited to Kaper and Jurmann. Lindstedt identifies it as the Polish version of “Wer weint heut’ aus Liebe Tränen?”, sung as the slow foxtrot “Dobre serce” in the revue Przebój Warszawy, and dates the disc to 1932; the catalogue gives no year and no German title.",
+      "relationIds": [
+        "REL0227"
+      ],
+      "personIds": [
+        "P009",
+        "P077",
+        "P003",
+        "P119"
+      ],
+      "organizationIds": [
+        "ORG151"
+      ]
     }
   ],
   "recordCount": null

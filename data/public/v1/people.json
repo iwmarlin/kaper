@@ -117,7 +117,10 @@
         "CON-S003-L-P003",
         "CON-S005-L-P003",
         "CON-S006-L-P003",
-        "CON-S022-L-P003"
+        "CON-S022-L-P003",
+        "CON-S240-L-P003",
+        "CON-S241-L-P003",
+        "CON-S243-L-P003"
       ],
       "nameVariantIds": [
         "PNV0002",
@@ -129,7 +132,10 @@
         "W-S003",
         "W-S005",
         "W-S006",
-        "W-S022"
+        "W-S022",
+        "W-S240",
+        "W-S241",
+        "W-S243"
       ],
       "birthYear": 1895,
       "deathYear": 1943,
@@ -569,7 +575,8 @@
         "SRC0977",
         "SRC1026",
         "SRC1028",
-        "SRC1029"
+        "SRC1029",
+        "SRC1032"
       ],
       "timelineEventIds": [
         "TE0001",
@@ -947,7 +954,11 @@
         "CON-S236-C-P009",
         "CON-S237-C-P009",
         "CON-S238-C-P009",
-        "CON-S239-C-P009"
+        "CON-S239-C-P009",
+        "CON-S240-C-P009",
+        "CON-S241-C-P009",
+        "CON-S242-C-P009",
+        "CON-S243-C-P009"
       ],
       "nameVariantIds": [
         "PNV0001",
@@ -1276,7 +1287,11 @@
         "W-S236",
         "W-S237",
         "W-S238",
-        "W-S239"
+        "W-S239",
+        "W-S240",
+        "W-S241",
+        "W-S242",
+        "W-S243"
       ],
       "birthYear": 1902,
       "deathYear": 1983,
@@ -4611,7 +4626,8 @@
         "CON-S236-C-P077",
         "CON-S237-C-P077",
         "CON-S238-C-P077",
-        "CON-S239-C-P077"
+        "CON-S239-C-P077",
+        "CON-S243-C-P077"
       ],
       "nameVariantIds": [
         "PNV0005",
@@ -4831,7 +4847,8 @@
         "W-S236",
         "W-S237",
         "W-S238",
-        "W-S239"
+        "W-S239",
+        "W-S243"
       ],
       "birthYear": 1903,
       "deathYear": 1971,
@@ -5980,10 +5997,16 @@
       "authorizedName": "Gold, Henryk",
       "authorizedNameSource": "BN",
       "contributionIds": [
-        "CON-S003-CON-P119"
+        "CON-S003-CON-P119",
+        "CON-S241-CON-P119",
+        "CON-S242-CON-P119",
+        "CON-S243-CON-P119"
       ],
       "workIds": [
-        "W-S003"
+        "W-S003",
+        "W-S241",
+        "W-S242",
+        "W-S243"
       ],
       "authorities": [
         {
@@ -6146,6 +6169,9 @@
           "label": "Discogs",
           "url": "https://www.discogs.com/artist/6548258"
         }
+      ],
+      "nameVariantIds": [
+        "PNV0085"
       ]
     },
     {

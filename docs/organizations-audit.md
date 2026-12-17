@@ -122,3 +122,31 @@ copyright catalogue register is “Nimm diesen Strauß Vergißmeinnicht”
 that case the two records describe one song. The point can be settled from
 the recording linked to `W-S007` (`M336`) or from a printed text. Until
 then the records stay separate.
+
+## Printed publisher and genre fields brought into line, 17 December 2026
+
+Three songs still printed, in the publisher-as-printed field shown in their
+description, a firm that their publisher credit no longer names:
+
+- `S007` *Nimm diesen Strauß Vergißmeinnicht* said Alrobi. Hofmeister (May
+  1929, “Berlin, Roehr”), the 1929 copyright entry (“Roehr, a. g., Berlin”)
+  and the Grammophon label (“Verlag: Roehr A.-G., Berlin”) all name Roehr,
+  as the credit does. The field now reads “Roehr A.-G.”.
+- `S026` *Ich hab’ heut’ grad’ Geburtstag* said Drei-Masken Verlag. The
+  credit was moved to Alrobi above, from GEMA and the 1930 copyright entry
+  (“Alrobi Musikverlag G.m.b.H., Berlin”); the field now says so too.
+- `S013` *Wenn wir nicht beide in Gesellschaft wären* still named Edition
+  Meisel beside Alrobi, after the Meisel credit was withdrawn above for want
+  of a source. The field now names Alrobi alone.
+
+`S211` *Je sais que ta lèvre oubliera* was a tango while its original,
+`S039` *Ich weiß, daß du einst meinen Mund vergißt*, is a foxtrot.
+Hofmeister registers the original as “Foxtr.” twice in its 1931 volume,
+once on p. 62 and once with Nico Dostal's arrangement for salon orchestra,
+and the BnF
+record of the 1931 Paris edition of the French version gives no genre at
+all. It is the same music, so the French version is now a foxtrot too.
+
+The other version pairs whose genres differ (for example slow-fox against
+foxtrot, or a ballad) were left as recorded: they are near labels, or the
+form the version's own edition prints.

@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 77,
+  "count": 78,
   "records": [
     {
       "id": "PNV0001",
@@ -256,7 +256,10 @@
         "W-S002",
         "W-S003",
         "W-S005",
-        "W-S006"
+        "W-S006",
+        "W-S240",
+        "W-S241",
+        "W-S242"
       ],
       "sourceIds": [
         "SRC0053",
@@ -269,7 +272,11 @@
         "SRC0736",
         "SRC0737",
         "SRC0738",
-        "SRC0863"
+        "SRC0863",
+        "SRC1033",
+        "SRC1034",
+        "SRC1035",
+        "SRC1036"
       ]
     },
     {
@@ -1858,6 +1865,22 @@
       ],
       "sourceIds": [
         "SRC0915"
+      ]
+    },
+    {
+      "id": "PNV0085",
+      "variantName": "Walter Gmeindl",
+      "variantType": "spelling_variant",
+      "identityScope": "single_person",
+      "evidenceContext": "other",
+      "attestedWording": "Gmeindl, Walter",
+      "certainty": "confirmed",
+      "publicNote": "Form used by the Oesterreichisches Musiklexikon. The authority record of the Deutsche Nationalbibliothek (GND 103895116) gives Walther, with Walter as a variant.",
+      "personIds": [
+        "P123"
+      ],
+      "sourceIds": [
+        "SRC0684"
       ]
     }
   ]
