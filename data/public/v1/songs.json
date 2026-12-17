@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 222,
+  "count": 226,
   "records": [
     {
       "id": "S001",
@@ -6012,6 +6012,87 @@
       ],
       "publisherAsPrinted": "Alfred Thorsing",
       "publicNote": "Swedish version by Per Silja, printed beside the Danish and German words in Alfred Thorsing’s Copenhagen edition of 1933; a second copy describes the song as from “En sång till dig”, the Swedish title of Ein Lied für Dich."
+    },
+    {
+      "id": "S240",
+      "title": "Bez ciebie żyć",
+      "slug": "bez-ciebie-zyc",
+      "year": 1934,
+      "period": "european",
+      "certainty": "probable",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S240"
+      ],
+      "sourceIds": [
+        "SRC1033"
+      ],
+      "periods": [
+        "european"
+      ],
+      "lyricistAsPrinted": "Andrzej Włast"
+    },
+    {
+      "id": "S241",
+      "title": "Mały boy",
+      "slug": "maly-boy",
+      "year": 1932,
+      "period": "european",
+      "certainty": "probable",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S241"
+      ],
+      "sourceIds": [
+        "SRC1035",
+        "SRC1034"
+      ],
+      "periods": [
+        "european"
+      ],
+      "lyricistAsPrinted": "Andrzej Włast"
+    },
+    {
+      "id": "S242",
+      "title": "Mio Celito",
+      "slug": "mio-celito",
+      "year": 1930,
+      "period": "european",
+      "certainty": "probable",
+      "lyricistStatus": "lyricist unknown",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S242"
+      ],
+      "sourceIds": [
+        "SRC1036"
+      ],
+      "periods": [
+        "european"
+      ]
+    },
+    {
+      "id": "S243",
+      "title": "Ja mam dobre serce!",
+      "slug": "ja-mam-dobre-serce",
+      "year": 1932,
+      "period": "european",
+      "certainty": "confirmed",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S243"
+      ],
+      "sourceIds": [
+        "SRC1037",
+        "SRC0490"
+      ],
+      "periods": [
+        "european"
+      ],
+      "lyricistAsPrinted": "Andrzej Włast"
     }
   ],
   "recordCount": null

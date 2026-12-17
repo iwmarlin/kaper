@@ -283,3 +283,45 @@ Each song's note now names the sources the attribution rests on.
 A document of the time would restore any of them to `confirmed`: a
 copyright registration, a Hofmeister entry, a printed edition or a label
 credit.
+
+## Checked against Lindstedt's *Beyond the Prologue*, 17 December 2026
+
+**Dates of the two transcription series.** The article (note 76) dates
+*Jazz Drops* and *Cocktails* to 1931. The archive's dates stand, and now rest
+on the register of the time:
+
+- *Cocktails* (`W-O007`), 1929. Hofmeister for June 1929, p. 140 (new
+  `SRC1032`), registers “Cocktails. Jazz transcriptions for two pianos.
+  1929”, nos. 1–5 (*Miss Annabelle Lee*, *Get Out and Get Under the Moon*,
+  *Raquel*, *One Step to Heaven*, *Sunshine*), Berlin, Alberti. The series and
+  its five first numbers cited only the Staatsbibliothek's catalogue before.
+- *Jazz Drops* (`W-O008`), 1930. Hofmeister registers nos. 1–4 in 1930
+  (pp. 219–294, `SRC0768`–`SRC0771`); nos. 5–7 follow in 1931.
+
+**Three songs credited to Henryk Chwast.** The article (note 53) and the
+Katalog Polskich Płyt Gramofonowych list three recordings under the name,
+which the archive documents as Kaper's (`PNV0011`). They are added, each with
+Kaper's credit as `probable`, because no document of the time names Kaper for
+them:
+
+- `W-S240` *Bez ciebie żyć* (words by Andrzej Włast): Adam Aston, Syrena-Electro
+  9295, 1934 (`SRC1033`).
+- `W-S241` *Mały boy* (Włast): Tadeusz Faliszewski, Syrena-Electro 3851, 1932
+  (`SRC1035`); Adam Aston with Henryk Gold's orchestra, Columbia DM 1606
+  (`SRC1034`).
+- `W-S242` *Mio Celito*, the catalogue's spelling: Henryk Gold's orchestra,
+  Syrena-Electro 6521, 1930 (`SRC1036`). The catalogue also gives it as from
+  the film *Rio Rita*, which does not fit Kaper's authorship; the work's
+  note says so.
+
+**The Polish version of *Wer weint heut’ aus Liebe Tränen?*.** `W-S243` *Ja
+mam dobre serce!*, the title on Columbia DM 1619 (`SRC1037`): Tola
+Mankiewiczówna with Henryk Gold's orchestra, music by Kaper and Jurmann, words
+by Włast. The catalogue names no German original and gives no year, so the
+link to `W-S033` (`REL0227`) is `probable`, on Lindstedt's identification,
+and the year 1932 is hers.
+
+**Walther Gmeindl.** The archive keeps *Walther*, the form of the GND
+authority record (103895116), which gives *Walter* as a variant; the article
+follows the Oesterreichisches Musiklexikon's *Walter*. That form is now a
+name variant (`PNV0085`), so a search for it finds him.

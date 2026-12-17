@@ -2078,7 +2078,8 @@
         "SRC0775",
         "SRC0776",
         "SRC0789",
-        "SRC0853"
+        "SRC0853",
+        "SRC1032"
       ],
       "authorizedNameSource": "local heading",
       "publicNote": "Berlin music dealership and publishing house of Viktor Alberti (1884–1942). Contemporary imprints identify it as Musikalienhandlung Alberti G.m.b.H.; the shorter form Alberti is used throughout the associated sheet music. The house also issued the jazz periodical Musik-Echo. No matching formal GND or VIAF corporate authority has been identified."
@@ -2883,7 +2884,8 @@
         "SRC1028",
         "SRC1029",
         "SRC1030",
-        "SRC1031"
+        "SRC1031",
+        "SRC1032"
       ],
       "authorizedNameSource": "LCNAF",
       "authorities": [
@@ -4106,7 +4108,12 @@
       "slug": "katalog-polskich-plyt-gramofonowych",
       "nameVariants": "KPPG; Katalog Polskich Płyt Gramofonowych; kppg.waw.pl",
       "sourceIds": [
-        "SRC0001"
+        "SRC0001",
+        "SRC1033",
+        "SRC1034",
+        "SRC1035",
+        "SRC1036",
+        "SRC1037"
       ],
       "authorizedNameSource": "Official website",
       "references": [
@@ -5195,21 +5202,30 @@
         "SRC0737",
         "SRC0738",
         "SRC0759",
-        "SRC0767"
+        "SRC0767",
+        "SRC1033",
+        "SRC1035",
+        "SRC1036"
       ],
       "workIds": [
         "W-S001",
         "W-S002",
         "W-S003",
         "W-S022",
-        "W-S218"
+        "W-S218",
+        "W-S240",
+        "W-S241",
+        "W-S242"
       ],
       "contributionIds": [
         "CON-S001-LAB-ORG132",
         "CON-S002-LAB-ORG132",
         "CON-S003-LAB-ORG132",
         "CON-S022-LAB-ORG132",
-        "CON-S218-LAB-ORG132"
+        "CON-S218-LAB-ORG132",
+        "CON-S240-LAB-ORG132",
+        "CON-S241-LAB-ORG132",
+        "CON-S242-LAB-ORG132"
       ],
       "authorities": [
         {
@@ -5786,21 +5802,27 @@
       "sourceIds": [
         "SRC0801",
         "SRC0802",
-        "SRC0805"
+        "SRC0805",
+        "SRC1034",
+        "SRC1037"
       ],
       "workIds": [
         "W-S105",
         "W-S106",
         "W-S112",
         "W-S114",
-        "W-S115"
+        "W-S115",
+        "W-S241",
+        "W-S243"
       ],
       "contributionIds": [
         "CON-S105-LAB-ORG151",
         "CON-S106-LAB-ORG151",
         "CON-S112-LAB-ORG151",
         "CON-S114-LAB-ORG151",
-        "CON-S115-LAB-ORG151"
+        "CON-S115-LAB-ORG151",
+        "CON-S241-LAB-ORG151",
+        "CON-S243-LAB-ORG151"
       ]
     },
     {

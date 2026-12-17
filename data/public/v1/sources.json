@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 931,
+  "count": 937,
   "records": [
     {
       "id": "SRC0001",
@@ -18153,16 +18153,21 @@
         "W-O030",
         "W-S001",
         "W-S004",
-        "W-S080"
+        "W-S080",
+        "W-S243"
       ],
       "otherWorkIds": [
         "O006",
         "O030"
       ],
       "songIds": [
-        "S004",
         "S001",
-        "S080"
+        "S004",
+        "S080",
+        "S243"
+      ],
+      "workRelationIds": [
+        "REL0227"
       ]
     },
     {
@@ -24366,6 +24371,9 @@
           "scheme": "doi",
           "value": "10.1553/0x0001cf41"
         }
+      ],
+      "nameVariantIds": [
+        "PNV0085"
       ]
     },
     {
@@ -36328,6 +36336,7 @@
       "publication": "Variety",
       "date": "1935-10-30",
       "dateRole": "publication",
+      "dateQualifier": "confirmed",
       "slug": "src1028-variety-1935-10-30-duchess-has-a-twinkle",
       "primaryUrl": "https://archive.org/details/variety120-1935-10/page/n317/",
       "researchNote": "Reports that Jurmann and Kaper (printed “Jurman-Kapar”) had written the melody for Ned Washington’s lyrics to “Duchess Has a Twinkle in Her Eye” for Metro’s Kind Lady.",
@@ -36341,7 +36350,6 @@
         "P058"
       ],
       "repository": "Internet Archive / Media History Digital Library",
-      "dateQualifier": "confirmed",
       "accessDate": "2026-11-21",
       "reliability": "high",
       "sourceStatus": "verified",
@@ -36369,6 +36377,7 @@
       "publication": "The Film Daily Year Book of Motion Pictures",
       "date": "1939",
       "dateRole": "publication",
+      "dateQualifier": "confirmed",
       "slug": "src1029-film-daily-year-book-1939-music-composers-kaper",
       "primaryUrl": "https://archive.org/details/film-daily-yearbook-1939/page/n547/",
       "researchNote": "Lists Kaper’s film songs of the year: San Francisco (“San Francisco”); Three Smart Girls (“Someone to Care for Me”, “My Heart is Singing”); Everybody Sing (“Early Morning Sequence”, “Swing Mr. Mendelssohn Swing”, “The One I Love”, “The Show Must Go On”, “Melody Farm”).",
@@ -36381,7 +36390,6 @@
         "P009"
       ],
       "repository": "Internet Archive / Media History Digital Library",
-      "dateQualifier": "confirmed",
       "accessDate": "2026-11-21",
       "reliability": "high",
       "sourceStatus": "verified",
@@ -36411,6 +36419,7 @@
       "publication": "Variety",
       "date": "1936-07-08",
       "dateRole": "publication",
+      "dateQualifier": "confirmed",
       "slug": "src1030-variety-1936-07-08-i-stand-condemned-review",
       "primaryUrl": "https://archive.org/details/variety123-1936-07/page/n70/",
       "researchNote": "Reviews the London Films production released by United Artists, produced by Alexis Granowsky and directed by Anthony Asquith, with Harry Baur and Laurence Olivier, and opens: “This is a remake of ‘Nuits Moscovites’ (‘Moscow Nights’), one of last season’s best French films.”",
@@ -36426,7 +36435,6 @@
         "P007"
       ],
       "repository": "Internet Archive / Media History Digital Library",
-      "dateQualifier": "confirmed",
       "accessDate": "2026-11-21",
       "reliability": "high",
       "sourceStatus": "verified",
@@ -36448,6 +36456,7 @@
       "publication": "The Film Daily Year Book of Motion Pictures",
       "date": "1936",
       "dateRole": "publication",
+      "dateQualifier": "confirmed",
       "slug": "src1031-film-daily-year-book-1936-mutiny-on-the-bounty",
       "primaryUrl": "https://archive.org/details/filmdailyyearboo00film_7/page/n226/",
       "researchNote": "Lists the M-G-M release, running time 132 minutes, produced by Irving Thalberg, directed by Frank Lloyd, musical score by Herbert Stothart, reviewed 1 November 1935.",
@@ -36466,7 +36475,6 @@
         "CON-F034-D-P018"
       ],
       "repository": "Internet Archive / Media History Digital Library",
-      "dateQualifier": "confirmed",
       "accessDate": "2026-11-21",
       "reliability": "high",
       "sourceStatus": "verified",
@@ -36474,6 +36482,231 @@
       "organizationIds": [
         "ORG067",
         "ORG091"
+      ]
+    },
+    {
+      "id": "SRC1032",
+      "shortCitation": "Hofmeister, June 1929, p. 140 — “Cocktails. Jazz transcriptions for two pianos”",
+      "fullCitation": "“Cocktails. Jazz transcriptions for two pianos. 1929. No. 1. s.: Cläre, Pollack u. Richman, Miss Annabelle Lee. — No. 2. s.: Shay, L., Get out and get under the moon. — No. 3. s.: Greer, J., Raquel. — No. 4. s.: Greer, J., One step to heaven. — No. 5. s.: Berlin, J., Sunshine. Berlin, Alberti.” Hofmeisters Musikalisch-literarischer Monatsbericht 101, no. 6 (June 1929): 140. Internet Archive scan, leaf n139.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "Hofmeisters Musikalisch-literarischer Monatsbericht: “Cocktails. Jazz transcriptions for two pianos”",
+      "creator": "B. Kaper (transcriptions for two pianos)",
+      "repository": "Internet Archive / Friedrich Hofmeister",
+      "publication": "Alberti, Berlin",
+      "date": "1929-06",
+      "dateRole": "catalogue_volume",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-17",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1032-hofmeister-1929-06-cocktails-nos-1-5",
+      "primaryUrl": "https://archive.org/details/Musikalisch-literarischerMonatsbericht1929/page/n139/mode/1up",
+      "organizationIds": [
+        "ORG054",
+        "ORG067"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "workIds": [
+        "W-O007",
+        "W-O019",
+        "W-O022",
+        "W-O021",
+        "W-O020",
+        "W-O018"
+      ],
+      "otherWorkIds": [
+        "O007",
+        "O019",
+        "O022",
+        "O021",
+        "O020",
+        "O018"
+      ],
+      "researchNote": "The same page registers the separate Alberti edition of “Miss Annabelle Lee” for piano four hands, arranged by B. Kaper (1929, two copies needed), which is the first number of the series.",
+      "researchNoteType": "evidence_note"
+    },
+    {
+      "id": "SRC1033",
+      "shortCitation": "KPPG, record no. 42815 — Syrena-Electro 9295 (1934)",
+      "fullCitation": "Katalog Polskich Płyt Gramofonowych, record no. 42815. Syrena-Electro (9)9295, 78 rpm, 1934: side 1, “Bez ciebie żyć” (Henryk Chwast – Andrzej Włast); side 2, “Walca tańczy cały świat” (Zygmunt Wiehler – Emanuel Schlechter, Konrad Tom). Adam Aston, with the Syrena-Rekord orchestra conducted by Jerzy Jurand.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Syrena-Electro 9295 — KPPG record 42815",
+      "repository": "Katalog Polskich Płyt Gramofonowych",
+      "publication": "Syrena-Electro",
+      "accessDate": "2026-12-17",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1033-kppg-42815-syrena-9295-bez-ciebie-zyc",
+      "primaryUrl": "http://www.kppg.waw.pl/2022/record.php?plyta=42815",
+      "organizationIds": [
+        "ORG098",
+        "ORG132"
+      ],
+      "workIds": [
+        "W-S240"
+      ],
+      "songIds": [
+        "S240"
+      ],
+      "date": "1934",
+      "dateRole": "issue",
+      "dateQualifier": "reported",
+      "contributionIds": [
+        "CON-S240-C-P009",
+        "CON-S240-L-P003",
+        "CON-S240-LAB-ORG132"
+      ],
+      "nameVariantIds": [
+        "PNV0011"
+      ]
+    },
+    {
+      "id": "SRC1034",
+      "shortCitation": "KPPG, record no. 50613 — Columbia DM 1606",
+      "fullCitation": "Katalog Polskich Płyt Gramofonowych, record no. 50613. Columbia DM.1606, 78 rpm: side 1, “Mały boy” (Henryk Chwast – Andrzej Włast); side 2, “Ach co za nos!” (Fanny Gordon – Andrzej Włast). Adam Aston, with the Columbia dance orchestra conducted by Henryk Gold.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Columbia DM 1606 — KPPG record 50613",
+      "repository": "Katalog Polskich Płyt Gramofonowych",
+      "publication": "Columbia",
+      "accessDate": "2026-12-17",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1034-kppg-50613-columbia-dm-1606-maly-boy",
+      "primaryUrl": "http://www.kppg.waw.pl/2022/record.php?plyta=50613",
+      "organizationIds": [
+        "ORG098",
+        "ORG151"
+      ],
+      "workIds": [
+        "W-S241"
+      ],
+      "songIds": [
+        "S241"
+      ],
+      "dateRole": "issue",
+      "dateQualifier": "unknown",
+      "researchNote": "The catalogue gives no year for this disc.",
+      "researchNoteType": "discographic_note",
+      "contributionIds": [
+        "CON-S241-C-P009",
+        "CON-S241-CON-P119",
+        "CON-S241-L-P003",
+        "CON-S241-LAB-ORG151"
+      ],
+      "nameVariantIds": [
+        "PNV0011"
+      ]
+    },
+    {
+      "id": "SRC1035",
+      "shortCitation": "KPPG, record no. 37919 — Syrena-Electro 3851 (1932)",
+      "fullCitation": "Katalog Polskich Płyt Gramofonowych, record no. 37919. Syrena-Electro (3)3851, 78 rpm, 1932: side 1 (22690), “Powrót do natury” (Henryk Wars – Andrzej Włast); side 2 (22691), “Mały boy” (Henryk Chwast – Andrzej Włast). Tadeusz Faliszewski, with the Syrena-Rekord orchestra.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Syrena-Electro 3851 — KPPG record 37919",
+      "repository": "Katalog Polskich Płyt Gramofonowych",
+      "publication": "Syrena-Electro",
+      "accessDate": "2026-12-17",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1035-kppg-37919-syrena-3851-maly-boy",
+      "primaryUrl": "http://www.kppg.waw.pl/2022/record.php?plyta=37919",
+      "organizationIds": [
+        "ORG098",
+        "ORG132"
+      ],
+      "workIds": [
+        "W-S241"
+      ],
+      "songIds": [
+        "S241"
+      ],
+      "date": "1932",
+      "dateRole": "issue",
+      "dateQualifier": "reported",
+      "contributionIds": [
+        "CON-S241-C-P009",
+        "CON-S241-L-P003",
+        "CON-S241-LAB-ORG132"
+      ],
+      "nameVariantIds": [
+        "PNV0011"
+      ]
+    },
+    {
+      "id": "SRC1036",
+      "shortCitation": "KPPG, record no. 40836 — Syrena-Electro 6521 (1930)",
+      "fullCitation": "Katalog Polskich Płyt Gramofonowych, record no. 40836. Syrena-Electro (6)6521, 78 rpm, 1930: side 1 (20973), “Czy mogę panią do tanga prosić?” (Willy Rosen – Kurt Schwabach); side 2 (20972), “Mio Celito” (Henryk Chwast). The Syrena-Rekord dance orchestra conducted by Henryk Gold.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Syrena-Electro 6521 — KPPG record 40836",
+      "repository": "Katalog Polskich Płyt Gramofonowych",
+      "publication": "Syrena-Electro",
+      "accessDate": "2026-12-17",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1036-kppg-40836-syrena-6521-mio-celito",
+      "primaryUrl": "http://www.kppg.waw.pl/2022/record.php?plyta=40836",
+      "organizationIds": [
+        "ORG098",
+        "ORG132"
+      ],
+      "workIds": [
+        "W-S242"
+      ],
+      "songIds": [
+        "S242"
+      ],
+      "date": "1930",
+      "dateRole": "issue",
+      "dateQualifier": "reported",
+      "researchNote": "The catalogue’s entry for the piece itself (KPPG song no. 61316) names Henryk Chwast as its only author and adds the remark “z filmu Rio Rita” (from the film Rio Rita).",
+      "researchNoteType": "discographic_note",
+      "contributionIds": [
+        "CON-S242-C-P009",
+        "CON-S242-CON-P119",
+        "CON-S242-LAB-ORG132"
+      ],
+      "nameVariantIds": [
+        "PNV0011"
+      ]
+    },
+    {
+      "id": "SRC1037",
+      "shortCitation": "KPPG, record no. 51325 — Columbia DM 1619",
+      "fullCitation": "Katalog Polskich Płyt Gramofonowych, record no. 51325. Columbia DM.1619, 78 rpm: side 1 (WJ.269), “Ja mam dobre serce!” (Bronisław Kaper, Walter Jurmann – Andrzej Włast); side 2 (WJ.270), “Jesienne róże” (Artur Gold – Andrzej Włast). Tola Mankiewiczówna, with the Columbia orchestra conducted by Henryk Gold.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Columbia DM 1619 — KPPG record 51325",
+      "repository": "Katalog Polskich Płyt Gramofonowych",
+      "publication": "Columbia",
+      "accessDate": "2026-12-17",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1037-kppg-51325-columbia-dm-1619-ja-mam-dobre-serce",
+      "primaryUrl": "http://www.kppg.waw.pl/2022/record.php?plyta=51325",
+      "organizationIds": [
+        "ORG098",
+        "ORG151"
+      ],
+      "workIds": [
+        "W-S243"
+      ],
+      "songIds": [
+        "S243"
+      ],
+      "dateRole": "issue",
+      "dateQualifier": "unknown",
+      "researchNote": "The catalogue gives no year for this disc; Lindstedt dates it to 1932.",
+      "researchNoteType": "discographic_note",
+      "workRelationIds": [
+        "REL0227"
+      ],
+      "contributionIds": [
+        "CON-S243-C-P009",
+        "CON-S243-C-P077",
+        "CON-S243-CON-P119",
+        "CON-S243-L-P003",
+        "CON-S243-LAB-ORG151"
       ]
     }
   ],
