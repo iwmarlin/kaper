@@ -39,7 +39,7 @@ class SecondarySourceTypeTests(unittest.TestCase):
         )
         self.assertEqual(
             records["SRC0491"].get("publication"),
-            "Polski Rocznik Muzykologiczny 19",
+            "Polski Rocznik Muzykologiczny 24",
         )
 
     def test_scholarly_journal_article_uses_periodical_type(self) -> None:
