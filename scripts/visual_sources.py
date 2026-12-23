@@ -117,7 +117,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "researchNoteType": "verification_note"
     },
     "SRC0417": {
-        "fullCitation": "“Kind, ich freu’ mich auf Dein Kommen.” Film poster for the German film released in 1933. Filmportal.de, material record 746992, source credited as “DIF”.",
+        "fullCitation": "“Kind, ich freu’ mich auf Dein Kommen.” Film poster for the German film released in 1933. filmportal.de, material record 746992, source credited as “DIF”.",
         "dateRole": "described_item",
         "dateDisplay": "1933 (film)",
         "accessDate": "2026-10-25",

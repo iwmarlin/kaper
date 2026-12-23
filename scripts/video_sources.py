@@ -176,7 +176,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "online_video_source"
     },
     "SRC0322": {
-        "fullCitation": "filmportal.de / DFF. Alraune (1929/1930), opening excerpt, 6:58. Digitized by DFF – Deutsches Filminstitut & Filmmuseum in 2021 under the Förderprogramm Filmerbe (FFE); posted 17 February 2023.",
+        "fullCitation": "filmportal.de / DFF. Alraune (1930), opening excerpt, 6:58. Digitized by DFF – Deutsches Filminstitut & Filmmuseum in 2021 under the Förderprogramm Filmerbe (FFE); posted 17 February 2023.",
         "creator": "DFF – Deutsches Filminstitut & Filmmuseum; filmportal.de / DFF (access platform)",
         "date": "2021",
         "dateRole": "digitization",
