@@ -97,11 +97,22 @@ function homePortrait(portrait) {
     </figcaption>`;
 }
 
+// The card fits the whole picture into a frame ten rem high, so a portrait is
+// shown far narrower than the card. The browser is told that width, or it
+// fetches a file several times too large on a phone.
+function homeEventImageSizes(assetPath) {
+  const card = "(max-width: 680px) calc(100vw - 2.5rem), 22rem";
+  const image = derivatives.IMAGE_DERIVATIVES[assetPath];
+  if (!image?.width || !image?.height) return card;
+  const shown = Math.ceil((10 * image.width / image.height) * 4) / 4;
+  return shown < 18 ? `${shown}rem` : card;
+}
+
 function homeEvents(events) {
   return events.map((event) => `
     <article class="home-event-card">
       ${event.image ? `<figure class="home-event-card__figure">${core.responsiveImage(event.image.assetPath, event.image.altText || event.title, {
-        sizes: "(max-width: 680px) calc(100vw - 2.5rem), 22rem",
+        sizes: homeEventImageSizes(event.image.assetPath),
       })}</figure>` : ""}
       <div class="home-event-card__body">
         <div class="home-event-card__topline">
@@ -144,7 +155,7 @@ const timelineView = timeline.renderTimeline(timelineEvents, "highlights");
 // leads to each place's own record instead.
 const placeList = mapPlaces.sortPlaces(placeRecords).map((place) => `
             <li>
-              <a href="${core.recordUrl("place", place.id)}" aria-label="${core.escapeHtml(mapPlaces.placeListLabel(place))}">${mapPlaces.placeListContent(place)}
+              <a href="${core.recordUrl("place", place.id)}">${mapPlaces.placeListContent(place)}
               </a>
             </li>`).join("");
 

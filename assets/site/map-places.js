@@ -1,4 +1,4 @@
-import { escapeHtml, humanize, PERIOD_ORDER, periodValues } from "./core.js?v=473851dece";
+import { escapeHtml, humanize, PERIOD_ORDER, periodValues } from "./core.js?v=9ae3d343aa";
 
 // The map page and the build both list the documented places from this module,
 // so the list printed for a reader without JavaScript matches the interactive one.
@@ -68,10 +68,8 @@ export function evidenceSummary(place) {
   return "no linked records";
 }
 
-export function placeListLabel(place) {
-  return `${place.displayName}; ${precisionMeta(place).label}; ${evidenceSummary(place)}`;
-}
-
+// The row is named by its own visible text, so that what a reader sees and what
+// a voice command or a screen reader is given are the same words.
 export function placeListContent(place) {
   const linkedEvents = eventCount(place);
   const location = [place.city, place.country].filter(Boolean).join(", ");
@@ -81,5 +79,5 @@ export function placeListContent(place) {
                   <small>${escapeHtml([location, humanize(place.placeType)].filter(Boolean).join(" · "))}</small>
                   <span class="place-list__precision">${escapeHtml(precisionMeta(place).shortLabel)}</span>
                 </span>
-                <span class="place-list__count" aria-label="${escapeHtml(evidenceSummary(place))}">${linkedEvents || "·"}</span>`;
+                <span class="place-list__count"><span aria-hidden="true">${linkedEvents || "·"}</span><span class="sr-only">${escapeHtml(evidenceSummary(place))}</span></span>`;
 }

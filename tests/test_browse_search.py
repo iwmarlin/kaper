@@ -36,6 +36,9 @@ class SearchNormalizationTests(unittest.TestCase):
             sharpS: indexText("Vergißmeinnicht"),
             umlaut: indexText("Mühlhardt"),
             plain: indexText("Balalaika"),
+            polish: normalizeSearch("Andrzej Włast"),
+            polishTyped: normalizeSearch("wlast"),
+            french: normalizeSearch("Le Valet de cœur"),
           }}));
         """)
 
@@ -47,6 +50,17 @@ class SearchNormalizationTests(unittest.TestCase):
         self.assertIn("vergißmeinnicht", payload["sharpS"])
         self.assertIn("muehlhardt", payload["umlaut"])
         self.assertEqual(payload["plain"], "balalaika")
+        # ł and œ do not decompose; a reader without the key types l and oe.
+        self.assertEqual(payload["polish"], "andrzej wlast")
+        self.assertIn(payload["polishTyped"], payload["polish"])
+        self.assertEqual(payload["french"], "le valet de coeur")
+
+    def test_every_listing_indexes_both_german_spellings(self) -> None:
+        for name in ("works.js", "people.js", "sources.js", "gallery.js", "timeline-20260714.js"):
+            text = (ROOT / "assets/site" / name).read_text(encoding="utf-8")
+            with self.subTest(script=name):
+                self.assertIn("_search: indexText([", text)
+                self.assertNotIn("_search: normalizeSearch([", text)
 
 
 class WorkSearchIndexTests(unittest.TestCase):

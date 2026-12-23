@@ -48,8 +48,8 @@ class PersonPayloadPerformanceTests(unittest.TestCase):
     def test_search_index_is_derived_from_rendered_text(self):
         script = (ROOT / "assets/site/record-detail-20260714.js").read_text(encoding="utf-8")
         self.assertNotIn('data-search="', script)
-        self.assertIn("normalizeSearch(row.textContent)", script)
-        self.assertIn("normalizeSearch(item.textContent)", script)
+        self.assertIn("indexText(row.textContent)", script)
+        self.assertIn("indexText(item.textContent)", script)
 
 
 if __name__ == "__main__":

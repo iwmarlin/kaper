@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "publicDataUpdatedAt": "2026-12-17",
+  "publicDataUpdatedAt": "2026-12-23",
   "generator": {
     "file": "export_public_data.py",
     "sha256": "bcf044cbcf0a0717bdf5a624552cdf9d77dfaa6820d3bf3553abe7737ed14a55"
@@ -17,7 +17,7 @@
     },
     "overrides": {
       "file": "public_export_overrides.json",
-      "sha256": "8dbd69598c760f7ccb9fc680ae4cb01ff708acec1fc00e58c7dabdd3eca69b7d",
+      "sha256": "bddf895193b05e1c42102a0db7814ce16ac8d19577a7234c81b70123f3b04a27",
       "appliedCount": 1181,
       "additionCount": 348,
       "linkAdditionCount": 729,
@@ -109,18 +109,18 @@
     },
     {
       "file": "songs.json",
-      "bytes": 160279,
-      "sha256": "9c576764aec3a59a75829a9a54ec3414dbebb29d11ee7e05fa8f603fe9ab5c3d"
+      "bytes": 160733,
+      "sha256": "77dffd6deb05cbf994f468587065286ddca44132e8d607ecf1a05e68aa3fd5cc"
     },
     {
       "file": "sources.json",
-      "bytes": 1535067,
-      "sha256": "69b862b749d5ca2ec9c16dcf802a861a4c63e0a21d0a2453acc1ff3e3fd0f0ca"
+      "bytes": 1535110,
+      "sha256": "152c2e974727ff1e4beebd8d5471463933f8a1d79d23f3ddeebab285afb0e00f"
     },
     {
       "file": "timeline-events.json",
       "bytes": 101868,
-      "sha256": "d746353f865e94080115062f0698c4a5c76a133683c4e4ea4cf8a59eebc285de"
+      "sha256": "5546e416368a9e420474c0525c7ec5b069e85aba1e12e93b4045a9b0979a0a55"
     },
     {
       "file": "title-variants.json",
