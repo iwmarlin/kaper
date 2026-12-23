@@ -317,7 +317,14 @@ def validate(root: Path) -> dict:
                 f"{filename}: expected exactly one skip link, found {parser.skip_links}"
             )
         errors.extend(open_graph_image_errors(root, filename, text))
+        # The not-found page is served at any depth and names the root of the
+        # published site in <base>. That is an address, not a file here.
+        site_base = '<base href="/kaper/">'
+        if filename == "404.html" and site_base not in text:
+            errors.append("404.html: no <base> for the root of the published site")
         for attribute, value in parser.references:
+            if filename == "404.html" and value == "/kaper/":
+                continue
             target = local_target(root, path, value)
             if target is not None and not target.exists():
                 errors.append(

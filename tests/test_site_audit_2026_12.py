@@ -2,6 +2,7 @@
 
 import json
 import re
+import tomllib
 import unittest
 from pathlib import Path
 
@@ -43,6 +44,25 @@ class SiteAuditTests(unittest.TestCase):
             text = (ROOT / f"{name}.html").read_text(encoding="utf-8")
             with self.subTest(page=name):
                 self.assertIn(f'<meta property="og:url" content="https://iwmarlin.github.io/kaper/{name}.html">', text)
+
+
+    def test_not_found_page_works_at_any_depth(self):
+        text = (ROOT / "404.html").read_text(encoding="utf-8")
+        base = text.index('<base href="/kaper/">')
+        self.assertLess(base, text.index('href="assets/'))
+
+    def test_netlify_leaves_out_what_github_pages_leaves_out(self):
+        config = tomllib.loads((ROOT / "netlify.toml").read_text(encoding="utf-8"))
+        rules = {rule["from"]: rule for rule in config["redirects"]}
+        workflow = (ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8")
+        for path in re.findall(r"--exclude '([^']+)'", workflow):
+            if path == "/.git/":
+                continue
+            rule = rules.get(path + "*" if path.endswith("/") else path)
+            with self.subTest(path=path):
+                self.assertIsNotNone(rule)
+                self.assertEqual((rule["status"], rule["force"]), (404, True))
+        self.assertEqual(rules["/kaper/*"]["to"], "/:splat")
 
 
 if __name__ == "__main__":

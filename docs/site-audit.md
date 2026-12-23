@@ -96,6 +96,13 @@ and each finding was checked again before it was accepted.
    shared links, and two photographs on the home page are asked for at the
    size they are shown.
 
+8. **The not-found page broke below the first level** (found after the audit,
+   which had tried only a one-part address). At `records/person/P999/` it
+   looked for its styles and script beside itself, so it had no design and no
+   menu, and *Return home* led to another missing page.
+9. **The Netlify copy published the working files** `docs/`, `scripts/` and
+   `tests/`. It now leaves out what GitHub Pages leaves out.
+
 `tests/test_site_audit_2026_12.py` and `tests/test_browse_search.py` hold these
 corrections in place.
 
@@ -103,9 +110,6 @@ corrections in place.
 
 - **Licence.** The data and the editorial text have no published licence, as
   *Cite and reuse* says. Others may quote but may not reuse.
-- **Netlify copy.** It publishes the whole repository, `docs/`, `scripts/` and
-  `tests/` included. The repository is public, so nothing secret is exposed,
-  but GitHub Pages leaves them out.
 - **Images without cleared rights.** 123 images with a restricted or
   undetermined status are stored on the site, each with its reason
   (`docs/media-rights-audit.md`). That is the archive's policy, and the
