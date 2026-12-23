@@ -18,7 +18,7 @@ import {
   typeBadge,
   responsiveImage,
   registerImageDerivatives,
-} from "./core.js?v=473851dece";
+} from "./core.js?v=9ae3d343aa";
 
 // Build-time prerendering and browser rendering must configure the exact same
 // core module instance. Query-stamped ES module URLs are distinct module keys
@@ -91,7 +91,7 @@ export function renderWorkIndexRow(work) {
     <div class="work-row__identity">
       <h2><a href="${recordUrl("work", work.id)}">${escapeHtml(work.title)}</a></h2>
       ${credits ? `<p class="work-row__credits" title="${escapeHtml(credits)}">${escapeHtml(credits)}</p>` : ""}
-      <div class="meta-row" aria-label="Work classification">${typeBadge(work.workType)}${qualificationBadges}</div>
+      <div class="meta-row" role="group" aria-label="Work classification">${typeBadge(work.workType)}${qualificationBadges}</div>
     </div>
     <div class="work-row__period">${periodBadge(work.periods || work.period)}</div>
   </article>`;
@@ -136,12 +136,12 @@ export function renderPersonIndexRow(person) {
     <div class="person-row__avatar">${avatar}</div>
     <div class="person-row__identity">
       <h2><a href="${recordUrl("person", person.id)}">${escapeHtml(person.displayName)}</a></h2>
-      <div class="meta-row" aria-label="Documented roles">${(person.roles || []).map(typeBadge).join("")}</div>
+      <div class="meta-row" role="group" aria-label="Documented roles">${(person.roles || []).map(typeBadge).join("")}</div>
     </div>
     <div class="person-row__context">
       <span class="person-row__documentation">${documentationLabel}</span>
       ${(person.periods || []).length
-        ? `<div class="person-row__period" aria-label="Documented periods">${periodBadge(person.periods)}</div>`
+        ? `<div class="person-row__period" role="group" aria-label="Documented periods">${periodBadge(person.periods)}</div>`
         : ""}
     </div>
   </article>`;

@@ -1,11 +1,11 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=473851dece";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=9ae3d343aa";
 import {
   escapeHtml,
   periodBadge,
   recordUrl,
   renderMediaDisclosure,
   responsiveImage,
-} from "./core.js?v=473851dece";
+} from "./core.js?v=9ae3d343aa";
 
 // The timeline page and the build both render the chronology from this module,
 // so the printed first view and the interactive one cannot describe the same
@@ -66,7 +66,7 @@ function chapterForEvent(event) {
 function chapterMarkup(key) {
   const chapter = TIMELINE_CHAPTERS[key];
   return `
-    <div class="timeline-chapter" id="chapter-${key}" aria-label="${escapeHtml(`${chapter.title}, ${chapter.range}`)}">
+    <div class="timeline-chapter" id="chapter-${key}" role="group" aria-label="${escapeHtml(`${chapter.title}, ${chapter.range}`)}">
       <div class="timeline-chapter__inner">
         <div class="timeline-chapter__eyebrow"><span class="timeline-chapter__number">Chapter ${chapter.number}</span><span class="timeline-chapter__range">${escapeHtml(chapter.range)}</span><h2>${escapeHtml(chapter.title)}</h2></div>
         <p class="timeline-chapter__summary">${escapeHtml(chapter.summary)}</p>

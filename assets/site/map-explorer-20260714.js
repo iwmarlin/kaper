@@ -2,6 +2,7 @@ import {
   debounce,
   escapeHtml,
   humanize,
+  indexText,
   loadTables,
   mountSiteChrome,
   normalizeSearch,
@@ -10,18 +11,17 @@ import {
   periodValues,
   recordUrl,
   renderError,
-} from "./core.js?v=473851dece";
-import { createQueryState } from "./catalogue-filters.js?v=473851dece";
-import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=473851dece";
+} from "./core.js?v=9ae3d343aa";
+import { createQueryState } from "./catalogue-filters.js?v=9ae3d343aa";
+import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=9ae3d343aa";
 import {
   eventCount,
   evidenceSummary,
   normalizedPeriod,
   placeListContent,
-  placeListLabel,
   precisionMeta,
   sortPlaces,
-} from "./map-places.js?v=473851dece";
+} from "./map-places.js?v=9ae3d343aa";
 
 mountSiteChrome("map");
 
@@ -583,7 +583,7 @@ try {
   function render() {
     const query = normalizeSearch(search.value.trim());
     const filtered = sortPlaces(publicPlaces.filter((place) => (
-      !query || normalizeSearch([
+      !query || indexText([
         place.displayName,
         place.city,
         place.region,
@@ -599,7 +599,7 @@ try {
     listTarget.innerHTML = filtered.length
       ? filtered.map((place) => `
             <li>
-              <button type="button" data-id="${escapeHtml(place.id)}" aria-current="${String(place.id === selectedId)}" aria-label="${escapeHtml(placeListLabel(place))}">${placeListContent(place)}
+              <button type="button" data-id="${escapeHtml(place.id)}" aria-current="${String(place.id === selectedId)}">${placeListContent(place)}
               </button>
             </li>`).join("")
       : `<li class="place-list__empty">No places match your search.</li>`;

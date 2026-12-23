@@ -10,6 +10,7 @@ import {
   languageBadge,
   linkRecordIds,
   indexById,
+  indexText,
   mediaIsFairUse,
   mediaRightsBadge,
   mediaPreview,
@@ -34,8 +35,8 @@ import {
   sourceTypePluralLabel,
   typeBadge,
   updateMeta,
-} from "./core.js?v=473851dece";
-import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=473851dece";
+} from "./core.js?v=9ae3d343aa";
+import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=9ae3d343aa";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -127,7 +128,7 @@ function sectionId(title) {
 function section(title, content, className = "", count = 0) {
   if (!content) return "";
   const countLabel = count
-    ? `<span class="record-section__count" aria-label="${count} records">${count}</span>`
+    ? `<span class="record-section__count"><span aria-hidden="true">${count}</span><span class="sr-only">, ${count} ${count === 1 ? "record" : "records"}</span></span>`
     : "";
   const id = sectionId(title);
   return `<section class="record-section ${className}" id="${id}"><h2>${escapeHtml(title)}${countLabel}</h2>${content}</section>`;
@@ -1112,7 +1113,7 @@ function documentGallery(media, allMedia, sourceIndex) {
         <figcaption>${disclosure}</figcaption>
       </figure>`;
   }).join("");
-  return `<div class="record-gallery" aria-label="${escapeHtml(media.title)}">${items}</div>${dialogs.join("")}`;
+  return `<div class="record-gallery" role="group" aria-label="${escapeHtml(media.title)}">${items}</div>${dialogs.join("")}`;
 }
 
 function renderMedia(media, data, indexes) {
@@ -1365,7 +1366,7 @@ function initializeSourceLedgers() {
     // pages those duplicate attributes accounted for roughly half of the raw
     // HTML. textContent includes both the concise row and its full disclosure,
     // so source-ledger search keeps the same useful vocabulary.
-    const searchIndex = new Map(rows.map((row) => [row, normalizeSearch(row.textContent)]));
+    const searchIndex = new Map(rows.map((row) => [row, indexText(row.textContent)]));
     const groups = [...ledger.querySelectorAll("[data-ledger-group]")];
     const search = ledger.querySelector("[data-ledger-search]");
     const expandAll = ledger.querySelector("[data-ledger-expand]");
@@ -1487,7 +1488,7 @@ function initializeProgressiveLists() {
     // The list item's visible text is the authoritative search surface. This
     // avoids shipping a large, invisible copy of titles, dates and citations
     // while preserving accent-insensitive client-side filtering.
-    const searchIndex = new Map(items.map((item) => [item, normalizeSearch(item.textContent)]));
+    const searchIndex = new Map(items.map((item) => [item, indexText(item.textContent)]));
     const toggle = collection.querySelector("[data-progressive-toggle]");
     const panel = collection.querySelector("[data-progressive-panel]");
     const search = collection.querySelector("[data-progressive-search]");
@@ -2085,7 +2086,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=473851dece"),
+      import("./image-derivatives.js?v=9ae3d343aa"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);

@@ -1,7 +1,8 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=473851dece";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=9ae3d343aa";
 import {
   debounce,
   humanize,
+  indexText,
   loadSiteIndex,
   matchesPeriod,
   mountSiteChrome,
@@ -11,15 +12,15 @@ import {
   periodValues,
   registerImageDerivatives,
   renderError,
-} from "./core.js?v=473851dece";
-import { createCatalogueFilters } from "./catalogue-filters.js?v=473851dece";
+} from "./core.js?v=9ae3d343aa";
+import { createCatalogueFilters } from "./catalogue-filters.js?v=9ae3d343aa";
 import {
   GROUP_LABELS,
   GROUP_ORDER,
   eventGroup,
   renderTimeline,
   sortEvents,
-} from "./timeline-view.js?v=473851dece";
+} from "./timeline-view.js?v=9ae3d343aa";
 
 registerImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("timeline");
@@ -82,7 +83,7 @@ try {
 
   const indexed = sortEvents(timelineEvents).map((event) => ({
     ...event,
-    _search: normalizeSearch([
+    _search: indexText([
       event.title,
       event.displayDate,
       event.placeDisplay,

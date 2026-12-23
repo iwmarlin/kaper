@@ -195,7 +195,7 @@ export function periodBadge(period) {
       const meta = PERIOD_META[key];
       const label = meta?.label || humanize(key);
       const fullLabel = periodLabel(key);
-      return `<span class="badge badge--period" title="${escapeHtml(fullLabel)}" aria-label="${escapeHtml(fullLabel)}">${escapeHtml(label)}</span>`;
+      return `<span class="badge badge--period" title="${escapeHtml(fullLabel)}">${escapeHtml(label)}</span>`;
     })
     .join("");
 }
@@ -229,7 +229,7 @@ export function languageName(code) {
 export function languageBadge(code) {
   if (!code) return "";
   const name = languageName(code);
-  return `<span class="badge badge--language" title="${escapeHtml(name)}" aria-label="${escapeHtml(name)}">${escapeHtml(name)}</span>`;
+  return `<span class="badge badge--language" title="${escapeHtml(name)}">${escapeHtml(name)}</span>`;
 }
 
 export function typeBadge(type) {
@@ -575,14 +575,25 @@ export function formatDate(value) {
   }).format(date);
 }
 
+const UNDECOMPOSED_LETTERS = Object.freeze({
+  "\u0142": "l",
+  "\u0111": "d",
+  "\u00f8": "o",
+  "\u0153": "oe",
+  "\u00e6": "ae",
+});
+
 export function normalizeSearch(value = "") {
   // Search must not turn on punctuation: a reader types "cosi cosa" for
   // "Così, cosa" and "gods chillun" for "God's Chillun". Apostrophes close up,
   // every other separator becomes one break, and diacritics are stripped.
+  // Letters that carry their mark as part of the glyph do not decompose, so
+  // they are folded by hand: without it "Wlast" never found Włast.
   return String(value)
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
+    .replace(/[\u0142\u0111\u00f8\u0153\u00e6]/g, (letter) => UNDECOMPOSED_LETTERS[letter])
     .replace(/['’‘`´]/g, "")
     .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim();
