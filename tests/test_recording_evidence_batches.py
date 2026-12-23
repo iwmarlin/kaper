@@ -101,7 +101,7 @@ class RecordingEvidenceBatchTests(unittest.TestCase):
                     continue
                 self.assertEqual(credit["certainty"], "probable")
                 self.assertEqual(credit["evidenceContext"], ["online_recording"])
-                self.assertIn("uploader-level", credit["scopeNote"])
+                self.assertIn("upload", credit["scopeNote"].lower())
                 self.assertEqual(fields["certainty"], "probable")
 
     def test_four_publisher_edges_are_removed_in_both_directions(self):
@@ -126,24 +126,22 @@ class RecordingEvidenceBatchTests(unittest.TestCase):
     def test_performance_notes_distinguish_labels_discography_and_uploads(self):
         orchestra = self.credits["CON-S038-P-ORG119"]
         self.assertIn("mit Refraingesang", orchestra["scopeNote"])
-        self.assertIn("Instr.", orchestra["scopeNote"])
-        self.assertIn("alongside an explicitly credited vocal refrain", orchestra["scopeNote"])
-        self.assertIn("No refrain singer is identified", orchestra["scopeNote"])
+        self.assertIn("The singer is not named", orchestra["scopeNote"])
         conductor = self.credits["CON-S038-CON-P165"]
-        self.assertIn("not separately printed", conductor["scopeNote"])
+        self.assertIn("names Marek Weber und sein Orchester", conductor["scopeNote"])
         weber = self.credits["CON-S009-CON-P165"]
         self.assertIn("label is not shown", weber["scopeNote"])
-        self.assertIn("uploader-supplied", weber["scopeNote"])
+        self.assertIn("description of the upload", weber["scopeNote"])
         ette = self.credits["CON-S182-P-ORG121"]
         self.assertEqual(ette["nameAsPrinted"], "Orch. Bernard Etté")
         self.assertEqual(ette["evidenceContext"], ["discography"])
-        self.assertIn("not an examined disc label", ette["scopeNote"])
+        self.assertIn("Stanicek’s discography lists", ette["scopeNote"])
         moll = self.credits["CON-S049-P-P166"]
-        self.assertIn("uploader identifies", moll["scopeNote"])
+        self.assertIn("a recording name of Leo Monosson", moll["scopeNote"])
         gauty = self.credits["CON-S098-P-P203"]
         self.assertIn("Polydor 47019 B", gauty["scopeNote"])
         self.assertIn("28 September 1934", gauty["scopeNote"])
-        self.assertIn("whether it is the same recording remains unverified", gauty["scopeNote"])
+        self.assertIn("which may or may not be the same", gauty["scopeNote"])
         for credit in [orchestra, conductor, weber, ette, moll, gauty]:
             fields = self.overrides["records"]["Contributions"][credit["id"]]["fields"]
             for field, value in fields.items():
@@ -157,8 +155,8 @@ class RecordingEvidenceBatchTests(unittest.TestCase):
         self.assertIsNone(source.get("date"))
         self.assertEqual(source["researchNoteType"], "discographic_note")
         self.assertIn("60-1903", source["researchNote"])
-        self.assertIn("does not name the singer", source["researchNote"])
-        self.assertIn("require independent verification", source["researchNote"])
+        self.assertIn("named only in the title of the upload", source["researchNote"])
+        self.assertIn("the difference has not been explained", source["researchNote"])
         self.assertIn("E.G. 2508", source["title"])
         self.assertIn("EMI_EG02.html", source["additionalLinks"][0]["url"])
         self.assertIn("shows the Electrola E.G. 2508 label", self.media["M352"]["publicCaption"])

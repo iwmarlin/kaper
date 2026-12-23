@@ -19,7 +19,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The images show a modern staged performance, not a historical film excerpt from Kind Lady (1935). The uploader identifies Christoph Wagner-Trenkwitz and Ensemble Albero Verde and dates the production to 2014. The structured date identifies YouTube publication, not the performance or the song’s historical film context.",
+        "researchNote": "A modern stage performance, not a historical film excerpt from Kind Lady (1935). The uploader names Christoph Wagner-Trenkwitz and Ensemble Albero Verde and dates the production to 2014. The date given is that of the YouTube upload.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
@@ -32,7 +32,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The upload shows moving film footage attributed to Alraune (1930), with Brigitte Helm identified in the title and description. The structured date is YouTube publication; 1930 identifies the film, not an independently dated recording session or this digital copy.",
+        "researchNote": "Film footage of Brigitte Helm in Alraune (1930). The date given is that of the YouTube upload.",
         "researchNoteType": "evidence_note",
         "sourceType": "online_video_source"
     },
@@ -45,7 +45,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The uploader identifies Ein toller Einfall (1932), Willy Fritsch and Rosy Barsony, and credits music to Kaper and Jurmann. Moving film footage is present. The structured date describes YouTube publication, not film production, a recording session or the original release.",
+        "researchNote": "Film footage from Ein toller Einfall (1932) with Willy Fritsch and Rosy Barsony; the uploader credits the music to Kaper and Jurmann. The date given is that of the YouTube upload.",
         "researchNoteType": "evidence_note",
         "sourceType": "online_video_source"
     },
@@ -58,7 +58,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The opening titles and closing FIN frame identify a feature-length copy of the French Les nuits moscovites (1934), with English subtitles; the upload runs 1:33:39. The English upload title does not identify the separate English-language film Moscow Nights (1935). The presence of opening and closing titles does not establish that the access copy is uncut or complete against an archival reference print. The structured date describes YouTube publication.",
+        "researchNote": "The French film in full, with its opening titles and closing FIN frame and with English subtitles; running time 1:33:39. The upload gives the English title, but this is not the British film Moscow Nights (1935). The copy has not been compared with an archive print. The date given is that of the YouTube upload.",
         "researchNoteType": "evidence_note",
         "title": "Les nuits moscovites (1934) — feature-length access copy, YouTube",
         "shortCitation": "YouTube, Les nuits moscovites (1934), French film access copy",
@@ -73,7 +73,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The upload contains moving footage of the musical number from A Night at the Opera (1935); the uploader’s title identifies Allan Jones, Chico Marx and Harpo Marx. It is a film excerpt, not a separately identified commercial disc transfer. The structured date describes publication of this YouTube copy.",
+        "researchNote": "The number from A Night at the Opera (1935), with Allan Jones, Chico Marx and Harpo Marx. The date given is that of the YouTube upload.",
         "researchNoteType": "evidence_note",
         "sourceType": "online_video_source"
     },
@@ -86,7 +86,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The upload contains edited film footage with introductory credit text. The description explicitly says “Restored and sweetened soundtrack”; it is therefore not presented as an untouched copy of the original film soundtrack or a separately identified commercial recording. The title and description identify Jeanette MacDonald and San Francisco (1936). The structured date is YouTube publication.",
+        "researchNote": "Edited footage of Jeanette MacDonald in San Francisco (1936), with a “restored and sweetened soundtrack”, as the uploader states. The date given is that of the YouTube upload.",
         "researchNoteType": "evidence_note",
         "sourceType": "online_video_source"
     },
@@ -99,7 +99,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The upload contains moving footage of the musical number from A Day at the Races (1937). It is a film excerpt, not the Duke Ellington commercial recording documented separately in the archive. The structured date is the YouTube publication date; the historical film year remains part of the citation.",
+        "researchNote": "The number from A Day at the Races (1937). The date given is that of the YouTube upload.",
         "researchNoteType": "evidence_note",
         "sourceType": "online_video_source"
     },
@@ -112,7 +112,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The upload contains moving film footage and identifies Judy Garland and Everybody Sing (1938). The description’s additional choir attribution has not been independently verified here and is not used to create personnel credits. The structured date describes publication of this YouTube copy, not the film or its music sessions.",
+        "researchNote": "Film footage of Judy Garland in Everybody Sing (1938). The date given is that of the YouTube upload.",
         "researchNoteType": "evidence_note",
         "sourceType": "online_video_source"
     },
@@ -125,7 +125,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The 22-second montage shows MGM studio footage and carries the supplier’s timecode and branding. My Footage identifies reel 7072, TC 07:28:38–07:28:59, and offers licensing; the licensing offer does not itself grant reuse permission. The footage is contextual material, not evidence for Kaper’s participation in a particular production. The structured date describes YouTube publication, not the date of each historical shot.",
+        "researchNote": "A 22-second montage of footage of the MGM studio (reel 7072, TC 07:28:38–07:28:59). The date given is that of the YouTube upload.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
@@ -138,7 +138,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The upload combines moving film scenes, introductory graphics and a presentation attributed by Rádio Educativa Mensagem to Alfred Piccaver in Abenteuer am Lido (1933). It is an edited viewing reference, not a separately identified disc transfer or an unedited archival film copy. The structured date describes YouTube publication; 1933 dates the film context supplied by the uploader.",
+        "researchNote": "An edited video with scenes from Abenteuer am Lido (1933) and introductory graphics; Rádio Educativa Mensagem names the singer as Alfred Piccaver. The date given is that of the YouTube upload.",
         "researchNoteType": "evidence_note",
         "title": "Adieu, es ist zu schön, um wahr zu sein — Alfred Piccaver, edited video",
         "sourceType": "online_video_source"
@@ -152,7 +152,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The upload identifies Ein toller Einfall (1932) and names the passages “Du bist der Mann, der den Frauen gefällt” and “Ich suche einen, der mir allein gehört”, together with Willy Fritsch, Ellen Schwanneke and Rosy Barsony. The excerpt documents the answering title form retained for the existing song record; the uploader’s two passage titles do not by themselves establish two separate compositions. No individual vocal credit is inferred from the cast list or appearance alone. The structured date describes YouTube publication, not the film’s release.",
+        "researchNote": "The uploader names two passages, “Du bist der Mann, der den Frauen gefällt” and “Ich suche einen, der mir allein gehört”, and the actors Willy Fritsch, Ellen Schwanneke and Rosy Barsony. The two titles may belong to one song. The date given is that of the YouTube upload.",
         "researchNoteType": "evidence_note",
         "sourceType": "online_video_source"
     },
@@ -165,13 +165,13 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The video contains moving footage of Judy Garland’s number in Everybody Sing (1938). The uploader reports prerecording on 4 October 1937 and a premiere on 24 January 1938; those details are not substituted for the publication date of this digital copy. The structured date is YouTube publication.",
+        "researchNote": "Film footage of Judy Garland’s number in Everybody Sing (1938). The uploader dates the sound recording to 4 October 1937 and the premiere to 24 January 1938. The date given is that of the YouTube upload.",
         "researchNoteType": "evidence_note",
         "sourceType": "online_video_source"
     },
     "SRC0010": {
         "accessDate": "2026-10-26",
-        "researchNote": "The PBS/WNET page dates this contextual video to 1 December 2008. It concerns UFA’s dismissal of Jewish employees under Nazi pressure; the page does not identify Kaper as a depicted person or establish a specific employment or music credit for him.",
+        "researchNote": "The page is dated 1 December 2008. The video concerns Ufa’s dismissal of its Jewish employees; it does not mention Kaper.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
@@ -182,7 +182,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digitization",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The structured date follows the explicitly stated digitization year 2021, not the historical film date or the separate website posting date 2023-02-17. Filmportal lists a runtime of 06:58; its generic description refers to the first five minutes of the film. This record identifies an opening excerpt, not the complete film or a separately verified performance of a particular song.",
+        "researchNote": "The opening of the film, digitized in 2021 and published on 17 February 2023; running time 06:58. The date given is that of digitization.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
@@ -193,7 +193,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digitization",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The structured date follows the explicitly stated digitization year 2023, not the historical film date or the separate website posting date 2025-10-16. Filmportal lists a runtime of 08:49; its generic description refers to the first five minutes of the film. This record identifies an opening excerpt, not the complete film or a separately verified performance of a particular song.",
+        "researchNote": "The opening of the film, digitized in 2023 and published on 16 October 2025; running time 08:49. The date given is that of digitization.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
@@ -204,7 +204,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digitization",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The structured date follows the explicitly stated digitization year 2024, not the historical film date or the separate website posting date 2025-12-12. Filmportal lists a runtime of 08:31; its generic description refers to the first five minutes of the film. This record identifies an opening excerpt, not the complete film or a separately verified performance of a particular song.",
+        "researchNote": "The opening of the film, digitized in 2024 and published on 12 December 2025; running time 08:31. The date given is that of digitization.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
@@ -215,26 +215,26 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digitization",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The structured date follows the explicitly stated digitization year 2022, not the historical film date or the separate website posting date 2024-05-10. Filmportal lists a runtime of 07:02; its generic description refers to the first five minutes of the film. This record identifies an opening excerpt, not the complete film or a separately verified performance of a particular song.",
+        "researchNote": "The opening of the film, digitized in 2022 and published on 10 May 2024; running time 07:02. The date given is that of digitization.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
     "SRC0327": {
         "fullCitation": "Turner Classic Movies. Three Smart Girls (1936), film page with the four-minute movie clip “Someone To Care For Me”. The clip description names Deanna Durbin and credits Bronislau Kaper, Walter Jurmann and Gus Kahn.",
         "accessDate": "2026-10-26",
-        "researchNote": "The linked TCM page contains a film record and several related clips, including “Someone To Care For Me” (4:00); it is not a direct link to a standalone audio recording. The structured year 1936 describes the film. The page can redirect to a regional-availability notice, so playback availability is not asserted here. No second Media listening reference is created from this page.",
+        "researchNote": "The page has a film record and several clips, among them “Someone To Care For Me” (4:00). It may not play outside the United States. The year 1936 is that of the film.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
     "SRC0681": {
         "accessDate": "2026-10-26",
-        "researchNote": "Bundesarchiv gives 1932 as Produktionsjahr and separately records censorship on 9 January 1933. The structured date follows the catalogue’s production year, not the later release context or an unspecified digitization/publication date. The technical record identifies an Ansichtsdatei, signature 26405, with runtime 01:16:00; this describes the institutional access copy, not an independently certified uncut edition.",
+        "researchNote": "The Bundesarchiv gives 1932 as the year of production, which is followed here, and a censorship decision of 9 January 1933. Viewing copy, signature 26405, running time 01:16:00.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
     "SRC0682": {
         "accessDate": "2026-10-26",
-        "researchNote": "The structured date follows Bundesarchiv’s Produktionsjahr, 1932, not an unspecified digitization or online-publication date. The technical record identifies an Ansichtsdatei, signature 60809, with German-language metadata and runtime 01:15:51. Its filmographic section names Jurmann, Kaper and Jung for music. The record documents this institutional access copy, not an independently certified uncut edition.",
+        "researchNote": "The Bundesarchiv gives 1932 as the year of production and names Jurmann, Kaper and Jung for the music. Viewing copy, signature 60809, running time 01:15:51.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },

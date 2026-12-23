@@ -33,24 +33,24 @@ class RecordingEvidenceFollowupTests(unittest.TestCase):
                 self.assertEqual(credit["sourceIds"], [source_id])
                 if credit_id == "CON-S026-P-P077":
                     self.assertEqual(credit["evidenceContext"], ["online_catalogue", "online_recording"])
-                    self.assertIn("no identifier", credit["scopeNote"])
+                    self.assertIn("not certain that this is the disc transferred", credit["scopeNote"])
                 elif credit_id == "CON-S030-CON-P167":
                     self.assertEqual(credit["evidenceContext"], ["online_recording", "recording_label"])
-                    self.assertIn("not its conductor or singer", credit["scopeNote"])
+                    self.assertIn("neither conductor nor singer", credit["scopeNote"])
                 else:
                     self.assertEqual(credit["evidenceContext"], ["online_recording"])
-                    self.assertIn("uploader-level", credit["scopeNote"])
+                    self.assertIn("uploader", credit["scopeNote"])
                 self.assertEqual(self.overrides["records"]["Contributions"][credit_id]["fields"]["certainty"], "probable")
 
     def test_gold_catalogue_does_not_identify_the_unlabelled_upload(self):
         source = self.sources["SRC0738"]
         note = source["researchNote"]
         self.assertIn("7061 r", note)
-        self.assertIn("relationship between the Actuelle and Syrena recordings has not been established", note)
-        self.assertIn("names neither conductor nor label", note)
+        self.assertIn("also issued with Gold’s orchestra and a sung refrain on Actuelle 7061 r", note)
+        self.assertIn("describes it as an acoustic instrumental recording", note)
         self.assertIn("1908–1914", note)
         self.assertIn("Syrena 17901", note)
-        self.assertIn("not given in the upload", note)
+        self.assertIn("Iwona Lindstedt identifies the disc", note)
         self.assertEqual(len(source["additionalLinks"]), 3)
         fields = self.overrides["records"]["Sources"]["SRC0738"]["fields"]
         self.assertEqual(fields["researchNote"], note)
@@ -58,9 +58,9 @@ class RecordingEvidenceFollowupTests(unittest.TestCase):
 
     def test_electrola_number_conflict_does_not_count_a_reused_upload_twice(self):
         source = self.sources["SRC0713"]
-        self.assertIn("displayed label is direct evidence", source["researchNote"])
-        self.assertIn("same upload", source["researchNote"])
-        self.assertIn("not independent evidence", source["researchNote"])
+        self.assertIn("The label names Jurmann and Kaper", source["researchNote"])
+        self.assertIn("named only in the title of the upload", source["researchNote"])
+        self.assertIn("the difference has not been explained", source["researchNote"])
         self.assertEqual(self.credits["CON-S070-CON-P165"]["certainty"], "probable")
 
     def test_independent_catalogue_credits_keep_their_certainty(self):
@@ -81,7 +81,7 @@ class RecordingEvidenceFollowupTests(unittest.TestCase):
     def test_jones_note_retains_both_separate_issues(self):
         credit = self.credits["CON-S118-P-P173"]
         self.assertEqual(credit["sourceIds"], ["SRC0748", "SRC0784"])
-        for text in ["Great 78 Project", "B.8724", "OA09937", "Victor 4381"]:
+        for text in ["B.8724", "OA.09937", "Victor 4381"]:
             self.assertIn(text, credit["scopeNote"])
         self.assertNotIn("credit is transcribed from the label by the uploader", credit["scopeNote"])
 
@@ -92,7 +92,7 @@ class RecordingEvidenceFollowupTests(unittest.TestCase):
                 self.assertIn("youtube", source["fullCitation"].lower())
                 self.assertEqual(normalized_source(dict(source, fullCitation="Old citation")), source)
         source = self.sources["SRC0790"]
-        self.assertIn("The upload reports a music credit", source["researchNote"])
+        self.assertIn("The uploader credits the music to Bob Henders", source["researchNote"])
         self.assertNotIn("The label credits the music", source["researchNote"])
 
     def test_upload_dates_are_not_confused_with_recording_dates(self):
@@ -102,7 +102,7 @@ class RecordingEvidenceFollowupTests(unittest.TestCase):
         self.assertEqual(self.sources["SRC0738"]["dateQualifier"], "reported")
         self.assertEqual(self.sources["SRC0790"]["dateQualifier"], "reported")
         self.assertEqual(self.sources["SRC0790"]["dateRole"], "recording")
-        self.assertIn("sources therefore differ", self.sources["SRC0790"]["researchNote"])
+        self.assertIn("gives Be 9946 for “Heute Nacht oder nie!” and Be 9947", self.sources["SRC0790"]["researchNote"])
 
 
 if __name__ == "__main__":

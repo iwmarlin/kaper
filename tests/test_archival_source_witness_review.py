@@ -81,7 +81,7 @@ class ArchivalSourceWitnessReviewTests(unittest.TestCase):
         self.assertEqual((s["date"], s["dateEnd"], s["dateRole"]),
                          ("1941-05-01", "1942-04-30", "described_item"))
         self.assertIn("donation period", s["dateDisplay"])
-        self.assertIn("not a separately established creation date", s["researchNote"])
+        self.assertIn("the date on which the list was drawn up is not known", s["researchNote"])
         self.assertIn("$120", s["researchNote"])
         self.assertIn("$213", s["researchNote"])
         self.assertIn("__blob=zoom", s["additionalLinks"][0]["url"])

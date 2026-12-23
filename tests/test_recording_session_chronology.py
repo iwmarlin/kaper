@@ -44,8 +44,8 @@ class RecordingSessionChronologyTests(unittest.TestCase):
     def test_phonobase_month_is_not_completed_with_an_invented_day(self):
         source = self.sources["SRC0705"]
         self.assertEqual(source["date"], "1934-10")
-        self.assertIn("1934-10-xx", source["researchNote"])
-        self.assertIn("4 February 2023", source["researchNote"])
+        self.assertIn("October 1934", source["researchNote"])
+        self.assertIn("4 February 2023", source["fullCitation"])
 
     def test_garat_session_has_independent_discographic_evidence(self):
         source = self.sources["SRC0115"]
@@ -53,7 +53,7 @@ class RecordingSessionChronologyTests(unittest.TestCase):
         self.assertIn("10–11", source["fullCitation"])
         self.assertIn("SS 1729", source["fullCitation"])
         self.assertIn("SS 1730", source["fullCitation"])
-        self.assertIn("no particular take is assigned", source["researchNote"])
+        self.assertIn("The date given is that of the session", source["researchNote"])
         self.assertTrue(source["additionalLinks"][0]["url"].endswith("Phonoscopies-005.pdf#page=6"))
 
     def test_stare_melodie_catalogue_and_embedded_upload_are_distinguished(self):
@@ -61,7 +61,7 @@ class RecordingSessionChronologyTests(unittest.TestCase):
         self.assertEqual(source["date"], "1930-03")
         self.assertIn("1929", source["researchNote"])
         self.assertIn("site’s editor", source["researchNote"])
-        self.assertIn("not a separately established issue date", source["researchNote"])
+        self.assertIn("dates the recording to March 1930", source["researchNote"])
 
     def test_hmv_r_series_is_not_a_copyright_renewal(self):
         for citation in (

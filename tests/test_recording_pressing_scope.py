@@ -24,7 +24,7 @@ class RecordingPressingScopeTests(unittest.TestCase):
         self.assertEqual((source["date"], source["dateRole"]), ("1932-11", "issue"))
         self.assertEqual((transfer["date"], transfer["dateRole"]), ("1932-06-11", "recording"))
         self.assertIn("Gloria G.O. 10303, matrix Bi 644", source["fullCitation"])
-        self.assertIn("label and issue date remain unestablished", transfer["researchNote"])
+        self.assertIn("neither the label nor a date", transfer["researchNote"])
 
     def test_gloria_credit_is_supported_only_by_the_gloria_source(self):
         credit = self.tables["contributions"]["CON-S060-LAB-ORG138"]

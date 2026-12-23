@@ -128,7 +128,7 @@ class FilmCreditAttributionTests(unittest.TestCase):
         self.assertIn("Love Song of Tahiti", bounty)
         opera = self.pages["W-F036"]
         self.assertIn("<dd>Songwriter</dd>", opera)
-        self.assertIn("score by Herbert Stothart", opera)
+        self.assertIn("The score is by Herbert Stothart", opera)
         # Reused music is the strongest qualification of the three.
         self.assertIn("<dd>Stock music</dd>", self.pages["W-F049"])
 

@@ -317,7 +317,7 @@ export function referenceLinkList(value) {
 
 export function sourceReliabilityBadge(reliability) {
   if (String(reliability || "").toLowerCase().trim() !== "low") return "";
-  return '<span class="badge badge--reliability badge--reliability-low" title="Cited for the record it documents; not treated as independent authority.">Low reliability</span>';
+  return '<span class="badge badge--reliability badge--reliability-low" title="Cited for what it shows; not relied on alone.">Low reliability</span>';
 }
 
 // One vocabulary for source types, carrying both grammatical numbers. The
@@ -501,7 +501,7 @@ function creditIncludesFairUseRationale(credit = "") {
 
 export function renderMediaDisclosure(media, sources = [], {
   compact = false,
-  fairUseResolutionLabel = "Reduced-resolution local reference",
+  fairUseResolutionLabel = "Reduced copy",
   includeCaption = true,
   includeCredit = true,
   includeFullRightsNote = true,
@@ -543,8 +543,8 @@ export function renderMediaDisclosure(media, sources = [], {
 
 export function storageLabel(storageType) {
   const labels = {
-    local: "Local archival copy",
-    multi_local_assets: "Curated local collection",
+    local: "Copy kept in the archive",
+    multi_local_assets: "Gallery of copies kept in the archive",
     external: "External reference",
   };
   return labels[storageType] || humanize(storageType);
@@ -554,7 +554,7 @@ export function galleryScopeLabel(status) {
   const labels = {
     selected: "Curated selection",
     eligible: "Available in the archive",
-    detail_only: "Record detail only",
+    detail_only: "Shown on its own record only",
     external_link_only: "External reference",
   };
   return labels[status] || humanize(status);
@@ -959,7 +959,7 @@ export function mountSiteChrome(activePage) {
         <div>
           <p class="eyebrow">Research archive</p>
           <p class="site-footer__title">Bronisław Kaper, documented through 1939</p>
-          <p>Public data are generated from a curated relational research database and preserved as versioned static JSON.</p>
+          <p>The data behind these pages can be downloaded as JSON files.</p>
         </div>
         <div>
           <p class="site-footer__heading">Explore</p>
@@ -969,16 +969,16 @@ export function mountSiteChrome(activePage) {
         </div>
         <div>
           <p class="site-footer__heading">Editorial scope</p>
-          <p>Attributions and uncertain evidence are explicitly qualified. Media rights statements appear with each published item.</p>
+          <p>Uncertain attributions are marked as such. Rights are stated with each picture and recording.</p>
           <ul class="plain-list">
             <li><a href="cite.html">Cite and reuse</a></li>
-            <li><a href="data/public/v1/manifest.json">Public data manifest</a></li>
+            <li><a href="data/public/v1/manifest.json">Data manifest</a></li>
           </ul>
         </div>
       </div>
       <div class="shell site-footer__bottom">
         <span>© ${new Date().getFullYear()} Bronisław Kaper Research Archive</span>
-        <span>Scholarly use · Sources cited at record level</span>
+        <span>Every record names its sources</span>
       </div>
       <p class="print-citation">Bronisław Kaper research archive · ${escapeHtml(
         document.querySelector('link[rel="canonical"]')?.href || location.href,

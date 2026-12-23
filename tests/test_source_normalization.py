@@ -199,7 +199,7 @@ class SourceNormalizationTests(unittest.TestCase):
         for media in self.media.values():
             for field_name in public_fields:
                 with self.subTest(media_id=media["id"], field=field_name):
-                    self.assertNotRegex(media.get(field_name, ""), legacy)
+                    self.assertNotRegex(media.get(field_name) or "", legacy)
 
     def test_photographer_wording_normalizer_does_not_reclassify_unknown_authors(self) -> None:
         self.assertEqual(

@@ -1,4 +1,4 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=3967f3fb40";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=9f0ff41ed7";
 import {
   debounce,
   humanize,
@@ -12,15 +12,15 @@ import {
   periodValues,
   renderError,
   rightsLabel,
-} from "./core.js?v=3967f3fb40";
-import { createCatalogueFilters } from "./catalogue-filters.js?v=3967f3fb40";
+} from "./core.js?v=9f0ff41ed7";
+import { createCatalogueFilters } from "./catalogue-filters.js?v=9f0ff41ed7";
 import {
   curatedMediaOrder,
   registerCatalogueImageDerivatives,
   renderMediaIndexCard,
   renderMediaResultsCount,
   sortMediaIndex,
-} from "./catalogue-results.js?v=3967f3fb40";
+} from "./catalogue-results.js?v=9f0ff41ed7";
 
 registerCatalogueImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("media");

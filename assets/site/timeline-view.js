@@ -1,11 +1,11 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=3967f3fb40";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=9f0ff41ed7";
 import {
   escapeHtml,
   periodBadge,
   recordUrl,
   renderMediaDisclosure,
   responsiveImage,
-} from "./core.js?v=3967f3fb40";
+} from "./core.js?v=9f0ff41ed7";
 
 // The timeline page and the build both render the chronology from this module,
 // so the printed first view and the interactive one cannot describe the same
@@ -36,9 +36,9 @@ export function eventGroup(event) {
 const TIMELINE_CHAPTERS = {
   warsaw: {
     number: "01",
-    title: "Warsaw · formation",
+    title: "Warsaw · early years",
     range: "1902–1926",
-    summary: "Formation · law studies · first compositions and songs",
+    summary: "Schooling · law studies · first compositions and songs",
   },
   european: {
     number: "02",
@@ -50,7 +50,7 @@ const TIMELINE_CHAPTERS = {
     number: "03",
     title: "Hollywood",
     range: "1935–1939",
-    summary: "MGM · American film and song · continuing European networks",
+    summary: "MGM · American film and song · echoes in Europe",
   },
 };
 
@@ -132,7 +132,7 @@ function heroMarkup(hero, heroSources, variant = "compact") {
     })}
     <figcaption>${renderMediaDisclosure(hero, heroSources, {
       compact: true,
-      fairUseResolutionLabel: "Low-resolution scholarly reproduction",
+      fairUseResolutionLabel: "Low-resolution copy",
       includeCaption: false,
       includeCredit: false,
       includeFullRightsNote: false,

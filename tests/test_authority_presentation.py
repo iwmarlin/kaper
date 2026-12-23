@@ -124,7 +124,7 @@ class OrganizationScopeTests(unittest.TestCase):
     as a subject record with its content missing."""
 
     REPOSITORY_TYPES = {"archive", "database", "library", "digital_library", "museum"}
-    NOTE = "A repository consulted by the archive"
+    NOTE = "A library, archive or collection used for this research"
 
     def test_repositories_say_what_they_are_and_subjects_do_not(self):
         for record in read_records("organizations.json"):

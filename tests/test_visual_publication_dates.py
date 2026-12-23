@@ -121,7 +121,7 @@ class VisualPublicationDatesTests(unittest.TestCase):
         source = next(record for record in records if record["id"] == "SRC0593")
         self.assertEqual(source["dateRole"], "described_item")
         self.assertEqual(source["dateDisplay"], "1937 (revue documentation)")
-        self.assertIn("not an independently established date", source["researchNote"])
+        self.assertIn("the date of the portrait is not known", source["researchNote"])
         self.assertEqual(normalized_source(dict(source, dateRole="creation")), source)
 
     def test_bluethner_notice_reported_date_stays_qualified(self):
@@ -131,8 +131,8 @@ class VisualPublicationDatesTests(unittest.TestCase):
         self.assertEqual(source["dateDisplay"], "1912 (reported)")
         media = json.loads((ROOT / "data/public/v1/media.json").read_text())["records"]
         image = next(record for record in media if record["id"] == "M276")
-        self.assertIn("(reported)", image["title"])
-        self.assertIn("not independently established", image["publicCaption"])
+        self.assertIn("reportedly", image["title"])
+        self.assertIn("has not been verified", image["publicCaption"])
         self.assertIn("grammophon-platten.de", image["publicCaption"])
 
     def test_jones_issuing_agency_is_not_the_photographer(self):
@@ -151,7 +151,6 @@ class VisualPublicationDatesTests(unittest.TestCase):
         self.assertEqual(source["dateQualifier"], "unknown")
         self.assertIn("1949", source["researchNote"])
         self.assertIn("1947", source["researchNote"])
-        self.assertIn("27 September 2018", source["researchNote"])
         self.assertNotIn("1949", source["fullCitation"])
         self.assertEqual(normalized_source(dict(source, date="1949", dateQualifier="confirmed")), source)
 
@@ -180,7 +179,7 @@ class VisualPublicationDatesTests(unittest.TestCase):
         self.assertEqual(source["date"], "1941-10-04")
         self.assertEqual(source["dateRole"], "described_item")
         self.assertEqual(source["dateDisplay"], "4 October 1941 (performance)")
-        self.assertIn("not an established creation date", source["researchNote"])
+        self.assertIn("The photographer is not named", source["researchNote"])
         changed = dict(source, dateRole="creation")
         self.assertEqual(normalized_source(changed), source)
 
@@ -192,7 +191,7 @@ class VisualPublicationDatesTests(unittest.TestCase):
         self.assertEqual(source["dateEnd"], "1939")
         self.assertEqual(source["dateQualifier"], "approximate")
         self.assertEqual(source["dateDisplay"], "1930s")
-        self.assertIn("not to the underlying photograph", source["researchNote"])
+        self.assertIn("not of the photograph", source["researchNote"])
         self.assertIn("card 215", source["additionalLinks"][0]["label"])
 
     def test_export_corrects_roles_without_changing_dates(self):

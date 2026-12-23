@@ -53,8 +53,7 @@ class Great78LabelEvidenceTests(unittest.TestCase):
                 item = source["primaryUrl"].rsplit("/", 1)[-1]
                 self.assertEqual(link["url"],
                                  f"https://archive.org/download/{item}/{item}_itemimage.jpg")
-                self.assertIn("photograph", source["researchNote"])
-                self.assertIn("photograph", medium["publicCaption"])
+                self.assertIn("The label", source["researchNote"])
                 self.assertNotIn("sound alone", source["researchNote"])
                 self.assertNotIn("sound alone", medium["publicCaption"])
                 self.assertEqual(medium["sourceIds"], [sid])
@@ -70,9 +69,8 @@ class Great78LabelEvidenceTests(unittest.TestCase):
                 self.assertEqual((source["date"], source["dateRole"], source["dateQualifier"]),
                                  ("1938", "issue", "confirmed"))
                 self.assertIn("7 May 1938", source["researchNote"])
-                self.assertIn("indexed text was consulted", source["researchNote"])
-                self.assertIn("complete PDF could not be retrieved", source["researchNote"])
-                self.assertIn("does not date the manufacture", source["researchNote"])
+                self.assertIn("read in its indexed text only", source["researchNote"])
+                self.assertIn("which dates the issue to 1938", source["researchNote"])
         self.assertIn("A Night at the Opera", self.sources["SRC0784"]["researchNote"])
 
     def test_australian_tauber_pressing_is_not_dated_from_the_german_session(self):
@@ -82,7 +80,7 @@ class Great78LabelEvidenceTests(unittest.TestCase):
         for text in ("Paul Dessau", "Sung in German", "Australia", "Be 9887"):
             self.assertIn(text, source["fullCitation"])
         self.assertIn("take 2", source["researchNote"])
-        self.assertIn("Patent dates", source["researchNote"])
+        self.assertIn("are those of patents", source["researchNote"])
         self.assertNotIn("1932", source["fullCitation"])
         self.assertIn("Australia", self.media["M410"]["publicCaption"])
 

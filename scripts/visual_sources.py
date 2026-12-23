@@ -73,7 +73,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "title": "Così, Cosa, 1935 [sheet music, pp. 1 & 6 only]",
         "creator": "Bronisław Kaper (composer); Walter Jurmann (composer); Ned Washington (lyricist)",
         "publication": "Robbins Music Corporation, New York",
-        "fullCitation": "Bronisław Kaper and Walter Jurmann, music; Ned Washington, lyrics. “Cosi Cosa.” New York: Robbins Music Corporation (Robbins Popular Standard Series), 1935 according to USC; date of the digitised copy uncertain. Partial sheet music, pp. 1 and 6 only. USC Polish Music Center, Bronisław Kaper Collection, PMC 5/13; USC Digital Library, UC17191660, legacy identifier kaper-sheet-513-partial, publisher number SH 1364-4. Digital publisher: University of Southern California Libraries. DOI 10.25549/pmc_09-03-2026_11-05-25_PM-oUC17191660.",
+        "fullCitation": "Bronisław Kaper and Walter Jurmann, music; Ned Washington, lyrics. “Cosi Cosa.” New York: Robbins Music Corporation (Robbins Popular Standard Series), 1935 according to USC; date of the digitized copy uncertain. Partial sheet music, pp. 1 and 6 only. USC Polish Music Center, Bronisław Kaper Collection, PMC 5/13; USC Digital Library, UC17191660, legacy identifier kaper-sheet-513-partial, publisher number SH 1364-4. Digital publisher: University of Southern California Libraries. DOI 10.25549/pmc_09-03-2026_11-05-25_PM-oUC17191660.",
         "dateRole": "issue",
         "primaryUrl": "https://doi.org/10.25549/pmc_09-03-2026_11-05-25_PM-oUC17191660",
         "accessUrl": "https://digitallibrary.usc.edu/CS.aspx?VP3=DamView&DocRID=2A3BF1X8Z8LXZ",
@@ -84,7 +84,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
             }
         ],
         "accessDate": "2026-10-25",
-        "researchNote": "USC gives 1935 as both creation and issue year. The available PDF contains the front cover and a publisher’s advertisement, not the musical notation of ‘Cosi Cosa’. The advertisement lists ‘San Francisco’ by Kahn, Kaper and Jurmann, a song registered in 1936; this raises a question about the date of the digitised copy or the relationship of its pages. The 1935 date is therefore retained as USC’s dating but qualified as uncertain for this copy, without assigning a new printing year. Neither available page nor the USC description names the film; the film connection rests on separate sources.",
+        "researchNote": "USC gives 1935 as the year of the edition. Only the cover and a page of publisher’s advertising are online, not the musical notation. The advertisement lists “San Francisco”, a song registered in 1936, so this copy may be a later printing. Neither page names the film.",
         "researchNoteType": "verification_note"
     },
     "SRC0574": {
@@ -95,12 +95,12 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateDisplay": "20th century (museum dating)",
         "fullCitation": "Photographer unidentified. “565 Paris. – La Rue Alphonse-de-Neuville (Plaine Monceau).” Illustrated postcard, phototype and letterpress on card, 9 × 14 cm, recto marked “ND Phot”. Neurdein Frères, publisher; dated only to the twentieth century by the museum. Musée Carnavalet – Histoire de Paris, Paris Musées, inventory no. 2021.0.335.",
         "accessDate": "2026-10-25",
-        "researchNote": "Paris Musées explicitly credits Neurdein Frères as “éditeur” and dates the object only to the twentieth century. It does not identify an individual photographer or establish the former 1900–1933 range. No exact creation or printing year is adopted here. Paris Musées Collections is the access platform, not the original publisher; the inventory’s acquisition date of 20 December 2021 does not date the postcard.",
+        "researchNote": "Paris Musées names Neurdein Frères as publisher and dates the postcard to the twentieth century. The photographer is not named. The date 20 December 2021 in the inventory is that of acquisition.",
         "researchNoteType": "date_assessment"
     },
     "SRC0576": {
         "accessDate": "2026-10-25",
-        "researchNote": "The DDB record identifies the object as one photograph, dated December 1935, with archival reference Staatsarchiv Freiburg, W 134 Nr. 009917, and names Landesarchiv Baden-Württemberg as its data provider. DDB is the aggregating access service, not an established original publisher of the photograph; the holding institution remains Staatsarchiv Freiburg. The source is retained as a digital collection record, without creating a second record for the same archival object.",
+        "researchNote": "A photograph dated December 1935, Staatsarchiv Freiburg, W 134 Nr. 009917. The Deutsche Digitale Bibliothek is the aggregating access service.",
         "researchNoteType": "verification_note",
         "additionalLinks": [
             {
@@ -113,7 +113,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
     "SRC0577": {
         "creator": "Creator unidentified",
         "accessDate": "2026-10-25",
-        "researchNote": "JBC catalogues Antoni Hurkiewicz as editor and publisher of the periodical, not as creator of this illustration. The printed caption credits M. Kontkiewicz and S. Zaleski for the architectural plan; that does not identify the maker of the reproduced image. The image creator remains unidentified. The date 30 April 1916 is the issue’s publication date, not an independently established date of photography or drawing.",
+        "researchNote": "The caption credits M. Kontkiewicz and S. Zaleski with the plan of the building. JBC names Antoni Hurkiewicz as editor and publisher of the periodical. The maker of the picture is not known. The date given is that of the issue.",
         "researchNoteType": "verification_note"
     },
     "SRC0417": {
@@ -121,18 +121,18 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "described_item",
         "dateDisplay": "1933 (film)",
         "accessDate": "2026-10-25",
-        "researchNote": "Filmportal dates the film to 1933 and identifies the material as a film poster with source credit “DIF”. The record does not separately establish the poster’s designer, original publisher or printing date. The structured year refers to the film, not an independently verified date of the poster.",
+        "researchNote": "filmportal.de gives the credit “DIF” but not the designer, the publisher or the date of printing. The year given is that of the film, not a verified date of the poster.",
         "researchNoteType": "date_assessment"
     },
     "SRC0432": {
         "title": "Jeśli chcesz by bolszewik nie bezcześcił ci kościołów i nie mordował kapłanów idź do wojska jako ochotnik",
         "shortCitation": "Biblioteka Narodowa / Polona, military recruiting poster, [1920]",
-        "fullCitation": "Jeśli chcesz by bolszewik nie bezcześcił ci kościołów i nie mordował kapłanów idź do wojska jako ochotnik. [Place unidentified]: [publisher unidentified], [1920] (Łódź: Kotkowski i Frejlich Zakłady Graficzne). Military recruiting poster, 1 sheet, 100 × 65 cm. Biblioteka Narodowa, shelfmark DŻS IA 6a6, bibliographic record b1000000657375; digitised in Polona, item 088000ec-c4ce-496d-bba7-e44af30be3c6.",
+        "fullCitation": "Jeśli chcesz by bolszewik nie bezcześcił ci kościołów i nie mordował kapłanów idź do wojska jako ochotnik. [Place unidentified]: [publisher unidentified], [1920] (Łódź: Kotkowski i Frejlich Zakłady Graficzne). Military recruiting poster, 1 sheet, 100 × 65 cm. Biblioteka Narodowa, shelfmark DŻS IA 6a6, bibliographic record b1000000657375; digitized in Polona, item 088000ec-c4ce-496d-bba7-e44af30be3c6.",
         "publication": "[Place unidentified]: [publisher unidentified], [1920] (Łódź: Kotkowski i Frejlich Zakłady Graficzne)",
         "dateRole": "publication",
         "dateDisplay": "[1920]",
         "accessDate": "2026-10-25",
-        "researchNote": "The full title, physical description, printer and shelfmark follow the Polona catalogue. The publication year is supplied there in square brackets as [1920]; no exact publication day or separate design date is established. “Bolszewik” is the archive’s shortened descriptive label, not the full catalogued title. The printer is not treated as an identified publisher or designer.",
+        "researchNote": "The full title, the printer and the shelfmark follow the Polona catalogue, which gives the year as [1920]. “Bolszewik” is the short title used here.",
         "researchNoteType": "verification_note"
     },
     "SRC0443": {
@@ -144,7 +144,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-25",
         "primaryUrl": "https://doi.org/10.25549/pmc_09-03-2026_11-05-25_PM-oUC17193693",
         "accessUrl": "https://digitallibrary.usc.edu/CS.aspx?VP3=DamView&DocRID=2A3BF1X8GAHTY",
-        "researchNote": "USC identifies both the creation and issue year as 1935 and distinguishes Robbins Music Corporation as the original publisher from USC Libraries as the digital publisher. The online document contains only pages 1–2 and 6: the cover and two pages advertising other music. Page 2 includes an excerpt of ‘Ninon’ with English words by Harold Adamson and music by Kaper and Jurmann. None of the available pages contains the notation of ‘You’re All I Need’; the linked local medium reproduces its cover.",
+        "researchNote": "USC gives 1935 as the year of the edition. Only pages 1–2 and 6 are online: the cover and two pages advertising other music. Page 2 has an excerpt of “Ninon” with English words by Harold Adamson. None of the available pages contains the notation of “You’re All I Need”.",
         "researchNoteType": "verification_note"
     },
     "SRC0538": {
@@ -153,7 +153,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "fullCitation": "“Ein Lied für Dich.” Sheet-music cover for the 1933 film, with Jan Kiepura; texts by Ernst Marischka and Fritz Rotter, music by Walter Jurmann and B. Kaper. Wiener Bohème Verlag, Berlin–Vienna; cover design signed “Herzig”. Digital reproduction: Verein der Freunde und Förderer des Werks von Walter Jurmann, official cover gallery.",
         "dateRole": "described_item",
         "dateDisplay": "1933 (film)",
-        "researchNote": "Credits and publisher imprints were checked against the locally preserved cover reproduction. The year refers to the associated film, not an independently established printing date. The Walter Jurmann society supplies the access reproduction; it is not the historical creator or publisher.",
+        "researchNote": "The credits and publisher are transcribed from the cover. The year is that of the film; the date of printing is not known. Reproduction from the website of the Walter Jurmann society.",
         "researchNoteType": "verification_note"
     },
     "SRC0539": {
@@ -162,7 +162,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "fullCitation": "“Heut kommt’s drauf an!” Sheet-music cover for the 1933 film starring Hans Albers, described on the cover as “Ein Boston-Film im Verleih der Siegel-Monopol-Film / Vertrieb Cinema”. Wiener Bohème Verlag, Berlin–Vienna; cover design signed “Herzig”. Digital reproduction: Verein der Freunde und Förderer des Werks von Walter Jurmann, official cover gallery.",
         "dateRole": "described_item",
         "dateDisplay": "1933 (film)",
-        "researchNote": "Credits and publisher imprints were checked against the locally preserved cover reproduction. The year refers to the associated film, not an independently established printing date. The Walter Jurmann society supplies the access reproduction; it is not the historical creator or publisher.",
+        "researchNote": "The credits and publisher are transcribed from the cover. The year is that of the film; the date of printing is not known. Reproduction from the website of the Walter Jurmann society.",
         "researchNoteType": "verification_note"
     },
     "SRC0540": {
@@ -171,7 +171,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "fullCitation": "“On a volé un homme.” Sheet-music collection cover for the 1934 film, advertising “Ni mal, ni bien” (java) and “Un regard de femme” (slow-fox), sung by Henry Garat; words by René Pujol, music by W. Jurmann and B. Kaper. Paris: Éditions Salabert. Digital reproduction: Verein der Freunde und Förderer des Werks von Walter Jurmann, official cover gallery.",
         "dateRole": "described_item",
         "dateDisplay": "1934 (film)",
-        "researchNote": "Credits and publisher imprints were checked against the locally preserved cover reproduction. The year refers to the associated film, not an independently established printing date. The Walter Jurmann society supplies the access reproduction; it is not the historical creator or publisher.",
+        "researchNote": "The credits and publisher are transcribed from the cover. The year is that of the film; the date of printing is not known. Reproduction from the website of the Walter Jurmann society.",
         "researchNoteType": "verification_note"
     },
     "SRC0541": {
@@ -180,7 +180,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "fullCitation": "“Kind, ich freu’ mich auf Dein Kommen.” Sheet-music cover for the 1933 film, described as “ein Ufaton-Film, Herstellung: Günther Stapenhorst”; texts by Fritz Rotter, music by Walter Jurmann and B. Kaper. Berlin: Ufaton-Verlag; drawing signed “Herzig”. Digital reproduction: Verein der Freunde und Förderer des Werks von Walter Jurmann, official cover gallery.",
         "dateRole": "described_item",
         "dateDisplay": "1933 (film)",
-        "researchNote": "Credits and publisher imprints were checked against the locally preserved cover reproduction. The year refers to the associated film, not an independently established printing date. The Walter Jurmann society supplies the access reproduction; it is not the historical creator or publisher.",
+        "researchNote": "The credits and publisher are transcribed from the cover. The year is that of the film; the date of printing is not known. Reproduction from the website of the Walter Jurmann society.",
         "researchNoteType": "verification_note"
     },
     "SRC0579": {
@@ -189,7 +189,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "described_item",
         "dateDisplay": "1928 (aerial imagery)",
         "accessDate": "2026-10-25",
-        "researchNote": "The year 1928 dates the historical aerial imagery, not the creation or publication of the modern digital dataset. Berlin Open Data identifies the Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen Berlin as the publishing body; this is a digital-provider credit, not an identification of the original aerial photographer. The earlier citation recorded layer c_luftbilder_1928_04_raster; the current dataset page links to WMS service luftbild_1928_04.",
+        "researchNote": "Aerial photographs of 1928, published by the Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen Berlin (WMS service luftbild_1928_04). The photographer is not named.",
         "researchNoteType": "verification_note",
         "additionalLinks": [
             {
@@ -201,19 +201,19 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
     },
     "SRC0477": {
         "publication": "Warszawa: publisher unidentified, [1927] (J. Burian, printer)",
-        "researchNote": "The list gives each member’s name, pseudonym and qualification, “A.” for author and “C.” for composer. The first page reads “Chwast Henryk «Asper» C.”; page 3 reads “Tuwim Juljan «J. Wim» A.” and “Wiehler Zygmunt C.”. Polona marks the digitised item as public domain. The printed heading gives the membership list as current on 1 April 1927; the structured date records that stated currency date, not the day of printing or publication. Polona supplies the publication year in square brackets as [1927].",
+        "researchNote": "The list gives each member’s name, pseudonym and qualification, “A.” for author and “C.” for composer. The first page reads “Chwast Henryk «Asper» C.”; page 3 reads “Tuwim Juljan «J. Wim» A.” and “Wiehler Zygmunt C.”. Polona marks the digitized item as public domain. The printed heading gives the membership list as current on 1 April 1927. Polona supplies the publication year in square brackets as [1927].",
         "accessDate": "2026-10-25"
     },
     "SRC0863": {
         "publication": "Warszawa: publisher unidentified, 1931 (Druk. R. Kucharski)",
-        "researchNote": "The list resolves pseudonyms against names and marks authors “a.” and composers “k.”. Four entries concern people documented here: “Asper Bruno (n. Chwast Henryk) k. c.”, “Baumritter Gustaw (psd. Włast Andrzej) a. a.”, “Oldlen (n. Tuwim Juljan) a. a.” and “Wiehler Zygmunt”. Polona marks the digitised item as public domain. The same title page prints “na dzień 1 Listopada 1931 r.” in Polish and “au 1 Octobre 1931” in French. Both statements are retained as printed; the discrepancy is not a catalogue transcription error and is not resolved here. These are stated membership-list currency dates, not established publication days. The structured publication date therefore records only 1931, the year catalogued by Polona.",
+        "researchNote": "The list gives real names beside pseudonyms and marks authors “a.” and composers “k.”. Four entries concern people listed here: “Asper Bruno (n. Chwast Henryk) k. c.”, “Baumritter Gustaw (psd. Włast Andrzej) a. a.”, “Oldlen (n. Tuwim Juljan) a. a.” and “Wiehler Zygmunt”. The title page reads “na dzień 1 Listopada 1931 r.” in Polish and “au 1 Octobre 1931” in French.",
         "accessDate": "2026-10-25"
     },
     "SRC0542": {
         "publication": "Robbins Music Corporation",
         "dateRole": "issue",
         "accessDate": "2026-10-25",
-        "researchNote": "USC gives 1937 as both creation and issue year; the structured date records the issue year. The asset’s Description field incorrectly names “All God’s Chillun Got Rhythm”, whereas its Core Title, inherited title, call number PMC 5/10 and publisher number SH 1572-4 identify “Blue Venetian Waters”. The preserved cover itself reads “Blue Venetian Waters” and credits Gus Kahn, Bronisław Kaper and Walter Jurmann. The citation follows the item identifiers and cover, not the mismatched Description field. The available pages comprise the cover and an advertisement for other compositions; they do not provide the musical notation of ‘Blue Venetian Waters’.",
+        "researchNote": "USC gives 1937 as the year of the edition. Its description field incorrectly names “All God’s Chillun Got Rhythm”; the title, the call number PMC 5/10, the publisher’s number SH 1572-4 and the cover itself are those of “Blue Venetian Waters”. The pages available are the cover and an advertisement; they do not provide the musical notation.",
         "researchNoteType": "verification_note"
     },
     "SRC0023": {"publication": "Berliner Adreßbuch 1932"},
@@ -227,7 +227,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "publication": "Metro-Goldwyn-Mayer"
     },
     "SRC0621": {
-        "researchNote": "The Commons file page attributes the photograph to the Academy of Motion Picture Arts and Sciences and cites the Academy’s 1930 ceremony page as its source. This institutional attribution is retained as stated by the file page; no individual photographer is identified there.",
+        "researchNote": "The file page attributes the photograph to the Academy of Motion Picture Arts and Sciences and cites the Academy’s page on the 1930 ceremony. It names no individual photographer.",
         "researchNoteType": "verification_note",
         "accessDate": "2026-10-25"
     },
@@ -241,7 +241,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-25",
         "accessUrl": "https://www.flickr.com/photos/library_of_congress/49654681548/",
         "fullCitation": "“Alfred Piccaver.” Portrait bearing the mark of L. Gutmann, Vienna; Bain News Service, publisher of the negative, dated between approximately 1920 and 1925 by the Library of Congress. Glass negative, 5 × 7 in. or smaller. Library of Congress, George Grantham Bain Collection, LC-B2-5730-5, digital ID ggbain.34250. Digital reproduction via Wikimedia Commons, File:Alfred Piccaver 02.jpg.",
-        "researchNote": "The full Library of Congress reproduction, also available on Wikimedia Commons, shows the studio mark “L. Gutmann” and the year 1920 on the portrait; these are outside the crop used here. The Library’s Flickr record dates the negative “[between ca. 1920 and ca. 1925]” and identifies Bain News Service as publisher. The inscribed year is not treated as independently confirmed dating of the negative, and the studio mark is not assumed to identify the individual who operated the camera.",
+        "researchNote": "The full reproduction shows the studio mark “L. Gutmann” and the year 1920, outside the detail used here. The Library of Congress dates the negative “[between ca. 1920 and ca. 1925]” and names Bain News Service as publisher.",
         "researchNoteType": "date_assessment"
     },
     "SRC0596": {
@@ -287,13 +287,13 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "publication": "Recueil. “Féerie de Paris” de Henri Varna",
         "dateRole": "described_item",
         "dateDisplay": "1937 (revue documentation)",
-        "researchNote": "The year 1937 refers to the collection of press cuttings and programmes concerning the performance of 20 December 1937. It is not an independently established date of the portrait photograph. The plate credits the photographer as “Ph. R. Sobol”.",
+        "researchNote": "The year 1937 is that of the collection of cuttings and programmes, which concerns the performance of 20 December 1937. The plate credits the photographer as “Ph. R. Sobol”; the date of the portrait is not known.",
         "researchNoteType": "date_assessment"
     },
     "SRC0573": {
         "dateRole": "publication",
         "dateDisplay": "1912 (reported)",
-        "researchNote": "The forum caption reads “Gebäude Lützowstraße 76 im Jahr 1912” and dates the building as photographed. No separate date is given for the trade notice printed with it. The year is reported by the forum and not independently established; the original publication and photographer remain unidentified, and the historical object has not been examined directly.",
+        "researchNote": "The forum’s caption reads “Gebäude Lützowstraße 76 im Jahr 1912”. The trade notice printed with the picture is undated, and neither the original publication nor the photographer is named. The year is reported by the forum and has not been verified.",
         "researchNoteType": "date_assessment"
     },
     "SRC0752": {"creator": "Photographer unidentified"},
@@ -312,7 +312,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "described_item",
         "dateDisplay": "4 October 1941 (performance)",
         "accessDate": "2026-10-25",
-        "researchNote": "The date 4 October 1941 identifies the performance at the Gaîté-Lyrique to which the programme relates. It is not an established creation date for the portrait or an independently established publication date for the programme. BnF catalogue record FRBNF42642204 describes an assembled archival collection of press cuttings and a programme, dated 1941, held under 8-RSUPP-879. Gallica supplies digital access and records online publication on 29 September 2014; neither date identifies the original portrait photographer or programme publisher.",
+        "researchNote": "A collection of press cuttings and a programme, dated 1941, for the performance at the Gaîté-Lyrique on 4 October 1941 (BnF 8-RSUPP-879, FRBNF42642204). It was put online on 29 September 2014. The photographer is not named.",
         "researchNoteType": "date_assessment",
         "additionalLinks": [
             {
@@ -436,11 +436,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         ),
         "creator": "Photographer unidentified",
         "researchNote": (
-            "The file page names uploader Azeisler as author and marks the "
-            "upload as own work; it does not identify the photographer or the "
-            "original publisher of the 1932 autograph card. The upload claim "
-            "is retained as provenance information, not as an established "
-            "photographer credit."
+            "The file page names the uploader Azeisler as author. It does not identify the photographer or the publisher of the 1932 autograph card."
         ),
         "researchNoteType": "object_context",
     },
@@ -450,9 +446,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
             "Leonard"
         ),
         "fullCitation": (
-            "Photographer unidentified. Portrait of Robert Z. Leonard. The "
-            "Motion Picture Director, July 1926; digitised by the Internet "
-            "Archive and supplied as a digital image via Wikimedia Commons."
+            "Photographer unidentified. Portrait of Robert Z. Leonard. The Motion Picture Director, July 1926; digitized by the Internet Archive and supplied as a digital image via Wikimedia Commons."
         ),
         "creator": "Photographer unidentified",
         "repository": "Internet Archive; Wikimedia Commons",
@@ -574,13 +568,7 @@ def normalize_unidentified_photographer_wording(value: Any) -> str:
 
 VISUAL_CITATION_FIELDS: dict[str, str] = {
     "SRC0593": (
-        "Recueil. “Féerie de Paris” de Henri Varna. Press cuttings and programme "
-        "concerning the performance of 20 December 1937. Bibliothèque nationale "
-        "de France, département des Arts du spectacle, 8-RSUPP-120; catalogue "
-        "notice ark:/12148/cb42600439x; digitised as Gallica "
-        "ark:/12148/btv1b10501814m. Portrait plate, image 8 of 100, credited “Ph. "
-        "R. Sobol” and captioned “M. Henri VARNA, Directeur du Casino de Paris et "
-        "de l’Alcazar de Paris”; digital access via Wikimedia Commons."
+        "Recueil. “Féerie de Paris” de Henri Varna. Press cuttings and programme concerning the performance of 20 December 1937. Bibliothèque nationale de France, département des Arts du spectacle, 8-RSUPP-120; catalogue notice ark:/12148/cb42600439x; digitized as Gallica ark:/12148/btv1b10501814m. Portrait plate, image 8 of 100, credited “Ph. R. Sobol” and captioned “M. Henri VARNA, Directeur du Casino de Paris et de l’Alcazar de Paris”; digital access via Wikimedia Commons."
     ),
     "SRC0597": (
         "“Zeichnung Austin Egen,” c. 1930. Drawing attributed on the file page to "
@@ -588,9 +576,7 @@ VISUAL_CITATION_FIELDS: dict[str, str] = {
         "German-language Wikipedia, Datei:Austin Egen.png."
     ),
     "SRC0642": (
-        "Photographer unidentified. Portrait of Edmund Goulding. Photoplay 22 "
-        "(December 1922): 61. Digitised volume at the Internet Archive; digital "
-        "image via Wikimedia Commons."
+        "Photographer unidentified. Portrait of Edmund Goulding. Photoplay 22 (December 1922): 61. Digitized volume at the Internet Archive; digital image via Wikimedia Commons."
     ),
     "SRC0645": (
         "Studio Harcourt. Portrait of Henri-Georges Clouzot, 1947. Réunion des "

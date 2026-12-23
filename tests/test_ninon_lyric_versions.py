@@ -39,5 +39,5 @@ class NinonLyricVersionsTests(unittest.TestCase):
         self.assertIn("Lyrics for the film version, with Serge Veber.", page)
         self.assertIn("Lyrics for the film version, with Georges Clouzot.", page)
         self.assertNotIn("with words by Ch.-L. Pothier, Henri-Georges Clouzot and Serge Veber", page)
-        self.assertIn("concert-version lyrics", page)
+        self.assertIn("for the concert version", page)
         self.assertTrue((ROOT / "records/person/P206/index.html").is_file())

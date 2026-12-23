@@ -36,7 +36,7 @@ class RecordingTransferReviewTests(unittest.TestCase):
         source = self.sources["SRC0746"]
         self.assertEqual((source["date"], source["dateRole"], source["dateQualifier"]),
                          ("1932", "described_item", "reported"))
-        self.assertIn("without specifying a recording or issue date", source["researchNote"])
+        self.assertIn("The year 1932 is the uploader’s", source["researchNote"])
 
     def test_brunswick_session_and_specific_transfer_are_distinguished(self):
         source = self.sources["SRC0729"]
@@ -44,15 +44,15 @@ class RecordingTransferReviewTests(unittest.TestCase):
                          ("1935-05-06", "recording", "confirmed"))
         self.assertIn("C971", source["fullCitation"])
         self.assertIn("C972", source["researchNote"])
-        self.assertIn("particular transferred copy and take remain unverified", source["researchNote"])
+        self.assertIn("does not show the label", source["researchNote"])
         self.assertEqual(source["additionalLinks"][0]["url"],
                          "https://www.78discography.com/BRN7300.htm")
 
     def test_weber_corroboration_does_not_confirm_the_singer_or_matrix(self):
         source = self.sources["SRC0755"]
-        self.assertIn("printed p. 321", source["researchNote"])
-        self.assertIn("OD 879-2 remain uploader-supplied", source["researchNote"])
-        self.assertIn("not treated as a confirmed singer identification", source["researchNote"])
+        self.assertIn("p. 321", source["researchNote"])
+        self.assertIn("come from the uploader", source["researchNote"])
+        self.assertIn("tentatively names the singer", source["researchNote"])
         self.assertTrue(source["additionalLinks"][0]["url"].endswith("003.pdf#page=54"))
 
     def test_kristall_number_is_corrected_from_the_label_not_upload_metadata(self):
@@ -60,8 +60,8 @@ class RecordingTransferReviewTests(unittest.TestCase):
         self.assertIn("Best.-Nr. 3098", source["researchNote"])
         self.assertIn("Kristall 3098", self.media["M392"]["publicCaption"])
         self.assertNotIn("78N", source["title"])
-        self.assertIn("reported recording year", source["researchNote"])
-        self.assertIn("4733", self.sources["SRC0719"]["researchNote"])
+        self.assertIn("is the uploader’s statement", source["researchNote"])
+        self.assertIn("matrix 4735 BD VII", self.sources["SRC0719"]["researchNote"])
 
     def test_normalization_restores_reviewed_dates_and_is_idempotent(self):
         for sid in REVIEWED:

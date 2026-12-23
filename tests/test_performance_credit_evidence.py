@@ -19,7 +19,7 @@ class PerformanceCreditEvidenceTests(unittest.TestCase):
             with self.subTest(credit=ident):
                 self.assertIn('SRC0373', credits[ident]['sourceIds'])
                 self.assertIn(ident, sources['SRC0373']['contributionIds'])
-                self.assertIn('separately', credits[ident]['scopeNote'])
+                self.assertIn('Sieghardt’s filmography (p. 229)', credits[ident]['scopeNote'])
         for ident in ('CON-S058-P-P164', 'CON-S084-P-P164'):
             for source in ('SRC0186', 'SRC0690'):
                 self.assertNotIn(source, credits[ident]['sourceIds'])

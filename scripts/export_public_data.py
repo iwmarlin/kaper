@@ -1249,10 +1249,7 @@ class PublicExporter:
                 and media.get("mediaType") in {"audio", "video"}
             ):
                 media["rightsStatus"] = "external_content_not_rehosted"
-                media["rightsNote"] = (
-                    "External content remains on the provider's website; no local copy "
-                    "is hosted. Copyright and access conditions are governed by the provider."
-                )
+                media["rightsNote"] = "Hosted by the provider, whose terms apply; no copy is kept on this site."
             description = str(media.get("description", ""))
             caption = str(media.get("publicCaption", ""))
             if description and MEDIA_DESCRIPTION_WORKFLOW_PATTERN.search(description):
@@ -1306,10 +1303,7 @@ class PublicExporter:
                     or "cprs" in folded
                 ):
                     media["rightsNote"] = (
-                        "The periodical issue layer is treated as public domain in the "
-                        "United States under the recorded renewal assessment; separately "
-                        "registered photographs, artwork and syndicated contributions "
-                        "remain distinct."
+                        "The issue is treated as public domain in the United States because no renewal of its copyright has been found; photographs, artwork and syndicated contributions registered separately may still be protected."
                     )
                 elif "cc by-nc" in folded:
                     media["rightsNote"] = (
@@ -1323,8 +1317,7 @@ class PublicExporter:
                     )
                 elif "cc0" in folded:
                     media["rightsNote"] = (
-                        "Released under CC0 by the linked source; institutional attribution "
-                        "is retained."
+                        "Released under CC0 by the linked source; the institution is credited."
                     )
                 elif (
                     "public domain" in folded
@@ -2129,10 +2122,10 @@ class PublicExporter:
                         "rightsStatus external_content_not_rehosted"
                     )
                 rights_note = str(media.get("rightsNote", "")).casefold()
-                if "no local copy is hosted" not in rights_note:
+                if "no copy is kept on this site" not in rights_note:
                     self.errors.append(
                         f"Media {media_id}: external audio/video rights note must state "
-                        "that no local copy is hosted"
+                        "that no copy is kept on this site"
                     )
                 if media.get("mediaType") == "audio":
                     public_text = " ".join(

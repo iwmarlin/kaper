@@ -39,7 +39,7 @@ class DigitalCollectionProvenanceTests(unittest.TestCase):
                 self.assertEqual(source["repository"], provider)
                 self.assertEqual(source["dateRole"], "described_item")
                 self.assertTrue(source["dateDisplay"].endswith("(film)"))
-                self.assertIn("locally preserved cover", source["researchNote"])
+                self.assertIn("transcribed from the cover", source["researchNote"])
                 self.assertEqual(
                     normalized_source(dict(source, creator=provider, publication="Walter Jurmann official website", dateRole="creation")),
                     source,
@@ -50,7 +50,7 @@ class DigitalCollectionProvenanceTests(unittest.TestCase):
         self.assertEqual(source["dateRole"], "described_item")
         self.assertEqual(source["dateDisplay"], "1933 (film)")
         self.assertNotIn("publication", source)
-        self.assertIn("not an independently verified date of the poster", source["researchNote"])
+        self.assertIn("not a verified date of the poster", source["researchNote"])
         self.assertEqual(normalized_source(dict(source, publication="Filmportal.de", dateRole="creation")), source)
         self.assertEqual(self.media["M183"]["rightsStatus"], "restricted")
         self.assertIn("Urheberrechtsschutz", self.media["M183"]["rightsNote"])
@@ -84,7 +84,7 @@ class DigitalCollectionProvenanceTests(unittest.TestCase):
         self.assertIn("digital dataset provider", source["publication"])
         self.assertEqual(source["dateRole"], "described_item")
         self.assertEqual(source["dateDisplay"], "1928 (aerial imagery)")
-        self.assertIn("not an identification of the original aerial photographer", source["researchNote"])
+        self.assertIn("The photographer is not named", source["researchNote"])
         self.assertEqual(normalized_source(dict(source, creator="Senatsverwaltung Berlin", dateRole="creation")), source)
         self.assertEqual(self.media["M282"]["rightsStatus"], "open_licence")
 

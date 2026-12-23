@@ -92,7 +92,7 @@ class PersonLifeDateTests(unittest.TestCase):
             if not person.get("lifeDatesNote"):
                 continue
             page = (ROOT / "records/person" / person["id"] / "index.html").read_text()
-            self.assertIn('id="section-life-dates-and-evidence"', page)
+            self.assertIn('id="section-life-dates-and-sources"', page)
             self.assertIn(html.escape(person["lifeDatesNote"], quote=False), page)
             for source_id in person["lifeDatesSourceIds"]:
                 self.assertIn(f'href="records/source/{source_id}/"', page)
@@ -127,7 +127,7 @@ class PersonLifeDateTests(unittest.TestCase):
         ).stdout)
         self.assertIn("&lt;script&gt;unsafe &amp; untrusted&lt;/script&gt;", output["withNote"])
         self.assertNotIn("<script>", output["withNote"])
-        self.assertNotIn("Life dates and evidence", output["withoutNote"])
+        self.assertNotIn("Life dates and sources", output["withoutNote"])
 
 
 if __name__ == "__main__":

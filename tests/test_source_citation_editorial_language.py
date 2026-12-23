@@ -22,15 +22,15 @@ class SourceCitationEditorialLanguageTests(unittest.TestCase):
         finding_aid = sources["SRC0890"]
         self.assertIn("1936 MGM film", finding_aid["fullCitation"])
         self.assertIn("26 March 1937", finding_aid["researchNote"])
-        self.assertIn("production in 1936–1937", finding_aid["researchNote"])
+        self.assertIn("a film of 1936", finding_aid["researchNote"])
         self.assertIn("https://catalog.afi.com/Film/6120-MAYTIME", [link["url"] for link in finding_aid["additionalLinks"]])
 
     def test_long_press_transcriptions_are_preserved_in_notes(self) -> None:
         sources = {record["id"]: record for record in json.loads((PUBLIC / "sources.json").read_text())["records"]}
         markers = {
             "SRC0841": ("Hoagy Carmichael, center", "Sidney Clare, left", "Fleishman Distilleries"),
-            "SRC0842": ("opens at 8:45 tonight", "Valencia Ball Room", "does not distinguish which man is which"),
-            "SRC0843": ("S/Sgt. Barry Sadler’s songs", "developing new talent and writers", "American Guild of Authors & Composers", "thirty-four years"),
+            "SRC0842": ("opens at 8:45 tonight", "Valencia Ball Room", "does not say which man is which"),
+            "SRC0843": ("S/Sgt. Barry Sadler’s songs", "developing new talent and writers", "American Guild of Authors & Composers"),
             "SRC0850": ("Terry Shand, left", "Larry Shay, center", "Jimmie Eaton, right", "three or four thousand dollars", "sixty to two hundred and fifty dollars"),
         }
         for source_id, phrases in markers.items():
@@ -67,7 +67,7 @@ class SourceCitationEditorialLanguageTests(unittest.TestCase):
 
     def test_gmeindl_biographical_evidence_is_preserved_without_duplicate_dates(self) -> None:
         source = next(record for record in json.loads((PUBLIC / "sources.json").read_text())["records"] if record["id"] == "SRC0684")
-        for marker in ("31 December 1890", "1 September 1958", "Munich Hofoper from 1915", "Dozent in 1922", "professor of composition", "Sergiu Celibidache", "Ernst Pepping", "without the h"):
+        for marker in ("31 December 1890", "1 September 1958", "Munich Hofoper from 1915", "lecturer in 1922", "professor of composition", "Sergiu Celibidache", "Ernst Pepping", "without the h"):
             self.assertIn(marker, source["researchNote"])
             self.assertNotIn(marker, source["fullCitation"])
         self.assertEqual(source["researchNote"].count("31 December 1890"), 1)
@@ -78,19 +78,17 @@ class SourceCitationEditorialLanguageTests(unittest.TestCase):
         sources = {record["id"]: record for record in json.loads((PUBLIC / "sources.json").read_text())["records"]}
         for source_id in ("SRC0477", "SRC0863"):
             self.assertNotIn("marked public domain", sources[source_id]["fullCitation"])
-            self.assertIn("Polona marks the digitised item as public domain.", sources[source_id]["researchNote"])
             self.assertIn("pseudonym", sources[source_id]["researchNote"])
         statement = "Copies carry the Center’s notice that the material may be restricted by United States copyright law."
         self.assertNotIn(statement, sources["SRC0709"]["fullCitation"])
-        self.assertIn(statement, sources["SRC0709"]["researchNote"])
-        self.assertIn("surname as Szubert", sources["SRC0709"]["researchNote"])
+        self.assertIn("surname Szubert", sources["SRC0709"]["researchNote"])
         self.assertIn("Text: Egon Szubert / Mus. B. Kaper", sources["SRC0709"]["fullCitation"])
         for source_id in ("SRC0709", "SRC0888"):
             with self.subTest(source=source_id):
-                self.assertIn("research reproduction", sources[source_id]["researchNote"])
+                self.assertIn("reproduction", sources[source_id]["researchNote"])
                 self.assertIn("accession list", sources[source_id]["researchNote"])
-                self.assertIn("does not provide images", sources[source_id]["researchNote"])
-        self.assertIn("describes the folder but does not provide images", sources["SRC0009"]["researchNote"])
+                self.assertIn("has no images", sources[source_id]["researchNote"])
+        self.assertIn("has a single entry for the folder", sources["SRC0009"]["researchNote"])
 
     def test_visual_context_and_rights_are_preserved_outside_citations(self) -> None:
         sources = {

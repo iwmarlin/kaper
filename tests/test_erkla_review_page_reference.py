@@ -21,7 +21,7 @@ class ErklaReviewPageReferenceTest(unittest.TestCase):
         self.assertIn("evening edition, 10 December 1929, p. 2", source["fullCitation"])
         self.assertIn("image 12", source["fullCitation"])
         self.assertEqual(overrides["Sources"]["SRC0521"]["fields"]["fullCitation"], source["fullCitation"])
-        self.assertIn("10 December 1929, p. 2", event["longDescription"])
+        self.assertIn("evening edition of 10 December 1929", event["longDescription"])
         self.assertEqual(overrides["Timeline Events"]["TE0023"]["fields"]["longDescription"], event["longDescription"])
         for person_id in ("P009", "P088", "P089", "P090"):
             credit_id = f"CON-O011-P-{person_id}"
@@ -39,9 +39,9 @@ class ErklaReviewPageReferenceTest(unittest.TestCase):
         self.assertEqual(source["date"], "1933")
         self.assertEqual(source["dateRole"], "described_item")
         self.assertIn("© 1933", source["fullCitation"])
-        self.assertIn("not the date of the online catalogue", source["researchNote"])
+        self.assertIn("the copyright date of the score", source["researchNote"])
         self.assertEqual(credit["evidenceContext"], ["online_catalogue"])
-        self.assertIn("does not identify a particular sound recording", credit["scopeNote"])
+        self.assertIn("sings the song in Tout pour l’amour", credit["scopeNote"])
         for field, value in overrides["Sources"]["SRC0584"]["fields"].items():
             self.assertEqual(source[field], value, field)
         for field, value in overrides["Contributions"][credit["id"]]["fields"].items():
@@ -53,9 +53,9 @@ class ErklaReviewPageReferenceTest(unittest.TestCase):
         transfer = records("sources")["SRC0730"]
         overrides = json.loads((ROOT / "scripts/public_export_overrides.json").read_text())["records"]
         self.assertIn("Be.10221-4", source["fullCitation"])
-        self.assertIn("full PDF could not be consulted", source["researchNote"])
-        self.assertIn("not been independently matched", source["researchNote"])
-        self.assertIn("not been independently matched", credit["scopeNote"])
+        self.assertIn("comes from the GHT matrix discography", source["researchNote"])
+        self.assertIn("without a take", source["researchNote"])
+        self.assertIn("whether it produced this take is not known", credit["scopeNote"])
         self.assertIn("does not establish which take", transfer["researchNote"])
         self.assertEqual(overrides["Sources"]["SRC0583"]["fields"]["researchNote"], source["researchNote"])
         self.assertEqual(overrides["Contributions"][credit["id"]]["fields"]["scopeNote"], credit["scopeNote"])

@@ -16,9 +16,9 @@ class StaszicSchoolEvidenceTest(unittest.TestCase):
         media = records('media')['M464']
         self.assertEqual(event['displayDate'], '1915/16 school year')
         self.assertEqual(event['dateStart'], '1915-01-01')
-        self.assertIn('6 September 1915', event['longDescription'])
-        self.assertIn('does not name them', event['longDescription'])
-        self.assertIn('Skrynnikov’s school was private', source['researchNote'])
+        self.assertIn('6 September', event['longDescription'])
+        self.assertIn('without naming them', event['longDescription'])
+        self.assertIn('It does not name them', source['researchNote'])
         self.assertIn('M464', event['mediaIds'])
         self.assertIn('M464', source['mediaIds'])
         self.assertEqual(media['sourceIds'], ['SRC0948'])
@@ -30,5 +30,5 @@ class StaszicSchoolEvidenceTest(unittest.TestCase):
         place = records('places')['PL009']
         self.assertIn('PL009', event['placeIds'])
         self.assertIn('TE0002', place['timelineEventIds'])
-        self.assertIn('later school site', event['longDescription'])
-        self.assertIn('not as a confirmed location of the transfer', place['publicNote'])
+        self.assertIn('completed only in 1916', event['longDescription'])
+        self.assertIn('completed in 1916, a year after he entered the school', place['publicNote'])

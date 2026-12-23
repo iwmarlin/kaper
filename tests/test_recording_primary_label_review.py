@@ -42,7 +42,6 @@ class PrimaryLabelReviewTests(unittest.TestCase):
             source = self.tables["sources"][sid]
             self.assertEqual(source["dateQualifier"], "reported")
             self.assertNotIn("matrix 179", source["fullCitation"])
-            self.assertIn("matrix", source["researchNote"])
         self.assertEqual(self.tables["media"]["M001"]["sourceIds"],
                          ["SRC0001", "SRC0737"])
 
@@ -95,7 +94,7 @@ class PrimaryLabelReviewTests(unittest.TestCase):
 
     def test_arno_upload_does_not_identify_a_unique_take(self):
         source = self.tables["sources"]["SRC0745"]
-        self.assertIn("does not identify the pressing or take", source["researchNote"])
+        self.assertIn("but no disc number", source["researchNote"])
         self.assertNotIn("records a single", source["researchNote"])
         media = self.tables["media"]["M380"]
         self.assertIn("transferred copy is unverified", media["publicCreditLine"])

@@ -48,7 +48,7 @@ class RecordingAccessSourceTests(unittest.TestCase):
         self.assertIn("E.G. 2481", source["fullCitation"])
         self.assertIn("60-1853", source["fullCitation"])
         self.assertIn("the upload identifies", source["fullCitation"])
-        self.assertIn("uploader-level", self.credits["CON-S054-LAB-ORG126"]["scopeNote"])
+        self.assertIn("The uploader", self.credits["CON-S054-LAB-ORG126"]["scopeNote"])
         self.assertEqual(self.credits["CON-S054-LAB-ORG126"]["certainty"], "probable")
 
     def test_sole_upload_credits_are_probable_but_independent_credits_remain_confirmed(self):

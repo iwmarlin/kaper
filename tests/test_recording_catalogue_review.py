@@ -68,8 +68,8 @@ class RecordingCatalogueReviewTests(unittest.TestCase):
         self.assertIn("W-S229", self.tables["people"]["P155"]["workIds"])
         self.assertIn("SRC0630", self.tables["works"]["W-S123"]["sourceIds"])
         self.assertIn("W-S123", self.tables["sources"]["SRC0630"]["workIds"])
-        self.assertIn("discrepancy remain unresolved", source["researchNote"])
-        self.assertIn("discrepancy remain unresolved", self.tables["works"]["W-S123"]["publicNote"])
+        self.assertIn("What Rey contributed is not known", source["researchNote"])
+        self.assertIn("what he contributed is not known", self.tables["works"]["W-S123"]["publicNote"])
         self.assertIn("G. Rey, composers", source["fullCitation"])
 
     def test_tahiti_static_metadata_does_not_make_rey_an_original_composer(self):
@@ -90,9 +90,9 @@ class RecordingCatalogueReviewTests(unittest.TestCase):
     def test_ninon_resolves_to_its_own_dnb_record_not_the_coupled_side(self):
         source = self.tables["sources"]["SRC0583"]
         self.assertEqual(source["primaryUrl"], "https://d-nb.info/380669366")
-        self.assertIn("directly consulted DNB record", source["researchNote"])
+        self.assertIn("The DNB lists Kiepura", source["researchNote"])
         self.assertIn("Be.10221-4", source["researchNote"])
-        self.assertIn("full PDF could not be consulted", source["researchNote"])
+        self.assertIn("comes from the GHT matrix discography", source["researchNote"])
         self.assertEqual(source["sourceStatus"], "verified_with_attribution_note")
         self.assertNotIn("accessUrl", source)
         self.assertTrue(any(link["url"] == "https://d-nb.info/380669358"
@@ -106,13 +106,13 @@ class RecordingCatalogueReviewTests(unittest.TestCase):
         self.assertEqual(source["dateQualifier"], "reported")
         self.assertIn("Be 10221", source["fullCitation"])
         self.assertNotIn("Be.10220-2", source["fullCitation"])
-        self.assertIn("separate entry with matrix Be.10220-2", source["researchNote"])
-        self.assertIn("not been independently matched to the -4 take", source["researchNote"])
+        self.assertIn("“Oh Madonna!” (Be.10220-2) as the other side", source["researchNote"])
+        self.assertIn("gives Be 10221 without a take", source["researchNote"])
 
     def test_decca_ninon_catalogue_does_not_split_author_roles(self):
         source = self.tables["sources"]["SRC0750"]
-        self.assertIn("“Adamson/Kaper/Jurmann” together in the composer field", source["researchNote"])
-        self.assertIn("leaves the lyricist field blank", source["researchNote"])
+        self.assertIn("“Adamson/Kaper/Jurmann” together as composers", source["researchNote"])
+        self.assertIn("names no lyricist", source["researchNote"])
         for cid in ("CON-S185-C-P009", "CON-S185-C-P077", "CON-S185-L-P028"):
             self.assertNotIn("SRC0750", self.tables["contributions"][cid]["sourceIds"])
             self.assertIn("SRC0310", self.tables["contributions"][cid]["sourceIds"])
@@ -121,8 +121,8 @@ class RecordingCatalogueReviewTests(unittest.TestCase):
         source = self.tables["sources"]["SRC0807"]
         self.assertEqual(source["primaryUrl"], "http://musiktiteldb.de/musiktitel/titel_Ein_Aben-Eko.html")
         self.assertIn("1703 BN3", source["fullCitation"])
-        self.assertIn("does not specify a disc side", source["researchNote"])
-        self.assertIn("Polydor 24622 with matrix 1704 BN3", source["researchNote"])
+        self.assertIn("A separate row has Polydor 24622", source["researchNote"])
+        self.assertIn("Polydor 24622, matrix 1704 BN3", source["researchNote"])
         self.assertNotIn("885 B", source["title"])
         self.assertIn("W-S072", source["workIds"])
 
@@ -163,7 +163,7 @@ class RecordingCatalogueReviewTests(unittest.TestCase):
         self.assertEqual(credit["certainty"], "probable")
         self.assertIn("without a forename", credit["scopeNote"])
         self.assertIn("1899–1966", credit["scopeNote"])
-        self.assertIn("remains probable", credit["scopeNote"])
+        self.assertIn("is therefore probable", credit["scopeNote"])
         self.assertIn("online_catalogue", credit["evidenceContext"])
         self.assertIn("Jurmann-Kaber", self.tables["sources"]["SRC0802"]["fullCitation"])
 
@@ -182,7 +182,7 @@ class RecordingCatalogueReviewTests(unittest.TestCase):
             self.assertIn(cid, source["contributionIds"])
             self.assertIn("SRC0829", self.tables["contributions"][cid]["sourceIds"])
         self.assertNotIn("date", source)
-        self.assertIn("repeats matrix 15875", source["researchNote"])
+        self.assertIn("matrix 15875", source["researchNote"])
         self.assertIn("381098273", source["researchNote"])
 
     def test_recorded_issues_do_not_certify_the_four_transferred_copies(self):

@@ -161,11 +161,7 @@ AUDITED_DIGITAL_AUDIO_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "researchNote": (
-            "The date identifies the Jube Pops digital issue released on 4 "
-            "November 2014. The supplied metadata does not identify the "
-            "original recording session, label, catalogue number or matrix; "
-            "this source therefore documents the modern reissue and provides "
-            "a listening reference, not evidence for a historical carrier."
+            "The date given is that of the Jube Pops digital issue, 4 November 2014. The release does not name the original disc or session."
         ),
         "researchNoteType": "discographic_note",
     },
@@ -176,7 +172,7 @@ AUDITED_DIGITAL_AUDIO_FIELDS: dict[str, dict[str, Any]] = {
         "date": "2021-05-06",
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
-        "researchNote": "The WaterTower Music-supplied title explicitly identifies the track as an outtake from A Day at the Races and a “2006 Remaster”; the description names Allan Jones, Georgie Stoll and Maurice DePackh. This supports a recording made for the film but not an appearance of the number in the finished film. The structured date is publication of this YouTube access copy on 6 May 2021. The remaster designation does not by itself establish the anthology’s issue date, and the ℗ 1937 notice is not an exact session date. The automated composer fields repeat Kaper and Gus Kahn and do not distinguish music from lyrics; they are not used to revise the work’s authorship credits, which rest on separate sources.",
+        "researchNote": "WaterTower Music names the track as an outtake from A Day at the Races and a “2006 Remaster”, with Allan Jones, Georgie Stoll and Maurice DePackh. The notice ℗ 1937 gives the year of the recording. The date given is that of the YouTube upload, 6 May 2021.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26"
     },
@@ -192,7 +188,7 @@ AUDITED_DIGITAL_AUDIO_FIELDS: dict[str, dict[str, Any]] = {
         "date": "2016-07-12",
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
-        "researchNote": "The date identifies the Blue Mood digital issue released on 12 July 2016. The release credits Allan Jones with chorus but identifies no original session, label, catalogue number or matrix. It does not independently establish that this access copy reproduces a performance recorded for, or heard in, A Day at the Races. The song’s film association does not identify the provenance or date of this particular performance.",
+        "researchNote": "The date given is that of the Blue Mood digital issue, 12 July 2016. The release credits Allan Jones with chorus but names no original disc or session. It does not show that the recording was made for A Day at the Races.",
         "researchNoteType": "discographic_note",
     },
     "SRC0756": {
@@ -211,12 +207,7 @@ AUDITED_DIGITAL_AUDIO_FIELDS: dict[str, dict[str, Any]] = {
         "creator": "Richard Tauber; Paul Dessau (featured artist)",
         "fullCitation": "Richard Tauber. “Schade, dass Liebe ein Märchen ist”, from Melodie der Liebe. On Richard Tauber, vol. 1. Membran Music Ltd., released 15 April 2010; distributed by Kontor New Media. The digital listing names Paul Dessau as featured artist. Digital audio reference.",
         "researchNote": (
-            "The date identifies the Membran Music digital issue released on "
-            "15 April 2010. The listing names Paul Dessau as featured artist "
-            "but does not specify his role, the historical recording date, "
-            "original label, catalogue number or matrix. It does not establish "
-            "whether the digital track reproduces the particular Parlophone "
-            "recording documented separately in SRC0788."
+            "The date given is that of the Membran Music digital issue, 15 April 2010. The release names Paul Dessau as “featured artist” but not the original disc. The Parlophone issue of the song is SRC0788."
         ),
         "researchNoteType": "discographic_note",
     },
@@ -233,7 +224,7 @@ AUDITED_DIGITAL_AUDIO_FIELDS: dict[str, dict[str, Any]] = {
         "date": "2018-01-29",
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
-        "researchNote": "The date identifies the Bamboodi digital issue released on 29 January 2018. The release credits Allan Jones but identifies no original session, label, catalogue number or matrix. It does not independently establish that this access copy reproduces a performance recorded for, or heard in, Everybody Sing. It replaces the former Audiomack access link; that replacement does not establish the identity of the historical recording. The automated credits assign both Author and Composer to each of Edens, Jurmann, Kahn and Kaper; they do not reliably distinguish music from words. The specific composer and lyricist roles follow the independent copyright entry in SRC0275, not these duplicated digital fields.",
+        "researchNote": "The date given is that of the Bamboodi digital issue, 29 January 2018. The release credits Allan Jones but names no original disc or session, and it does not show that the recording was made for Everybody Sing. Its credits assign both Author and Composer to each of Edens, Jurmann, Kahn and Kaper; the roles given here follow the copyright entry (SRC0275).",
         "researchNoteType": "discographic_note",
     },
 }
@@ -244,21 +235,21 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "sound_recording_catalogue",
         "accessDate": "2026-10-26",
         "dateDisplay": "[1934]",
-        "researchNote": "The BnF publication statement gives [1934], explicitly reconstructed from Répertoire phonographique, 3e supplément annuel 1934. This is a catalogue-supplied issue date, not a session date or a date transcribed from the photographed disc. The older encoded year 1932 remains in UNIMARC field 100; the explicit publication statement in field 210 and its supporting note in field 306 are followed here. The catalogue assigns Kaper the role Direction d’orchestre. The title calls him “compositeur”, but supplies no work-level Kaper–Jurmann composer statement or Poterat lyricist credit. Those authorship credits rest on separate sources. The two matrix numbers are listed together, without an explicit title-by-title assignment.",
+        "researchNote": "The BnF dates the disc [1934] from the Répertoire phonographique, 3e supplément annuel 1934; the coded year 1932 in the same record is not followed. The catalogue names Kaper as conductor and calls him “compositeur”, but does not credit Jurmann or Poterat. It does not say which of the two matrix numbers belongs to which side.",
         "researchNoteType": "discographic_note",
         "fullCitation": "Henri Garat, vocal; orchestra conducted by Bronisław Kaper. “À Paris, tiguidiguidi” / “Le plus petit baiser,” from the film Une femme au volant. [Paris]: [Nouveau Disque Salabert], [1934]. 1 disc: 78 rpm, 25 cm. Commercial reference Salabert 3382; matrices S.S. 1727 and S.S. 1728. Bibliothèque nationale de France, Catalogue général, notice no. FRBNF38020911, ARK ark:/12148/cb380209111."
     },
     "SRC0583": {
         "sourceType": "sound_recording_catalogue",
         "accessDate": "2026-10-26",
-        "title": "Ninon, lach mir einmal zu — Odeon O-4661, catalogue and matrix evidence",
+        "title": "Ninon, lach mir einmal zu — Odeon O-4661, catalogue and matrix data",
         "shortCitation": "DNB / GHT, Jan Kiepura, “Ninon”, Odeon O-4661",
         "fullCitation": "Deutsche Nationalbibliothek. “Ninon.” Jan Kiepura, tenor, with orchestra directed by Dr. Weissmann. Odeon O-4661, matrix Be.10221-4; coupled with “Oh Madonna!”. Catalogue record 380669366. Supplementary recording data: Gesellschaft für Historische Tonträger, Odeon matrix discography, Be 10000 series, entry Be 10221, Berlin, 7 February 1933.",
         "creator": "Jan Kiepura",
         "repository": "Deutsche Nationalbibliothek / Deutsches Musikarchiv",
         "publication": "Odeon",
         "primaryUrl": "https://d-nb.info/380669366",
-        "researchNote": "The directly consulted DNB record identifies Kiepura, orchestral direction by Dr. Weissmann, Odeon O-4661 and matrix Be.10221-4. Its linked “Oh Madonna!” side is a separate entry with matrix Be.10220-2. The previously cited GHT matrix discography supplies Be 10221 and the Berlin session date 7 February 1933; its full PDF could not be consulted during this review. The structured date describes that reported session, not a DNB issue date. The session has not been independently matched to the -4 take catalogued by DNB, or to the separate YouTube transfer.",
+        "researchNote": "The DNB lists Kiepura, the conductor Dr. Weissmann, Odeon O-4661 and matrix Be.10221-4, with “Oh Madonna!” (Be.10220-2) as the other side. The session date, 7 February 1933 in Berlin, comes from the GHT matrix discography, which gives Be 10221 without a take.",
         "researchNoteType": "discographic_note",
         "sourceStatus": "verified_with_attribution_note",
         "additionalLinks": [
@@ -280,7 +271,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "fullCitation": "Henry König, compiler. “Labelliste von ‘Electrola’ (1930–1934), Labelcode 00193: EG 2000–EG 2990.” musiktiteldb.de. Continuously revised discographic label list, n.d.",
         "dateRole": "publication",
         "dateQualifier": "unknown",
-        "researchNote": "The historical span 1930–1934 describes catalogue coverage, not the publication date of the webpage. The list separates general year, recording/session information, release date, matrix and parallel issues where documented, and cites evidence at row level. Those fields are not interchangeable, and an empty release-date cell is not proof of an issue year. A changing total of indexed titles is not included in the bibliographic citation. The heading’s copyright stamp is not treated as an independently verified publication or update date.",
+        "researchNote": "The years 1930–1934 are those covered by the list, not of its publication. For each disc the list gives, where known, the year, the session, the date of issue, the matrix and parallel issues, with the source of each entry.",
         "researchNoteType": "discographic_note"
     },
     "SRC0742": {
@@ -289,7 +280,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "fullCitation": "Henry König, compiler. “Labelliste von ‘Odeon’ (1928–1933), Labelcode 00287: O-11000–O-11999.” musiktiteldb.de. Continuously revised discographic label list, n.d.",
         "dateRole": "publication",
         "dateQualifier": "unknown",
-        "researchNote": "The historical span 1928–1933 describes catalogue coverage, not the publication date of the webpage. The list separates general year, recording/session information, release date, matrix and parallel issues where documented, and cites evidence at row level. Those fields are not interchangeable, and an empty release-date cell is not proof of an issue year. A changing total of indexed titles is not included in the bibliographic citation. The heading’s copyright stamp is not treated as an independently verified publication or update date.",
+        "researchNote": "The years 1928–1933 are those covered by the list, not of its publication. For each disc the list gives, where known, the year, the session, the date of issue, the matrix and parallel issues, with the source of each entry.",
         "researchNoteType": "discographic_note"
     },
     "SRC0801": {
@@ -303,7 +294,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-26",
         "title": "Vivons l’amour, vivons la vie / Un baiser de femme sous un ciel de feu — Columbia DF 1606",
         "fullCitation": "Tino Rossi, voice. “Vivons l’amour, vivons la vie”, with orchestra conducted by Pierre Chagnon / “Un baiser de femme sous un ciel de feu”, with orchestra conducted by Marcel Cariven; both from Parade de France. The catalogue transcribes “Jurmann-Kaber, paroles de Varna, Lelievre & Marc-Cab”. [S.l.]: [s.n.], [193.]. Columbia DF 1606, matrices CL 5022 and CL 5038. One 25 cm 78 rpm disc. Bibliothèque nationale de France, Catalogue général, FRBNF37826058, ARK ark:/12148/cb37826058w.",
-        "researchNote": "The BnF catalogue supplies only the decade as [193.]. The structured year 1934 remains supplied and uncertain, not transcribed from the catalogue. The Internet Archive collection lists DF 1606 under 1934 without distinguishing recording from issue; the specialist discography Tino Rossi – Le Site places the issue in November 1934. The BnF catalogue lists matrices CL 5022 and CL 5038 without assigning them to individual titles in the displayed metadata. The spelling “Jurmann-Kaber” and the surname-only “Lelievre” are catalogue transcriptions, not newly examined label readings. The record supplies no forename for Lelievre and does not resolve the father–son identity question.",
+        "researchNote": "The BnF gives only the decade, [193.], and the matrices CL 5022 and CL 5038 without saying which belongs to which side. The Internet Archive collection has the disc under 1934; the discography Tino Rossi – Le Site dates the issue to November 1934. The catalogue prints “Jurmann-Kaber” and “Lelievre” without a forename.",
         "researchNoteType": "date_assessment"
     },
     "SRC0805": {
@@ -311,21 +302,21 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-26",
         "title": "Si je n’écoutais que mon cœur / C’est ton amour — Columbia DF 1610",
         "fullCitation": "Tino Rossi, voice. “Si je n’écoutais que mon cœur”, from Nous ne sommes plus des enfants, with orchestra conducted by Pierre Chagnon / “C’est ton amour”, from Parade de France, with orchestra conducted by Marcel Cariven. Columbia DF 1610, matrices CL 5023 and CL 5039. One 25 cm 78 rpm disc. France: Columbia Graphophone, [1934]. Bibliothèque nationale de France, Catalogue général, FRBNF37826061, ARK ark:/12148/cb37826061s.",
-        "researchNote": "The BnF catalogue supplies [1934] as the issue date, reconstructed from Répertoire phonographique, 3e supplément, 1934. This is a catalogue-supported issue year, not a recording-session date or a date transcribed from the label. The record therefore retains the bracketed display while distinguishing the basis of the dating. The catalogue lists matrices CL 5023 and CL 5039 together without an explicit title-by-title assignment. It names Rossi, Chagnon and Cariven but supplies no Kaper–Jurmann composer statement. The other title is retained in the bibliographic description; no additional Kaper work is inferred merely because it appears on the same disc."
+        "researchNote": "The BnF dates the disc [1934] from the Répertoire phonographique, 3e supplément, 1934. It gives the matrices CL 5023 and CL 5039 without saying which belongs to which side. It names Rossi, Chagnon and Cariven but not the composers."
     },
     "SRC0754": {
-        "researchNote": "The uploader dates the issue to 1932 and associates the side with Hochzeitsreise zu dritt. The filmed label directly confirms Odeon O-11768 b, matrix Be 10147, Dajos Béla, Fred Lustig and the Kaper–Jurmann–Marischka credits, but carries no year. The Odeon label list gives 1933 in its general year column and its separate release-date column is empty. The structured date retains the uploader’s 1932 as disputed, not confirmed: the catalogue’s 1933 does not by itself establish a precise issue or session date. The examined label does not name Monopol-Liederverlag; that publisher credit rests on a separate printed source.",
+        "researchNote": "The label shows Odeon O-11768 b, matrix Be 10147, Dajos Béla, Fred Lustig and the credits Kaper–Jurmann–Marischka, but no year. The uploader dates the disc to 1932 and links it with Hochzeitsreise zu Dritt; the Odeon label list gives 1933. The year is therefore disputed.",
         "accessDate": "2026-10-26",
         "fullCitation": "Tanz-Orchester Dajos Béla, vocal by Luigi Bernauer, credited on the label as Fred Lustig. “Signorina, ich liebe dich.” Tango; label credits Walter Jurmann, Bronislaw Kaper and Ernst Marischka. Odeon, n.d. Shellac disc, Radiomuseum Hardthausen / Schallarchiv; filmed-label transfer on YouTube."
     },
     "SRC0731": {
         "fullCitation": "Dolly Haas with a chamber orchestra directed by Hans Sommer. “’S wird schon wieder besser.” YouTube transfer published by Marconiphone; the upload identifies His Master’s Voice E.G. 2481, gives the additional number 60-1853, credits the music to Jurmann and Kaper, associates the song with Liebe mit Bewährungsfrist and dates the recording to Berlin, 1932.",
-        "researchNote": "The disc identification, additional number 60-1853, performers, film association, music credits and recording year are supplied by the upload description; a record is visible on the gramophone, but its label could not be read in the examined frame. The description lists 60-1853 without identifying its function. That number is retained without an independently established matrix or take identification. No independent label or session record has been matched to this transfer. The source retains the uploader’s specific disc identification as reported, not verified, and 1932 is not treated as an established issue date.",
+        "researchNote": "The disc number, the additional number 60-1853, the performers, the film, the music credits and the year 1932 all come from the uploader’s description. The label cannot be read in the video.",
         "accessDate": "2026-10-26"
     },
     "SRC0001": {
         "fullCitation": "Katalog Polskich Płyt Gramofonowych, record no. 38213. Syrena Record (a)532a, 1926: “Jak się da, to się zrobi!” (side number 17919), coupled with “A zresztą, niech pan zadzwoni!” (side number 17921); both credited to Bruno Asper. Conductor: Zygmunt Wiehler.",
-        "researchNote": "The catalogue displays (a)532a as the disc designation, dates the disc to 1926 and lists 17919 and 17921 as its two side numbers; it does not separately identify them as matrix numbers. The displayed label in the Stare Melodie transfer independently names the Perskie Oko theatre orchestra and conductor Z. Wiehler. The KPPG entry does not identify a lyricist or sheet-music publisher; those credits are supported by separate printed sources.",
+        "researchNote": "The catalogue dates the disc to 1926 and gives its number as (a)532a, with 17919 and 17921 for the two sides. It names neither a lyricist nor a publisher of the printed music. The label shown in the Stare Melodie transfer names the orchestra of the Perskie Oko theatre and the conductor Z. Wiehler.",
         "researchNoteType": "discographic_note",
         "dateQualifier": "reported",
         "accessDate": "2026-10-26"
@@ -336,7 +327,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "issue",
         "dateQualifier": "unknown",
         "slug": "src0002-polydor-21768-miss-annabelle-lee",
-        "researchNote": "The upload title gives 1927 without distinguishing the composition, recording or issue. The earlier editorial date [1928] was inferred from nearby catalogue numbers, not from a dated entry for Polydor 21768 itself; it is not retained as an established issue date. The label and transfer identify the two-piano partnership, but an exact session or issue date remains unverified.",
+        "researchNote": "The label names the two pianists. The uploader gives 1927 without saying what the year refers to. The date of recording and the date of issue are not known.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26"
     },
@@ -345,14 +336,14 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "date": "1930",
         "dateRole": "recording",
         "dateQualifier": "reported",
-        "researchNote": "The uploader explicitly reports a Berlin recording in 1930; the structured date describes that reported session year, not an independently established issue date. The displayed label identifies the orchestra, vocal refrain, title and authors. It does not support a sheet-music-publisher credit.",
+        "researchNote": "The label names the orchestra, the singer’s refrain, the title and the authors. The uploader dates the recording to Berlin, 1930; the date of issue is not known.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26"
     },
     "SRC0007": {
         "fullCitation": "Victor Silvester and His Ballroom Orchestra. “Someone to Care for Me” / “My Day Begins and Ends with You.” Parlophone A6766, Australian pressing, 10-inch 78 rpm shellac disc. Discogs release 28032108, dated 1937 in the catalogue.",
         "dateQualifier": "reported",
-        "researchNote": "The photographed label confirms Parlophone A6766, manufacture in Australia, the orchestra and the “Someone to Care for Me” side’s Kaper–Jurmann credit. The year 1937 is supplied by Discogs, not printed on that label; it is treated as a reported issue date, not a recording-session date. Neither Gus Kahn’s lyricist credit nor Leo Feist’s sheet-music-publisher credit is established by this label. This is a separate orchestral recording, not Deanna Durbin’s film performance.",
+        "researchNote": "The label shows Parlophone A6766, made in Australia, and credits “Someone to Care for Me” to Kaper and Jurmann. The year 1937 comes from Discogs and is not printed on the label. This is an orchestral recording, not Deanna Durbin’s performance.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26"
     },
@@ -365,7 +356,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "issue",
         "dateQualifier": "unknown",
         "slug": "src0493-adler-electro-5713-seitenspruenge",
-        "researchNote": "Both photographed labels identify the performers and authors, Bestell-Nr. 5713 and the additional side numbers 2216 and 2222. The Discogs record supplies no issue date; the film’s 1931 date does not establish when this disc was released. The labels do not identify Edition Karl Brüll as publisher. References to Gloria and an unrelated YouTube transfer have been removed: this source documents the photographed Adler Electro issue.",
+        "researchNote": "Both labels name the performers and authors, with Bestell-Nr. 5713 and the side numbers 2216 and 2222. The date of issue is not known; the film was released in 1931.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26"
     },
@@ -377,14 +368,14 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "publication": "Polydor",
         "dateRole": "issue",
         "dateQualifier": "unknown",
-        "researchNote": "The readable label directly identifies the two pianists, title, Berlin credit, catalogue number 10237-B, matrix 1774 BK and Japanese manufacturer. It does not supply a session or issue date. 25 June 2026 dates the YouTube access copy, not the historical disc. M231 remains a documentary still of the label, not an audio asset.",
+        "researchNote": "The label names the two pianists, the title, Berlin, the number 10237-B, the matrix 1774 BK and the Japanese manufacturer. It gives no date; 25 June 2026 is the date of the YouTube upload.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26"
     },
     "SRC0736": {
         "fullCitation": "Orkiestra teatru „Perskie Oko”, conducted by Z. Wiehler. “A zresztą… niech pan zadzwoni.” Shimmy. Syrena Grand Record, no. 17921. Transfer from a privately held disc published by Stare Melodie on YouTube, 10 April 2025.",
         "dateQualifier": "reported",
-        "researchNote": "The displayed label confirms the title, orchestra, conductor Z. Wiehler and number 17921. The uploader reports 1926 and calls 17921 the matrix as well as the disc number; the label image alone does not establish a separate matrix number. KPPG record 38213 independently dates the coupled 17919/17921 disc to 1926. The upload description credits Henryk Chwast under the pseudonym Bruno Asper; both forms are independently documented as Kaper’s pseudonyms.",
+        "researchNote": "The label shows the title, the orchestra, the conductor Z. Wiehler and the number 17921. The Katalog Polskich Płyt Gramofonowych (record 38213) dates the disc, 17919/17921, to 1926, and so does the uploader, who credits Henryk Chwast under the pseudonym Bruno Asper.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -398,7 +389,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
     "SRC0737": {
         "fullCitation": "Orkiestra teatru „Perskie Oko”, conducted by Z. Wiehler. “Jak się da, to się zrobi!” Shimmy. Syrena Grand Record, no. 17919. Transfer from a privately held disc published by Stare Melodie on YouTube, 9 April 2025.",
         "dateQualifier": "reported",
-        "researchNote": "The displayed label confirms the title, orchestra, conductor Z. Wiehler and number 17919. The uploader reports 1926 and calls 17919 the matrix as well as the disc number; the label image alone does not establish a separate matrix number. KPPG record 38213 independently dates the coupled 17919/17921 disc to 1926. The upload description credits Henryk Chwast under the pseudonym Bruno Asper; both forms are independently documented as Kaper’s pseudonyms. This transfer shares M001 with the separate catalogue source SRC0001; no second Media record is needed.",
+        "researchNote": "The label shows the title, the orchestra, the conductor Z. Wiehler and the number 17919. The Katalog Polskich Płyt Gramofonowych (record 38213) dates the disc, 17919/17921, to 1926, and so does the uploader, who credits Henryk Chwast under the pseudonym Bruno Asper.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -410,7 +401,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-26"
     },
     "SRC0745": {
-        "researchNote": "The description identifies Marek Weber mit seinem Tanz-Orchester, Siegfried Arno and Electrola, and gives 1930 without specifying recording or issue. It supplies no catalogue or matrix number. The separate discographic source SRC0743 documents Electrola EG 2135 A, matrix BD 9264-2, issued in January 1931; that entry does not identify the pressing or take reproduced in this upload. No claim that Arno made only one performance of the song is established here.",
+        "researchNote": "The description names Marek Weber and his dance orchestra, Siegfried Arno, Electrola and 1930, but no disc number. The Electrola label list (SRC0743) has the song on EG 2135 A, matrix BD 9264-2, issued in January 1931.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26",
         "fullCitation": "HeadHunter131, uploader. “Siegfried Arno: Ach Otto Otto!” YouTube audio reference, uploaded 11 August 2008."
@@ -439,7 +430,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
         "reliability": "medium",
-        "researchNote": "The distributor-supplied description gives “Released on: 2013-07-02”; YouTube separately gives publication on 11 February 2015. The structured date identifies the digital issue, not the later upload or an original recording session. The release metadata names Tauber, the orchestra and Weissmann but supplies no historical catalogue number or matrix; the album’s 1928–1932 span is not the date of this individual performance.",
+        "researchNote": "The date given is that of the digital issue, 2 July 2013; the YouTube upload is of 11 February 2015. The release names Tauber, the orchestra and Weissmann, but not the original disc. The album covers the years 1928–1932.",
         "researchNoteType": "discographic_note"
     },
     "SRC0761": {
@@ -453,7 +444,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateQualifier": "unknown",
         "accessDate": "2026-10-26",
         "reliability": "high",
-        "researchNote": "The label is clearly visible: O.236842 b, number 137013, Jan Kiepura, the Odeon symphony orchestra and “Śpiew polski”. It prints the three credited names and the Polish film title. The number 137013 is transcribed as printed, without assigning an unverified matrix prefix or take. SRC0633 independently catalogues the coupled disc O.236842 and supplies only [post 1930], not an exact session or issue date; the issue of the photographed copy remains undated here. The upload was published on 12 September 2023. The earlier caption’s claim that the recording could not be identified from discographic detail was incorrect. The label lists the three names without assigning their roles; the composer/lyricist allocation follows the Biblioteka Narodowa catalogue in SRC0633, not the order of names alone.",
+        "researchNote": "The label shows O.236842 b, the number 137013, Jan Kiepura, the Odeon symphony orchestra, “Śpiew polski” (sung in Polish) and the Polish title of the film. It lists Kaper, Jurmann and M. Halicz without their roles, which are given by the Biblioteka Narodowa (SRC0633). The date of issue is not known; the video was uploaded on 12 September 2023.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -473,7 +464,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The distributor-supplied description gives “Released on: 2012-06-13”; YouTube publication is separately dated 20 November 2014. The structured date is the digital issue date, not a historical recording or film-production date. The album artwork and release metadata name Durbin but identify no original label, catalogue number, matrix or session. The digital “Music Publisher” field is not used to establish the historical sheet-music publisher.",
+        "researchNote": "The date given is that of the digital issue, 13 June 2012; the YouTube upload is of 20 November 2014. The release names Durbin but no original disc or session.",
         "researchNoteType": "discographic_note"
     },
     "SRC0763": {
@@ -484,7 +475,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
         "sourceStatus": "verified_with_attribution_note",
-        "researchNote": "The upload identifies Kiepura, Polish Odeon and a Berlin recording, but supplies no catalogue or matrix number. The consulted images are typed title cards, not a disc label. The structured date is YouTube publication; the description’s 1933 refers to the film context and does not independently date this transfer or its carrier. SRC0633 documents a Polish Odeon O.236842 issue, but that catalogue number and its coupling are not assigned to this upload without matching label or matrix evidence.",
+        "researchNote": "The upload names Kiepura, Polish Odeon and a Berlin recording, but no disc number, and shows title cards instead of the label. It may be Odeon O.236842 (SRC0633). The year 1933 in the description is that of the film; it does not independently date the recording. The date given is that of the YouTube upload.",
         "researchNoteType": "discographic_note"
     },
     "SRC0764": {
@@ -500,7 +491,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-26",
         "reliability": "high",
         "sourceStatus": "verified_with_attribution_note",
-        "researchNote": "The readable label identifies Salabert 3382, S.S.1728, Henry Garat, the composers and lyricist, and “Orch. sous la dir. du compositeur Kaper”. It also prints Éditions Echo; that wording is not treated as a synonym of the Salabert record imprint. The uploader attaches 3 October 1933 to the disc without explicitly distinguishing a recording date from an issue date, so it is retained only as a reported date of the described item. SRC0300 records the BnF description of the coupled Salabert 3382 issue as [1934]; the exact photographed pressing is not dated from that entry. The upload was published on 18 October 2021. The earlier phrase identifying it as the same physical pressing held by BnF was not supported.",
+        "researchNote": "The label shows Salabert 3382, S.S.1728, Henry Garat, the composers, the lyricist, “Orch. sous la dir. du compositeur Kaper” and Éditions Echo. The uploader gives 3 October 1933 without saying whether it is the date of recording or of issue. The BnF dates the disc [1934] (SRC0300). The video was uploaded on 18 October 2021.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -522,7 +513,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The upload identifies a modern compilation and credits production to DMI. Its album artwork and description supply no original disc label, catalogue number, matrix or session. The structured date is publication of this YouTube copy, not an independently verified album-release date or historical session. SRC0300 independently documents Garat’s Salabert 3382, but the compilation track has not been matched to that particular issue by label or matrix evidence.",
+        "researchNote": "A track from a modern compilation credited to DMI, which names no original disc or session. The song was issued on Salabert 3382 (SRC0300), but the track has not been matched to that disc. The date given is that of the YouTube upload.",
         "researchNoteType": "discographic_note"
     },
     "SRC0766": {
@@ -538,19 +529,19 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateQualifier": "confirmed",
         "accessDate": "2026-11-02",
         "sourceStatus": "verified_with_attribution_note",
-        "researchNote": "The label shown at the start of the video identifies Parlophon B 4502, prints the number 38185 and names Saxophon-Orchester Dobbri, singer Max Mensing and Dr. B. Kaper. The number 38185 is not treated here as an independently verified matrix or take. The uploader reports a Berlin recording in January 1930; the label does not establish its date or the manufacture date of the photographed copy. The structured date is the YouTube publication date. The label and upload describe the German song W-S008, not the Polish-language version.",
+        "researchNote": "The label shows Parlophon B 4502, the number 38185, Saxophon-Orchester Dobbri, the singer Max Mensing and Dr. B. Kaper. The uploader reports a Berlin recording in January 1930. The date given is that of the YouTube upload.",
         "researchNoteType": "discographic_note"
     },
     "SRC0796": {
         "title": "Wenn ich ’mal eine Dummheit mach’ — Paul O’Montis, Jube Pops digital reissue",
-        "researchNote": "The distributor-supplied description gives the digital release date as 5 February 2013 and separately dates YouTube publication to 11 February 2015. It names Paul O’Montis, the Paul Godwin Orchestra and conductor Paul Godwin, but identifies no original disc label, catalogue number, matrix or exact session. The album’s 1929–1936 span is not the date of this individual recording. The structured date describes the digital issue only.",
+        "researchNote": "The date given is that of the digital issue, 5 February 2013; the YouTube upload is of 11 February 2015. The release names Paul O’Montis, the Paul Godwin Orchestra and Paul Godwin as conductor, but no original disc or session.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26",
         "fullCitation": "Paul O’Montis with the Paul Godwin Orchestra, conducted by Paul Godwin. “Hochzeitsreise zu dritt: Wenn ich mal eine Dummheit mach’.” Track on Schlager und Filmmelodien von Walter Jurmann, vol. 2 (Recordings 1929–1936). Jube Pops, digital release, 5 February 2013. Distributed to YouTube by Naxos Digital Services."
     },
     "SRC0797": {
         "title": "Wie schön ist diese Welt — Wolfgang Schmidt, Jube Pops digital reissue",
-        "researchNote": "The distributor-supplied description gives the digital release date as 5 February 2013 and separately dates YouTube publication to 11 February 2015. It names Wolfgang Schmidt, the Bernhard Etté Orchestra and conductor Bernhard Etté, but identifies no original disc label, catalogue number, matrix or exact session. The album’s 1930–1938 span is not the date of this individual recording. The structured date describes the digital issue only.",
+        "researchNote": "The date given is that of the digital issue, 5 February 2013; the YouTube upload is of 11 February 2015. The release names Wolfgang Schmidt, the Bernhard Etté Orchestra and Bernhard Etté as conductor, but no original disc or session.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26",
         "fullCitation": "Wolfgang Schmidt with the Bernhard Etté Orchestra, conducted by Bernhard Etté. “Abenteuer am Lido: Wie schön ist diese Welt.” Track on Schlager und Filmmelodien von Walter Jurmann, vol. 1 (Recordings 1930–1938). Jube Pops, digital release, 5 February 2013. Distributed to YouTube by Naxos Digital Services."
@@ -565,7 +556,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The distributor-supplied description gives “Released on: 2008-07-10”; YouTube publication is separately dated 19 January 2015. The earlier structured year 1936 described the song’s film context, Three Smart Girls, not this digital source. The release metadata does not identify an original disc, matrix, session or a specific soundtrack extraction. The digital “Music Publisher” field is not used as evidence for the historical sheet-music publisher.",
+        "researchNote": "The date given is that of the digital issue, 10 July 2008; the YouTube upload is of 19 January 2015. The release names no original disc or session.",
         "researchNoteType": "discographic_note"
     },
     "SRC0883": {
@@ -581,7 +572,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "reliability": "medium",
         "accessDate": "2026-11-02",
         "sourceStatus": "verified_with_attribution_note",
-        "researchNote": "The photographed label identifies Polydor 47019 B, Lys Gauty with orchestral accompaniment, and the credit Candel–Groener–Saudmont; it does not name the orchestra or conductor. The uploader associates the transfer with Polydor 47019 or 522987 and gives matrix 1444 1/2 WPP; that matrix is not independently transcribed from the photograph. The item gives 1933 and asks ‘Paris 1933?’; these do not establish the session or issue date. Frémeaux & Associés’ discography (SRC0884) lists Polydor 522987, matrix 1444 WPP, with a Paris session on 18 October 1934. A BnF catalogue entry for a different reissue gives 28 September 1934 without a matrix number; see SRC0884. The relation between the reissued recordings, the matrix notation and the exact take of this transfer remains unverified. The structured date is the Internet Archive upload date, not the date of the historical disc.",
+        "researchNote": "The label shows Polydor 47019 B, Lys Gauty with orchestra and the credits Candel–Groener–Saudmont. The uploader gives the matrix as 1444 1/2 WPP and asks “Paris 1933?”. The discography of Frémeaux & Associés (SRC0884) lists Polydor 522987, matrix 1444 WPP, recorded in Paris on 18 October 1934; the BnF gives 28 September 1934 for a performance on another reissue. The date given is that of the upload to the Internet Archive.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -592,7 +583,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         ]
     },
     "SRC0884": {
-        "researchNote": "The FA 5033 discography dates the Polydor 522987 recording, matrix 1444 WPP, to 18 October 1934. The BnF catalogue dates a Lys Gauty performance with Wal Berg’s orchestra on the separate compilation Jean-Christophe Averty présente les Cinglés du Music-Hall: 1934 to 28 September 1934, but does not give a matrix number. The descriptions do not establish whether the two reissues use the same recording or take; the differing dates should not be treated as a resolved conflict.",
+        "researchNote": "The discography dates Polydor 522987, matrix 1444 WPP, to 18 October 1934. The BnF dates a performance by Lys Gauty with Wal Berg’s orchestra, on the compilation Jean-Christophe Averty présente les Cinglés du Music-Hall: 1934, to 28 September 1934. It is not known whether this is the same recording.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -609,7 +600,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "issue",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The displayed label reads “Tanz-Orchester mit Refraingesang”, identifies Marek Weber und sein Orchester and gives E.G. 2271 and 60-1520. The earlier statement that no label was shown was incorrect. Henry König’s Electrola label list supplies matrix OD267-1, a session at the Berlin Electrola studio on 24 March 1931 and release in June 1931, citing Discographie der deutschen Tanzmusik, p. 2526. The list marks this side “Instr.”, but also uses that designation elsewhere alongside an explicitly credited vocal refrain; it does not by itself establish that this recording is purely instrumental. No refrain singer is identified here. The structured date describes the catalogue issue, not a session or the manufacture of the photographed copy; the catalogued take is not confirmed from the visible runout.",
+        "researchNote": "The label reads “Tanz-Orchester mit Refraingesang” and names Marek Weber and his orchestra, E.G. 2271 and 60-1520. Henry König’s Electrola label list gives matrix OD267-1, recorded in Berlin on 24 March 1931 and issued in June 1931, citing Discographie der deutschen Tanzmusik, p. 2526. It marks the side “Instr.”, but uses that mark elsewhere alongside an explicitly credited vocal refrain. No refrain singer is identified. The date given is that of issue.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -631,7 +622,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "issue",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The primary link leads directly to Henry König’s Electrola label list. Its EG 2135 A entry names Marek Weber and Siegfried Arno, matrix BD 9264-2, duration 3:12, the Beethoven-Saal in Berlin, release in January 1931 and the alternative issue HMV AM 3450. It cites Discographie der deutschen Kleinkunst, vol. 1, p. 27. The session field supplies a venue but no recording date; January 1931 is therefore an issue month, not a session date. The corresponding listening reference does not independently establish the pressing or take reproduced.",
+        "researchNote": "The entry for EG 2135 A names Marek Weber and Siegfried Arno, matrix BD 9264-2, duration 3:12, the Beethoven-Saal in Berlin, issue in January 1931 and the parallel issue HMV AM 3450, citing Discographie der deutschen Kleinkunst, vol. 1, p. 27. It gives no recording date.",
         "researchNoteType": "discographic_note"
     },
     "SRC0748": {
@@ -644,7 +635,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-26",
         "reliability": "high",
         "sourceStatus": "verified",
-        "researchNote": "The transfer shows a readable red RCA Victor label, numbered 4381-B, naming Allan Jones and Nathaniel Shilkret, the film Everybody Sing and the Washington–Kaper–Jurmann credit. The earlier statement that no label was shown was incorrect. The uploader gives 13 January 1938 as the recording date, but that claim does not establish the issue or manufacture date of this pressing; no date is printed on the label, so the structured issue date remains unknown. SRC0784 documents a different physical issue, British HMV B.8724; neither the same master nor a particular take is inferred solely from these labels. This source is retained as evidence for the American RCA Victor issue, without restoring a second listening Media.",
+        "researchNote": "The label, numbered 4381-B, names Allan Jones, Nathaniel Shilkret, the film Everybody Sing and the writers Washington, Kaper and Jurmann. The uploader gives 13 January 1938 as the date of recording; the date of issue is not known. The British issue is HMV B.8724 (SRC0784).",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -664,7 +655,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
         "repository": "Internet Archive, Great 78 Project",
-        "researchNote": "The photograph identifies Odeon O-4707 a, matrix Be 10220, and the runout shows take 2. Christian Zwarg’s Odeon matrix discography lists Be 10220-2 under 11 February 1933, Berlin, Schlesische Straße 26, room 2, with Jan Kiepura and Frieder Weissmann. The indexed PDF text was consulted; the complete file could not be retrieved during this review. Internet Archive instead supplies 1932 without a stated basis; that year conflicts with the matrix chronology and is not adopted. The structured date describes the recording session, not the issue or manufacture of this copy. Henry König’s Odeon label list separately lists O-4707 under 1933 but leaves the release-date column empty. The label does not identify Wiener Boheme-Verlag as the sheet-music publisher.",
+        "researchNote": "The photograph shows Odeon O-4707 a, matrix Be 10220, take 2. Christian Zwarg’s Odeon matrix discography lists Be 10220-2 under 11 February 1933, Berlin, Schlesische Straße 26, room 2, with Jan Kiepura and Frieder Weissmann. The Internet Archive gives 1932, which conflicts with the matrix. Henry König’s Odeon label list has the disc under 1933 with the release-date column empty. The date given is that of the session.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -700,7 +691,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "issue",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "Henry König’s Odeon label list identifies Hans Albers, Odeon O-11811, matrix Be 10227-2, a session in Berlin, room 2, on 13 February 1933, and release in April 1933. Christian Zwarg’s Odeon matrix discography separately names Otto Dobrindt as musical director with orchestra and Hans Albers for Be 10227 and Be 10227-2; it does not name the orchestra. The upload description gives Be 10227 without a take suffix, identifies the Odeon-Künstler-Orchester and names Dobrindt. The label is not shown, so the transferred copy and take are not independently established. The filmed label of the coupled title in SRC0699 is evidence for that side, not this performance. The structured date describes the catalogue issue, not the recording session or manufacture of the transferred copy.",
+        "researchNote": "Henry König’s Odeon label list gives Hans Albers, Odeon O-11811, matrix Be 10227-2, recorded in Berlin on 13 February 1933 and issued in April 1933. Christian Zwarg’s matrix discography names Otto Dobrindt as conductor. The upload gives Be 10227 without a take suffix and does not show the label. The date given is that of issue.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -722,7 +713,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "issue",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The video’s label identifies Hans Albers, the Odeon-Künstler-Orchester under Otto Dobrindt, O-11811 a and Be 10226. Henry König’s Odeon label list independently documents the session in Berlin, room 2, on 13 February 1933 and the issue in April 1933, citing Discographie der deutschen Kleinkunst, vol. 1. The structured date describes that issue, not the February session. The companion title, “Mein Gorilla hat ’ne Villa im Zoo”, is catalogued as Be 10227-2 and documented at SRC0697. The filmed copy carries a C. A. Klemm dealer sticker and a notice prohibiting radio transmission without permission.",
+        "researchNote": "The label names Hans Albers, the Odeon-Künstler-Orchester under Otto Dobrindt, O-11811 a and Be 10226. Henry König’s Odeon label list gives the session as Berlin, 13 February 1933, and the issue as April 1933, citing Discographie der deutschen Kleinkunst, vol. 1. The other side is “Mein Gorilla hat ’ne Villa im Zoo” (SRC0697). The date given is that of issue.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -744,7 +735,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "recording",
         "dateQualifier": "reported",
         "accessDate": "2026-10-26",
-        "researchNote": "The upload reports a music credit to Bob Henders, a Berlin recording in 1932 and an Odeon first issue, but supplies no catalogue or matrix number. It shows a portrait from a Funk-Almanach rather than the label. Henry König’s Odeon label list assigns Be 9946 to this title and also to the coupled “Heute Nacht oder nie!”. The indexed text of Christian Zwarg’s Odeon matrix discography instead lists Be 9946 for “Heute Nacht oder nie!” and Be 9947 for “Du liebst mich nicht mehr”, the latter on Odeon O-11667 b; it dates both sessions to 10 June 1932 in Berlin. The sources therefore differ on this title’s matrix number; the photographed runout or an independent primary witness has not been examined. Neither the disc number nor the exact session date is assigned to the upload without a verified match. The structured year remains the uploader-reported recording year, not a confirmed issue date. The name Bob Henders in these recording descriptions does not by itself resolve the work’s authorship.",
+        "researchNote": "The uploader credits the music to Bob Henders and speaks of a Berlin recording for Odeon in 1932, but neither shows nor numbers the disc. Henry König’s Odeon label list gives matrix Be 9946 for this title and also for the other side, “Heute Nacht oder nie!”. Christian Zwarg’s matrix discography gives Be 9946 for “Heute Nacht oder nie!” and Be 9947 for “Du liebst mich nicht mehr” (Odeon O-11667 b), both recorded in Berlin on 10 June 1932.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -765,7 +756,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "date": "1938",
         "dateRole": "issue",
         "dateQualifier": "confirmed",
-        "researchNote": "The Internet Archive item includes a readable photograph of the English-manufactured HMV B.8724 label. It identifies Allan Jones, Nathaniel Shilkret, matrix OA.09934 and the film Everybody Sing. SRC0784 documents the coupled side, “Cosi Cosa”, matrix OA.09937. A contemporary notice in Practical and Amateur Wireless, 7 May 1938, lists both titles on HMV B 8724; its indexed text was consulted, while the complete PDF could not be retrieved during this review. This supports the 1938 issue year, not an exact recording-session date. The earlier precise January-session claim is not asserted on the basis of this label or the Internet Archive metadata. The issue year does not date the manufacture of the particular copy photographed.",
+        "researchNote": "The label, made in England, shows HMV B.8724, Allan Jones, Nathaniel Shilkret, matrix OA.09934 and the film Everybody Sing. The other side is “Cosi Cosa” (SRC0784). Practical and Amateur Wireless, 7 May 1938, read in its indexed text only, lists both titles on this disc, which dates the issue to 1938.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -786,7 +777,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "date": "1938",
         "dateRole": "issue",
         "dateQualifier": "confirmed",
-        "researchNote": "The Internet Archive item includes a readable photograph of the English-manufactured HMV B.8724 label. It identifies Allan Jones, Nathaniel Shilkret, matrix OA.09937 and the film Everybody Sing. SRC0783 documents the coupled side, “The One I Love”, matrix OA.09934. The film association is printed on the label and refers to this later use of the song; it does not replace the work’s earlier association with A Night at the Opera. A contemporary notice in Practical and Amateur Wireless, 7 May 1938, lists both titles on HMV B 8724; its indexed text was consulted, while the complete PDF could not be retrieved during this review. This supports the 1938 issue year, not the previously asserted session date of 13 January 1938. The issue year does not date the manufacture of the particular copy photographed.",
+        "researchNote": "The label, made in England, shows HMV B.8724, Allan Jones, Nathaniel Shilkret, matrix OA.09937 and the film Everybody Sing, in which the song from A Night at the Opera was used again. The other side is “The One I Love” (SRC0783). Practical and Amateur Wireless, 7 May 1938, read in its indexed text only, lists both titles on this disc, which dates the issue to 1938.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -806,7 +797,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-26",
         "dateRole": "issue",
         "dateQualifier": "unknown",
-        "researchNote": "The Internet Archive item includes a photograph of the Australian Parlophone AR 206 label. It names Richard Tauber and conductor Paul Dessau, prints matrix Be 9887 and explicitly states “Sung in German”, despite the English song and film titles. The runout identifies take 2. The item links the reverse side as “Once There Was a Baby”. No issue date is printed or supplied in the item metadata. The earlier year 1932 and the date of the German recording session do not establish when this Australian pressing was issued; its issue date remains unknown. Patent dates around the rim are not issue dates.",
+        "researchNote": "The label shows Parlophone AR 206, made in Australia, with Richard Tauber, the conductor Paul Dessau, matrix Be 9887 and “Sung in German”, although the titles of the song and the film are in English. The runout shows take 2. The other side is “Once There Was a Baby”. The date of issue is not known; the dates around the rim are those of patents.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -817,16 +808,16 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         ]
     },
     "SRC0694": {
-        "researchNote": "The filmed label identifies Ben Berlin und sein Orchester, Grammophon B 51823, order no. 23042, and the Rotter–Kaper credit. The uploader names Alexander Fleßburg as the refrain singer and gives 1930 as the recording year; neither statement is printed on the label. No independently documented session or issue date has been established for this transfer. Dates of other recordings of the song are not used to date this disc.",
+        "researchNote": "The label names Ben Berlin and his orchestra, Grammophon B 51823, order no. 23042, and credits Rotter and Kaper. The uploader names Alexander Fleßburg as the singer and gives 1930 as the year of recording; neither is on the label.",
         "fullCitation": "Ben Berlin und sein Orchester, with German refrain vocal. “Auf Wiederseh’n, Herr Doktor!” Fox-trot; label credit “(Rotter-Kaper)”. Grammophon, electrical recording, catalogue B 51823, order no. 23042, side 2, n.d. Shellac disc, Radiomuseum Hardthausen / Schallarchiv; filmed-label transfer on YouTube."
     },
     "SRC0695": {
-        "researchNote": "The filmed label identifies Ben Berlin und sein Orchester, Grammophon B 50959, order no. 22222, and the Kaper–Rotter and Roehr credits. The uploader places the recording and first release in Berlin in 1929; the year is not printed on the label. The structured date retains that reported recording year, not a separately verified issue date. The composition’s publication chronology does not establish the session or release date of this disc. The explicit “Verlag: Roehr A.-G., Berlin” wording independently supports the Roehr publisher credit; it is distinct from the Grammophon record imprint.",
+        "researchNote": "The label names Ben Berlin and his orchestra, Grammophon B 50959, order no. 22222, with the credits Kaper–Rotter and “Verlag: Roehr A.-G., Berlin”. The uploader dates the recording and issue to Berlin, 1929; the year is not on the label.",
         "fullCitation": "Ben Berlin und sein Orchester. “Nimm diesen Strauß Vergißmeinnicht.” Fox-trot; label credits “(Kaper – Rotter)” and “(Verlag: Roehr A.-G., Berlin)”. Grammophon, electrical recording, Polyfar “R” Orchester series, catalogue B 50959, order no. 22222, side 2, n.d. Shellac disc, Radiomuseum Hardthausen / Schallarchiv; filmed-label transfer on YouTube.",
         "accessDate": "2026-10-26"
     },
     "SRC0716": {
-        "researchNote": "The filmed label identifies Parlophone 80.235, matrix B 38451, Saxophon Orchester Dobbri and Max Mensing. R. Pfau’s Lexikon der deutschen Tanzmusik, part 8, printed p. 926, independently lists this song with “B 38451 Dobbri Saxophon Orch.” Its general year 1930 does not specify a session or issue date. The Berlin session in 1930 and the description of the copy as a French issue remain uploader-supplied; neither is printed on the label. The examined label does not name Wiener Boheme-Verlag; the publisher credit is supported by separate sources.",
+        "researchNote": "The label shows Parlophone 80.235, matrix B 38451, Saxophon-Orchester Dobbri and Max Mensing. R. Pfau’s Lexikon der deutschen Tanzmusik, part 8, p. 926, lists the song with “B 38451 Dobbri Saxophon Orch.” under 1930. The uploader calls the disc a French issue of a Berlin recording of 1930.",
         "additionalLinks": [
             {
                 "label": "R. Pfau, Lexikon der deutschen Tanzmusik, part 8, p. 926",
@@ -838,7 +829,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-26"
     },
     "SRC0717": {
-        "researchNote": "The filmed label identifies Marek Weber und sein Orchester, Electrola E.G. 2406 and the printed number 60-1740. That number is transcribed as a label number, not an independently verified matrix or take. R. Pfau’s Lexikon der deutschen Tanzmusik, part 6, printed p. 736, independently lists “EG 2406 Marek Weber” under “Margarethe wander mit mir”. Its general year 1931 is not a separately documented session or issue date. The source retains 1931 as the uploader-reported recording year. The uploader’s link to an Italian version does not identify or date this pressing. The examined label does not name Edition Karl Brüll; the publisher credit rests on a separate printed source.",
+        "researchNote": "The label names Marek Weber and his orchestra, Electrola E.G. 2406 and the number 60-1740. R. Pfau’s Lexikon der deutschen Tanzmusik, part 6, p. 736, lists “EG 2406 Marek Weber” under “Margarethe wander mit mir”, 1931. The uploader also gives 1931.",
         "additionalLinks": [
             {
                 "label": "R. Pfau, Lexikon der deutschen Tanzmusik, part 6, p. 736",
@@ -858,7 +849,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "recording",
         "dateQualifier": "reported",
         "accessDate": "2026-10-25",
-        "researchNote": "The label image accompanying the upload reads “Best.-Nr. 3098”, not “78 N”, and names Bernard Etté und sein Orchester and refrain singer Kurt Mühlhardt. SRC0758 shows the other title on the same catalogue issue, also numbered 3098; this does not establish that the transfers came from the same physical copy. “Aufnahme 1930” is the uploader’s recording-year statement, not an independently established issue date. SRC0471 documents the composition’s copyright registration, not the disc or its publisher; the record label does not name Alrobi.",
+        "researchNote": "The label reads “Best.-Nr. 3098” and names Bernard Etté’s orchestra and the refrain singer Kurt Mühlhardt. SRC0758 is the other side. “Aufnahme 1930” (recorded 1930) is the uploader’s statement; the date of issue is not known.",
         "researchNoteType": "discographic_note",
         "contributionIds": [
             "CON-S017-C-P009",
@@ -874,7 +865,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-25",
         "fullCitation": "Austin Egen, accompanied by the Odeon-Tango-Orchester. “Ich weiß ein kleines Café.” Tango; label credits Dr. B. Kaper and Austin Egen, with words by Fritz Rotter. Odeon O-11439 a, matrix Be 9409; issued May 1931. Label filmed in the YouTube upload by Ilja Livschakoff.",
-        "researchNote": "Wolfgang Stanicek’s dissertation Austin Egen (2010), p. 156, lists Odeon O-11439a, matrix Be 9409, with Austin Egen and the Odeon-Tango-Orchester: “NE 05/1931” and a Berlin session on 12 March 1931, citing Weihermüller’s Egen discography, p. 380. The structured date describes the May 1931 issue, not the March session. The label in the transfer independently matches the catalogue number, matrix and performers; it also prints “Auch als Tanzplatte geeignet”, B.I.E.M. and Carl Lindström A.-G.",
+        "researchNote": "Wolfgang Stanicek’s dissertation Austin Egen (2010), p. 156, lists Odeon O-11439a, matrix Be 9409, with Austin Egen and the Odeon-Tango-Orchester, recorded in Berlin on 12 March 1931 and issued in May 1931 (“NE 05/1931”), citing Weihermüller’s Egen discography, p. 380. The label agrees; it also prints “Auch als Tanzplatte geeignet”. The date given is that of issue.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -887,7 +878,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
     "SRC0782": {
         "fullCitation": "Orchestra Mascotte. “Moonlight at Sanssouci.” Waltz; label credit “Rotter–Kaper”. Parlophone A3436, matrix Be 9615, n.d. Australian pressing, labelled “Made in Australia for Parlophone Co. Ltd.” Disc label photograph and digital transfer published by the Great 78 Project, Internet Archive.",
         "accessDate": "2026-10-25",
-        "researchNote": "The Internet Archive item includes a photograph of the disc, not audio alone. The label identifies Orchestra Mascotte, Parlophone A3436 and Australia; the runout shows Be 9615, also transcribed in the item metadata. The patent dates printed around the label rim are not recording or issue dates. No independently documented issue date has been established for this Australian pressing; dates assigned to other Parlophone issues are not transferred to A3436. Orchestra Mascotte is a house name and does not identify the individual players.",
+        "researchNote": "The label names Orchestra Mascotte, a house name, Parlophone A3436 and Australia; the runout shows Be 9615. The date of issue is not known; the dates around the rim are those of patents.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -903,7 +894,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateQualifier": "uncertain",
         "accessDate": "2026-10-25",
         "fullCitation": "“Blue Venetian Waters”, attributed to Allan Jones. Audio transfer uploaded by Archiveradio1930 to YouTube; the title describes it as a 1937 broadcast.",
-        "researchNote": "The upload title calls this a 1937 broadcast, but its description ends with “ALLAN JONES SINGS MY HEAVEN ON EARTH 1939 RADIO SHOW”, naming a different song and year. No programme documentation, exact broadcast date, label or matrix resolves this inconsistency; 1937 is retained only as an uncertain date of the described item. Jasmine Records’ official listing for Allan Jones: There’s a Song in the Air (JASCD110, released 10 January 1998) includes “Blue Venetian Waters” as track 8, independently documenting a Jones performance, but does not establish that this upload reproduces the same performance. The singer attribution for this particular transfer remains qualified.",
+        "researchNote": "The title of the upload speaks of a 1937 broadcast, but the description ends with “ALLAN JONES SINGS MY HEAVEN ON EARTH 1939 RADIO SHOW”, a different song and year. Allan Jones did record or broadcast the song: it is track 8 of There’s a Song in the Air (Jasmine Records JASCD110, 1998). Whether this is the same performance is not known.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -915,7 +906,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
     },
     "SRC0710": {
         "accessDate": "2026-10-26",
-        "researchNote": "The uploader identifies the singer credited as Leo Moll as Leo Monosson and reports 1931 as the Electrola issue year. Neither that identification nor the issue year is printed on the filmed label; the year remains reported, without a newly established session date. The accompanying 1930 photograph depicts Brioni and does not date the disc. Discographic entries for other performers’ recordings of this song are not used to date Electrola E.G. 2400. The examined label names no sheet-music publisher; Edition Karl Brüll is documented by a separate printed source.",
+        "researchNote": "The uploader identifies the singer Leo Moll as Leo Monosson and gives 1931 as the year of issue; neither is on the label. The accompanying 1930 photograph depicts Brioni and does not date the disc.",
         "researchNoteType": "discographic_note",
         "fullCitation": "Marek Weber und sein Orchester, refrain credited as Leo Moll. “Signorina aus Brioni.” Tango; label credits Fritz Rotter and Dr. Kaper for music and text. Electrola E.G. 2400, n.d. Shellac disc, Radiomuseum Hardthausen / Schallarchiv; filmed-label transfer on YouTube."
     },
@@ -925,7 +916,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
         "fullCitation": "Tanzorchester J. Geiger, refrain sung by Hans Rotter. “Du bist verrückt, mein Schatz, du denkst an Liebe.” Lied und foxtrot; label credits music and text to Fritz Rotter and Dr. B. Kaper. Novaphon Electro Record B 4051, made in Austria, n.d.; matrix 2647 identified in Discographie der österreichischen Populärmusik. Flexible disc, Radiomuseum Hardthausen / Schallarchiv; filmed-label transfer on YouTube.",
-        "researchNote": "Discographie der österreichischen Populärmusik, pp. 53–54, lists “Du bist verückt mein Schatz, denn du denkst ...”, matrix 2647, on Novaphon 4051 under “Tanzorchester J. Geiger” and the recording-group heading “Wien, 1932”. The structured date follows that year-level recording chronology, not a separately documented issue date. It supersedes the uploader’s approximate 1931 issue dating; no month or day is inferred. The matrix is only partly legible in the filmed label, so 2647 is identified from the discography rather than presented as a complete label reading. The uploader’s expansion of J. Geiger to Isy Geiger is not silently substituted for the label wording. The examined label does not name Wiener Boheme-Verlag; that publisher credit rests on a separate printed source.",
+        "researchNote": "Discographie der österreichischen Populärmusik, pp. 53–54, lists “Du bist verückt mein Schatz, denn du denkst ...”, matrix 2647, on Novaphon 4051 under “Tanzorchester J. Geiger” and the heading “Wien, 1932”. The uploader gives about 1931 and expands J. Geiger to Isy Geiger. The matrix number is only partly legible on the label.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -941,7 +932,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
         "fullCitation": "Jack Hylton und sein Orchester, refrain sung by Siegfried Arno. “Das verliebte Orchester.” Fox-trot; label credits text and music to Fritz Rotter and Dr. B. Kaper. Electrola E.G. 2259, label number 60-1496; recorded 11 March 1931, issue date not established. Shellac disc, Radiomuseum Hardthausen / Schallarchiv; filmed-label transfer on YouTube.",
-        "researchNote": "The Jack Hylton website’s MP3 Downloads discography lists this title, Electrola EG-2259 and Siegfried Arno, with 11/03/31 in the “Recording Date” column. The structured date therefore identifies the session on 11 March 1931, not the commercial issue date. The label prints 60-1496, retained here as a label number rather than an independently verified matrix or take; the Hylton listing does not specify a take. The uploader’s general statement that Electrola issued the disc in 1931 remains distinct from this session evidence. The examined label does not name Alrobi; the sheet-music-publisher credit rests on a separate printed source.",
+        "researchNote": "The discography on the Jack Hylton website lists the title, Electrola EG-2259 and Siegfried Arno, with 11/03/31 in the “Recording Date” column. The date given is that of the session, 11 March 1931. The label prints the number 60-1496.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -956,7 +947,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "described_item",
         "dateQualifier": "uncertain",
         "accessDate": "2026-10-25",
-        "researchNote": "The Derby 20 cm discography at Lotz-Verlag independently lists Karkoff-Orchester mit Refraingesang, “In der Laubenkolonie”, Derby 5710-A, with the incomplete matrix designation “..6 RB2” and “1930-10-?” in its “Datum” column. The structured date preserves this month-level discographic dating without inventing a day or treating the column as a separately established commercial issue date. The table does not label this row’s date as mechanical copyright; that wording appears on neighbouring rows and is not carried over. Its incomplete matrix designation is not expanded. The uploader’s 1930 issue dating remains an upload statement, not independent proof of first publication.",
+        "researchNote": "The Derby 20 cm discography at Lotz-Verlag lists the Karkoff-Orchester mit Refraingesang, “In der Laubenkolonie”, Derby 5710-A, matrix “..6 RB2” (incomplete), with “1930-10-?” in the “Datum” column. It does not say whether this is the date of recording or of issue.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -983,7 +974,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-25",
         "fullCitation": "Ted Fio Rito and his orchestra. “Love Song of Tahiti.” Brunswick 7446, matrix C971; recorded 6 May 1935. YouTube transfer published by Croonr1, who identifies the vocals as Muzzy Marcellino with The Debutantes and credits music to Bronislaw Kaper and Walter Jurmann and words to Gus Kahn.",
-        "researchNote": "The independent Brunswick 7300 Series Numerical Listing identifies “Love Song of Tahiti” by Ted Fio Rito on Brunswick 7446, matrix C971, dated 6 May 1935; the coupled side is “You’re All I Need”, matrix C972, from the same session. The source date describes that recording session, not the commercial issue date. The upload identifies the transfer as Brunswick 7446, but does not show the label; the particular transferred copy and take remain unverified. The vocal identification and authorship statement are supplied by the uploader, not by that numerical listing.",
+        "researchNote": "The Brunswick 7300 Series Numerical Listing gives “Love Song of Tahiti” by Ted Fio Rito on Brunswick 7446, matrix C971, 6 May 1935, with “You’re All I Need”, matrix C972, on the other side. The upload names the disc but does not show the label; the singers are named by the uploader. The date given is that of the session.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -1008,7 +999,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateDisplay": "c. March 1932",
         "accessDate": "2026-10-25",
         "fullCitation": "Marek Weber und sein Orchester. “Ganz ohne Liebe wär’ das Leben so bescheiden.” Fox-trot with refrain vocal; music by Walter Jurmann and Bronislaw Kaper, words by Fritz Rotter. Electrola E.G. 2532. YouTube transfer by Underlabelcrack; the uploader reports matrix OD 879-2 and a Berlin recording session around March 1932.",
-        "researchNote": "R. Pfau’s Lexikon der deutschen Tanzmusik, part 3, printed p. 321, independently lists this title, its Kaper–Jurmann/Rotter credit, the film Skandal in der Parkstraße and “EG 2532 Marek Weber”. Its general year 1932 is not a separately documented issue or session date. The approximate March 1932 Berlin session and matrix OD 879-2 remain uploader-supplied. The uploader tentatively names the refrain singer as “John Hendrick”; this is not treated as a confirmed singer identification. The particular transferred pressing and take remain unverified.",
+        "researchNote": "R. Pfau’s Lexikon der deutschen Tanzmusik, part 3, p. 321, lists the title with the credits Kaper–Jurmann/Rotter, the film Skandal in der Parkstraße and “EG 2532 Marek Weber”, 1932. The matrix OD 879-2 and the session of about March 1932 in Berlin come from the uploader, who tentatively names the singer as “John Hendrick”.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -1023,7 +1014,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateQualifier": "reported",
         "accessDate": "2026-10-25",
         "fullCitation": "Bernard Etté und sein Orchester, refrain by Kurt Mühlhardt. “Sagen kleine Mädels ‘nein’.” Waltz from Korvettenkapitän; label credit “Dr. Kaper / Rotter / Robinson”. Kristall, order no. 3098, n.d. YouTube transfer by Wunschkonzert.",
-        "researchNote": "The label image accompanying the upload reads “Best.-Nr. 3098” and names Bernard Etté und sein Orchester and refrain singer Kurt Mühlhardt. It corrects the upload description’s “Kristall 78N”; the earlier claim that no label was shown was incorrect. SRC0004 shows the other title on the same catalogue issue, also numbered 3098; this does not establish that the transfers came from the same physical copy. The description’s “Aufnahme 1930” remains a reported recording year, not a separately established issue date.",
+        "researchNote": "The label reads “Best.-Nr. 3098” and names Bernard Etté’s orchestra and the refrain singer Kurt Mühlhardt. SRC0004 is the other side. “Aufnahme 1930” (recorded 1930) is the uploader’s statement; the date of issue is not known.",
         "researchNoteType": "discographic_note",
         "title": "Sagen kleine Mädels “nein” — Kristall 3098",
         "shortCitation": "Kristall 3098, “Sagen kleine Mädels ‘nein’”",
@@ -1036,7 +1027,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "issue",
         "dateQualifier": "after",
         "dateDisplay": "[post 1930]",
-        "researchNote": "The Biblioteka Narodowa publication statement supplies only [post 1930], meaning after 1930, and gives no exact issue or recording date. The structured date preserves that catalogue boundary; it does not assert an issue in 1933. Dates assigned to the film, a recording session or a different pressing are not substituted for the dating of Odeon O. 236842.",
+        "researchNote": "The Biblioteka Narodowa dates the disc only [post 1930], that is, after 1930. The year of the film, 1933, need not be that of the disc.",
         "researchNoteType": "date_assessment",
         "accessDate": "2026-10-25"
     },
@@ -1047,7 +1038,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "issue",
         "dateQualifier": "unknown",
         "primaryUrl": "https://diskografie.nm.cz/nahravky/fiesta-bianca/",
-        "researchNote": "The individual recording entry identifies Ultraphon 20040 A, matrix 18145, but supplies no recording or issue date. Its note places the orchestral recording in Ultraphon catalogues of 1932–1933; those years describe catalogue appearance, not a dated session or an established first issue. No year is inferred from that note. The catalogue credits Samuels and Whitcup for the music but does not name Kaper or establish that this recording uses his transcription; it is evidence for the underlying composition and a historical recording, not for the transcription itself.",
+        "researchNote": "The entry lists Ultraphon 20040 A, matrix 18145, without a date, and notes that the orchestral recording is in the Ultraphon catalogues of 1932–1933. The catalogue credits Samuels and Whitcup with the music. It does not name Kaper or say whether the recording uses his arrangement.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-25",
         "additionalLinks": [
@@ -1061,7 +1052,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
     "SRC0829": {
         "dateRole": "issue",
         "dateQualifier": "unknown",
-        "researchNote": "The DNB MARC record supplies no historical recording or issue year: field 264 has no publication-date subfield, and field 008 leaves the historical year blank. The film association does not date this pressing. Field 028 identifies Ultraphon A 744 and repeats matrix 15875; repetition is not interpreted as a second matrix or assigned to the coupling. The personnel wording is “Alfred Beres mit Orchester, Refraingesang: Eric Helgar”. Field 777 links the coupling “Wenn du mal in Hawaii bist …” as record 381098273; that title does not by itself establish Kaper’s authorship of the other side. A Decca F 40007 / FGB 2355 reference concerns a different recording and is not used to identify or date the Ultraphon issue.",
+        "researchNote": "The DNB lists Ultraphon A 744, matrix 15875, with “Alfred Beres mit Orchester, Refraingesang: Eric Helgar”; the other side is “Wenn du mal in Hawaii bist …” (record 381098273). The record gives no year (MARC field 264 has no date and field 008 leaves it blank).",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26",
         "sourceType": "sound_recording_catalogue",
@@ -1072,7 +1063,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "date": "1937-06-08",
         "dateRole": "recording",
         "dateQualifier": "confirmed",
-        "researchNote": "The Internet Archive item metadata gives 1937-06-08. The Dooji Collection discography independently identifies Master MA 137, matrix M519-1, with the New York session of 8 June 1937. The structured date describes that recording session, not an independently established commercial release date. The photographed Master label names the writers but not Robbins Music Corporation; the Robbins publishing credit rests on separate printed sources.",
+        "researchNote": "The Dooji Collection discography gives Master MA 137, matrix M519-1, recorded in New York on 8 June 1937; the Internet Archive gives the same date. The label names the writers but not the publisher.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26",
         "additionalLinks": [
@@ -1088,7 +1079,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "date": "1934-10",
         "dateRole": "recording",
         "dateQualifier": "confirmed",
-        "researchNote": "Phonobase explicitly gives the recording date as 1934-10-xx; the structured date therefore retains month precision and does not identify the disc’s commercial issue date. The transfer date is separately given as 4 February 2023. The record additionally states that Tino Rossi created the song in 1934, that Mireille, Guy Berry and Priolet also performed it, and that Coda / Heugel published it in Paris in 1934. The Coda publisher credit is supported by that explicit catalogue statement, independently of the Pathé record imprint.",
+        "researchNote": "Phonobase dates the recording to October 1934; the date of issue is not known. The record adds that Tino Rossi first sang the song in 1934, that Mireille, Guy Berry and Priolet also performed it, and that Coda / Heugel published it in Paris in 1934.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26",
         "fullCitation": "Guy Berry. “Vivons l’amour, vivons la vie”, from the Casino de Paris revue Parade de France. Music-hall song by Walter Jurmann, Bronisław Kaper, Henri Varna and Marc Cab. Pathé PA362, matrix cpt-1514-1, 25 cm needle-cut electrical disc, 78 rpm, recorded October 1934. Phonobase record 15273; transfer made 4 February 2023 from the Christian Declerck collection, Dunkirk."
@@ -1098,7 +1089,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "recording",
         "dateQualifier": "confirmed",
         "fullCitation": "Mitja Nikisch und sein Orchester, refrain sung by Paul Dorn. “Ich steh’ im Schnee und wart’ auf Dich.” Foxtrot from Die grosse Attraktion. Electrola E.G. 2228, matrix OD106-2, recorded Berlin, 15 March 1931; also issued as His Master’s Voice AM 3411 and HMV R 14602. Electrola label and title lists at musiktiteldb.de, following the Discographie der deutschen Tanzmusik, vol. 4.",
-        "researchNote": "The discographic entry assigns both words and music to Bronisław Kaper. Hofmeister (February 1931, p. 35) registers the song under Kaper with words by Fritz Rotter and Armin Robinson; the discographic lyric credit is not used to replace that. The Electrola label list gives 15 March 1931 in its recording-date column and leaves the release-date column empty. HMV R 14602 is a parallel record issue, not a U.S. copyright renewal identifier.",
+        "researchNote": "The entry credits both words and music to Kaper; Hofmeister (February 1931, p. 35) names Fritz Rotter and Armin Robinson for the words. The list gives 15 March 1931 as the date of recording and no date of issue. HMV R 14602 is a parallel issue.",
         "researchNoteType": "evidence_note",
         "accessDate": "2026-10-25"
     },
@@ -1106,7 +1097,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "date": "1935-03-23",
         "dateRole": "recording",
         "dateQualifier": "confirmed",
-        "researchNote": "The title-list entry gives Los Angeles, 23 March 1935, as the recording place and date and leaves the release-date column empty; the structured date therefore describes the session, not the issue of Decca 466. It lists “Adamson/Kaper/Jurmann” together in the composer field and leaves the lyricist field blank. The roles of Kaper and Jurmann as composers and Harold Adamson as lyricist are established by separate sources, not by a role-by-role distinction in this entry.",
+        "researchNote": "The entry gives Los Angeles, 23 March 1935, as the place and date of recording and no date of issue. It lists “Adamson/Kaper/Jurmann” together as composers and names no lyricist.",
         "researchNoteType": "evidence_note",
         "accessDate": "2026-11-05"
     },
@@ -1114,7 +1105,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "date": "1931-09-15",
         "dateRole": "recording",
         "dateQualifier": "confirmed",
-        "researchNote": "The filmed label confirms the title and authorship credit. The uploader supplies the Berlin and film context; the catalogue number and session date are independently supplied by musiktiteldb.de. Its title-list entry dates the Berlin recording to 15 September 1931 and leaves the release-date column empty. The structured date identifies that session, not the commercial issue of Kristall 3229. The examined label does not name Edition Karl Brüll; the publisher credit rests on a separate printed source.",
+        "researchNote": "The label confirms the title and the authors. The catalogue number and the session, Berlin, 15 September 1931, come from musiktiteldb.de, which gives no date of issue. The date given is that of the session.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -1130,7 +1121,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "date": "1931-04-29",
         "dateRole": "recording",
         "dateQualifier": "confirmed",
-        "researchNote": "The title-list entry gives 29 April 1931 as the recording date and leaves the release-date column empty. The structured date therefore identifies the session, not the commercial issue of Gloria G.O. 10155. No publicly accessible transfer of this disc was located during the recording-link audit.",
+        "researchNote": "The entry gives 29 April 1931 as the date of recording and no date of issue.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-25"
     },
@@ -1139,14 +1130,14 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "recording",
         "dateQualifier": "confirmed",
         "fullCitation": "Stare Melodie. “O tym już wróble świergocą na dachu.” Tadeusz Faliszewski with the orchestra of Towarzystwo Syrena Record; recording dated March 1930 in the listening-entry metadata. Syrena-Electro 3461, matrix 20876.",
-        "researchNote": "The Stare Melodie listening entry dates the recording to March 1930. An embedded YouTube title instead gives 1929; the site’s editor explicitly corrects that year to March 1930 in the comments. The structured date follows the site’s catalogue entry and identifies the recording, not a separately established issue date.",
+        "researchNote": "The Stare Melodie entry dates the recording to March 1930. The title of the embedded video gives 1929, which the site’s editor corrects in the comments.",
         "researchNoteType": "date_assessment",
         "accessDate": "2026-10-25"
     },
     "SRC0005": {
         "fullCitation": "Marek Weber und sein Orchester, refrain by Leo Moll. “Spiel’ mir auf der Balalaika einen russischen Tango.” Tango; label credits Dr. B. Kaper and Fritz Rotter. Electrola E.G. 2392, label number 60-1717; issued October 1931. Disc label shown in the YouTube transfer published by Grammophonics – 78Upm.",
         "repository": "YouTube / musiktiteldb.de",
-        "researchNote": "The displayed label identifies Marek Weber und sein Orchester, refrain singer Leo Moll, Electrola E.G. 2392 and number 60-1717. Henry König’s Electrola label list supplies matrix “00499-1”, a Berlin session on 18 August 1931 and release in October 1931, citing Discographie der deutschen Tanzmusik, vol. 2; it also lists HMV AM 3741. The structured date describes the catalogue issue, not the session or manufacture of this copy. The earlier archive caption’s 1932 was incorrect. No Wiener Boheme-Verlag publisher credit appears on the displayed label.",
+        "researchNote": "The label names Marek Weber and his orchestra, the refrain singer Leo Moll, Electrola E.G. 2392 and the number 60-1717. Henry König’s Electrola label list gives the matrix “00499-1”, a Berlin session on 18 August 1931 and issue in October 1931, citing Discographie der deutschen Tanzmusik, vol. 2; it also lists HMV AM 3741. The date given is that of issue.",
         "researchNoteType": "discographic_note",
         "shortCitation": "Electrola E.G. 2392, “Spiel’ mir auf der Balalaika einen russischen Tango”",
         "date": "1931-10",
@@ -1182,7 +1173,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "issue",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "John R. Bolig, The Victor Black Label Discography: Victor 25000, 26000, 27000 Series (2017), printed p. 5 (PDF p. 20), lists Victor 25029, BS-89700-1, Eddy Duchin and Lew Sherwood, the session on 29 April 1935 at New York studio 2, and release on 8 May 1935. The complete PDF supplied by the American Discography Project, UCSB Library, was checked; the DAHR website itself was unavailable during this review. The upload independently names Victor 25029 and the session date but displays a stylized title card, not an inspectable runout. The catalogued master and issue chronology are documented; the particular transferred copy and take are not independently established. This record does not document the publisher of the printed sheet music.",
+        "researchNote": "John R. Bolig, The Victor Black Label Discography: Victor 25000, 26000, 27000 Series (2017), p. 5, lists Victor 25029, matrix BS-89700-1, by Eddy Duchin with Lew Sherwood: recorded in New York, studio 2, on 29 April 1935 and issued on 8 May 1935. The upload names the same disc and session but does not show the label, so the take heard is not confirmed.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -1204,7 +1195,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "date": "1933-11-07",
         "dateRole": "recording",
         "dateQualifier": "confirmed",
-        "researchNote": "Roig’s discography places SS 1729 under the Paris session heading of 7 November 1933, continuing onto the next printed page with the coupled side SS 1730. It also mentions a dated test pressing of SS 1729B. The date therefore describes a recording session, not the commercial release of Salabert 3384; no particular take is assigned to the YouTube transfer from that note alone. The readable label separately prints “Éditions Echo” and the Salabert record imprint. It supports Echo as the named publisher, not a Salabert sheet-music-publisher credit. No corporate identity or relationship between the two businesses is inferred from this disc.",
+        "researchNote": "Roig’s discography places SS 1729 under the Paris session of 7 November 1933, with the coupled side SS 1730, and mentions a dated test pressing of SS 1729B. The date given is that of the session. The label prints “Éditions Echo” as publisher and Salabert as the record company.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -1218,7 +1209,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
     "SRC0625": {
         "fullCitation": "Tihoti-re et son ensemble tahitien, with vocal duo by Mlle Maéva and Tihoti; presented by E. Ventrillon. “O chant d’amour de Tahiti !”, from Les révoltés du Bounty, credited to B. Kaper, W. Jurmann and G. Rey, composers / “Ho’i-maï”, credited to G. Rey, composer and lyricist. [Paris]: [Industries Musicales et Electriques Pathé-Marconi], [DL 1940]. One 25 cm 78 rpm disc, Pathé PA 1234, matrices CPT 3351 and CPT 3352. Recording date given as 23 June 1937. Bibliothèque nationale de France, Catalogue général, FRBNF37963787, ARK ark:/12148/cb37963787p.",
         "repository": "Bibliothèque nationale de France / Catalogue général",
-        "researchNote": "The BnF publication statement is [DL 1940]: this denotes legal deposit, not an independently established commercial issue date. The catalogue separately states “Enregistrement : 19370623”; the structured date follows that recording date, 23 June 1937. UNIMARC field 101 gives language code tah, Tahitian, for the disc; the French title alone does not establish the language of the sung text. The catalogue lists Rey as a composer alongside Kaper and Jurmann for “O chant d’amour de Tahiti !”; the 1935 copyright entry and 1936 French sheet-music catalogue name Kaper and Jurmann as composers. Rey’s contribution and the reason for the discrepancy remain unresolved. BnF separately credits him as composer and lyricist of the coupling “Ho’i-maï”. The two matrices are listed together without an explicit title-by-title assignment.",
+        "researchNote": "The BnF gives [DL 1940], the date of legal deposit, and “Enregistrement : 19370623”, the date of recording, 23 June 1937, which is followed here. The disc has the language code tah (Tahitian). The catalogue names Rey as composer beside Kaper and Jurmann; the copyright entry of 1935 and the French sheet music of 1936 name only Kaper and Jurmann. What Rey contributed is not known. He is also credited with the other side, “Ho’i-maï”.",
         "researchNoteType": "discographic_note",
         "sourceType": "sound_recording_catalogue",
         "accessDate": "2026-10-26",
@@ -1242,13 +1233,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
             "über Nacht kommt die Liebe.”"
         ),
         "researchNote": (
-            "Stare Melodie gives 1932 for this entry but does not specify whether "
-            "the year dates the recording or the issue. The structured date "
-            "therefore records the year reported for the disc without assigning "
-            "it to either event. "
-            "The page groups Fritz Rotter and Bronisław Kaper under music. The "
-            "work-level credits follow contemporary German registrations, which "
-            "assign the music to Kaper and the German words to Rotter."
+            "Stare Melodie gives 1932 without saying whether this is the year of recording or of issue. The page lists Fritz Rotter and Bronisław Kaper together under music; German registrations of the time give the music to Kaper and the words to Rotter."
         ),
         "researchNoteType": "evidence_note",
     },
@@ -1257,7 +1242,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
     },
     "SRC0785": {
         "fullCitation": "Eric Harden’s danseorkester, refrain sung by Carljohann Volbach. “Wie gern möcht’ ich dich verwöhnen.” From the sound film Melodie der Liebe; catalogue number D 4431, matrix Bi 644, n.d. Digital transfer published by the Internet Archive from the 78 rpm collection of Leif Druedahl.",
-        "researchNote": "The Internet Archive metadata supplies catalogue number D 4431 and matrix Bi 644 but no label or date; only an audio transfer is supplied, not a photograph of the physical label. The title-list entry for Gloria G.O. 10303 identifies the same title, performers and matrix, dates the master to Berlin, studio 4, on 11 June 1932 and gives November 1932 as the German issue date. The structured date identifies the shared recording session. Neither November 1932 nor the year of the film is assigned as the issue date of D 4431; that pressing’s label and issue date remain unestablished. The Danish performer wording is transcribed from the Internet Archive metadata.",
+        "researchNote": "The Internet Archive gives the number D 4431, the matrix Bi 644 and the performers in Danish, but neither the label nor a date. The title list for Gloria G.O. 10303 has the same title, performers and matrix, recorded in Berlin, studio 4, on 11 June 1932, and gives November 1932 as the German issue date. When and by whom D 4431 was issued is not known. The date given is that of the session.",
         "researchNoteType": "discographic_note",
         "shortCitation": "D 4431, “Wie gern möcht’ ich dich verwöhnen” (master recorded 1932)",
         "date": "1932-06-11",
@@ -1296,12 +1281,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
             "Tanzmusik, vol. 8."
         ),
         "researchNote": (
-            "The title-list entry identifies Grammophon 885, matrix 1703 BN3, "
-            "and names Leo Monosson as refrain vocalist from a discography; it "
-            "does not specify a disc side or an issue date. A separate row lists "
-            "Polydor 24622 with matrix 1704 BN3 and does not name the vocalist. "
-            "Bob Handers was the joint recording pseudonym used by Bronisław "
-            "Kaper and Walter Jurmann."
+            "The entry lists Grammophon 885, matrix 1703 BN3, and names Leo Monosson as the singer of the refrain, without a date. A separate row has Polydor 24622, matrix 1704 BN3, without a singer. Bob Handers was a joint pseudonym of Kaper and Jurmann."
         ),
         "researchNoteType": "identity_assessment",
     },
@@ -1390,7 +1370,7 @@ AUDITED_RECORDING_CITATIONS = {
 # A conflicting catalogue number must not become a verified disc description.
 AUDITED_PRIVATE_UPLOAD_FIELDS = {
     "SRC0728": {
-        "researchNote": "The upload gives no label, catalogue or matrix number and does not show the disc. Its title differs slightly from the title used for the linked work. The indexed text of Christian Zwarg’s Parlophon matrix discography lists “I’m Sure, I’m Sure” / “Wer weiß, wer weiß, ob du mich auch liebst” with Barnabás von Géczy and Hans Emmé-Schuhardt, Parlophon B 12471-II, matrix 133049, recorded in Berlin on 18 March 1931. The matching title and performers do not establish the pressing or take used for this upload.",
+        "researchNote": "The upload neither shows nor names the disc. Christian Zwarg’s Parlophon matrix discography lists “Wer weiß, wer weiß, ob du mich auch liebst” with Barnabás von Géczy and Hans Emmé-Schuhardt, Parlophon B 12471-II, matrix 133049, recorded in Berlin on 18 March 1931; this may be the recording heard.",
         "additionalLinks": [
             {
                 "label": "Christian Zwarg, Parlophon matrix discography — 133049 (comparison)",
@@ -1400,7 +1380,7 @@ AUDITED_PRIVATE_UPLOAD_FIELDS = {
         ]
     },
     "SRC0732": {
-        "researchNote": "The upload identifies Ina Aristid as Irene Ambrus but gives no label, catalogue or matrix number and does not show the disc. The identity statement remains uploader-supplied metadata. The indexed text of Henner Pfau’s Lexikon der deutschen Tanzmusik lists a Fred Bird recording of the title as HO 4382 but does not name its singers in that entry. The listing does not establish that this is the recording or pressing reproduced in the upload.",
+        "researchNote": "The upload identifies Ina Aristid as Irene Ambrus but neither shows nor names the disc. Pfau’s Lexikon der deutschen Tanzmusik lists a recording by Fred Bird as HO 4382, without naming the singers.",
         "additionalLinks": [
             {
                 "label": "Henner Pfau, Lexikon der deutschen Tanzmusik, vol. 8 — Fred Bird, HO 4382 (comparison)",
@@ -1410,7 +1390,7 @@ AUDITED_PRIVATE_UPLOAD_FIELDS = {
         ]
     },
     "SRC0790": {
-        "researchNote": "The upload reports a music credit to Bob Henders, a Berlin recording in 1932 and an Odeon first issue, but supplies no catalogue or matrix number. It shows a portrait from a Funk-Almanach rather than the label. Henry König’s Odeon label list assigns Be 9946 to this title and also to the coupled “Heute Nacht oder nie!”. The indexed text of Christian Zwarg’s Odeon matrix discography instead lists Be 9946 for “Heute Nacht oder nie!” and Be 9947 for “Du liebst mich nicht mehr”, the latter on Odeon O-11667 b; it dates both sessions to 10 June 1932 in Berlin. The sources therefore differ on this title’s matrix number; the photographed runout or an independent primary witness has not been examined. Neither the disc number nor the exact session date is assigned to the upload without a verified match. The structured year remains the uploader-reported recording year, not a confirmed issue date. The name Bob Henders in these recording descriptions does not by itself resolve the work’s authorship.",
+        "researchNote": "The uploader credits the music to Bob Henders and speaks of a Berlin recording for Odeon in 1932, but neither shows nor numbers the disc. Henry König’s Odeon label list gives matrix Be 9946 for this title and also for the other side, “Heute Nacht oder nie!”. Christian Zwarg’s matrix discography gives Be 9946 for “Heute Nacht oder nie!” and Be 9947 for “Du liebst mich nicht mehr” (Odeon O-11667 b), both recorded in Berlin on 10 June 1932.",
         "title": "Du liebst mich nicht mehr — Dajos Béla, YouTube",
         "shortCitation": "YouTube, Dajos Béla, “Du liebst mich nicht mehr”",
         "slug": "src0790-youtube-dajos-bela-du-liebst-mich-nicht-mehr",
@@ -1444,11 +1424,11 @@ AUDITED_PRIVATE_UPLOAD_FIELDS = {
         "dateRole": "recording",
         "dateQualifier": "unknown",
         "reliability": "high",
-        "researchNote": "The label displayed in the video identifies the title, Jurmann and Kaper, lyricist Fritz Rotter, Marek Weber und sein Orchester, Electrola E.G. 2508 and the printed number 60-1903. It indicates a vocal refrain but does not name the singer. John Hendrik is named in the upload title, not on the label. An earlier archive note gave matrix E-OD 795 / I and the recording date 17 February 1932, but these details are not established by the displayed label and require independent verification. Henry König’s Electrola list associates E.G. 2508 with other titles; the displayed label is direct evidence for this side, but the discrepancy in the list has not been resolved. The Tangos78rpm entry links to this same upload and is not independent evidence for the transfer.",
+        "researchNote": "The label names Jurmann and Kaper, the lyricist Fritz Rotter, Marek Weber and his orchestra, Electrola E.G. 2508 and the number 60-1903, with a sung refrain. The singer, John Hendrik, is named only in the title of the upload. Henry König’s Electrola list gives other titles for E.G. 2508; the difference has not been explained.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
-                "label": "Electrola label list — conflicting catalogue-number evidence",
+                "label": "Electrola label list — different catalogue number",
                 "url": "http://musiktiteldb.de/Label/EMI_EG02.html",
                 "role": "catalogue_entry"
             },
@@ -1465,7 +1445,7 @@ AUDITED_PRIVATE_UPLOAD_FIELDS = {
         "date": "1929",
         "dateRole": "described_item",
         "dateQualifier": "reported",
-        "researchNote": "The upload identifies Marek Weber und sein Orchester with Austin Egen, a His Master’s Voice / Electrola issue and the year 1929, but supplies no catalogue or matrix number and does not show the disc label. It does not distinguish recording from issue year. Wolfgang Stanicek’s Austin Egen discography separately lists the title with Weber’s orchestra and Egen singing, matrix BLR 5163-1, dated approximately April 1929; its two entries give different E.G. catalogue numbers, 1247 and 1257. Neither number is assigned to this transfer without further evidence. Nico Dostal’s arrangement credit, Kaper’s music credit and Fritz Rotter’s words credit in the upload are not label transcriptions. The separate Tauber session documented for the same song does not identify this Weber transfer.",
+        "researchNote": "The upload names Marek Weber and his orchestra with Austin Egen, a His Master’s Voice / Electrola disc and the year 1929, but does not show the label. Stanicek’s Egen discography lists the title with the same performers, matrix BLR 5163-1, recorded about April 1929; its two entries give different catalogue numbers, E.G. 1247 and 1257.",
         "sourceType": "online_audio_source",
         "researchNoteType": "discographic_note"
     },
@@ -1495,7 +1475,7 @@ AUDITED_PRIVATE_UPLOAD_FIELDS = {
         "date": "1926",
         "dateRole": "recording",
         "dateQualifier": "reported",
-        "researchNote": "The upload description dates the recording to 1926, identifies Henryk Gold and his ensemble in an acoustically recorded instrumental Syrena version and associates the composition with the name Bruno Asper. The project researcher identifies the disc as Syrena 17901; this number is not given in the upload, and its label and matrix have not been independently checked. The 1927 Actuelle Record catalogue separately lists ‘Zgaś lampę’ by Br. Asper, with Gold’s orchestra and a vocal refrain, on Actuelle 7061 r; the Katalog Polskich Płyt Gramofonowych also lists this issue. A relationship between the Actuelle and Syrena recordings has not been established. Narodowe Archiwum Cyfrowe catalogues an orchestral recording under reference 3/33/0/1/4266 but names neither conductor nor label; its stated 1908–1914 date is inconsistent with the song’s chronology and is not adopted here. The upload’s recording date remains unverified.",
+        "researchNote": "The uploader dates the recording to 1926, describes it as an acoustic instrumental recording for Syrena by Henryk Gold’s ensemble and names Bruno Asper as composer. Iwona Lindstedt identifies the disc as Syrena 17901. The song was also issued with Gold’s orchestra and a sung refrain on Actuelle 7061 r, listed in the Actuelle Record catalogue of 1927 and in the Katalog Polskich Płyt Gramofonowych. The Narodowe Archiwum Cyfrowe has an orchestral recording (3/33/0/1/4266) dated 1908–1914, too early for this song.",
         "additionalLinks": [
             {
                 "label": "Actuelle Record catalogue, 1927 — 7061 r (searchable text)",
@@ -1522,7 +1502,7 @@ AUDITED_PRIVATE_UPLOAD_FIELDS = {
         "date": "1937",
         "dateRole": "described_item",
         "dateQualifier": "reported",
-        "researchNote": "The upload identifies an unnamed dance orchestra and a Syrena Record issue, gives the year as 1937 and attributes the Polish words to Emanuel Schlechter. It supplies no catalogue or matrix number, does not show the disc label and does not distinguish recording from issue year. These details remain uploader-supplied, not a verified description of a historical pressing.",
+        "researchNote": "The upload names an unidentified dance orchestra, Syrena Record and the year 1937, and credits the Polish words to Emanuel Schlechter. It does not show the label or give a disc number.",
         "sourceType": "online_audio_source",
         "researchNoteType": "discographic_note"
     },
@@ -1547,7 +1527,7 @@ VERIFIED_RECORDING_CHRONOLOGY: dict[str, dict[str, Any]] = {
         "dateRole": "issue",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The displayed label identifies Marek Weber und sein Orchester, refrain singer Leo Moll, Electrola E.G. 2392 and number 60-1717. Henry König’s Electrola label list supplies matrix “00499-1”, a Berlin session on 18 August 1931 and release in October 1931, citing Discographie der deutschen Tanzmusik, vol. 2; it also lists HMV AM 3741. The structured date describes the catalogue issue, not the session or manufacture of this copy. The earlier archive caption’s 1932 was incorrect. No Wiener Boheme-Verlag publisher credit appears on the displayed label.",
+        "researchNote": "The label names Marek Weber and his orchestra, the refrain singer Leo Moll, Electrola E.G. 2392 and the number 60-1717. Henry König’s Electrola label list gives the matrix “00499-1”, a Berlin session on 18 August 1931 and issue in October 1931, citing Discographie der deutschen Tanzmusik, vol. 2; it also lists HMV AM 3741. The date given is that of issue.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -1577,7 +1557,7 @@ VERIFIED_RECORDING_CHRONOLOGY: dict[str, dict[str, Any]] = {
         "dateRole": "issue",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "John R. Bolig, The Victor Black Label Discography: Victor 25000, 26000, 27000 Series (2017), printed p. 5 (PDF p. 20), lists Victor 25029, BS-89700-1, Eddy Duchin and Lew Sherwood, the session on 29 April 1935 at New York studio 2, and release on 8 May 1935. The complete PDF supplied by the American Discography Project, UCSB Library, was checked; the DAHR website itself was unavailable during this review. The upload independently names Victor 25029 and the session date but displays a stylized title card, not an inspectable runout. The catalogued master and issue chronology are documented; the particular transferred copy and take are not independently established. This record does not document the publisher of the printed sheet music.",
+        "researchNote": "John R. Bolig, The Victor Black Label Discography: Victor 25000, 26000, 27000 Series (2017), p. 5, lists Victor 25029, matrix BS-89700-1, by Eddy Duchin with Lew Sherwood: recorded in New York, studio 2, on 29 April 1935 and issued on 8 May 1935. The upload names the same disc and session but does not show the label, so the take heard is not confirmed.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -1600,7 +1580,7 @@ VERIFIED_RECORDING_CHRONOLOGY: dict[str, dict[str, Any]] = {
         "dateRole": "issue",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The displayed label reads “Tanz-Orchester mit Refraingesang”, identifies Marek Weber und sein Orchester and gives E.G. 2271 and 60-1520. The earlier statement that no label was shown was incorrect. Henry König’s Electrola label list supplies matrix OD267-1, a session at the Berlin Electrola studio on 24 March 1931 and release in June 1931, citing Discographie der deutschen Tanzmusik, p. 2526. The list marks this side “Instr.”, but also uses that designation elsewhere alongside an explicitly credited vocal refrain; it does not by itself establish that this recording is purely instrumental. No refrain singer is identified here. The structured date describes the catalogue issue, not a session or the manufacture of the photographed copy; the catalogued take is not confirmed from the visible runout.",
+        "researchNote": "The label reads “Tanz-Orchester mit Refraingesang” and names Marek Weber and his orchestra, E.G. 2271 and 60-1520. Henry König’s Electrola label list gives matrix OD267-1, recorded in Berlin on 24 March 1931 and issued in June 1931, citing Discographie der deutschen Tanzmusik, p. 2526. It marks the side “Instr.”, but uses that mark elsewhere alongside an explicitly credited vocal refrain. No refrain singer is identified. The date given is that of issue.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -1622,7 +1602,7 @@ VERIFIED_RECORDING_CHRONOLOGY: dict[str, dict[str, Any]] = {
         "dateRole": "issue",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The primary link leads directly to Henry König’s Electrola label list. Its EG 2135 A entry names Marek Weber and Siegfried Arno, matrix BD 9264-2, duration 3:12, the Beethoven-Saal in Berlin, release in January 1931 and the alternative issue HMV AM 3450. It cites Discographie der deutschen Kleinkunst, vol. 1, p. 27. The session field supplies a venue but no recording date; January 1931 is therefore an issue month, not a session date. The corresponding listening reference does not independently establish the pressing or take reproduced.",
+        "researchNote": "The entry for EG 2135 A names Marek Weber and Siegfried Arno, matrix BD 9264-2, duration 3:12, the Beethoven-Saal in Berlin, issue in January 1931 and the parallel issue HMV AM 3450, citing Discographie der deutschen Kleinkunst, vol. 1, p. 27. It gives no recording date.",
         "researchNoteType": "discographic_note"
     },
     "SRC0748": {
@@ -1635,7 +1615,7 @@ VERIFIED_RECORDING_CHRONOLOGY: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-26",
         "reliability": "high",
         "sourceStatus": "verified",
-        "researchNote": "The transfer shows a readable red RCA Victor label, numbered 4381-B, naming Allan Jones and Nathaniel Shilkret, the film Everybody Sing and the Washington–Kaper–Jurmann credit. The earlier statement that no label was shown was incorrect. The uploader gives 13 January 1938 as the recording date, but that claim does not establish the issue or manufacture date of this pressing; no date is printed on the label, so the structured issue date remains unknown. SRC0784 documents a different physical issue, British HMV B.8724; neither the same master nor a particular take is inferred solely from these labels. This source is retained as evidence for the American RCA Victor issue, without restoring a second listening Media.",
+        "researchNote": "The label, numbered 4381-B, names Allan Jones, Nathaniel Shilkret, the film Everybody Sing and the writers Washington, Kaper and Jurmann. The uploader gives 13 January 1938 as the date of recording; the date of issue is not known. The British issue is HMV B.8724 (SRC0784).",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -1646,7 +1626,7 @@ VERIFIED_RECORDING_CHRONOLOGY: dict[str, dict[str, Any]] = {
         ]
     },
     "SRC0300": {
-        "researchNote": "The BnF publication statement gives [1934], explicitly reconstructed from Répertoire phonographique, 3e supplément annuel 1934. This is a catalogue-supplied issue date, not a session date or a date transcribed from the photographed disc. The older encoded year 1932 remains in UNIMARC field 100; the explicit publication statement in field 210 and its supporting note in field 306 are followed here. The catalogue assigns Kaper the role Direction d’orchestre. The title calls him “compositeur”, but supplies no work-level Kaper–Jurmann composer statement or Poterat lyricist credit. Those authorship credits rest on separate sources. The two matrix numbers are listed together, without an explicit title-by-title assignment.",
+        "researchNote": "The BnF dates the disc [1934] from the Répertoire phonographique, 3e supplément annuel 1934; the coded year 1932 in the same record is not followed. The catalogue names Kaper as conductor and calls him “compositeur”, but does not credit Jurmann or Poterat. It does not say which of the two matrix numbers belongs to which side.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26",
         "sourceType": "sound_recording_catalogue",
@@ -1658,7 +1638,7 @@ VERIFIED_RECORDING_CHRONOLOGY: dict[str, dict[str, Any]] = {
         "dateRole": "issue",
         "dateQualifier": "confirmed",
         "fullCitation": "The Jack Hylton Orchestra, directed by Jack Hylton. “Herr Lehmann, Herr Lehmann, Was Macht Die Frau Gemahlin In Marienbad?” On Hot Hylton 1926–1930. Retrieval RTR 79024, CD compilation, first issued 2000; distributed by Challenge Records International. YouTube art track supplied by The Orchard Enterprises and published 10 February 2015.",
-        "researchNote": "The date identifies the compilation’s first issue in 2000, not its digital publication or a historical recording session. Challenge Records identifies the format as CD, states “First release in 2000” and separately lists 21 November 2005 as the release date of its catalogue product. The YouTube access copy was published on 10 February 2015. Digital album metadata lists Jack Jackson, Philippe Brun and Leo Vauchant alongside Hylton and his orchestra across the track list; this does not by itself establish each musician’s participation in this particular recording. The reissue metadata cited here does not identify the label, catalogue number or matrix of the original disc.",
+        "researchNote": "The date given is that of the first issue of the compilation, 2000. Challenge Records, which sells the CD, gives 21 November 2005 for its own edition; the YouTube upload is of 10 February 2015. The original disc is not named.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
@@ -1677,7 +1657,7 @@ VERIFIED_RECORDING_CHRONOLOGY: dict[str, dict[str, Any]] = {
         "date": "1932",
         "dateRole": "issue",
         "dateQualifier": "uncertain",
-        "researchNote": "The uploader dates the issue to 1932 and associates the side with Hochzeitsreise zu dritt. The filmed label directly confirms Odeon O-11768 b, matrix Be 10147, Dajos Béla, Fred Lustig and the Kaper–Jurmann–Marischka credits, but carries no year. The Odeon label list gives 1933 in its general year column and its separate release-date column is empty. The structured date retains the uploader’s 1932 as disputed, not confirmed: the catalogue’s 1933 does not by itself establish a precise issue or session date. The examined label does not name Monopol-Liederverlag; that publisher credit rests on a separate printed source.",
+        "researchNote": "The label shows Odeon O-11768 b, matrix Be 10147, Dajos Béla, Fred Lustig and the credits Kaper–Jurmann–Marischka, but no year. The uploader dates the disc to 1932 and links it with Hochzeitsreise zu Dritt; the Odeon label list gives 1933. The year is therefore disputed.",
         "researchNoteType": "date_assessment",
         "additionalLinks": [
             {
@@ -1690,7 +1670,7 @@ VERIFIED_RECORDING_CHRONOLOGY: dict[str, dict[str, Any]] = {
     "SRC0801": {
         "dateRole": "issue",
         "dateQualifier": "unknown",
-        "researchNote": "The BnF publication statement is “S.l. : s.n., s.d.” and supplies no issue year. The film’s 1934 release does not establish the disc’s release date. The Internet Archive collection associates DF 1622 with 1934 without distinguishing recording from issue; the specialist discography Tino Rossi – Le Site instead places the issue in January 1935. No year is entered as a confirmed or inferred BnF issue date. The catalogue lists matrices CL 5068 and CL 5093 but does not assign each matrix to a title in the displayed metadata, so no side-level matrix assignment is inferred here.",
+        "researchNote": "The BnF gives no year of issue, and the matrices CL 5068 and CL 5093 without saying which belongs to which side. The Internet Archive collection has the disc under 1934; the discography Tino Rossi – Le Site dates the issue to January 1935.",
         "researchNoteType": "date_assessment",
         "accessDate": "2026-10-26",
         "additionalLinks": [
@@ -1705,7 +1685,7 @@ VERIFIED_RECORDING_CHRONOLOGY: dict[str, dict[str, Any]] = {
         "fullCitation": "Tino Rossi, voice, with Orchestre de Tango Rafaelo. “Les nuits moscovites,” sung waltz, and “On n’aime qu’une fois,” sung tango, from Les nuits moscovites; music by Bronisław Kaper and Walter Jurmann. Columbia DF 1622, matrices CL 5068 and CL 5093. One 25 cm 78 rpm disc. Bibliothèque nationale de France, Catalogue général, notice FRBNF37826068, ARK ark:/12148/cb378260686."
     },
     "SRC0802": {
-        "researchNote": "The BnF catalogue supplies only the decade as [193.]. The structured year 1934 remains supplied and uncertain, not transcribed from the catalogue. The Internet Archive collection lists DF 1606 under 1934 without distinguishing recording from issue; the specialist discography Tino Rossi – Le Site places the issue in November 1934. The BnF catalogue lists matrices CL 5022 and CL 5038 without assigning them to individual titles in the displayed metadata. The spelling “Jurmann-Kaber” and the surname-only “Lelievre” are catalogue transcriptions, not newly examined label readings. The record supplies no forename for Lelievre and does not resolve the father–son identity question.",
+        "researchNote": "The BnF gives only the decade, [193.], and the matrices CL 5022 and CL 5038 without saying which belongs to which side. The Internet Archive collection has the disc under 1934; the discography Tino Rossi – Le Site dates the issue to November 1934. The catalogue prints “Jurmann-Kaber” and “Lelievre” without a forename.",
         "researchNoteType": "date_assessment",
         "accessDate": "2026-10-26",
         "additionalLinks": [
@@ -1723,7 +1703,7 @@ VERIFIED_RECORDING_CHRONOLOGY: dict[str, dict[str, Any]] = {
         "date": "1934",
         "dateRole": "issue",
         "dateQualifier": "confirmed",
-        "researchNote": "The BnF catalogue supplies [1934] as the issue date, reconstructed from Répertoire phonographique, 3e supplément, 1934. This is a catalogue-supported issue year, not a recording-session date or a date transcribed from the label. The record therefore retains the bracketed display while distinguishing the basis of the dating. The catalogue lists matrices CL 5023 and CL 5039 together without an explicit title-by-title assignment. It names Rossi, Chagnon and Cariven but supplies no Kaper–Jurmann composer statement. The other title is retained in the bibliographic description; no additional Kaper work is inferred merely because it appears on the same disc.",
+        "researchNote": "The BnF dates the disc [1934] from the Répertoire phonographique, 3e supplément, 1934. It gives the matrices CL 5023 and CL 5039 without saying which belongs to which side. It names Rossi, Chagnon and Cariven but not the composers.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26",
         "sourceType": "sound_recording_catalogue",
@@ -1737,7 +1717,7 @@ VERIFIED_RECORDING_CHRONOLOGY: dict[str, dict[str, Any]] = {
         "date": "1934",
         "dateRole": "described_item",
         "dateQualifier": "reported",
-        "researchNote": "The collection description associates this file with Columbia DF 1622; 1934 appears in the file name and collection disc list. The uploader does not distinguish the recording year from the issue year or supply a recording-session date, so 1934 is retained as a reported year for the described recording, not a confirmed session date. BnF independently catalogues the same title, singer and disc with Orchestre de Tango Rafaelo. BnF supplies no issue year; the specialist discography Tino Rossi – Le Site places DF 1622 in January 1935, which must not be confused with a recording year. The Internet Archive file is used as the external access copy.",
+        "researchNote": "The Internet Archive collection gives the disc as Columbia DF 1622 and the year 1934, without saying whether it is the year of recording or of issue. The BnF lists the title with the same singer on this disc, with the Orchestre de Tango Rafaelo, and gives no year; the discography Tino Rossi – Le Site dates the issue to January 1935.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-25"
     },
@@ -1748,7 +1728,7 @@ VERIFIED_RECORDING_CHRONOLOGY: dict[str, dict[str, Any]] = {
         "date": "1934",
         "dateRole": "described_item",
         "dateQualifier": "reported",
-        "researchNote": "The collection description associates this file with Columbia DF 1606; 1934 appears in the file name and collection disc list. The uploader does not distinguish the recording year from the issue year or supply a recording-session date, so 1934 is retained as a reported year for the described recording, not a confirmed session date. BnF independently catalogues the disc but dates it only to the 1930s. The Internet Archive file is used as the external access copy.",
+        "researchNote": "The Internet Archive collection gives the disc as Columbia DF 1606 and the year 1934, without saying whether it is the year of recording or of issue. The BnF dates the disc only to the 1930s.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-25"
     },
@@ -1759,7 +1739,7 @@ VERIFIED_RECORDING_CHRONOLOGY: dict[str, dict[str, Any]] = {
         "date": "1934",
         "dateRole": "described_item",
         "dateQualifier": "reported",
-        "researchNote": "The collection description associates this file with Columbia DF 1606; 1934 appears in the file name and collection disc list. The uploader does not distinguish the recording year from the issue year or supply a recording-session date, so 1934 is retained as a reported year for the described recording, not a confirmed session date. BnF independently catalogues the disc but dates it only to the 1930s. The Internet Archive file is used as the external access copy.",
+        "researchNote": "The Internet Archive collection gives the disc as Columbia DF 1606 and the year 1934, without saying whether it is the year of recording or of issue. The BnF dates the disc only to the 1930s.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-25"
     },
@@ -1770,7 +1750,7 @@ VERIFIED_RECORDING_CHRONOLOGY: dict[str, dict[str, Any]] = {
         "date": "1934",
         "dateRole": "described_item",
         "dateQualifier": "reported",
-        "researchNote": "The collection description associates this file with Columbia DF 1610; 1934 appears in the file name and collection disc list. The uploader does not distinguish the recording year from the issue year or supply a recording-session date, so 1934 is retained as a reported year for the described recording, not a confirmed session date. BnF independently catalogues the disc and supplies [1934] as its issue year, not its recording-session date. The Internet Archive file is used as the external access copy.",
+        "researchNote": "The Internet Archive collection gives the disc as Columbia DF 1610 and the year 1934, without saying whether it is the year of recording or of issue. The BnF dates the issue to [1934].",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-25"
     }
@@ -1845,7 +1825,7 @@ REVIEWED_SHOWN_LABEL_FIELDS = {
         "creator": "Ilja Livschakoff et son Orchestre",
         "accessDate": "2026-11-02",
         "reliability": "high",
-        "researchNote": "The label shown identifies the French title “Une chanson de mon pays”, the film Mélodie d’amour, Ilja Livschakoff et son Orchestre, Polydor 24604 and the printed number A 24604. The uploader gives the German title “Ein Lied aus meiner Heimat”, matrix 4735 BD VII and a Berlin session around May 1932. The matrix and approximate recording date are not visible on the label; the date is not an established issue date. The separate Rosvaenge/Livschakoff master 4733 ½ BD is not evidence for this transfer’s matrix."
+        "researchNote": "The label gives the French title “Une chanson de mon pays”, the film Mélodie d’amour, Ilja Livschakoff et son Orchestre, Polydor 24604 and the number A 24604. The uploader adds the German title, the matrix 4735 BD VII and a Berlin session of about May 1932; these are not on the label."
     },
     "SRC0727": {
         "shortCitation": "Gloria G-10027 a, “Ich steh im Schnee und wart auf dich”",
@@ -1855,7 +1835,7 @@ REVIEWED_SHOWN_LABEL_FIELDS = {
         "publication": "Gloria",
         "accessDate": "2026-11-02",
         "reliability": "high",
-        "researchNote": "The displayed label identifies Gloria G-10027 a, the Gloria-Tanz-Orchester with vocal refrain and the credit “Kaper–Rotter–Robinson”. It does not name the singer or conductor. The upload identifies John Hendrik and Otto Dobrindt and gives 30 January 1931 as the recording date; those details are not established by the label. No matrix number is legible on the displayed label."
+        "researchNote": "The label shows Gloria G-10027 a, the Gloria-Tanz-Orchester with a sung refrain and the credit “Kaper–Rotter–Robinson”. It does not name the singer or conductor. The uploader names John Hendrik and Otto Dobrindt and gives 30 January 1931 as the date of recording."
     },
     "SRC0730": {
         "shortCitation": "Odeon O-4707 b, Jan Kiepura, “Ninon”",
@@ -1865,7 +1845,7 @@ REVIEWED_SHOWN_LABEL_FIELDS = {
         "publication": "Odeon",
         "accessDate": "2026-11-02",
         "reliability": "high",
-        "researchNote": "The displayed label identifies Odeon O-4707 b, matrix Be 10221, Jan Kiepura and the Odeon-Künstler-Orchester under Dr. Weissmann. The label does not specify a take or an issue date. The year 1933 remains the uploader’s description. A separate DNB entry documents Odeon O-4661, matrix Be 10221-4; the common base matrix does not establish which take is heard in this transfer."
+        "researchNote": "The label shows Odeon O-4707 b, matrix Be 10221, Jan Kiepura and the Odeon-Künstler-Orchester under Dr. Weissmann. It gives neither a take nor a date; the year 1933 is the uploader’s. The DNB lists Odeon O-4661 with matrix Be 10221-4; the common matrix does not establish which take is heard here."
     },
     "SRC0735": {
         "shortCitation": "Odeon A 169240 a, Bernhard Etté, “Adieu, es ist zu schön, um wahr zu sein”",
@@ -1875,7 +1855,7 @@ REVIEWED_SHOWN_LABEL_FIELDS = {
         "publication": "Odeon",
         "accessDate": "2026-11-02",
         "reliability": "high",
-        "researchNote": "The displayed label is Odeon A 169240 a, with matrix Bi 1641, Bernhard Etté’s dance orchestra and Wolfgang Schmidt. The upload describes a 1933 Lindström recording issued on Gloria in Germany and Odeon abroad; the displayed copy itself bears an Odeon label. The year remains the uploader-reported recording year, not an independently established issue date. The label does not establish a take or the relationship between particular Gloria and Odeon pressings.",
+        "researchNote": "The label shows Odeon A 169240 a, matrix Bi 1641, Bernhard Etté’s dance orchestra and Wolfgang Schmidt. The uploader describes a Lindström recording of 1933, issued on Gloria in Germany and on Odeon abroad.",
         "organizationIds": [
             "ORG093",
             "ORG121",
@@ -1886,7 +1866,7 @@ REVIEWED_SHOWN_LABEL_FIELDS = {
         "fullCitation": "Melody Gents, modernes Schlager-Quartett mit Orchester. “Wer weint heut’ aus Liebe Tränen?” Slowfox from Ehe mit beschränkter Haftung; label credits music to Dr. B. Kaper and W. Jurmann, arrangement to Rud. Goehr and words to Fritz Rotter. Gloria G.O. 10197 b, printed matrix Bi 412. Disc label shown in the YouTube transfer published by Ilja Livschakoff.",
         "accessDate": "2026-11-02",
         "reliability": "high",
-        "researchNote": "The displayed Gloria label identifies G.O. 10197 b, matrix Bi 412, the Melody Gents with orchestra, the composers, lyricist and arranger “Rud. Goehr”. The year 1932 appears in the video title without specifying a recording or issue date; it remains a reported date of the described item. The label does not identify a recording session or a take."
+        "researchNote": "The label shows G.O. 10197 b, matrix Bi 412, the Melody Gents with orchestra, the composers, the lyricist and the arranger “Rud. Goehr”. The year 1932 is the uploader’s."
     }
 }
 

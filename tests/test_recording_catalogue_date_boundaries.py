@@ -29,13 +29,13 @@ class RecordingCatalogueDateBoundaryTests(unittest.TestCase):
                          ("1930", "issue", "after"))
         self.assertEqual(source["dateDisplay"], "[post 1930]")
         self.assertIn("[post 1930]", source["fullCitation"])
-        self.assertIn("does not assert an issue in 1933", source["researchNote"])
+        self.assertIn("need not be that of the disc", source["researchNote"])
 
     def test_stare_melodie_year_is_not_assigned_to_an_issue_or_session(self):
         source = self.sources["SRC0658"]
         self.assertEqual((source["date"], source["dateRole"], source["dateQualifier"]),
                          ("1932", "described_item", "reported"))
-        self.assertIn("does not specify whether the year dates the recording or the issue",
+        self.assertIn("without saying whether this is the year of recording or of issue",
                       source["researchNote"])
         self.assertIn("DM 1624 a", source["fullCitation"])
         self.assertIn("WJ 277", source["fullCitation"])
@@ -54,7 +54,7 @@ class RecordingCatalogueDateBoundaryTests(unittest.TestCase):
         self.assertEqual(source["sourceType"], "sound_recording_catalogue")
         self.assertEqual(source["repository"], "Biblioteka Narodowa")
         self.assertIn("katalogi.bn.org.pl/", source["primaryUrl"])
-        self.assertIn("Biblioteka Narodowa catalogue in SRC0633",
+        self.assertIn("Biblioteka Narodowa (SRC0633)",
                       self.sources["SRC0761"]["researchNote"])
         self.assertNotIn("BnF catalogue in SRC0633", self.sources["SRC0761"]["researchNote"])
         stale = dict(source, sourceType="recording_discographic_source")
@@ -66,7 +66,7 @@ class RecordingCatalogueDateBoundaryTests(unittest.TestCase):
         overrides = json.loads((ROOT / "scripts/public_export_overrides.json").read_text())
         self.assertEqual(overrides["records"]["Sources"]["SRC0633"]["fields"]["sourceType"],
                          "sound_recording_catalogue")
-        self.assertIn("Biblioteka Narodowa catalogue in SRC0633",
+        self.assertIn("Biblioteka Narodowa (SRC0633)",
                       overrides["records"]["Sources"]["SRC0761"]["fields"]["researchNote"])
 
     def test_fiesta_links_to_the_individual_record_not_only_the_composer(self):
@@ -75,7 +75,7 @@ class RecordingCatalogueDateBoundaryTests(unittest.TestCase):
         self.assertIn("Ultraphon 20040 A", source["fullCitation"])
         self.assertIn("18145", source["fullCitation"])
         self.assertIn("1932–1933", source["researchNote"])
-        self.assertIn("catalogue appearance", source["researchNote"])
+        self.assertIn("in the Ultraphon catalogues of", source["researchNote"])
 
     def test_undated_catalogue_issues_remain_undated(self):
         for sid in ("SRC0773", "SRC0829"):
@@ -95,8 +95,8 @@ class RecordingCatalogueDateBoundaryTests(unittest.TestCase):
                          ("1932-06-11", "recording", "confirmed"))
         self.assertIn("matrix Bi 644, n.d.", source["fullCitation"])
         self.assertIn("November 1932 as the German issue date", source["researchNote"])
-        self.assertIn("Neither November 1932 nor the year of the film is assigned as the issue date of D 4431", source["researchNote"])
-        self.assertIn("pressing’s label and issue date remain unestablished", source["researchNote"])
+        self.assertIn("When and by whom D 4431 was issued is not known", source["researchNote"])
+        self.assertIn("neither the label nor a date", source["researchNote"])
         self.assertTrue(source["additionalLinks"][0]["url"].endswith("titel_wi-wirf.html"))
         self.assertEqual(self.media["M409"]["sourceIds"], ["SRC0785"])
         self.assertEqual(self.media["M409"]["externalUrl"], source["primaryUrl"])

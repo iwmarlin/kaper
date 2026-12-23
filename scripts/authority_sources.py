@@ -88,9 +88,7 @@ AUTHORITY_FIELDS: dict[str, dict[str, Any]] = {
             "Normdatei, GND 128793481. Record modified 14 April 2026."
         ),
         "researchNote": (
-            "The record gives the preferred name Robert Gilbert, birth on 29 "
-            "September 1899 and death on 20 March 1978, and links VIAF "
-            "61733693, ISNI 0000 0001 0907 8267 and LCNAF n83134785."
+            "The record gives the preferred name Robert Gilbert, birth on 29 September 1899 and death on 20 March 1978, and links VIAF 61733693, ISNI 0000 0001 0907 8267 and Library of Congress n83134785."
         ),
         "researchNoteType": "authority_note",
     },
@@ -118,9 +116,7 @@ AUTHORITY_FIELDS: dict[str, dict[str, Any]] = {
             "data.bnf.fr, ark:/12148/cb11914372q."
         ),
         "researchNote": (
-            "The heading is established under the pseudonym Marc-Cab. BnF "
-            "catalogue records for La belle de Cadix and La belle Arabelle credit "
-            "the lyrics to Marcel Cabridens."
+            "Marc-Cab was a pseudonym. The BnF’s records for La belle de Cadix and La belle Arabelle credit the lyrics to Marcel Cabridens."
         ),
         "researchNoteType": "authority_note",
     },
@@ -131,12 +127,7 @@ AUTHORITY_FIELDS: dict[str, dict[str, Any]] = {
             "ISNI 0000 0000 7143 777X."
         ),
         "researchNote": (
-            "The registry supplies the forms Włast; Włast, A.; and Włast, Andrzej. "
-            "It relates Gustaw Baumritter and Willy as other identities of the same "
-            "person and cites VIAF, NUKAT and BnF as contributing sources. The birth "
-            "year is contested: ISNI, VIAF and the Library of Congress give 1895, "
-            "while GND 1203212704 gives 17 March 1885 and Wikidata follows it. The "
-            "preferred year is 1895; the discrepancy remains unresolved."
+            "The record gives the forms Włast; Włast, A.; and Włast, Andrzej, and links them with Gustaw Baumritter and Willy as names of the same person. ISNI, VIAF and the Library of Congress give 1895 as the year of birth, which is followed here; the GND (1203212704) and Wikidata give 17 March 1885."
         ),
         "researchNoteType": "date_assessment",
     },
@@ -163,36 +154,19 @@ AUTHORITY_FIELDS: dict[str, dict[str, Any]] = {
             "GND 133442284."
         ),
         "researchNote": (
-            "The GND records the composer as born in Vienna in 1910 and deceased "
-            "in New York on 27 May 1983. It gives the variants Wechselmann, Paul; "
-            "Mawersky, Paul Stephan; Bachinger, Alois; Marois, Jean; and Walden, "
-            "Peter, and links BnF ark:/12148/cb14768347k, LCNAF nb2003055670, VIAF "
-            "3662538 and Wikidata Q31202678. The Library of Congress heading reads "
-            "“Mann, Paul, 1910–1983” and cites the 1944 sheet “Tell me I’m the only "
-            "one you care for”. The day and month of birth are contested: LexM "
-            "gives 3 September 1910, while the GND gives 3 October 1910; both "
-            "agree on Vienna, the birth year 1910 and the death date 27 May 1983."
+            "The GND gives his birth in Vienna on 3 October 1910 and his death in New York on 27 May 1983; LexM gives 3 September 1910 for the birth and the same date of death. The Library of Congress heading reads “Mann, Paul, 1910–1983”. The GND records the variants Wechselmann, Paul; Mawersky, Paul Stephan; Bachinger, Alois; Marois, Jean; and Walden, Peter."
         ),
         "researchNoteType": "date_assessment",
     },
     "SRC0628": {
-        "shortCitation": "GND and LCNAF authority records for Robert Péguy",
+        "shortCitation": "GND and Library of Congress authority records for Robert Péguy",
         "fullCitation": (
             "Deutsche Nationalbibliothek. “Péguy, Robert.” Gemeinsame Normdatei, "
             "GND 1061685829. Library of Congress. “Péguy, Robert, 1883–1968.” "
             "LCNAF no2009019373."
         ),
         "researchNote": (
-            "The GND records Robert Péguy as a director born 14 December 1883 and "
-            "deceased 21 July 1968, with the variants Péguy, Marcel Robert and "
-            "Robert, Marcel; LCNAF agrees on the years 1883–1968. The French "
-            "Wikipedia article gives the birth name as Marcel Robert Péguy and "
-            "locates both his birth and death in the 17th arrondissement of Paris. "
-            "Neither authority file records the spelling Pégy; the GND links "
-            "directly to the filmportal.de record for the same man. The form printed "
-            "in the credits of Son altesse l’amour is therefore treated as a "
-            "source-specific spelling rather than as a name he is known to have "
-            "used elsewhere."
+            "The GND gives 14 December 1883 – 21 July 1968, with the variants Péguy, Marcel Robert and Robert, Marcel; the Library of Congress agrees on the years. French Wikipedia gives his birth name as Marcel Robert Péguy and places his birth and death in the 17th arrondissement of Paris. The spelling Pégy, printed in the credits of Son altesse l’amour, is not in either authority file."
         ),
         "researchNoteType": "identity_assessment",
     },
@@ -224,18 +198,13 @@ AUTHORITY_FIELDS: dict[str, dict[str, Any]] = {
         ),
     },
     "SRC0686": {
-        "shortCitation": "LCNAF, “Marylis, Guy, 1880–1944,” n2017060192",
+        "shortCitation": "Library of Congress authority file, “Marylis, Guy, 1880–1944,” n2017060192",
         "fullCitation": (
             "Library of Congress. “Marylis, Guy, 1880–1944.” Library of Congress "
             "Name Authority File, LCCN n2017060192."
         ),
         "researchNote": (
-            "The Bibliothèque nationale de France holds a record for the "
-            "pseudonym, “Marylis, Guy (1880–1944)” (ark:/12148/cb16557102j), "
-            "which calls it a pseudonym of Joseph Bonnal, known as Ermend-Bonnal, "
-            "and refers to his own record, “Ermend-Bonnal (1880–1944)” "
-            "(ark:/12148/cb14793454j). This supports identifying Guy Marylis as a "
-            "name used by Joseph-Ermend Bonnal."
+            "The BnF describes “Marylis, Guy (1880–1944)” (ark:/12148/cb16557102j) as a pseudonym of Joseph Bonnal, known as Ermend-Bonnal, who has his own record (ark:/12148/cb14793454j)."
         ),
         "researchNoteType": "identity_assessment",
     },
@@ -254,21 +223,14 @@ AUTHORITY_FIELDS: dict[str, dict[str, Any]] = {
         ),
     },
     "SRC0847": {
-        "shortCitation": "LCNAF and GND authority records for Helmuth Wolfes",
+        "shortCitation": "Library of Congress and GND authority records for Helmuth Wolfes",
         "fullCitation": (
             "Library of Congress. “Wolfes, Helmuth, 1901–1971.” LCNAF n2009033210. "
             "Deutsche Nationalbibliothek. “Wolfes, Helmut.” Gemeinsame Normdatei, "
             "GND 117446882."
         ),
         "researchNote": (
-            "The GND identifies him as a conductor and composer, born 22 April "
-            "1901 in Hanover and deceased 4 September 1971 in Cleveland, Ohio; it "
-            "records Germany and the United States and identifies the United States "
-            "as his place of exile. Its variant forms are Wolfes, Helmut Ernst and "
-            "Wolfes, Helmuth. The heading is taken from the GND, the register of "
-            "his language area, which gives the forename as Helmut, the form he "
-            "worked under before emigration; the Library of Congress spells it "
-            "Helmuth."
+            "The GND gives his birth in Hanover on 22 April 1901 and his death in Cleveland, Ohio, on 4 September 1971, calls him a conductor and composer and names the United States as his place of exile. Variant forms are Wolfes, Helmut Ernst and Wolfes, Helmuth. The form Helmut, used before his emigration, follows the GND; the Library of Congress spells the name Helmuth."
         ),
         "researchNoteType": "authority_note",
     },

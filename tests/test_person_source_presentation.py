@@ -67,11 +67,11 @@ class PersonSourcePresentationTests(unittest.TestCase):
         # reader check whether the second list said anything new; on 161 of the
         # 163 people who carried both, it did not.
         self.assertEqual(result.stdout.count('href="records/work/WTEST/"'), 1)
-        self.assertIn("Documented works and their evidence", result.stdout)
+        self.assertIn("Works and their sources", result.stdout)
         self.assertNotIn("Evidence for documented credits", result.stdout)
         self.assertIn("Sources linked directly to this person", result.stdout)
         self.assertIn("SDIRECT", result.stdout)
-        self.assertIn("Authority and identity evidence", result.stdout)
+        self.assertIn("Names and authority records", result.stdout)
         self.assertEqual(result.stdout.count('href="records/source/SAUTH/"'), 1)
         self.assertEqual(result.stdout.count('href="records/source/SDATE/"'), 1)
         direct_section = result.stdout.split("Sources linked directly to this person", 1)[1]

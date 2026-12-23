@@ -1970,10 +1970,10 @@ class ExportValidator:
                         "rightsStatus external_content_not_rehosted"
                     )
                 rights_note = str(media.get("rightsNote", "")).casefold()
-                if "no local copy is hosted" not in rights_note:
+                if "no copy is kept on this site" not in rights_note:
                     self.errors.append(
                         f"Media {media_id}: external audio/video rights note must "
-                        "state that no local copy is hosted"
+                        "state that no copy is kept on this site"
                     )
                 if media.get("mediaType") == "audio":
                     public_text = " ".join(

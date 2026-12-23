@@ -25,7 +25,7 @@ class JeanFelinePortraitTests(unittest.TestCase):
         self.assertEqual(self.medium["category"], "portrait")
         self.assertEqual(self.medium["rightsStatus"], "restricted")
         self.assertEqual(self.medium["galleryStatus"], "detail_only")
-        self.assertIn("probable", self.medium["publicCaption"])
+        self.assertIn("probably", self.medium["publicCaption"])
         self.assertEqual(self.source["researchNoteType"], "identity_assessment")
         self.assertIn("probable rather than certain", self.source["researchNote"])
 
