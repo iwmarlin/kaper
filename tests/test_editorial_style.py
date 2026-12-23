@@ -50,6 +50,17 @@ class EditorialStyleTests(unittest.TestCase):
     def test_sentences_are_cleanly_joined(self):
         self.assert_absent(re.compile(r"\w—\w|  | [,;.](?:\s|$)(?!\.)|(?<=[a-z])\.\.(?!\.)"))
 
+    def test_links_are_not_rewritten_with_the_prose(self):
+        """A link holds a file name as its host spells it. Making a name
+        uniform in the prose must not put spaces or prose hyphenation into it."""
+        found = []
+        for path in sorted(PUBLIC.glob("*.json")):
+            for record in json.loads(path.read_text(encoding="utf-8")).get("records") or []:
+                for field, value in record.items():
+                    if isinstance(value, str) and value.startswith("http") and re.search(r"\s", value):
+                        found.append(f"{record.get('id')} {field}: {value}")
+        self.assertEqual(found, [])
+
 
 if __name__ == "__main__":
     unittest.main()

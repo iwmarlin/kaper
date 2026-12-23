@@ -205,7 +205,7 @@ AUDITED_DIGITAL_AUDIO_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "creator": "Richard Tauber; Paul Dessau (featured artist)",
-        "fullCitation": "Richard Tauber. “Schade, dass Liebe ein Märchen ist”, from Melodie der Liebe. On Richard Tauber, vol. 1. Membran Music Ltd., released 15 April 2010; distributed by Kontor New Media. The digital listing names Paul Dessau as featured artist. Digital audio reference.",
+        "fullCitation": "Richard Tauber. “Schade, dass Liebe ein Märchen ist”, from Melodie der Liebe. On Richard Tauber, vol. 1. Membran Music Ltd., released 15 April 2010; distributed by Kontor New Media. The digital listing names Paul Dessau as featured artist.",
         "researchNote": (
             "The date given is that of the Membran Music digital issue, 15 April 2010. The release names Paul Dessau as “featured artist” but not the original disc. The Parlophone issue of the song is SRC0788."
         ),
@@ -373,7 +373,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-26"
     },
     "SRC0736": {
-        "fullCitation": "Orkiestra teatru „Perskie Oko”, conducted by Z. Wiehler. “A zresztą… niech pan zadzwoni.” Shimmy. Syrena Grand Record, no. 17921. Transfer from a privately held disc published by Stare Melodie on YouTube, 10 April 2025.",
+        "fullCitation": "Orkiestra teatru “Perskie Oko”, conducted by Z. Wiehler. “A zresztą… niech pan zadzwoni.” Shimmy. Syrena Grand Record, no. 17921. Transfer from a privately held disc published by Stare Melodie on YouTube, 10 April 2025.",
         "dateQualifier": "reported",
         "researchNote": "The label shows the title, the orchestra, the conductor Z. Wiehler and the number 17921. The Katalog Polskich Płyt Gramofonowych (record 38213) dates the disc, 17919/17921, to 1926, and so does the uploader, who credits Henryk Chwast under the pseudonym Bruno Asper.",
         "researchNoteType": "discographic_note",
@@ -387,7 +387,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-26"
     },
     "SRC0737": {
-        "fullCitation": "Orkiestra teatru „Perskie Oko”, conducted by Z. Wiehler. “Jak się da, to się zrobi!” Shimmy. Syrena Grand Record, no. 17919. Transfer from a privately held disc published by Stare Melodie on YouTube, 9 April 2025.",
+        "fullCitation": "Orkiestra teatru “Perskie Oko”, conducted by Z. Wiehler. “Jak się da, to się zrobi!” Shimmy. Syrena Grand Record, no. 17919. Transfer from a privately held disc published by Stare Melodie on YouTube, 9 April 2025.",
         "dateQualifier": "reported",
         "researchNote": "The label shows the title, the orchestra, the conductor Z. Wiehler and the number 17919. The Katalog Polskich Płyt Gramofonowych (record 38213) dates the disc, 17919/17921, to 1926, and so does the uploader, who credits Henryk Chwast under the pseudonym Bruno Asper.",
         "researchNoteType": "discographic_note",
@@ -404,7 +404,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "researchNote": "The description names Marek Weber and his dance orchestra, Siegfried Arno, Electrola and 1930, but no disc number. The Electrola label list (SRC0743) has the song on EG 2135 A, matrix BD 9264-2, issued in January 1931.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26",
-        "fullCitation": "HeadHunter131, uploader. “Siegfried Arno: Ach Otto Otto!” YouTube audio reference, uploaded 11 August 2008."
+        "fullCitation": "HeadHunter131, uploader. “Siegfried Arno: Ach Otto Otto!” Audio on YouTube, uploaded 11 August 2008."
     },
     "SRC0314": {
         "title": "The Duchess Has a Twinkle in Her Eye — modern stage performance, YouTube",
@@ -1016,7 +1016,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "fullCitation": "Bernard Etté und sein Orchester, refrain by Kurt Mühlhardt. “Sagen kleine Mädels ‘nein’.” Waltz from Korvettenkapitän; label credit “Dr. Kaper / Rotter / Robinson”. Kristall, order no. 3098, n.d. YouTube transfer by Wunschkonzert.",
         "researchNote": "The label reads “Best.-Nr. 3098” and names Bernard Etté’s orchestra and the refrain singer Kurt Mühlhardt. SRC0004 is the other side. “Aufnahme 1930” (recorded 1930) is the uploader’s statement; the date of issue is not known.",
         "researchNoteType": "discographic_note",
-        "title": "Sagen kleine Mädels “nein” — Kristall 3098",
+        "title": "Sagen kleine Mädels ‘nein’ — Kristall 3098",
         "shortCitation": "Kristall 3098, “Sagen kleine Mädels ‘nein’”",
         "slug": "src0758-kristall-3098-sagen-kleine-madels-nein",
         "date": "1930"
@@ -1129,7 +1129,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "date": "1930-03",
         "dateRole": "recording",
         "dateQualifier": "confirmed",
-        "fullCitation": "Stare Melodie. “O tym już wróble świergocą na dachu.” Tadeusz Faliszewski with the orchestra of Towarzystwo Syrena Record; recording dated March 1930 in the listening-entry metadata. Syrena-Electro 3461, matrix 20876.",
+        "fullCitation": "Stare Melodie. “O tym już wróble świergocą na dachu.” Tadeusz Faliszewski with the orchestra of Towarzystwo Syrena Record; recording dated March 1930 in the entry. Syrena-Electro 3461, matrix 20876.",
         "researchNote": "The Stare Melodie entry dates the recording to March 1930. The title of the embedded video gives 1929, which the site’s editor corrects in the comments.",
         "researchNoteType": "date_assessment",
         "accessDate": "2026-10-25"
@@ -1312,9 +1312,9 @@ AUDITED_RECORDING_CITATIONS = {
     "SRC0007": "Victor Silvester and His Ballroom Orchestra. “Someone to Care for Me” / “My Day Begins and Ends with You.” Parlophone A6766, Australian pressing, 10-inch 78 rpm shellac disc. Discogs release 28032108, dated 1937 in the catalogue.",
     "SRC0493": "Jazzorchester John Morris, with vocal refrain by Erik Garell. “Ich weiß, daß du einst meinen Mund vergißt” (2216), music by K. M. May and Dr. B. Kaper, words by Fr. Rotter and K. Brüll / “Du lieber Geiger, spiel einen Tango für mich” (2222), music by Dr. B. Kaper and German, words by Fritz Rotter. Both from Seitensprünge. Adler Electro, Bestell-Nr. 5713, 10-inch 78 rpm shellac disc, Germany, n.d. Discogs release 2950735; photographs of both labels.",
     "SRC0553": "Hermann Bick and Dr. Kaper (two pianos). “Song is ended” / “唄ひ終わりて.” Boston; music credited to Berlin. Polydor 10237-B, label matrix 1774 BK, manufactured in Japan by Nippon Polydor Chikuonki Co., Ltd., Tokio, n.d. Label reproduced in the YouTube transfer published by 梅園 真澄, 25 June 2026.",
-    "SRC0736": "Orkiestra teatru „Perskie Oko”, conducted by Z. Wiehler. “A zresztą… niech pan zadzwoni.” Shimmy. Syrena Grand Record, no. 17921. Transfer from a privately held disc published by Stare Melodie on YouTube, 10 April 2025.",
-    "SRC0737": "Orkiestra teatru „Perskie Oko”, conducted by Z. Wiehler. “Jak się da, to się zrobi!” Shimmy. Syrena Grand Record, no. 17919. Transfer from a privately held disc published by Stare Melodie on YouTube, 9 April 2025.",
-    "SRC0745": "HeadHunter131, uploader. “Siegfried Arno: Ach Otto Otto!” YouTube audio reference, uploaded 11 August 2008.",
+    "SRC0736": "Orkiestra teatru “Perskie Oko”, conducted by Z. Wiehler. “A zresztą… niech pan zadzwoni.” Shimmy. Syrena Grand Record, no. 17921. Transfer from a privately held disc published by Stare Melodie on YouTube, 10 April 2025.",
+    "SRC0737": "Orkiestra teatru “Perskie Oko”, conducted by Z. Wiehler. “Jak się da, to się zrobi!” Shimmy. Syrena Grand Record, no. 17919. Transfer from a privately held disc published by Stare Melodie on YouTube, 9 April 2025.",
+    "SRC0745": "HeadHunter131, uploader. “Siegfried Arno: Ach Otto Otto!” Audio on YouTube, uploaded 11 August 2008.",
     "SRC0314": "“The Duchess Has a Twinkle in Her Eye.” Stage performance attributed to Christoph Wagner-Trenkwitz with Ensemble Albero Verde, in Die letzte Nacht at Theater und Kabarett “Die Hölle”, Theater an der Wien, 2014. Video published by jerzabinka on YouTube, 29 March 2019.",
     "SRC0693": "Richard Tauber with the Odeon Künstlerorchester, conducted by Frieder Weissmann. “Die grosse Attraktion: Du warst mir ein Roman.” Track on The Richard Tauber Collection, vol. 12: Film Songs (Recordings 1928–1932). Jube Classic, digital release, 2 July 2013. Distributed to YouTube by Naxos Digital Services.",
     "SRC0761": "Jan Kiepura with the Odeon symphony orchestra. “Signorina, Signorina”, from Zdobyć cię muszę; label credit “B. Kaper, W. Jurmann, M. Halicz”. Sung in Polish. Odeon O.236842 b, printed number 137013, n.d. Disc label shown in the YouTube transfer published by andrzej2392.",
@@ -1350,9 +1350,9 @@ AUDITED_RECORDING_CITATIONS = {
     "SRC0712": "Tanzorchester J. Geiger, refrain sung by Hans Rotter. “Du bist verrückt, mein Schatz, du denkst an Liebe.” Lied und foxtrot; label credits music and text to Fritz Rotter and Dr. B. Kaper. Novaphon Electro Record B 4051, made in Austria, n.d.; matrix 2647 identified in Discographie der österreichischen Populärmusik. Flexible disc, Radiomuseum Hardthausen / Schallarchiv; filmed-label transfer on YouTube.",
     "SRC0718": "Jack Hylton und sein Orchester, refrain sung by Siegfried Arno. “Das verliebte Orchester.” Fox-trot; label credits text and music to Fritz Rotter and Dr. B. Kaper. Electrola E.G. 2259, label number 60-1496; recorded 11 March 1931, issue date not established. Shellac disc, Radiomuseum Hardthausen / Schallarchiv; filmed-label transfer on YouTube.",
     "SRC0724": "Karkoff-Orchester mit Refraingesang. “In der Laubenkolonie.” Foxtrot from the sound film In der Laubenkolonie; label credit “(Kaper)”. Derby D.O. 5710 a, marked “Nur für Deutschland”, n.d. Shellac disc, Radiomuseum Hardthausen / Schallarchiv; filmed-label transfer on YouTube.",
-    "SRC0715": "“Ich hab’ heut grad Geburtstag.” YouTube audio reference published by Jan van den Belt on 24 June 2011. The upload identifies Theo Mackeben mit seinem Jazz-Orchester and Walter Jurmann as refrain singer.",
+    "SRC0715": "“Ich hab’ heut grad Geburtstag.” Audio on YouTube, published by Jan van den Belt on 24 June 2011. The upload identifies Theo Mackeben mit seinem Jazz-Orchester and Walter Jurmann as refrain singer.",
     "SRC0727": "“Ich steh im Schnee und wart auf dich.” YouTube audio reference published by Brillantspecial, presented by the uploader as Gloria-Tanz-Orchester mit Refraingesang.",
-    "SRC0738": "“Zgaś lampę!” Shimmy. YouTube audio reference published by jurek46pink; the upload identifies Henryk Gold and his ensemble.",
+    "SRC0738": "“Zgaś lampę!” Shimmy. Audio on YouTube, published by jurek46pink; the upload identifies Henryk Gold and his ensemble.",
     "SRC0790": "“Du liebst mich nicht mehr.” Slow-fox. YouTube transfer published by Radiomuseum Hardthausen; the uploader identifies Tanz-Orchester Dajos Béla, reports a Berlin recording in 1932 and gives the music credit “Bob Henders”.",
     "SRC0713": "Marek Weber und sein Orchester, with vocal refrain. “Du bist in meinem Leben die erste Sensation.” Tango; label credits Jurmann and Kaper, with words by Fritz Rotter. Electrola E.G. 2508, label number 60-1903. Disc label shown in the YouTube transfer published by Brillantspecial; the uploader identifies the vocalist as John Hendrik.",
     "SRC0719": "Ilja Livschakoff Tanzorchester. “Ein Lied aus meiner Heimat.” Slowfox from Melodie der Liebe. YouTube transfer; the uploader identifies Polydor 24604, matrix 4735 BD VII, and reports a Berlin recording session around May 1932.",
