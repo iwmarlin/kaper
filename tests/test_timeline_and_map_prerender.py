@@ -27,7 +27,7 @@ class TimelinePrerenderTests(unittest.TestCase):
             self.page.count('class="timeline-entry timeline-entry--milestone'),
             int(count.group(1)),
         )
-        self.assertIn(f"{self.index['count']} published events", self.page)
+        self.assertIn(f"{self.index['count']} dated events", self.page)
         self.assertNotIn("Loading", self.page)
 
     def test_the_milestone_selection_is_stated_by_the_records(self) -> None:

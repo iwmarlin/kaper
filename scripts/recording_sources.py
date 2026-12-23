@@ -172,7 +172,7 @@ AUDITED_DIGITAL_AUDIO_FIELDS: dict[str, dict[str, Any]] = {
         "date": "2021-05-06",
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
-        "researchNote": "WaterTower Music names the track as an outtake from A Day at the Races and a “2006 Remaster”, with Allan Jones, Georgie Stoll and Maurice DePackh. The notice ℗ 1937 gives the year of the recording. The date given is that of the YouTube upload, 6 May 2021.",
+        "researchNote": "WaterTower Music names the track as an outtake from A Day at the Races and a “2006 Remaster”, with Allan Jones, Georgie Stoll and Maurice DePackh. The release carries the notice ℗ 1937 but no date of recording. The date given is that of the YouTube upload, 6 May 2021.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26"
     },

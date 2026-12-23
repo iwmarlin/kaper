@@ -1,4 +1,4 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=9f0ff41ed7";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=587d95e9eb";
 import {
   debounce,
   humanize,
@@ -12,15 +12,15 @@ import {
   periodValues,
   registerImageDerivatives,
   renderError,
-} from "./core.js?v=9f0ff41ed7";
-import { createCatalogueFilters } from "./catalogue-filters.js?v=9f0ff41ed7";
+} from "./core.js?v=587d95e9eb";
+import { createCatalogueFilters } from "./catalogue-filters.js?v=587d95e9eb";
 import {
   GROUP_LABELS,
   GROUP_ORDER,
   eventGroup,
   renderTimeline,
   sortEvents,
-} from "./timeline-view.js?v=9f0ff41ed7";
+} from "./timeline-view.js?v=587d95e9eb";
 
 registerImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("timeline");
@@ -61,7 +61,7 @@ function addOptions(select, values, labeler = humanize, preserveOrder = false) {
 try {
   const { records: timelineEvents } = await loadSiteIndex("timeline");
   if (totalLabelTarget) {
-    totalLabelTarget.textContent = `${timelineEvents.length} published ${timelineEvents.length === 1 ? "event" : "events"}`;
+    totalLabelTarget.textContent = `${timelineEvents.length} dated ${timelineEvents.length === 1 ? "event" : "events"}`;
   }
   addOptions(
     controls.category,

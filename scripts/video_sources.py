@@ -11,7 +11,7 @@ from typing import Any
 
 AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
     "SRC0314": {
-        "fullCitation": "“The Duchess Has a Twinkle in Her Eye.” Modern stage performance attributed to Christoph Wagner-Trenkwitz with Ensemble Albero Verde in Die letzte Nacht, Theater und Kabarett “Die Hölle”, Theater an der Wien, 2014. YouTube video, 1:51, published by jerzabinka, 2019-03-29.",
+        "fullCitation": "“The Duchess Has a Twinkle in Her Eye.” Stage performance by Christoph Wagner-Trenkwitz with Ensemble Albero Verde in Die letzte Nacht, Theater und Kabarett “Die Hölle”, Theater an der Wien, 2014. YouTube video, 1:51, published by jerzabinka, 29 March 2019.",
         "creator": "jerzabinka (YouTube channel)",
         "repository": "YouTube",
         "publication": "YouTube",
@@ -24,7 +24,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "online_video_source"
     },
     "SRC0315": {
-        "fullCitation": "“Wenn mich Männer betrügen.” Film excerpt attributed to Brigitte Helm in Alraune (1930). YouTube video, 2:28, published by D. Musikkoffer, 2025-01-23.",
+        "fullCitation": "“Wenn mich Männer betrügen.” Excerpt from Alraune (1930), with Brigitte Helm. YouTube video, 2:28, published by D. Musikkoffer, 23 January 2025.",
         "creator": "D. Musikkoffer (YouTube channel)",
         "repository": "YouTube",
         "publication": "YouTube",
@@ -37,7 +37,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "online_video_source"
     },
     "SRC0316": {
-        "fullCitation": "“Heut’ bin ich gut aufgelegt.” Film excerpt attributed to Willy Fritsch and Rosy Barsony in Ein toller Einfall (1932). YouTube video, 1:25, published by Alparfan, 2013-08-23.",
+        "fullCitation": "“Heut’ bin ich gut aufgelegt.” Excerpt from Ein toller Einfall (1932), with Willy Fritsch and Rosy Barsony. YouTube video, 1:25, published by Alparfan, 23 August 2013.",
         "creator": "Alparfan (YouTube channel)",
         "repository": "YouTube",
         "publication": "YouTube",
@@ -50,7 +50,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "online_video_source"
     },
     "SRC0317": {
-        "fullCitation": "Les nuits moscovites (1934), directed by Alexis Granowsky. Feature-length French film access copy with English subtitles. YouTube video, 93:39, published by Einstein-Stefan Encounters | Time Hopping Travel, 2021-11-21.",
+        "fullCitation": "Les nuits moscovites (1934), directed by Alexis Granovsky. Complete film in French, with English subtitles. YouTube video, 93:39, published by Einstein-Stefan Encounters | Time Hopping Travel, 21 November 2021.",
         "creator": "Einstein-Stefan Encounters | Time Hopping Travel (YouTube channel)",
         "repository": "YouTube",
         "publication": "YouTube",
@@ -60,12 +60,12 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-26",
         "researchNote": "The French film in full, with its opening titles and closing FIN frame and with English subtitles; running time 1:33:39. The upload gives the English title, but this is not the British film Moscow Nights (1935). The copy has not been compared with an archive print. The date given is that of the YouTube upload.",
         "researchNoteType": "evidence_note",
-        "title": "Les nuits moscovites (1934) — feature-length access copy, YouTube",
-        "shortCitation": "YouTube, Les nuits moscovites (1934), French film access copy",
+        "title": "Les nuits moscovites (1934) — complete film, YouTube",
+        "shortCitation": "YouTube, Les nuits moscovites (1934), complete film",
         "sourceType": "online_video_source"
     },
     "SRC0318": {
-        "fullCitation": "“Così, cosa.” Musical-number excerpt from A Night at the Opera (MGM, 1935); the upload title names Allan Jones, Chico Marx and Harpo Marx. YouTube video, 3:24, published by Asier Varela, 2013-07-27.",
+        "fullCitation": "“Così, cosa.” Excerpt from A Night at the Opera (MGM, 1935); the upload title names Allan Jones, Chico Marx and Harpo Marx. YouTube video, 3:24, published by Asier Varela, 27 July 2013.",
         "creator": "Asier Varela (YouTube channel)",
         "repository": "YouTube",
         "publication": "YouTube",
@@ -78,7 +78,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "online_video_source"
     },
     "SRC0319": {
-        "fullCitation": "“San Francisco.” Edited film-excerpt presentation attributed to Jeanette MacDonald in San Francisco (MGM, 1936), with a soundtrack described by the uploader as restored and sweetened. YouTube video, 3:39, published by Allan Fisch, 2014-05-31.",
+        "fullCitation": "“San Francisco.” Edited excerpts from San Francisco (MGM, 1936), with Jeanette MacDonald; the uploader describes the soundtrack as restored and sweetened. YouTube video, 3:39, published by Allan Fisch, 31 May 2014.",
         "creator": "Allan Fisch (YouTube channel)",
         "repository": "YouTube",
         "publication": "YouTube",
@@ -91,7 +91,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "online_video_source"
     },
     "SRC0320": {
-        "fullCitation": "“All God’s Chillun Got Rhythm.” Musical-number excerpt from A Day at the Races (MGM, 1937). YouTube video, 3:28, published by Sunday Hop, 2024-12-29.",
+        "fullCitation": "“All God’s Chillun Got Rhythm.” Excerpt from A Day at the Races (MGM, 1937). YouTube video, 3:28, published by Sunday Hop, 29 December 2024.",
         "creator": "Sunday Hop (YouTube channel)",
         "repository": "YouTube",
         "publication": "YouTube",
@@ -104,7 +104,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "online_video_source"
     },
     "SRC0321": {
-        "fullCitation": "“Swing, Mister Mendelssohn.” Film excerpt attributed to Judy Garland in Everybody Sing (MGM, 1938). YouTube video, 2:58, published by Ohujapaksu, 2013-04-14.",
+        "fullCitation": "“Swing, Mister Mendelssohn.” Excerpt from Everybody Sing (MGM, 1938), with Judy Garland. YouTube video, 2:58, published by Ohujapaksu, 14 April 2013.",
         "creator": "Ohujapaksu (YouTube channel)",
         "repository": "YouTube",
         "publication": "YouTube",
@@ -117,7 +117,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "online_video_source"
     },
     "SRC0555": {
-        "fullCitation": "“1930s Metro-Goldwyn-Mayer Studios.” Contextual montage; reel 7072, TC 07:28:38–07:28:59. YouTube video, 0:22, published by My Footage, 2010-06-03.",
+        "fullCitation": "“1930s Metro-Goldwyn-Mayer Studios.” Montage of period footage; reel 7072, TC 07:28:38–07:28:59. YouTube video, 0:22, published by My Footage, 3 June 2010.",
         "creator": "My Footage (YouTube channel)",
         "repository": "YouTube",
         "publication": "YouTube",
@@ -130,7 +130,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "online_video_source"
     },
     "SRC0733": {
-        "fullCitation": "“Adieu, es ist zu schön, um wahr zu sein.” Edited presentation of Alfred Piccaver and scenes attributed to Abenteuer am Lido (1933), compiled by Rádio Educativa Mensagem. YouTube video, 3:43, published by RADIOSANTOS (REM), 2017-10-29.",
+        "fullCitation": "“Adieu, es ist zu schön, um wahr zu sein.” Montage of Alfred Piccaver and scenes said to be from Abenteuer am Lido (1933), compiled by Rádio Educativa Mensagem. YouTube video, 3:43, published by RADIOSANTOS (REM), 29 October 2017.",
         "creator": "RADIOSANTOS (REM) (YouTube channel)",
         "repository": "YouTube",
         "publication": "YouTube",
@@ -144,7 +144,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "online_video_source"
     },
     "SRC0791": {
-        "fullCitation": "“Du bist der Mann, der den Frauen gefällt” / “Ich suche einen, der mir allein gehört.” Excerpt from Ein toller Einfall (1932), attributed by the uploader to Willy Fritsch, Ellen Schwanneke and Rosy Barsony; music credited to Walter Jurmann and Bronislaw Kaper. YouTube video, 3:04, published by Alparfan, 2015-03-20.",
+        "fullCitation": "“Du bist der Mann, der den Frauen gefällt” / “Ich suche einen, der mir allein gehört.” Excerpt from Ein toller Einfall (1932), with, according to the uploader, Willy Fritsch, Ellen Schwanneke and Rosy Barsony; music credited to Walter Jurmann and Bronislaw Kaper. YouTube video, 3:04, published by Alparfan, 20 March 2015.",
         "creator": "Alparfan (YouTube channel)",
         "repository": "YouTube",
         "publication": "YouTube",
@@ -157,7 +157,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "online_video_source"
     },
     "SRC0809": {
-        "fullCitation": "“Down on Melody Farm.” Film excerpt attributed to Judy Garland in Everybody Sing (MGM, 1938). YouTube video, 3:41, published by TheJudyRoomVideos, 2022-02-13.",
+        "fullCitation": "“Down on Melody Farm.” Excerpt from Everybody Sing (MGM, 1938), with Judy Garland. YouTube video, 3:41, published by TheJudyRoomVideos, 13 February 2022.",
         "creator": "TheJudyRoomVideos (YouTube channel)",
         "repository": "YouTube",
         "publication": "YouTube",
@@ -176,7 +176,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "online_video_source"
     },
     "SRC0322": {
-        "fullCitation": "filmportal.de / DFF. Alraune (1929/1930), opening excerpt, listed runtime 06:58. Digitized by DFF – Deutsches Filminstitut & Filmmuseum in 2021 under the Förderprogramm Filmerbe (FFE); posted 2023-02-17.",
+        "fullCitation": "filmportal.de / DFF. Alraune (1929/1930), opening excerpt, 6:58. Digitized by DFF – Deutsches Filminstitut & Filmmuseum in 2021 under the Förderprogramm Filmerbe (FFE); posted 17 February 2023.",
         "creator": "DFF – Deutsches Filminstitut & Filmmuseum; filmportal.de / DFF (access platform)",
         "date": "2021",
         "dateRole": "digitization",
@@ -187,7 +187,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "online_video_source"
     },
     "SRC0323": {
-        "fullCitation": "filmportal.de / DFF. Ein toller Einfall (1932), opening excerpt, listed runtime 08:49. Digitized by Friedrich-Wilhelm-Murnau-Stiftung in 2023 under the Förderprogramm Filmerbe (FFE); posted 2025-10-16.",
+        "fullCitation": "filmportal.de / DFF. Ein toller Einfall (1932), opening excerpt, 8:49. Digitized by Friedrich-Wilhelm-Murnau-Stiftung in 2023 under the Förderprogramm Filmerbe (FFE); posted 16 October 2025.",
         "creator": "Friedrich-Wilhelm-Murnau-Stiftung; filmportal.de / DFF (access platform)",
         "date": "2023",
         "dateRole": "digitization",
@@ -198,7 +198,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "online_video_source"
     },
     "SRC0324": {
-        "fullCitation": "filmportal.de / DFF. Melodie der Liebe (1932), opening excerpt, listed runtime 08:31. Digitized by DFF – Deutsches Filminstitut & Filmmuseum in 2024 under the Förderprogramm Filmerbe (FFE); posted 2025-12-12.",
+        "fullCitation": "filmportal.de / DFF. Melodie der Liebe (1932), opening excerpt, 8:31. Digitized by DFF – Deutsches Filminstitut & Filmmuseum in 2024 under the Förderprogramm Filmerbe (FFE); posted 12 December 2025.",
         "creator": "DFF – Deutsches Filminstitut & Filmmuseum; filmportal.de / DFF (access platform)",
         "date": "2024",
         "dateRole": "digitization",
@@ -209,7 +209,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "sourceType": "online_video_source"
     },
     "SRC0325": {
-        "fullCitation": "filmportal.de / DFF. Kind, ich freu’ mich auf Dein Kommen (1933), opening excerpt, listed runtime 07:02. Digitized by Friedrich-Wilhelm-Murnau-Stiftung in 2022 under the Förderprogramm Filmerbe (FFE); posted 2024-05-10.",
+        "fullCitation": "filmportal.de / DFF. Kind, ich freu’ mich auf Dein Kommen (1933), opening excerpt, 7:02. Digitized by Friedrich-Wilhelm-Murnau-Stiftung in 2022 under the Förderprogramm Filmerbe (FFE); posted 10 May 2024.",
         "creator": "Friedrich-Wilhelm-Murnau-Stiftung; filmportal.de / DFF (access platform)",
         "date": "2022",
         "dateRole": "digitization",

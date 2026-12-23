@@ -168,7 +168,7 @@ process.stdout.write(JSON.stringify({
     markup: timelineView.markup,
     countHtml: timelineView.countHtml,
     shown: timelineView.shown,
-    totalLabel: `${timelineEvents.length} published ${timelineEvents.length === 1 ? "event" : "events"}`,
+    totalLabel: `${timelineEvents.length} dated ${timelineEvents.length === 1 ? "event" : "events"}`,
   },
   places: { markup: placeList, shown: placeRecords.length },
   home: {
