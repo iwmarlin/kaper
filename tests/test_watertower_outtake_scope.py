@@ -21,7 +21,7 @@ class WaterTowerOuttakeScopeTests(unittest.TestCase):
                          ("2021-05-06", "digital_publication", "confirmed"))
         self.assertIn("2006 Remaster", s["fullCitation"])
         self.assertIn("℗ 1937", s["fullCitation"])
-        self.assertIn("gives the year of the recording", s["researchNote"])
+        self.assertIn("no date of recording", s["researchNote"])
         self.assertIn("“2006 Remaster”", s["researchNote"])
         self.assertEqual(normalized_source(s), s)
         self.assertEqual(normalized_source(dict(s, date="2006", dateRole="issue")), s)
