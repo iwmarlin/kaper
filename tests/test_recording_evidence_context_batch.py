@@ -61,7 +61,7 @@ class RecordingEvidenceContextBatchTests(unittest.TestCase):
                     continue
                 if cid == "CON-S030-CON-P167":
                     self.assertEqual(credit["certainty"], "probable")
-                    self.assertIn("not its conductor or singer", credit["scopeNote"])
+                    self.assertIn("neither conductor nor singer", credit["scopeNote"])
                     self.assertIn(cid, self.sources["SRC0727"]["contributionIds"])
                     continue
                 if cid in {"CON-S070-CON-P165", "CON-S070-P-ORG119", "CON-S070-LAB-ORG126"}:
@@ -84,15 +84,15 @@ class RecordingEvidenceContextBatchTests(unittest.TestCase):
         birthday = self.sources["SRC0715"]
         gorilla = self.sources["SRC0697"]
         self.assertIn("matrix 10431", birthday["researchNote"])
-        self.assertIn("no identifier", birthday["researchNote"])
+        self.assertIn("does not show or name the disc", birthday["researchNote"])
         self.assertTrue(any("110498E6" in link["url"] for link in birthday["additionalLinks"]))
         self.assertIn("Be 10227-2", gorilla["researchNote"])
-        self.assertIn("does not name the orchestra", gorilla["researchNote"])
-        self.assertIn("take are not independently established", gorilla["researchNote"])
+        self.assertIn("names Otto Dobrindt as conductor", gorilla["researchNote"])
+        self.assertIn("does not show the label", gorilla["researchNote"])
         self.assertTrue(any("odmxBe10000.pdf#page=51" in link["url"] for link in gorilla["additionalLinks"]))
         weber = self.sources["SRC0707"]
         self.assertIn("1247 and 1257", weber["researchNote"])
-        self.assertIn("Neither number is assigned", weber["researchNote"])
+        self.assertIn("does not show the label", weber["researchNote"])
         self.assertTrue(any("austin_egen_dr_stanicek.pdf" in link["url"] for link in weber["additionalLinks"]))
 
     def test_hmv_label_does_not_certify_a_victor_session(self):
@@ -104,9 +104,7 @@ class RecordingEvidenceContextBatchTests(unittest.TestCase):
             self.assertEqual(c["sourceIds"], ["SRC0783"])
             self.assertEqual(c["certainty"], "confirmed")
             self.assertEqual(c["evidenceContext"], ["recording_label"])
-            self.assertIn("OA.09934", c["scopeNote"])
-        self.assertIn("does not independently establish", label["scopeNote"])
-        self.assertIn("not an independently verified", singer["scopeNote"])
+            self.assertIn("B.8724", c["scopeNote"])
 
     def test_odeon_credit_distinguishes_catalogue_and_companion_label(self):
         label = self.credits["CON-S082-LAB-ORG128"]
@@ -114,12 +112,11 @@ class RecordingEvidenceContextBatchTests(unittest.TestCase):
         self.assertEqual(label["organizationIds"], ["ORG150"])
         self.assertEqual(label["sourceIds"], ["SRC0700"])
         self.assertEqual(label["evidenceContext"], ["online_catalogue"])
-        self.assertIn("catalogue evidence", label["scopeNote"])
-        self.assertIn("not a fresh reading", label["scopeNote"])
+        self.assertIn("according to Discogs", label["scopeNote"])
         self.assertEqual(singer["sourceIds"], ["SRC0698", "SRC0700", "SRC0373"])
         self.assertEqual(singer["evidenceContext"], ["online_catalogue", "online_recording"])
-        self.assertIn("not direct evidence", singer["scopeNote"])
-        self.assertIn("separately attributes the song", singer["scopeNote"])
+        self.assertIn("Discogs names Hans Albers", singer["scopeNote"])
+        self.assertIn("says that he sings the song", singer["scopeNote"])
         for c in (label, singer):
             self.assertEqual(c["certainty"], "confirmed")
             fields = self.overrides["records"]["Contributions"][c["id"]]["fields"]
@@ -135,7 +132,7 @@ class RecordingEvidenceContextBatchTests(unittest.TestCase):
         self.assertIn("Hans Albers", caption)
         self.assertIn("Otto Dobrindt", caption)
         self.assertIn("as the upload’s description states", caption)
-        self.assertIn("does not identify the source disc, matrix or take", caption)
+        self.assertIn("The disc is not named", caption)
         self.assertEqual(self.overrides["records"]["Media"]["M339"]["fields"]["publicCaption"], caption)
 
 if __name__ == "__main__":

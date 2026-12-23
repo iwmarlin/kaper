@@ -69,9 +69,9 @@ PRERENDERED_RELATION_SECTIONS = {
     "person": {
         # Works and the citations that support each credit are one section on
         # the person card: the work is stated once and its evidence follows it.
-        "workIds": "Documented works and their evidence",
+        "workIds": "Works and their sources",
         "timelineEventIds": "Documented chronology",
-        "contributionIds": "Documented works and their evidence",
+        "contributionIds": "Works and their sources",
     },
     "organization": {
         # The company's side of the imprint relation is a section; the label's

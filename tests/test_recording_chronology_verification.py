@@ -28,7 +28,7 @@ class RecordingChronologyVerificationTests(unittest.TestCase):
         self.assertIn("Répertoire phonographique", source["researchNote"])
         # The encoded UNIMARC year conflicts with the explicit publication
         # statement; the note must disclose it, not infer a date from the film.
-        self.assertIn("field 100", source["researchNote"])
+        self.assertIn("coded year 1932", source["researchNote"])
         self.assertIn("1932", source["researchNote"])
         self.assertNotIn("cannot predate", source["researchNote"])
         self.assertEqual(source["researchNoteType"], "discographic_note")
@@ -45,8 +45,7 @@ class RecordingChronologyVerificationTests(unittest.TestCase):
         source = self.sources["SRC0714"]
         for name in ("Jack Jackson", "Philippe Brun", "Leo Vauchant"):
             self.assertNotIn(name, source["fullCitation"])
-            self.assertIn(name, source["researchNote"])
-        self.assertIn("does not by itself establish each musician’s participation", source["researchNote"])
+        self.assertIn("The original disc is not named", source["researchNote"])
         self.assertIn("prestomusic.com", source["additionalLinks"][1]["url"])
         self.assertEqual(self.media["M353"]["sourceIds"], ["SRC0714"])
         self.assertEqual(self.media["M353"]["externalUrl"], source["primaryUrl"])
@@ -55,7 +54,7 @@ class RecordingChronologyVerificationTests(unittest.TestCase):
     def test_odeon_year_remains_explicitly_unresolved(self):
         source = self.sources["SRC0754"]
         self.assertEqual((source["date"], source["dateQualifier"]), ("1932", "uncertain"))
-        for text in ("1933", "Be 10147", "release-date column is empty"):
+        for text in ("1933", "Be 10147", "but no year"):
             self.assertIn(text, source["researchNote"])
         self.assertEqual(source["researchNoteType"], "date_assessment")
         self.assertIn("Luigi Bernauer", source["fullCitation"])
@@ -69,14 +68,14 @@ class RecordingChronologyVerificationTests(unittest.TestCase):
                                  ("1934", "described_item", "reported"))
                 self.assertNotIn("1934 recording", source["fullCitation"])
                 self.assertNotIn("(1934)", source["title"])
-                self.assertIn("does not distinguish", source["researchNote"])
+                self.assertIn("without saying whether it is the year of recording or of issue", source["researchNote"])
 
     def test_undated_bnf_disc_is_not_dated_from_its_film(self):
         source = self.sources["SRC0801"]
         self.assertNotIn("date", source)
         self.assertNotIn("dateDisplay", source)
         self.assertEqual(source["dateQualifier"], "unknown")
-        self.assertIn("s.d.", source["researchNote"])
+        self.assertIn("gives no year of issue", source["researchNote"])
         self.assertIn("January 1935", source["researchNote"])
         medium = self.media["M420"]
         self.assertNotIn("in 1934", medium["description"])

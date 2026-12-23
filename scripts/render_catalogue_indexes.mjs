@@ -138,7 +138,7 @@ function homeFigures(glance) {
   const parts = [];
   if (total) {
     parts.push(qualified
-      ? `<strong>${numberFormat.format(total)}</strong> works, of which <strong>${qualified}</strong> carry a qualified attribution`
+      ? `<strong>${numberFormat.format(total)}</strong> works, of which <strong>${qualified}</strong> carry a probable or uncertain attribution`
       : `<strong>${numberFormat.format(total)}</strong> works`);
   }
   if (glance.span) parts.push(`documented <strong>${glance.span.start}–${glance.span.end}</strong>`);

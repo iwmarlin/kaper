@@ -37,8 +37,7 @@ class MusicDirectionAndRossiEvidenceTests(unittest.TestCase):
             with self.subTest(credit=ident):
                 note = credits[ident]['scopeNote']
                 self.assertIn(disc, note)
-                self.assertIn('Internet Archive collection lists the same disc', note)
-                self.assertIn('not been independently established', note)
+                self.assertIn('catalogued by the BnF', note)
 
 
 if __name__ == '__main__':

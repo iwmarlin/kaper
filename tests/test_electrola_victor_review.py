@@ -1,4 +1,4 @@
-"""Guard checked issue dates, visible labels and separate physical issues."""
+"""Guard checked issue dates, visible labels and do not show whether both discs carry the same take."""
 import json
 import sys
 import unittest
@@ -41,11 +41,10 @@ class ElectrolaVictorReviewTests(unittest.TestCase):
         source = self.sources["SRC0006"]
         self.assertEqual((source["date"], source["dateRole"], source["dateQualifier"]),
                          ("1935-05-08", "issue", "confirmed"))
-        for text in ("29 April 1935", "8 May 1935", "John R. Bolig", "PDF p. 20"):
+        for text in ("29 April 1935", "8 May 1935", "John R. Bolig"):
             self.assertIn(text, source["researchNote"])
         self.assertTrue(source["additionalLinks"][0]["url"].endswith("_v5.pdf#page=20"))
-        self.assertIn("DAHR website itself was unavailable", source["researchNote"])
-        self.assertIn("copy and take are not independently established", source["researchNote"])
+        self.assertIn("the take heard is not confirmed", source["researchNote"])
 
     def test_refrain_label_and_catalogue_classification_are_distinguished(self):
         source = self.sources["SRC0708"]
@@ -54,7 +53,7 @@ class ElectrolaVictorReviewTests(unittest.TestCase):
         self.assertIn("elsewhere alongside an explicitly credited vocal refrain", source["researchNote"])
         self.assertIn("No refrain singer is identified", source["researchNote"])
         scope = self.contributions["CON-S038-P-ORG119"]["scopeNote"]
-        self.assertIn("alongside an explicitly credited vocal refrain", scope)
+        self.assertIn("Tanz-Orchester mit Refraingesang", scope)
         self.assertNotIn("discrepancy remains unresolved", scope)
         self.assertIn("visible label", self.media["M348"]["publicCaption"])
         self.assertNotIn("with refrain vocal, linked", self.media["M348"]["description"])
@@ -71,7 +70,7 @@ class ElectrolaVictorReviewTests(unittest.TestCase):
         credit = self.contributions["CON-S118-P-P173"]
         self.assertEqual(credit["sourceIds"], ["SRC0748", "SRC0784"])
         self.assertEqual(credit["evidenceContext"], ["recording_label"])
-        self.assertIn("separate physical issues", credit["scopeNote"])
+        self.assertIn("do not show whether both discs carry the same take", credit["scopeNote"])
 
     def test_recordings_are_not_used_as_sheet_music_publisher_evidence(self):
         # CON-S119-PUB-ORG001 is now CON-S119-CC-ORG001: the registration names

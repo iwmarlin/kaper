@@ -30,7 +30,7 @@ class RecordingLabelAndSessionReviewTests(unittest.TestCase):
                 self.assertEqual((source["date"], source["dateRole"], source["dateQualifier"]),
                                  (year, "recording", "reported"))
         for sid, page in (("SRC0716", "926"), ("SRC0717", "736")):
-            self.assertIn(f"printed p. {page}", self.sources[sid]["researchNote"])
+            self.assertIn(f"p. {page}", self.sources[sid]["researchNote"])
             self.assertEqual(len(self.sources[sid]["additionalLinks"]), 1)
 
     def test_kristall_coupling_and_year_have_different_evidence(self):
@@ -40,7 +40,7 @@ class RecordingLabelAndSessionReviewTests(unittest.TestCase):
                 self.assertIn("Kristall 3098", source["title"])
                 self.assertNotIn("78", source["slug"])
                 self.assertIn("Best.-Nr. 3098", source["researchNote"])
-                self.assertIn("same physical copy", source["researchNote"])
+                self.assertIn("is the other side", source["researchNote"])
                 self.assertEqual((source["dateRole"], source["dateQualifier"]),
                                  ("recording", "reported"))
                 self.assertIn("Kristall 3098", self.media[mid]["publicCreditLine"])
@@ -67,7 +67,7 @@ class RecordingLabelAndSessionReviewTests(unittest.TestCase):
         self.assertEqual((source["dateRole"], source["dateQualifier"]), ("issue", "unknown"))
         self.assertIn("Australia", source["fullCitation"])
         self.assertIn("Be 9615", source["fullCitation"])
-        self.assertIn("patent dates", source["researchNote"])
+        self.assertIn("are those of patents", source["researchNote"])
         self.assertTrue(source["additionalLinks"][0]["url"].endswith("_itemimage.jpg"))
         self.assertNotIn("sound alone", self.media["M406"]["publicCaption"])
 

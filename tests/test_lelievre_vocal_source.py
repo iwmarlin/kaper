@@ -28,7 +28,7 @@ class LelievreVocalSourceTests(unittest.TestCase):
         credit = records('contributions')['CON-S112-L-P051']
         self.assertEqual(credit['certainty'], 'probable')
         self.assertIn('SRC0951', credit['sourceIds'])
-        self.assertIn('voice-and-piano entry does not list him', credit['scopeNote'])
+        self.assertIn('its entry for the voice-and-piano edition does not mention him', credit['scopeNote'])
 
 
 if __name__ == '__main__':

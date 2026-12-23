@@ -24,7 +24,7 @@ class FilmedLabelChronologyTests(unittest.TestCase):
         self.assertEqual((source["date"], source["dateRole"], source["dateQualifier"]),
                          ("1931", "issue", "reported"))
         self.assertIn("1930 photograph depicts Brioni and does not date the disc", source["researchNote"])
-        self.assertIn("without a newly established session date", source["researchNote"])
+        self.assertIn("does not date the disc", source["researchNote"])
 
     def test_novaphon_year_follows_the_correct_recording_group(self):
         source = self.sources["SRC0712"]
@@ -33,8 +33,8 @@ class FilmedLabelChronologyTests(unittest.TestCase):
         self.assertIn("pp. 53–54", source["researchNote"])
         self.assertIn("Wien, 1932", source["researchNote"])
         self.assertIn("matrix 2647", source["fullCitation"])
-        self.assertIn("supersedes the uploader’s approximate 1931 issue dating", source["researchNote"])
-        self.assertIn("no month or day is inferred", source["researchNote"])
+        self.assertIn("The uploader gives about 1931", source["researchNote"])
+        self.assertIn("“Wien, 1932”", source["researchNote"])
         self.assertTrue(source["additionalLinks"][0]["url"].endswith("discographie_oesterreich.pdf#page=53"))
 
     def test_hylton_date_is_a_session_not_a_commercial_release(self):
@@ -51,8 +51,8 @@ class FilmedLabelChronologyTests(unittest.TestCase):
                          ("1930-10", "described_item", "uncertain"))
         self.assertIn("1930-10-?", source["researchNote"])
         self.assertIn("..6 RB2", source["researchNote"])
-        self.assertIn("neighbouring rows", source["researchNote"])
-        self.assertIn("not expanded", source["researchNote"])
+        self.assertIn("whether this is the date of recording or of issue", source["researchNote"])
+        self.assertIn("1930-10-?", source["researchNote"])
 
     def test_normalization_repairs_legacy_dates_and_is_idempotent(self):
         for sid in REVIEWED:

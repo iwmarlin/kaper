@@ -51,8 +51,8 @@ class DirectorCreditEvidenceTest(unittest.TestCase):
         contributions = records('contributions')
         sources = records('sources')
         goulding = contributions['CON-F047-D-P082']
-        self.assertIn('initial 1936 production', goulding['scopeNote'])
-        self.assertIn('some earlier footage may have been included', goulding['scopeNote'])
+        self.assertIn('first version of the film in 1936', goulding['scopeNote'])
+        self.assertIn('some of the earlier footage may have been kept', goulding['scopeNote'])
         for credit_id in ('CON-F047-D-P070', 'CON-F047-D-P082'):
             self.assertIn('SRC0949', contributions[credit_id]['sourceIds'])
             self.assertIn(credit_id, sources['SRC0949']['contributionIds'])
@@ -60,8 +60,8 @@ class DirectorCreditEvidenceTest(unittest.TestCase):
     def test_qualified_director_credit_is_visible_on_person_and_work(self):
         person = (ROOT / 'records/person/P082/index.html').read_text()
         work = (ROOT / 'records/work/W-F047/index.html').read_text()
-        self.assertIn('Directed the initial 1936 production', person)
-        self.assertIn('Directed the initial 1936 production', work)
+        self.assertIn('Directed the first version of the film in 1936', person)
+        self.assertIn('Directed the first version of the film in 1936', work)
 
 
 if __name__ == '__main__':

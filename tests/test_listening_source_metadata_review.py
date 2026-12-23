@@ -55,15 +55,14 @@ class ListeningSourceMetadataReviewTests(unittest.TestCase):
                                  (issue, "digital_publication", "confirmed"))
                 self.assertIn(upload, source["researchNote"])
                 self.assertRegex(source["researchNote"],
-                                 r"no (?:historical|original)|does not identify an original")
-                self.assertIn("matrix", source["researchNote"])
+                                 r"no original disc|not the original disc")
 
     def test_private_upload_dates_do_not_date_historical_sessions(self):
         for sid, date in (("SRC0763", "2007-12-10"), ("SRC0765", "2018-09-27")):
             source = self.sources[sid]
             self.assertEqual((source["date"], source["dateRole"]), (date, "digital_publication"))
             self.assertEqual(source["sourceType"], "online_audio_source")
-        self.assertIn("does not independently date", self.sources["SRC0763"]["researchNote"])
+        self.assertIn("is that of the film", self.sources["SRC0763"]["researchNote"])
         self.assertIn("has not been matched", self.media["M397"]["publicCaption"])
 
     def test_polish_signorina_is_identified_by_the_visible_label(self):
@@ -83,7 +82,7 @@ class ListeningSourceMetadataReviewTests(unittest.TestCase):
                          ("1933-10-03", "described_item", "reported"))
         self.assertIn("S.S.1728", source["fullCitation"])
         self.assertIn("[1934]", source["researchNote"])
-        self.assertIn("same physical pressing", source["researchNote"])
+        self.assertIn("without saying whether it is the date of recording or of issue", source["researchNote"])
         self.assertIn("Éditions Echo", source["researchNote"])
 
     def test_eleven_label_credits_and_label_organizations_are_linked_both_ways(self):
@@ -103,7 +102,7 @@ class ListeningSourceMetadataReviewTests(unittest.TestCase):
             self.assertNotIn("mediaIds", self.organizations[oid])
         self.assertEqual(sum(len(self.sources[sid]["contributionIds"])
                              for sid in ("SRC0761", "SRC0764")), 11)
-        self.assertIn("not the order of names alone", self.sources["SRC0761"]["researchNote"])
+        self.assertIn("without their roles", self.sources["SRC0761"]["researchNote"])
         # O.236842 also couples Ninon (S214), but the inspected photo is only
         # Signorina (S215). Identical neighbouring fields must not shift links.
         for cid in ("CON-S214-C-P009", "CON-S214-C-P077", "CON-S214-L-P156",
@@ -116,8 +115,8 @@ class ListeningSourceMetadataReviewTests(unittest.TestCase):
         self.assertEqual((source["date"], source["dateRole"]), ("2016-05-01", "digital_publication"))
         self.assertIn("Parlophon B 4502", source["fullCitation"])
         self.assertIn("printed number 38185", source["fullCitation"])
-        self.assertIn("not treated here as an independently verified matrix or take", source["researchNote"])
-        self.assertIn("uploader reports a Berlin recording in January 1930", source["researchNote"])
+        self.assertIn("the number 38185", source["researchNote"])
+        self.assertIn("The uploader reports a Berlin recording in January 1930", source["researchNote"])
         self.assertIn("Max Mensing", source["fullCitation"])
         credit = self.contributions["CON-S008-P-ORG134"]
         self.assertEqual(credit["certainty"], "confirmed")
@@ -138,8 +137,8 @@ class ListeningSourceMetadataReviewTests(unittest.TestCase):
         self.assertEqual(source["sourceType"], "recording_discographic_source")
         self.assertEqual((source["date"], source["dateRole"]),
                          ("2024-07-31", "digital_publication"))
-        for phrase in ("47019 B", "1444 1/2 WPP", "not independently transcribed",
-                       "1933", "18 October 1934", "exact take"):
+        for phrase in ("47019 B", "1444 1/2 WPP", "The uploader gives the matrix",
+                       "1933", "18 October 1934"):
             self.assertIn(phrase, source["researchNote"])
         self.assertIn("SRC0883", self.organizations["ORG067"]["sourceIds"])
         self.assertIn("SRC0883", self.organizations["ORG155"]["sourceIds"])
@@ -157,8 +156,8 @@ class ListeningSourceMetadataReviewTests(unittest.TestCase):
         source = self.sources["SRC0884"]
         note = source["researchNote"]
         self.assertEqual((source["date"], source["dateRole"]), ("2002", "publication"))
-        for phrase in ("18 October 1934", "28 September 1934", "separate compilation",
-                       "does not give a matrix number", "same recording or take"):
+        for phrase in ("18 October 1934", "28 September 1934", "on the compilation",
+                       "not known whether this is the same recording"):
             self.assertIn(phrase, note)
         self.assertEqual(source["additionalLinks"][0]["url"],
                          "https://catalogue.bnf.fr/ark:/12148/cb38342163g")

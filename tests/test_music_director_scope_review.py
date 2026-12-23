@@ -26,7 +26,7 @@ class MusicDirectorScopeReviewTests(unittest.TestCase):
                 self.assertEqual(credit["role"], "music_director")
                 self.assertEqual(credit["creditAsPrinted"], "Musikalische Leitung")
                 self.assertEqual(credit["scopeNote"],
-                                 "filmportal.de lists this person under “Musikalische Leitung” for the film.")
+                                 "Listed by filmportal.de under “Musikalische Leitung” (musical direction).")
                 self.assertEqual(len(credit["sourceIds"]), 1)
 
     def test_two_separate_filmportal_headings_are_not_collapsed_into_one(self):
@@ -37,7 +37,7 @@ class MusicDirectorScopeReviewTests(unittest.TestCase):
                 credit = credits[ident]
                 self.assertEqual(credit["creditAsPrinted"], "Musikalische Leitung")
                 self.assertIn(name, credit["scopeNote"])
-                self.assertIn("both “Musikalische Leitung” and “Musik-Bearbeitung”", credit["scopeNote"])
+                self.assertIn("both “Musikalische Leitung” (musical direction) and “Musik-Bearbeitung” (arrangement)", credit["scopeNote"])
 
     def test_verified_kaper_and_jurmann_credits_record_the_catalogue_heading(self):
         credits = records("contributions")

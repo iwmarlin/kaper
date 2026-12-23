@@ -27,7 +27,7 @@ class PortraitProvenanceConsistencyTests(unittest.TestCase):
         self.assertIn("ggbain.34250", source["fullCitation"])
         self.assertIn("49654681548", source["accessUrl"])
         self.assertIn("studio mark", source["researchNote"])
-        self.assertIn("not assumed to identify the individual", source["researchNote"])
+        self.assertIn("names Bain News Service as publisher", source["researchNote"])
         self.assertTrue(any("ggbain.34250" in link["url"] for link in source["additionalLinks"]))
         self.assertIn("L. Gutmann", self.media["M262"]["publicCreditLine"])
         self.assertIn("1920 and 1925", self.media["M262"]["rightsNote"])
@@ -41,7 +41,7 @@ class PortraitProvenanceConsistencyTests(unittest.TestCase):
         self.assertEqual(source["creator"], "Photographer unidentified")
         self.assertNotIn("Azeisler", source["fullCitation"])
         self.assertIn("uploader Azeisler", source["researchNote"])
-        self.assertIn("not as an established photographer credit", source["researchNote"])
+        self.assertIn("does not identify the photographer", source["researchNote"])
         self.assertEqual(normalized_source(dict(source, creator="Azeisler (file-page attribution)")), source)
         self.assertIn("Photographer unidentified", self.media["M248"]["publicCreditLine"])
         self.assertIn("uploader", self.media["M248"]["rightsNote"])
@@ -65,7 +65,7 @@ class PortraitProvenanceConsistencyTests(unittest.TestCase):
         source = self.sources["SRC0621"]
         self.assertEqual(source["creator"], "Academy of Motion Picture Arts and Sciences")
         self.assertIn("no individual photographer", source["researchNote"])
-        self.assertIn("attribution is retained", source["researchNote"])
+        self.assertIn("attributes the photograph to the Academy", source["researchNote"])
 
     def test_salter_title_keeps_the_approximation(self):
         self.assertIn("c. 1940s", self.media["M346"]["title"])

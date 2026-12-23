@@ -28,7 +28,7 @@ class RecordingFinalScopeReviewTests(unittest.TestCase):
                 self.assertEqual(overrides["records"]["Contributions"][cid]["fields"]["scopeNote"], c["scopeNote"])
         piano = credits["CON-O019-P-P009"]["scopeNote"]
         self.assertNotIn("Played the second piano", piano)
-        self.assertIn("does not specify", piano)
+        self.assertIn("does not say who played the first", piano)
         self.assertNotIn("published arrangement", piano)
         tauber = credits["CON-S009-P-P118"]["scopeNote"]
         self.assertIn("22 June 1929", tauber)
@@ -37,7 +37,7 @@ class RecordingFinalScopeReviewTests(unittest.TestCase):
         self.assertNotIn("oral history", tauber)
         bela = credits["CON-S057-P-ORG144"]["scopeNote"]
         self.assertIn("O-11768 b", bela)
-        self.assertIn("does not establish the recording location", bela)
+        self.assertIn("reads “Tanz-Orchester Dajos Béla”", bela)
         self.assertNotIn("in Berlin", bela)
 
 

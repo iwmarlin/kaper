@@ -91,7 +91,7 @@ class RecordingPublisherEvidenceTests(unittest.TestCase):
 
     def test_session_is_not_called_an_issue_in_the_conductor_credit(self):
         note = self.tables["contributions"]["CON-S116-CON-P009"]["scopeNote"]
-        self.assertIn("recording session", note)
+        self.assertIn("dates the session", note)
         self.assertNotIn("issued 7 November", note)
 
     def test_three_60_numbers_are_not_promoted_to_matrices(self):
@@ -108,7 +108,7 @@ class RecordingPublisherEvidenceTests(unittest.TestCase):
 
     def test_dolly_haas_description_does_not_assign_a_matrix_function(self):
         note = self.tables["sources"]["SRC0731"]["researchNote"]
-        self.assertIn("without identifying its function", note)
+        self.assertIn("the additional number 60-1853", note)
         self.assertNotIn("uploader calls", note)
 
     def test_normalization_preserves_all_reviewed_metadata(self):

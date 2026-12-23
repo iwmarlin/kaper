@@ -35,8 +35,8 @@ import {
   sourceTypePluralLabel,
   typeBadge,
   updateMeta,
-} from "./core.js?v=3967f3fb40";
-import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=3967f3fb40";
+} from "./core.js?v=9f0ff41ed7";
+import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=9f0ff41ed7";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -488,7 +488,7 @@ function contributionList(items, indexes, {
       // printed as written; the two values that named their sources by record
       // id rather than by name were rewritten before this line was added.
       const locator = String(item.evidenceLocator || "").trim();
-      return `<li data-contribution-role="${escapeHtml(item.role || "unresolved")}"><span><strong>${names.join(" · ") || escapeHtml(item.nameAsPrinted || "Unresolved contributor")}</strong>${printed}${note ? `<br><small>${linkRecordIds(note)}</small>` : ""}${locator ? `<br><small class="credit-locator">Attested at ${escapeHtml(locator)}</small>` : ""}</span><span>${typeBadge(item.role)} ${certainty}</span></li>`;
+      return `<li data-contribution-role="${escapeHtml(item.role || "unresolved")}"><span><strong>${names.join(" · ") || escapeHtml(item.nameAsPrinted || "Unresolved contributor")}</strong>${printed}${note ? `<br><small>${linkRecordIds(note)}</small>` : ""}${locator ? `<br><small class="credit-locator">Reference: ${escapeHtml(locator)}</small>` : ""}</span><span>${typeBadge(item.role)} ${certainty}</span></li>`;
     }).join("")}</ul>`;
 }
 
@@ -699,7 +699,7 @@ function seriesContentsSection(subtype, relations, work, indexes) {
     const creditHtml = entry.credit ? `<small>${escapeHtml(entry.credit)}</small>` : "";
     const statusHtml = target
       ? ""
-      : `<small class="series-contents__status">Listed in the documented series contents; no separately issued copy has been located.</small>`;
+      : `<small class="series-contents__status">Named in the contents of the series; no copy of its own has been found.</small>`;
     return `<li><span class="series-contents__entry">${titleHtml}${creditHtml}${statusHtml}</span></li>`;
   }).join("");
 
@@ -1063,7 +1063,7 @@ function documentGallery(media, allMedia, sourceIndex) {
         && pathMatches(item, path, fileName)
       ));
     const title = member?.title || `Gallery image ${index + 1}`;
-    const caption = member?.publicCaption || member?.description || `Image ${index + 1} of ${paths.length} in this documentary gallery.`;
+    const caption = member?.publicCaption || member?.description || `Image ${index + 1} of ${paths.length} in this gallery.`;
     const disclosure = member
       ? renderMediaDisclosure(member, related(member.sourceIds, sourceIndex), {
         compact: true,
@@ -1137,7 +1137,7 @@ function renderMedia(media, data, indexes) {
       main: [
         section("About this gallery", publicText(media.publicCaption, media.description)),
         section(`Gallery · ${galleryCount} images`, gallery, "record-section--gallery"),
-        section("Rights and attribution", '<div class="scope-note">Credit, source and rights information are provided with each individual image.</div>'),
+        section("Rights and attribution", '<div class="scope-note">Credit, source and rights are given with each image.</div>'),
         section("Related works", entityList(works, "work", (item) => [item.year, item.workType].filter(Boolean).join(" · ")), "", works.length),
         section("Timeline", entityList(events, "event", (item) => item.displayDate || item.dateStart), "", events.length),
         section("Places", entityList(places, "place", (item) => [item.city, item.country].filter(Boolean).join(", ")), "", places.length),
@@ -1307,16 +1307,16 @@ function renderPerson(person, data, indexes) {
     // panel, while the authority links took a section heading of their own for
     // three links.
     main: [
-      section("Life dates and evidence", dateEvidence),
+      section("Life dates and sources", dateEvidence),
       section(
-        "Authority and identity evidence",
+        "Names and authority records",
         authoritySources.length
-          ? `<p class="record-section__intro">Authority records supporting this identification.</p>${sourceList(authoritySources, { indexes })}`
+          ? `<p class="record-section__intro">Library authority records for this person.</p>${sourceList(authoritySources, { indexes })}`
           : "",
         "",
         authoritySources.length,
       ),
-      section("Pseudonyms and documented identities", progressiveList(identities, {
+      section("Pseudonyms and other names", progressiveList(identities, {
         className: "entity-list identity-list",
         label: "documented identities",
         renderItem: (item) => `<li><span><strong>${escapeHtml(item.variantName)}</strong>${item.publicNote ? `<br><small>${escapeHtml(item.publicNote)}</small>` : ""}</span>${typeBadge(item.variantType)}</li>`,
@@ -1324,8 +1324,8 @@ function renderPerson(person, data, indexes) {
       }), "", identities.length),
       ledger.items.length
         ? section(
-          "Documented works and their evidence",
-          `<p class="record-section__intro">Each work is followed by the citations that support this person\u2019s credit.</p>${ledger.list}`,
+          "Works and their sources",
+          `<p class="record-section__intro">Under each work are the sources for this person\u2019s credit.</p>${ledger.list}`,
           "record-section--credit-evidence",
           ledger.items.length,
         )
@@ -1348,10 +1348,10 @@ function renderPerson(person, data, indexes) {
       includeFullRightsNote: false,
       includeResolutionLabel: true,
     })}` : ""}${contentsRail([
-      { title: "Life dates and evidence", count: dateEvidence ? dateSources.length : 0 },
-      { title: "Authority and identity evidence", count: authoritySources.length },
-      { title: "Pseudonyms and documented identities", count: identities.length },
-      { title: "Documented works and their evidence", count: ledger.items.length },
+      { title: "Life dates and sources", count: dateEvidence ? dateSources.length : 0 },
+      { title: "Names and authority records", count: authoritySources.length },
+      { title: "Pseudonyms and other names", count: identities.length },
+      { title: "Works and their sources", count: ledger.items.length },
       { title: "Documented chronology", count: events.length },
       { title: "Sources linked directly to this person", count: sources.length },
     ], recordUrl("person", person.id))}`,
@@ -1613,8 +1613,8 @@ function organizationIsRepository(organization) {
 
 function organizationScopeNote(organization) {
   return organizationIsRepository(organization)
-    ? "A repository consulted by the archive. This record identifies the body that holds or serves the sources listed below; it is not a subject of the research, and carries no works or chronology of its own."
-    : "Organization links are induced from approved public records and their documented contributions.";
+    ? "A library, archive or collection used for this research. It holds or publishes the sources given here."
+    : "Works and events are listed here when a source connects them with this organization.";
 }
 
 // A record label and the company that manufactured for it are two records
@@ -1761,7 +1761,7 @@ const SOURCE_RESEARCH_NOTE_LABELS = {
   authority_note: "Authority note",
   date_assessment: "Date assessment",
   discographic_note: "Discographic note",
-  evidence_note: "Evidence recorded in this source",
+  evidence_note: "What this source shows",
   identity_assessment: "Identity assessment",
   object_context: "Object context",
   verification_note: "Verification note",
@@ -2086,7 +2086,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=3967f3fb40"),
+      import("./image-derivatives.js?v=9f0ff41ed7"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);

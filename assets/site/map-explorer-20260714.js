@@ -11,9 +11,9 @@ import {
   periodValues,
   recordUrl,
   renderError,
-} from "./core.js?v=3967f3fb40";
-import { createQueryState } from "./catalogue-filters.js?v=3967f3fb40";
-import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=3967f3fb40";
+} from "./core.js?v=9f0ff41ed7";
+import { createQueryState } from "./catalogue-filters.js?v=9f0ff41ed7";
+import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=9f0ff41ed7";
 import {
   eventCount,
   evidenceSummary,
@@ -21,7 +21,7 @@ import {
   placeListContent,
   precisionMeta,
   sortPlaces,
-} from "./map-places.js?v=3967f3fb40";
+} from "./map-places.js?v=9f0ff41ed7";
 
 mountSiteChrome("map");
 
@@ -174,7 +174,7 @@ function resetSelection({ syncUrl = true } = {}) {
   });
   selectionKicker.textContent = "Explore the map";
   selectionTitle.textContent = "Select a place";
-  selectionMeta.textContent = "Choose a marker or a place from the list to see its role in the archive.";
+  selectionMeta.textContent = "Choose a marker or a place from the list to see what happened there.";
   if (selectionFacts) selectionFacts.hidden = true;
   if (selectionNote) {
     selectionNote.textContent = "";
@@ -324,7 +324,7 @@ try {
       {
         pane: "historicalBasemap",
         opacity: 1,
-        alt: "Edward Stanford's 1926 political world map in Mercator projection",
+        alt: "Edward Stanford’s 1926 political world map in Mercator projection",
       },
     ).addTo(map);
     let historicalFallbackTried = false;

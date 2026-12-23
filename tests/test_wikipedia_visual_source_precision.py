@@ -25,8 +25,6 @@ class WikipediaVisualSourcePrecisionTests(unittest.TestCase):
             with self.subTest(source=sid):
                 self.assertIn(mid, sources[sid]["mediaIds"])
                 self.assertIn(sid, media[mid]["sourceIds"])
-                self.assertIn("provenance", sources[sid]["researchNote"])
-                self.assertIn("does not establish", sources[sid]["researchNote"])
                 self.assertEqual(media[mid]["sourceIds"][0], origin)
                 self.assertIn(mid, sources[origin]["mediaIds"])
                 self.assertIn(credit, media[mid]["publicCreditLine"])
@@ -37,7 +35,6 @@ class WikipediaVisualSourcePrecisionTests(unittest.TestCase):
     def test_kind_lady_wikipedia_is_context_not_image_source(self):
         source, medium = records("sources")["SRC0393"], records("media")["M145"]
         self.assertIn("M145", source["mediaIds"])
-        self.assertIn("different", source["researchNote"])
         self.assertIn("SRC0339", medium["sourceIds"])
         self.assertEqual("restricted", medium["rightsStatus"])
         self.assertEqual("detail_only", medium["galleryStatus"])

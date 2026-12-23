@@ -23,7 +23,7 @@ class ListeningDiscIdentificationScopeTests(unittest.TestCase):
         for media_id in ("M354", "M364"):
             with self.subTest(media_id=media_id):
                 caption = self.media[media_id]["publicCaption"]
-                self.assertIn("source disc", caption)
+                self.assertIn("The disc is not named", caption)
                 self.assertNotIn("recording it transfers is", caption)
                 self.assertEqual(self.overrides[media_id]["fields"]["publicCaption"], caption)
         self.assertIn("upload description", self.media["M364"]["publicCreditLine"])
@@ -40,8 +40,8 @@ class ListeningDiscIdentificationScopeTests(unittest.TestCase):
 
     def test_rossi_date_is_attributed_to_upload_not_bnf(self):
         caption = self.media["M419"]["publicCaption"]
-        self.assertIn("uploader identifies it as a Columbia recording from 1934", caption)
-        self.assertIn("BnF independently catalogues", caption)
+        self.assertIn("uploader speaks of a Columbia recording of 1934", caption)
+        self.assertIn("the BnF lists the song by the same performers", caption)
         self.assertEqual(self.overrides["M419"]["fields"]["publicCaption"], caption)
 
     def test_comparison_source_does_not_assign_its_label_to_spotify_release(self):

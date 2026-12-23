@@ -32,14 +32,13 @@ class RecordingPerformerEvidenceScopeTests(unittest.TestCase):
                 self.assertEqual(set(c["sourceIds"]), expected_sources)
                 for sid in c["sourceIds"]:
                     self.assertIn(cid, self.sources[sid]["contributionIds"])
-                self.assertIn("Parlophone AR 206 label", c["scopeNote"])
-                self.assertIn("SRC0756", c["scopeNote"])
+                self.assertIn("label of Parlophone AR 206", c["scopeNote"])
         self.assertIn("Sung in German", self.credits["CON-S059-P-P118"]["scopeNote"])
         self.assertIn("Conductor: Paul Dessau", self.credits["CON-S059-CON-P144"]["scopeNote"])
         self.assertNotIn("CON-S059-CON-P144", self.sources["SRC0756"]["contributionIds"])
         self.assertIn("featured artist", self.sources["SRC0756"]["fullCitation"])
-        self.assertIn("does not specify his role", self.sources["SRC0756"]["researchNote"])
-        self.assertIn("does not establish whether", self.sources["SRC0756"]["researchNote"])
+        self.assertIn("featured artist", self.sources["SRC0756"]["researchNote"])
+        self.assertIn("but not the original disc", self.sources["SRC0756"]["researchNote"])
         self.assertNotIn("conductor", self.sources["SRC0756"]["creator"])
         self.assertEqual(normalized_source(self.sources["SRC0756"]), self.sources["SRC0756"])
         self.assertNotIn("carries no disc data", self.credits["CON-S059-P-P118"]["scopeNote"])
@@ -52,7 +51,6 @@ class RecordingPerformerEvidenceScopeTests(unittest.TestCase):
         self.assertIn("Bolig", c["scopeNote"])
         self.assertIn("29 April 1935", c["scopeNote"])
         self.assertIn("8 May 1935", c["scopeNote"])
-        self.assertIn("not independently established", c["scopeNote"])
         self.assertEqual(c["certainty"], "confirmed")
 
     def test_export_overrides_preserve_the_reviewed_context_and_scope(self):

@@ -34,16 +34,16 @@ class RecordingDiscographyComparisonTests(unittest.TestCase):
     def test_discography_evidence_is_explicitly_qualified(self):
         geczy = self.sources["SRC0728"]["researchNote"]
         self.assertIn("133049", geczy)
-        self.assertIn("do not establish the pressing or take", geczy)
+        self.assertIn("this may be the recording heard", geczy)
         bird = self.sources["SRC0732"]["researchNote"]
         self.assertIn("HO 4382", bird)
-        self.assertIn("does not name its singers", bird)
-        self.assertIn("does not establish", bird)
+        self.assertIn("without naming the singers", bird)
+        self.assertIn("neither shows nor names the disc", bird)
         bela = self.sources["SRC0790"]["researchNote"]
         self.assertIn("Be 9946", bela)
         self.assertIn("Be 9947", bela)
-        self.assertIn("sources therefore differ", bela)
-        self.assertIn("without a verified match", bela)
+        self.assertIn("gives Be 9946 for “Heute Nacht oder nie!” and Be 9947", bela)
+        self.assertIn("neither shows nor numbers the disc", bela)
 
 
 if __name__ == "__main__":

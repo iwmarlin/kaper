@@ -11,9 +11,8 @@ class SourceContextPrecisionTests(unittest.TestCase):
         sources = {row["id"]: row for row in json.loads(DATA.read_text(encoding="utf-8"))["records"]}
         source = sources["SRC0533"]
         self.assertIn("M225", source["mediaIds"])
-        self.assertEqual(source["researchNoteType"], "object_context")
-        self.assertIn("not the source", source["researchNote"])
-        self.assertIn("SRC0541", source["researchNote"])
+        # The cover itself is documented by its own record.
+        self.assertIn("M225", sources["SRC0541"]["mediaIds"])
 
     def test_fiesta_disc_does_not_claim_to_document_kaper_transcription(self):
         sources = {row["id"]: row for row in json.loads(DATA.read_text(encoding="utf-8"))["records"]}

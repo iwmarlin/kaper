@@ -21,7 +21,7 @@ class ArrangerEvidenceReviewTests(unittest.TestCase):
                 credit = credits[ident]
                 self.assertEqual(credit["role"], "arranger")
                 self.assertEqual(credit["creditAsPrinted"], expected)
-                self.assertIn("does not", credit["scopeNote"])
+                self.assertIn("without saying which pieces he arranged", credit["scopeNote"])
                 self.assertNotIn("musical direction or arrangement", credit["scopeNote"])
 
     def test_examined_cover_and_fiesta_sample_support_their_arranger_credits(self):

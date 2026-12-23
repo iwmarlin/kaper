@@ -40,7 +40,7 @@ class PerformerLabelTranscriptionsTest(unittest.TestCase):
                 self.assertEqual(credit["evidenceContext"], ["film_song", "online_recording"])
                 self.assertEqual(fields["evidenceContext"], credit["evidenceContext"])
                 self.assertEqual(fields["scopeNote"], credit["scopeNote"])
-                self.assertIn("film excerpt", credit["scopeNote"])
+                self.assertIn("linked excerpt", credit["scopeNote"])
                 self.assertIn(source_id, credit["sourceIds"])
 
     def test_macdonald_credit_distinguishes_synopsis_and_edited_video(self):

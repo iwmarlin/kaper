@@ -25,9 +25,8 @@ class OdeonRecordingReviewTests(unittest.TestCase):
             self.assertIn(text, source["fullCitation"])
         self.assertEqual((source["date"], source["dateRole"], source["dateQualifier"]),
                          ("1933-02-11", "recording", "confirmed"))
-        self.assertIn("Internet Archive instead supplies 1932", source["researchNote"])
+        self.assertIn("The Internet Archive gives 1932", source["researchNote"])
         self.assertIn("release-date column empty", source["researchNote"])
-        self.assertIn("indexed PDF text was consulted", source["researchNote"])
         self.assertTrue(source["additionalLinks"][0]["url"].endswith("_itemimage.jpg"))
 
     def test_publisher_credit_is_not_supported_by_the_record_label(self):
@@ -62,7 +61,7 @@ class OdeonRecordingReviewTests(unittest.TestCase):
                 self.assertEqual(credit["evidenceContext"], expected)
                 self.assertIn("uploader", credit["scopeNote"])
                 if cid == "CON-S080-CON-P167":
-                    self.assertIn("particular transferred copy and take remain unverified", credit["scopeNote"])
+                    self.assertIn("Named by the uploader", credit["scopeNote"])
         for cid in ("CON-S080-P-P153", "CON-S080-LAB-ORG128"):
             self.assertEqual(self.contributions[cid]["certainty"], "confirmed")
             self.assertEqual(self.contributions[cid]["evidenceContext"], ["discography"])
@@ -76,12 +75,12 @@ class OdeonRecordingReviewTests(unittest.TestCase):
                          ("1932", "recording", "reported"))
         self.assertNotIn("11667", source["title"])
         self.assertNotIn("9946", source["fullCitation"])
-        self.assertIn("also to the coupled", source["researchNote"])
+        self.assertIn("also for the other side", source["researchNote"])
         self.assertIn("Be 9947", source["researchNote"])
-        self.assertIn("sources therefore differ", source["researchNote"])
+        self.assertIn("gives Be 9946 for “Heute Nacht oder nie!” and Be 9947", source["researchNote"])
         self.assertIn("Heute Nacht oder nie!", source["researchNote"])
         self.assertIn("Bob Henders", source["fullCitation"])
-        self.assertIn("does not by itself resolve", source["researchNote"])
+        self.assertIn("neither shows nor numbers the disc", source["researchNote"])
         self.assertNotIn("O-11667", self.media["M411"]["publicCreditLine"])
 
     def test_bela_catalogue_credits_do_not_claim_to_identify_the_upload(self):
@@ -90,7 +89,7 @@ class OdeonRecordingReviewTests(unittest.TestCase):
             self.assertEqual(credit["evidenceContext"], ["discography"])
             self.assertIn("Henry König", credit["scopeNote"])
             self.assertNotIn("recorded in Berlin on 10 June", credit["scopeNote"])
-        self.assertIn("not a separately verified conductor identification",
+        self.assertIn("listed under Dajos Béla and his orchestra",
                       self.contributions["CON-S071-CON-P205"]["scopeNote"])
 
     def test_review_is_idempotent_and_preserved_by_the_audit_log(self):

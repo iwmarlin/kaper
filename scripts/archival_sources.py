@@ -17,12 +17,12 @@ REVIEWED_ARCHIVAL_FIELDS = {
             }
         ],
         "accessDate": "2026-10-26",
-        "researchNote": "Entry number 482 is visible on the reproduced document; 479–482 identifies the digitized scan containing it. The record describes an adult baptism in 1920 and also records Kaper’s earlier birth. The register year is not his year of birth.",
+        "researchNote": "Entry no. 482; “479–482” is the number of the scan that contains it. The entry records Kaper’s baptism as an adult in 1920 and also his birth.",
         "researchNoteType": "evidence_note"
     },
     "SRC0110": {
         "fullCitation": "Archiwum Uniwersytetu Warszawskiego. Bronisław Kaper student file, RP 6854. Archival file; consulted in the archive.",
-        "researchNote": "This is an aggregate file citation, not an item-level portrait record. The materials already documented from the file include portraits, matriculation and study records, and the police certificate of 21 April 1920 recording Kaper’s religion as Mosaic. The linked student record-book reproduction is identified as fols. 38–39. The structured year 1920 refers to the documented student materials, not an independently established date span for the complete file.",
+        "researchNote": "The file holds portraits, matriculation and study records, and a police certificate of 21 April 1920 that gives Kaper’s religion as Mosaic. The student record book is on fols. 38–39. The year 1920 is that of these papers, not of the whole file. The matura certificate in the file states that he was admitted to the fifth class on a certificate from Skrynnikow’s former school, with the date 1 September 1915.",
         "researchNoteType": "evidence_note"
     },
     "SRC0313": {
@@ -33,7 +33,7 @@ REVIEWED_ARCHIVAL_FIELDS = {
         "dateRole": "described_item",
         "dateDisplay": "30 June 1927 (marriage indexed)",
         "accessDate": "2026-10-26",
-        "researchNote": "The linked 37-page PDF is a marriage-register name index, not the full marriage act. Its cover identifies Standesamt Berlin I, P Rep. 800, Nr. 284, and 1927. The Kaper entry is on PDF p. 15 and the Sirot entry on p. 28; both show 30 June and register no. 273. The structured date describes the marriage indexed, not an independently dated compilation of the index. The archive’s official holdings list identifies P Rep. 800 as the former Berlin I district registry for Mitte. It must not be confused with the separate foreign-registry function of Standesamt I in Berlin. M060 and M061 reproduce cropped index entries, not extracts from the full marriage act.",
+        "researchNote": "A name index to the marriage register, not the full marriage act. The cover reads Standesamt Berlin I, P Rep. 800, Nr. 284, 1927. Kaper is on PDF p. 15 and Sirot on p. 28, both under 30 June and register no. 273. P Rep. 800 is the former Berlin I district registry for Mitte, not the registry for marriages abroad that later bore the same name.",
         "researchNoteType": "verification_note",
         "additionalLinks": [
             {
@@ -57,12 +57,12 @@ REVIEWED_ARCHIVAL_FIELDS = {
                 "role": "facsimile"
             },
             {
-                "label": "European Film Fund — exhibition context",
+                "label": "European Film Fund — exhibition page",
                 "url": "https://kuenste-im-exil.de/KIE/Content/DE/Themen/european-film-fund.html",
                 "role": "contextual_reference"
             }
         ],
-        "researchNote": "The reproduced heading gives donations from members for 1 May 1941 to 30 April 1942. These are the dates covered by the list, not a separately established creation date. The visible first sheet includes Kaper at $120 and Kohner at $213 and ends with a carried-forward total; the institutional extended description identifies an alphabetical list of 69 people. No document-creation date is inferred from the reporting period.",
+        "researchNote": "The heading gives donations from members for 1 May 1941 to 30 April 1942; the date on which the list was drawn up is not known. The first sheet includes Kaper with $120 and Kohner with $213. The institution describes the whole as an alphabetical list of 69 people.",
         "researchNoteType": "date_assessment"
     }
 }

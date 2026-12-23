@@ -31,8 +31,8 @@ class SheetMusicSourceSemanticsTests(unittest.TestCase):
         self.assertIn("Paroles%20anglaises", source["primaryUrl"])
         self.assertIn("Box 1, Folder 9", source["fullCitation"])
         self.assertIn("E.F.M. 423", source["fullCitation"])
-        self.assertIn("not a direct examination", source["researchNote"])
-        self.assertIn("shorter entry", source["researchNote"])
+        self.assertIn("The score has not been seen", source["researchNote"])
+        self.assertIn("more briefly", source["researchNote"])
         self.assertNotIn("AbeBooks", json.dumps(source))
         self.assertEqual(source["workIds"], ["W-S200"])
         self.assertEqual(source["songIds"], ["S200"])
@@ -45,10 +45,10 @@ class SheetMusicSourceSemanticsTests(unittest.TestCase):
         records = {record["id"]: record for record in sources()}
         folio = records["SRC0880"]
         self.assertIn("Melodie%20der%20Liebe", folio["primaryUrl"])
-        self.assertIn("does not list the four song titles", folio["researchNote"])
+        self.assertIn("without the song titles", folio["researchNote"])
         springtime = records["SRC0890"]
         self.assertFalse(springtime.get("primaryUrl"))
-        self.assertIn("not as the source of the quoted passage", springtime["researchNote"])
+        self.assertIn("does not name this song", springtime["researchNote"])
         self.assertIn("c81n85mj", springtime["additionalLinks"][0]["url"])
 
     def test_catalogue_landing_pages_are_not_presented_as_examined_scores(self) -> None:

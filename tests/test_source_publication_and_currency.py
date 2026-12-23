@@ -52,7 +52,7 @@ class SourcePublicationAndCurrencyTests(unittest.TestCase):
         self.assertEqual(source["dateRole"], "data_currency")
         self.assertEqual(source["dateQualifier"], "confirmed")
         self.assertIn("[1927]", source["publication"])
-        self.assertIn("not the day of printing or publication", source["researchNote"])
+        self.assertIn("The printed heading gives the membership list as current", source["researchNote"])
         self.assertEqual(normalized_source(dict(source, date="1927", dateRole="creation")), source)
 
     def test_1931_list_keeps_both_printed_dates_without_selecting_one_as_publication_day(self):
@@ -62,8 +62,8 @@ class SourcePublicationAndCurrencyTests(unittest.TestCase):
         for wording in ["na dzień 1 Listopada 1931 r.", "au 1 Octobre 1931"]:
             self.assertIn(wording, source["fullCitation"])
             self.assertIn(wording, source["researchNote"])
-        self.assertIn("same title page", source["researchNote"])
-        self.assertIn("not resolved here", source["researchNote"])
+        self.assertIn("The title page reads", source["researchNote"])
+        self.assertIn("“au 1 Octobre 1931” in French", source["researchNote"])
         self.assertEqual(normalized_source(dict(source, date="1931-11-01", dateRole="creation")), source)
 
 
