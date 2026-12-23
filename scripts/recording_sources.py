@@ -817,10 +817,10 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-26"
     },
     "SRC0716": {
-        "researchNote": "The label shows Parlophone 80.235, matrix B 38451, Saxophon-Orchester Dobbri and Max Mensing. R. Pfau’s Lexikon der deutschen Tanzmusik, part 8, p. 926, lists the song with “B 38451 Dobbri Saxophon Orch.” under 1930. The uploader calls the disc a French issue of a Berlin recording of 1930.",
+        "researchNote": "The label shows Parlophone 80.235, matrix B 38451, Saxophon-Orchester Dobbri and Max Mensing. Henner Pfau’s Lexikon der deutschen Tanzmusik, vol. 8, p. 926, lists the song with “B 38451 Dobbri Saxophon Orch.” under 1930. The uploader calls the disc a French issue of a Berlin recording of 1930.",
         "additionalLinks": [
             {
-                "label": "R. Pfau, Lexikon der deutschen Tanzmusik, part 8, p. 926",
+                "label": "Henner Pfau, Lexikon der deutschen Tanzmusik, vol. 8, p. 926",
                 "url": "https://www.db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00060580/Pfau_Lexikon_deutschen_Tanzmusik_008.pdf#page=68",
                 "role": "additional_evidence"
             }
@@ -829,10 +829,10 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-26"
     },
     "SRC0717": {
-        "researchNote": "The label names Marek Weber and his orchestra, Electrola E.G. 2406 and the number 60-1740. R. Pfau’s Lexikon der deutschen Tanzmusik, part 6, p. 736, lists “EG 2406 Marek Weber” under “Margarethe wander mit mir”, 1931. The uploader also gives 1931.",
+        "researchNote": "The label names Marek Weber and his orchestra, Electrola E.G. 2406 and the number 60-1740. Henner Pfau’s Lexikon der deutschen Tanzmusik, vol. 6, p. 736, lists “EG 2406 Marek Weber” under “Margarethe wander mit mir”, 1931. The uploader also gives 1931.",
         "additionalLinks": [
             {
-                "label": "R. Pfau, Lexikon der deutschen Tanzmusik, part 6, p. 736",
+                "label": "Henner Pfau, Lexikon der deutschen Tanzmusik, vol. 6, p. 736",
                 "url": "https://www.db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00060562/Pfau_Lexikon_deutschen_Tanzmusik_006.pdf#page=82",
                 "role": "additional_evidence"
             }
@@ -999,11 +999,11 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateDisplay": "c. March 1932",
         "accessDate": "2026-10-25",
         "fullCitation": "Marek Weber und sein Orchester. “Ganz ohne Liebe wär’ das Leben so bescheiden.” Fox-trot with refrain vocal; music by Walter Jurmann and Bronislaw Kaper, words by Fritz Rotter. Electrola E.G. 2532. YouTube transfer by Underlabelcrack; the uploader reports matrix OD 879-2 and a Berlin recording session around March 1932.",
-        "researchNote": "R. Pfau’s Lexikon der deutschen Tanzmusik, part 3, p. 321, lists the title with the credits Kaper–Jurmann/Rotter, the film Skandal in der Parkstraße and “EG 2532 Marek Weber”, 1932. The matrix OD 879-2 and the session of about March 1932 in Berlin come from the uploader, who tentatively names the singer as “John Hendrick”.",
+        "researchNote": "Henner Pfau’s Lexikon der deutschen Tanzmusik, vol. 3, p. 321, lists the title with the credits Kaper–Jurmann/Rotter, the film Skandal in der Parkstraße and “EG 2532 Marek Weber”, 1932. The matrix OD 879-2 and the session of about March 1932 in Berlin come from the uploader, who tentatively names the singer as “John Hendrick”.",
         "researchNoteType": "discographic_note",
         "additionalLinks": [
             {
-                "label": "R. Pfau, Lexikon der deutschen Tanzmusik, part 3, p. 321",
+                "label": "Henner Pfau, Lexikon der deutschen Tanzmusik, vol. 3, p. 321",
                 "url": "https://www.db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00060559/Pfau_Lexikon_deutschen_Tanzmusik_003.pdf#page=54",
                 "role": "additional_evidence"
             }

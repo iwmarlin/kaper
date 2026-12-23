@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "publicDataUpdatedAt": "2026-12-23",
+  "publicDataUpdatedAt": "2026-12-24",
   "generator": {
     "file": "export_public_data.py",
     "sha256": "f117cb633528e166568a9dfe992373730b5cbfac16d1e08eed16b98606f48536"
@@ -17,7 +17,7 @@
     },
     "overrides": {
       "file": "public_export_overrides.json",
-      "sha256": "8504afb7bbaed9cf00c85c3e5ed1bc2f3a91498723a2d0ccd3a0704696c5aaf5",
+      "sha256": "35d61572cf5c811a85daf89eeb9401a0880cbaa86fedce29ebcaae35d95b7aaa",
       "appliedCount": 1181,
       "additionCount": 348,
       "linkAdditionCount": 729,
@@ -79,23 +79,23 @@
     },
     {
       "file": "media.json",
-      "bytes": 724060,
-      "sha256": "864048ff78140b0418395000f96d7690c2aca4d2dc74524d13155780c276dc39"
+      "bytes": 723976,
+      "sha256": "f51b81033ea422b0d7c3de00d93f87387aeef3ff92e6ffb506d8abe00491103a"
     },
     {
       "file": "organizations.json",
-      "bytes": 200154,
-      "sha256": "4e14eb7421bccf735b7a8a061588920c4ec9af9946036239040cda3ceec5d8e5"
+      "bytes": 200155,
+      "sha256": "98c8b42da9763d082b52b6eaf85ee623e820d7071ef1e89ad7f193774f40b824"
     },
     {
       "file": "other-works.json",
-      "bytes": 21815,
-      "sha256": "ddc833ffca0013b811ff02f8d3a450aeffe316c8188879cb8bc2adc5d30c9c5a"
+      "bytes": 21809,
+      "sha256": "81b507363eff8d4d119224560391805616e6c48eaa546456f5baf2faa10b74f5"
     },
     {
       "file": "people.json",
-      "bytes": 228428,
-      "sha256": "4f97b549784062bbf2f3a2dc78991c64cf532a53467679c92bb26880bfe2e407"
+      "bytes": 228437,
+      "sha256": "7aa312aba01f382fe3ba80f6592beeb96c94ec5c8b288b9e961d9e28f912eb47"
     },
     {
       "file": "person-name-variants.json",
@@ -114,8 +114,8 @@
     },
     {
       "file": "sources.json",
-      "bytes": 1454805,
-      "sha256": "912aa4d5229b4fe656a2f2b0e5c4201cf91bf300404889a9dac9f12c0780908d"
+      "bytes": 1454811,
+      "sha256": "26538eab5f838aa0f8722f11ab169e30269462eaecfde6e9620f80b0e8b58c45"
     },
     {
       "file": "timeline-events.json",
