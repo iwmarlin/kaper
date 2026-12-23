@@ -44,7 +44,7 @@ REFERENCE_LABEL_BY_HOST = {
     "en.wikipedia.org": "Wikipedia",
     "www.deutsche-digitale-bibliothek.de": "Deutsche Digitale Bibliothek",
     "www.discogs.com": "Discogs",
-    "www.filmportal.de": "Filmportal",
+    "www.filmportal.de": "filmportal.de",
     "www.lexm.uni-hamburg.de": "LexM",
     "www.scharwenka-stiftung.de": "LexM",
 }

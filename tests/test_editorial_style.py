@@ -12,7 +12,7 @@ PUBLIC = ROOT / "data/public/v1"
 PROSE = {
     "publicNote", "researchNote", "scopeNote", "note", "shortDescription",
     "longDescription", "publicCaption", "description", "altText",
-    "lifeDatesNote", "attributionNote", "rightsNote",
+    "lifeDatesNote", "attributionNote", "rightsNote", "publicCreditLine",
 }
 FORMULAS = re.compile(
     r"structured (?:date|year)|listening[- ]reference|scholarly identification"
@@ -24,6 +24,7 @@ FORMULAS = re.compile(
 SPELLINGS = re.compile(
     r"\bdigitis|\brecognis|\bnaturalis|\bbaptis(?:ed|ing)|\bLCNAF\b|\bFilmportal\b"
     r"|\bUniFrance\b|Rhein- und Ruhrzeitung|Kurier Warszawski|St\. Alexander|Skrynnikov"
+    r"|UPenn/Ockerbloom|\breuse license\b|\bU\.S\. (?:Copyright term|Photograph)\b"
 )
 
 
