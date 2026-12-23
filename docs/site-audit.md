@@ -102,6 +102,9 @@ and each finding was checked again before it was accepted.
    menu, and *Return home* led to another missing page.
 9. **The Netlify copy published the working files** `docs/`, `scripts/` and
    `tests/`. It now leaves out what GitHub Pages leaves out.
+10. **On the Netlify copy, *Home* above the title of every record led back to
+    the record.** Netlify's “pretty URLs” step had rewritten the link, and put
+    record addresses in lower case. The step is turned off.
 
 `tests/test_site_audit_2026_12.py` and `tests/test_browse_search.py` hold these
 corrections in place.

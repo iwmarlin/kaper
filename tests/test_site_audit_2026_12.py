@@ -64,6 +64,12 @@ class SiteAuditTests(unittest.TestCase):
                 self.assertEqual((rule["status"], rule["force"]), (404, True))
         self.assertEqual(rules["/kaper/*"]["to"], "/:splat")
 
+    def test_netlify_does_not_rewrite_the_pages(self):
+        config = tomllib.loads((ROOT / "netlify.toml").read_text(encoding="utf-8"))
+        processing = config["build"]["processing"]
+        self.assertTrue(processing["skip_processing"])
+        self.assertFalse(processing["html"]["pretty_urls"])
+
 
 if __name__ == "__main__":
     unittest.main()
