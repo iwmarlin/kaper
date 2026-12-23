@@ -1,6 +1,16 @@
 [build]
   publish = "."
 
+# The pages are finished when they are committed. Netlify's "pretty URLs" step
+# rewrote them: it resolved index.html from the folder of a record and not from
+# the <base> the page declares, so Home on every record led back to the record,
+# and it put record addresses in lower case, unlike the canonical ones.
+[build.processing]
+  skip_processing = true
+
+[build.processing.html]
+  pretty_urls = false
+
 # The working files of the repository are not part of the site. GitHub Pages
 # leaves the same paths out when it stages the site (.github/workflows/pages.yml).
 [[redirects]]

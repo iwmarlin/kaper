@@ -3,7 +3,8 @@
 ## Production origins
 
 - GitHub Pages: `https://iwmarlin.github.io/kaper/`
-- Netlify: existing site connected to this repository
+- Netlify: `https://drkaper.netlify.app/`, a copy with an address that is easier
+  to pass on
 
 GitHub Pages is the canonical origin unless a custom domain is selected before
 release. Netlify previews are used for editorial acceptance before merging.
@@ -45,6 +46,8 @@ cache rules. It answers 404 for the paths GitHub Pages leaves out (`docs/`,
 `scripts/`, `tests/` and the tooling files), so the two copies publish the same
 site; `tests/test_site_audit_2026_12.py` keeps the two lists alike. Addresses
 that begin with `/kaper/` are sent to the root, where this copy has the site.
+It also turns off Netlify's own processing of the pages, which rewrote links
+without regard to `<base>` and broke *Home* on every record.
 
 ## Release sequence
 
