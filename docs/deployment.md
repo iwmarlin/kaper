@@ -41,7 +41,10 @@ began to time out on every other merge.
 - Deploy Previews: enabled for pull requests
 
 `netlify.toml` declares the publish directory, security headers and conservative
-cache rules. It does not redirect or change the existing production domain.
+cache rules. It answers 404 for the paths GitHub Pages leaves out (`docs/`,
+`scripts/`, `tests/` and the tooling files), so the two copies publish the same
+site; `tests/test_site_audit_2026_12.py` keeps the two lists alike. Addresses
+that begin with `/kaper/` are sent to the root, where this copy has the site.
 
 ## Release sequence
 
