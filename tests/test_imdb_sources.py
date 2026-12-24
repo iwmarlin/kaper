@@ -163,6 +163,13 @@ class ImdbSourceTests(unittest.TestCase):
         self.assertIn("Causa Kaiser", self.sources["SRC0161"]["researchNote"])
         self.assertIn("Film-Kurier, no. 17, 20 January 1932", self.sources["SRC0165"]["researchNote"])
 
+    def test_afi_supports_only_the_credits_it_gives(self):
+        # Kaper's AFI filmography lists Last of the Pagans, but neither of the other two films.
+        self.assertIn("CON-F035-C-P009", self.sources["SRC0402"]["contributionIds"])
+        for source_id, credit in (("SRC0480", "CON-F044-C-P009"), ("SRC0480", "CON-F044-C-P077"), ("SRC0167", "CON-F032-C-P009")):
+            with self.subTest(credit=credit):
+                self.assertNotIn(credit, self.sources[source_id]["contributionIds"])
+
 
 if __name__ == "__main__":
     unittest.main()

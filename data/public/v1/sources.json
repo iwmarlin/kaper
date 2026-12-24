@@ -5831,7 +5831,7 @@
       "date": "1933",
       "dateRole": "described_item",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-06-11",
+      "accessDate": "2026-12-24",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0162-unifrance-une-femme-au-volant-1933",
@@ -5863,7 +5863,9 @@
         "CON-F028-D-P063",
         "CON-F028-PC-ORG018"
       ],
-      "primaryUrl": "https://en.unifrance.org/movie/36155/a-woman-at-the-wheel"
+      "primaryUrl": "https://en.unifrance.org/movie/36155/a-woman-at-the-wheel",
+      "researchNote": "The entry names Kurt Gerron and Pierre Billon as directors and Films R.P. as producer, and gives 15 September 1933 as the date of the French release and 1 hour 25 minutes as the running time.",
+      "researchNoteType": "evidence_note"
     },
     {
       "id": "SRC0163",
@@ -5877,7 +5879,7 @@
       "date": "1934",
       "dateRole": "described_item",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-06-11",
+      "accessDate": "2026-12-24",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0163-unifrance-le-greluchon-delicat-le-valet-de-coeur-1934",
@@ -5914,7 +5916,9 @@
       "nameVariantIds": [
         "PNV0009"
       ],
-      "primaryUrl": "https://en.unifrance.org/movie/38809/le-greluchon-delicat-ou-le-valet-de-coeur"
+      "primaryUrl": "https://en.unifrance.org/movie/38809/le-greluchon-delicat-ou-le-valet-de-coeur",
+      "researchNote": "The entry credits the music to Kaper, Louis Poterat and Pierre Candel, a pseudonym of Walter Jurmann, and names Jacques Natanson as author of the original work. It gives 26 September 1934 as the date of the French release and 1 hour 30 minutes as the running time.",
+      "researchNoteType": "evidence_note"
     },
     {
       "id": "SRC0164",
@@ -6043,7 +6047,7 @@
       "date": "1936",
       "dateRole": "described_item",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-06-11",
+      "accessDate": "2026-12-24",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0167-afi-i-stand-condemned-1936",
@@ -6065,11 +6069,12 @@
         "TV0053"
       ],
       "contributionIds": [
-        "CON-F032-C-P009",
         "CON-F032-D-P007",
         "CON-F032-PC-ORG020"
       ],
-      "primaryUrl": "https://catalog.afi.com/Film/7399-ISTANDCONDEMNED"
+      "primaryUrl": "https://catalog.afi.com/Film/7399-ISTANDCONDEMNED",
+      "researchNote": "The record names no composer, and the catalogue’s filmography of Kaper does not list the film.",
+      "researchNoteType": "evidence_note"
     },
     {
       "id": "SRC0168",
@@ -6083,7 +6088,7 @@
       "date": "2004",
       "dateRole": "publication",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-06-11",
+      "accessDate": "2026-12-24",
       "reliability": "medium",
       "sourceStatus": "verified_with_attribution_note",
       "slug": "src0168-tcm-mutiny-on-the-bounty-1935",
@@ -6107,9 +6112,12 @@
         "CON-F034-C-P009",
         "CON-F034-C-P136",
         "CON-F034-D-P018",
-        "CON-F034-PC-ORG001"
+        "CON-F034-PC-ORG001",
+        "CON-F034-C-P077"
       ],
-      "primaryUrl": "https://www.tcm.com/articles/83969/mutiny-on-the-bounty-1935"
+      "primaryUrl": "https://www.tcm.com/articles/83969/mutiny-on-the-bounty-1935",
+      "researchNote": "The article, dated 27 October 2004, credits the score to Herbert Stothart and lists Walter “Jermann”, Gus Kahn and Kaper, all uncredited, for “Love Song of Tahiti”.",
+      "researchNoteType": "evidence_note"
     },
     {
       "id": "SRC0169",
@@ -15306,7 +15314,7 @@
       "id": "SRC0402",
       "shortCitation": "AFI Catalog, “Last of the Pagans”",
       "fullCitation": "American Film Institute. “Last of the Pagans.” AFI Catalog of Feature Films, record 5934.",
-      "researchNote": "The record identifies Richard Thorpe as director and Metro-Goldwyn-Mayer as the film’s production company.",
+      "researchNote": "The record identifies Richard Thorpe as director and Metro-Goldwyn-Mayer as the film’s production company. The catalogue’s filmography of Kaper lists the film with the credit “Orig mus by”.",
       "researchNoteType": "evidence_note",
       "sourceType": "filmographic_database",
       "title": "Last of the Pagans (1935)",
@@ -15316,7 +15324,7 @@
       "date": "1935",
       "dateRole": "described_item",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-06-23",
+      "accessDate": "2026-12-24",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0402-afi-last-of-the-pagans-1935",
@@ -15324,6 +15332,7 @@
         "ORG073"
       ],
       "personIds": [
+        "P009",
         "P067"
       ],
       "workIds": [
@@ -15334,7 +15343,8 @@
       ],
       "contributionIds": [
         "CON-F035-PC-ORG001",
-        "CON-F035-D-P067"
+        "CON-F035-D-P067",
+        "CON-F035-C-P009"
       ],
       "primaryUrl": "https://catalog.afi.com/Catalog/moviedetails/5934"
     },
@@ -17647,8 +17657,6 @@
         "F044"
       ],
       "contributionIds": [
-        "CON-F044-C-P009",
-        "CON-F044-C-P077",
         "CON-F044-C-P141",
         "CON-F044-D-P013",
         "CON-F044-PC-ORG001"

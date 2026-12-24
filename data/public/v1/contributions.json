@@ -3116,7 +3116,6 @@
         "P009"
       ],
       "sourceIds": [
-        "SRC0167",
         "SRC0373"
       ]
     },
@@ -3289,6 +3288,7 @@
         "P077"
       ],
       "sourceIds": [
+        "SRC0168",
         "SRC0306",
         "SRC0486"
       ]
@@ -3371,7 +3371,8 @@
       "sourceIds": [
         "SRC0045",
         "SRC0306",
-        "SRC0373"
+        "SRC0373",
+        "SRC0402"
       ]
     },
     {
@@ -4147,8 +4148,7 @@
       ],
       "sourceIds": [
         "SRC0306",
-        "SRC0373",
-        "SRC0480"
+        "SRC0373"
       ]
     },
     {
@@ -4158,7 +4158,7 @@
         "film_credits"
       ],
       "sortOrder": 41,
-      "certainty": "confirmed",
+      "certainty": "probable",
       "scopeNote": "Credited for songs in the film, not for the score.",
       "workIds": [
         "W-F044"
@@ -4168,8 +4168,7 @@
       ],
       "sourceIds": [
         "SRC0306",
-        "SRC0373",
-        "SRC0480"
+        "SRC0373"
       ]
     },
     {
