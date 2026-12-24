@@ -123,6 +123,13 @@ class ImdbSourceTests(unittest.TestCase):
         self.assertIn("issued in December 1933", vernons["fullCitation"])
         self.assertIn("vocals by Sten Aller", self.sources["SRC0989"]["fullCitation"])
 
+    def test_gema_entries_carry_the_codes_read_in_december(self):
+        for source_id, iswc in (("SRC0292", "T-801.251.894-5"), ("SRC0293", "T-801.249.860-2"),
+                                ("SRC0294", "T-800.202.646-3"), ("SRC0295", "T-802.476.776-9")):
+            with self.subTest(source=source_id):
+                self.assertIn(iswc, self.sources[source_id]["fullCitation"])
+        self.assertIn("Be 10225 for", self.sources["SRC0700"]["researchNote"])
+
 
 if __name__ == "__main__":
     unittest.main()
