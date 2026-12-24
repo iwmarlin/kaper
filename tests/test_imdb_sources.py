@@ -176,6 +176,16 @@ class ImdbSourceTests(unittest.TestCase):
                 self.assertIn(credit, self.sources["SRC0452"]["contributionIds"])
                 self.assertNotIn(credit, self.sources["SRC0127"]["contributionIds"])
 
+    def test_press_of_the_time_confirms_one_french_version(self):
+        relations = {r["id"]: r for r in json.loads((ROOT / "data/public/v1/work-relations.json").read_text())["records"]}
+        self.assertIn("in twee versies Duitsch en Fransch", self.sources["SRC1096"]["researchNote"])
+        self.assertEqual(relations["REL0133"]["certainty"], "confirmed")
+        self.assertIn("SRC1096", relations["REL0133"]["sourceIds"])
+        self.assertIn("SRC1099", relations["REL0129"]["sourceIds"])
+        for relation_id in ("REL0127", "REL0129", "REL0130", "REL0131", "REL0132"):
+            with self.subTest(relation=relation_id):
+                self.assertEqual(relations[relation_id]["certainty"], "probable")
+
 
 if __name__ == "__main__":
     unittest.main()

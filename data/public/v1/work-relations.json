@@ -2167,7 +2167,7 @@
       "targetWorkTitle": "Ihre Majestät die Liebe",
       "targetTitleAsSource": "Ihre Majestät die Liebe",
       "direction": "source_to_target",
-      "publicNote": "Sieghardt’s opus list gives “Son altesse l’amour” as the French version of “Ihre Majestät die Liebe”. No document of the time that says so has been found.",
+      "publicNote": "Sieghardt’s opus list gives “Son altesse l’amour” as the French version of “Ihre Majestät die Liebe”. No document of the time that says so has been found. The database filmportal.de credits both films to Joe May’s company and to the same scriptwriters and set designers, and gives “Sa Majesté l’Amour” as the working title of the French film.",
       "certainty": "probable",
       "sourceWorkIds": [
         "W-F005"
@@ -2179,6 +2179,8 @@
         "P068"
       ],
       "sourceIds": [
+        "SRC0117",
+        "SRC0151",
         "SRC0373"
       ]
     },
@@ -2188,7 +2190,7 @@
       "targetWorkTitle": "Ein Lied für Dich",
       "targetTitleAsSource": "Ein Lied für Dich",
       "direction": "source_to_target",
-      "publicNote": "Sieghardt’s opus list gives “Tout pour l’amour” as the French version of “Ein Lied für Dich”. No document of the time that says so has been found.",
+      "publicNote": "Sieghardt’s opus list gives “Tout pour l’amour” as the French version of “Ein Lied für Dich”. Jenny Jugo, who played opposite Jan Kiepura in the German film, wrote in August 1933 that he had to sing during the shooting first in German and then in French, but she does not name a French film. The database filmportal.de lists Kiepura in both films in the same role, Ricardo Gatti.",
       "certainty": "probable",
       "sourceWorkIds": [
         "W-F025"
@@ -2197,7 +2199,10 @@
         "W-F023"
       ],
       "sourceIds": [
-        "SRC0373"
+        "SRC0132",
+        "SRC0133",
+        "SRC0373",
+        "SRC1099"
       ]
     },
     {
@@ -2206,7 +2211,7 @@
       "targetWorkTitle": "Madame wünscht keine Kinder",
       "targetTitleAsSource": "Madame wünscht keine Kinder",
       "direction": "source_to_target",
-      "publicNote": "Sieghardt’s opus list gives “Madame ne veut pas d’enfants” as the French version of “Madame wünscht keine Kinder”. No document of the time that says so has been found.",
+      "publicNote": "Sieghardt’s opus list gives “Madame ne veut pas d’enfants” as the French version of “Madame wünscht keine Kinder”. No document of the time that says so has been found. The database filmportal.de credits both films to the director Hans Steinhoff and the company Lothar Stark-Film, and both are based on Clément Vautel’s novel, which a Dutch review of June 1933 names as the source of the German film.",
       "certainty": "probable",
       "sourceWorkIds": [
         "W-F020"
@@ -2215,7 +2220,10 @@
         "W-F017"
       ],
       "sourceIds": [
-        "SRC0373"
+        "SRC0128",
+        "SRC0129",
+        "SRC0373",
+        "SRC1101"
       ]
     },
     {
@@ -2224,7 +2232,7 @@
       "targetWorkTitle": "Abenteuer am Lido",
       "targetTitleAsSource": "Abenteuer am Lido",
       "direction": "source_to_target",
-      "publicNote": "Sieghardt’s opus list gives “Le chant du destin” as the French version of “Abenteuer am Lido”. No document of the time that says so has been found.",
+      "publicNote": "Sieghardt’s opus list gives “Le chant du destin” as the French version of “Abenteuer am Lido”. No document of the time that says so has been found. The database filmportal.de credits both films to the company Pan-Film, with the same cameramen and set designer and a leading character called Gennaro Mattei in each.",
       "certainty": "probable",
       "sourceWorkIds": [
         "W-F027"
@@ -2233,6 +2241,8 @@
         "W-F026"
       ],
       "sourceIds": [
+        "SRC0135",
+        "SRC0136",
         "SRC0373"
       ]
     },
@@ -2242,7 +2252,7 @@
       "targetWorkTitle": "Ich will Dich Liebe lehren",
       "targetTitleAsSource": "Ich will Dich Liebe lehren",
       "direction": "source_to_target",
-      "publicNote": "Sieghardt’s opus list gives “L’Homme qui ne sait pas dire non” as the French version of “Ich will Dich Liebe lehren”. No document of the time that says so has been found.",
+      "publicNote": "Sieghardt’s opus list gives “L’Homme qui ne sait pas dire non” as the French version of “Ich will Dich Liebe lehren”. No document of the time that says so has been found. The database filmportal.de credits both films to the director Heinz Hilpert and the company Pax-Film, with Willi Domgraf-Faßbaender in each.",
       "certainty": "probable",
       "sourceWorkIds": [
         "W-F019"
@@ -2251,6 +2261,8 @@
         "W-F022"
       ],
       "sourceIds": [
+        "SRC0130",
+        "SRC0131",
         "SRC0373"
       ]
     },
@@ -2260,8 +2272,8 @@
       "targetWorkTitle": "Hochzeitsreise zu Dritt",
       "targetTitleAsSource": "Hochzeitsreise zu Dritt",
       "direction": "source_to_target",
-      "publicNote": "Sieghardt’s opus list gives “Voyage de noces” as the French version of “Hochzeitsreise zu Dritt”. No document of the time that says so has been found.",
-      "certainty": "probable",
+      "publicNote": "The Dutch trade weekly Nieuw weekblad voor de cinematografie announced on 2 September 1932 that Mondial-Film of Vienna would make “Hochzeitsreise zu Dritt” in two versions, German and French. Two Dutch-language newspapers of the same autumn name Albert Préjean as Brigitte Helm’s partner in the French version. They do not give its French title; filmportal.de lists Helm and Préjean in “Voyage de noces”.",
+      "certainty": "confirmed",
       "sourceWorkIds": [
         "W-F016"
       ],
@@ -2272,7 +2284,11 @@
         "P024"
       ],
       "sourceIds": [
-        "SRC0373"
+        "SRC0127",
+        "SRC0373",
+        "SRC1096",
+        "SRC1097",
+        "SRC1098"
       ]
     },
     {
