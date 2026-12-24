@@ -67,5 +67,49 @@ class CopyrightCataloguePageLinkTests(unittest.TestCase):
                     self.assertTrue(match.group(1).endswith("libr"))
 
 
+class WarsawPlateNumbersAndPrintedNamesTests(unittest.TestCase):
+    """The covers and music pages print Br. Aspera (Altschuler, 1926) and
+    B. Aspera (Gebethner i Wolff, 1927); none of them spells out Bruno."""
+
+    def test_editions_are_cited_as_printed(self):
+        def table(name):
+            path = ROOT / "data/public/v1" / f"{name}.json"
+            return {r["id"]: r for r in json.loads(path.read_text(encoding="utf-8"))["records"]}
+        sources, credits = table("sources"), table("contributions")
+        self.assertIn("Plate no. G. 6593 W.", sources["SRC0055"]["fullCitation"])
+        self.assertIn("Plate no. G 6607 W.", sources["SRC0053"]["fullCitation"])
+        for song, printed in (("S001", "Br. Asper"), ("S002", "Br. Asper"), ("S003", "Br. Asper"),
+                              ("S005", "B. Asper"), ("S006", "B. Asper")):
+            with self.subTest(song=song):
+                self.assertEqual(credits[f"CON-{song}-C-P009"]["nameAsPrinted"], printed)
+
+
+class StatementsReadFromTheScansTests(unittest.TestCase):
+    """Dates and credits that the reproduced documents themselves print."""
+
+    def test_documents_are_described_as_they_read(self):
+        def table(name):
+            path = ROOT / "data/public/v1" / f"{name}.json"
+            return {r["id"]: r for r in json.loads(path.read_text(encoding="utf-8"))["records"]}
+        sources, events, media = table("sources"), table("timeline-events"), table("media")
+        self.assertEqual(sources["SRC0037"]["date"], "1936-01-02")
+        self.assertEqual(sources["SRC0082"]["date"], "1925-06-10")
+        self.assertIn("to 29 October 1935", events["TE0036"]["longDescription"])
+        self.assertIn("three months later", events["TE0036"]["longDescription"])
+        self.assertIn("new extended-term contracts", media["M210"]["publicCaption"])
+        self.assertIn("Henri Manuel", media["M263"]["publicCreditLine"])
+        self.assertIn("cinéma de la Restauration", sources["SRC0084"]["title"])
+
+    def test_issue_dates_are_not_taken_for_dates_of_events(self):
+        def table(name):
+            path = ROOT / "data/public/v1" / f"{name}.json"
+            return {r["id"]: r for r in json.loads(path.read_text(encoding="utf-8"))["records"]}
+        sources, events = table("sources"), table("timeline-events")
+        self.assertEqual(sources["SRC0370"]["date"], "1934-02-17")
+        self.assertIn("does not give the day", events["TE0032"]["longDescription"])
+        self.assertEqual(sources["SRC0451"]["date"], "1933")
+        self.assertIn("no. 94", sources["SRC0451"]["fullCitation"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -2902,9 +2902,9 @@
       "SRC0053": {
         "reason": "Identify the printed Bruno Asper credit neutrally and remove internal attribution wording while retaining the established Bronisław Kaper identity resolution.",
         "fields": {
-          "shortCitation": "Polona/BN, To muszą śpiewać wszyscy (music credited to Bruno Asper), 1927",
-          "fullCitation": "Bruno Asper (Bronisław Kaper), To muszą śpiewać wszyscy (foxtrot), words by Andrzej Włast. Warsaw: Gebethner & Wolff, 1927. Biblioteka Narodowa / Polona.",
-          "creator": "Bruno Asper (Bronisław Kaper) (music); Andrzej Włast (words)"
+          "shortCitation": "Polona/BN, To muszą śpiewać wszyscy (music credited to B. Asper), 1927",
+          "fullCitation": "B. Asper (Bronisław Kaper), To muszą śpiewać wszyscy (foxtrot), words by Andrzej Włast. Warsaw: Gebethner & Wolff, 1927. Plate no. G 6607 W. Biblioteka Narodowa / Polona.",
+          "creator": "B. Asper (Bronisław Kaper) (music); Andrzej Włast (words)"
         }
       },
       "SRC0054": {
@@ -2916,7 +2916,7 @@
       "SRC0055": {
         "reason": "Identify the printed Bruno Asper composer credit neutrally, without public-facing editorial attribution language.",
         "fields": {
-          "creator": "Bruno Asper (Bronisław Kaper) (music); Andrzej Włast (words)"
+          "creator": "B. Asper (Bronisław Kaper) (music); Andrzej Włast (words)"
         }
       },
       "SRC0066": {
@@ -2995,8 +2995,8 @@
       "SRC0084": {
         "reason": "Normalize the Gallica press citation and separate its evidence about the film's later circulation from the bibliography.",
         "fields": {
-          "shortCitation": "“Le cinéma de restauration” — Journal de Vichy",
-          "fullCitation": "“Le cinéma de restauration.” Journal de Vichy, 27 June 1936, scan leaf 3. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bd6t52695246j.",
+          "shortCitation": "“Le cinéma de la Restauration” — Journal de Vichy",
+          "fullCitation": "“Le cinéma de la Restauration.” Journal de Vichy, 27 June 1936, scan leaf 3. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bd6t52695246j.",
           "researchNote": "The article shows that Tout pour l’amour was still in circulation in June 1936.",
           "researchNoteType": "evidence_note"
         }
@@ -3114,8 +3114,8 @@
         "reason": "Normalize the Gallica press citation and move its account of the reception and music credits into a dedicated evidence note.",
         "fields": {
           "shortCitation": "“Un cocktail avec Jan Kiepura” — L’Afrique du Nord illustrée",
-          "fullCitation": "“Un cocktail avec Jan Kiepura.” L’Afrique du Nord illustrée: journal hebdomadaire d’actualités nord-africaines: Algérie, Tunisie, Maroc, 1934, scan leaf 56. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k57957694.",
-          "researchNote": "The item reports a reception given by the Alliance Cinématographique Européenne for Jan Kiepura at the Hôtel George V on 17 February 1934 and names Bronisław Kaper and Walter Jurmann as composers of the music for Tout pour l’Amour.",
+          "fullCitation": "“Un cocktail avec Jan Kiepura.” L’Afrique du Nord illustrée: journal hebdomadaire d’actualités nord-africaines: Algérie, Tunisie, Maroc, 17 February 1934, scan leaf 56. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k57957694.",
+          "researchNote": "The item reports a reception given by the Alliance Cinématographique Européenne for Jan Kiepura at the Hôtel George V, without giving its date, and names Bronisław Kaper and Walter Jurmann as composers of the music for Tout pour l’Amour.",
           "researchNoteType": "evidence_note"
         }
       },
@@ -3132,8 +3132,8 @@
         "reason": "Mark the English item title as a descriptive supplied title, normalize the Gallica citation, and keep its evidentiary statement outside the bibliography.",
         "fields": {
           "shortCitation": "Kaper at the Salabert studio — Paris-Soir",
-          "fullCitation": "[Photograph and caption showing Bronisław Kaper at the Salabert studio in Montrouge]. Paris-Soir, 23 December 1933, p. 8. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k76389483.",
-          "researchNote": "The clipping shows Bronisław Kaper at the Salabert studio in Montrouge during his Paris period.",
+          "fullCitation": "[Report of a recording session by Henri Garat at the Salabert studio in Montrouge]. Paris-Soir, 23 December 1933, p. 8. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k76389483.",
+          "researchNote": "The report describes a test recording: Garat slips an exclamation between two phrases and everyone laughs, “même les jeunes compositeurs Kaper et Jurmann” (even the young composers Kaper and Jurmann).",
           "researchNoteType": "evidence_note"
         }
       },
@@ -3141,7 +3141,7 @@
         "reason": "Replace the ambiguous image/slash wording with a neutral supplied title and normalize the Gallica press citation.",
         "fields": {
           "shortCitation": "Press illustration for On a volé un homme — L’Image",
-          "fullCitation": "[Press illustration for On a volé un homme]. L’Image: magazine hebdomadaire, 1 January 1933, p. 22. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k974490z.",
+          "fullCitation": "[Press illustration for On a volé un homme]. L’Image: magazine hebdomadaire, 2e année, no. 94 [late 1933], p. 23 (Gallica scan f22). Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k974490z.",
           "title": "Press illustration for On a volé un homme"
         }
       },
@@ -3167,9 +3167,9 @@
         "reason": "Normalize the photograph citation and Gallica repository, add the stable ARK identifier, and separate the caption's name resolution from the bibliography.",
         "fields": {
           "shortCitation": "“MM. Chantrier et Nazelle, les auteurs du Fruit Défendu” — La Rampe",
-          "fullCitation": "Unsigned photograph. “MM. Chantrier et Nazelle, les auteurs du Fruit Défendu.” La Rampe (Paris), 9 January 1921, p. 12. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k55821649.",
+          "fullCitation": "“MM. Chantrier et Nazelle, les auteurs du Fruit Défendu.” Photograph by Henri Manuel. La Rampe (Paris), 9 January 1921, p. 12. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k55821649.",
           "title": "MM. Chantrier et Nazelle, les auteurs du Fruit Défendu",
-          "creator": "Photographer uncredited",
+          "creator": "Henri Manuel",
           "repository": "Bibliothèque nationale de France / Gallica",
           "identifiers": [
             {
@@ -3471,7 +3471,7 @@
           "shortCitation": "ERKLA-Quartett concert notice — Stuttgarter Neues Tagblatt",
           "fullCitation": "[ERKLA-Quartett concert notice]. Stuttgarter Neues Tagblatt, 13 April 1929, p. 6. Deutsche Digitale Bibliothek / Deutsches Zeitungsportal.",
           "title": "ERKLA-Quartett concert notice",
-          "researchNote": "The notice announces a concert of the ERKLA-Quartett at the Liederhalle in Stuttgart on 23 April 1929. It does not name Kaper.",
+          "researchNote": "The advertisement announces a concert of the ERKLA-Quartett at the Liederhalle in Stuttgart on 23 April 1929. It does not name Kaper.",
           "researchNoteType": "evidence_note"
         }
       },
@@ -3553,9 +3553,9 @@
       "SRC0082": {
         "reason": "Normalize the untitled press notice and move its description of the documented public performance into a dedicated evidence note.",
         "fields": {
-          "shortCitation": "Chopin Music School public-performance notice — Nasz Przegląd",
-          "fullCitation": "[Chopin Music School public-performance notice]. Nasz Przegląd (Warsaw), 1925, p. 5. Biblioteka Narodowa / Polona.",
-          "title": "Chopin Music School public-performance notice"
+          "shortCitation": "“Popis Wyższej Szkoły Muzycznej im. Fr. Chopina” — Nasz Przegląd",
+          "fullCitation": "M. Cent. “Popis Wyższej Szkoły Muzycznej im. Fr. Chopina.” Nasz Przegląd (Warsaw), vol. 3, no. 158, 10 June 1925, p. 5. Biblioteka Narodowa / Polona.",
+          "title": "Popis Wyższej Szkoły Muzycznej im. Fr. Chopina"
         }
       },
       "SRC0038": {
@@ -5772,7 +5772,7 @@
         "reason": "Normalize the fully established document date to ISO 8601.",
         "fields": {
           "repository": "U.S. National Archives and Records Administration",
-          "date": "1936-02-04"
+          "date": "1936-01-02"
         }
       },
       "SRC0457": {
@@ -7316,9 +7316,9 @@
         "reason": "Identify the documented studio location as Montrouge rather than Paris while retaining the broader Paris-period context.",
         "fields": {
           "title": "Paris-Soir, 23 December 1933 — Kaper at the Salabert studio in Montrouge",
-          "description": "Kaper at the Salabert studio in Montrouge, in Paris-Soir, 23 December 1933.",
+          "description": "From a report of Henri Garat’s recording session at the Salabert studio in Montrouge, Paris-Soir, 23 December 1933: when Garat slips an exclamation into the test disc, everyone laughs, “even the young composers Kaper and Jurmann”.",
           "slug": "timeline-at-the-salabert-studio-in-montrouge-kaper-paris-soir-23-12-1933-f",
-          "publicCaption": "Kaper at the Salabert studio in Montrouge, in Paris-Soir, 23 December 1933."
+          "publicCaption": "From a report of Henri Garat’s recording session at the Salabert studio in Montrouge, Paris-Soir, 23 December 1933: when Garat slips an exclamation into the test disc, everyone laughs, “even the young composers Kaper and Jurmann”."
         }
       },
       "M075": {
@@ -7754,13 +7754,13 @@
         "reason": "Use a filename extension that matches the existing PNG image data, classify the documented 1927 edition chronologically as European, and replace internal attribution language with the confirmed public identification of Bruno Asper as Kaper's pseudonym.",
         "fields": {
           "period": "european",
-          "description": "First page of the foxtrot “Ja nie mam głosu!”, with words by Andrzej Włast and music printed under the name Bruno Asper, sung by Zula Pogorzelska at Perskie Oko. Warsaw: Gebethner i Wolff, 1927.",
+          "description": "Cover and first page of music of the foxtrot “Ja nie mam głosu!”, with words by Andrzej Włast and music printed under the name B. Asper, sung by Zula Pogorzelska at Perskie Oko. Warsaw: Gebethner i Wolff, 1927.",
           "assetPath": "assets/images/sheet-music/ja-nie-mam.png",
           "assetPaths": [
             "assets/images/sheet-music/ja-nie-mam.png",
             "assets/images/sheet-music/ja-nie-mam-glosu.jpg"
           ],
-          "rightsNote": "Mixed rights: public domain in the United States, not in Poland or the European Union. Biblioteka Narodowa / Polona present the 1927 Gebethner i Wolff, Warsaw edition as Domena Publiczna. A work published abroad in 1927 had its United States copyright restored by the URAA for ninety-five years from publication, and that term ran out at the end of 2022. The music is Kaper’s own, printed under the name Asper; he died in 1983, so it remains protected in Poland and the European Union until the end of 2053. The words are by Andrzej Włast, who died in 1943, so their term ran out at the end of 2013. One of the two images shows a page of the printed music, so the record is reproduced under the right of quotation (Polish Copyright Act, art. 29(1)) to document the edition. The images shown here are reduced to at most 800 px on the long side."
+          "rightsNote": "Mixed rights: public domain in the United States, not in Poland or the European Union. Biblioteka Narodowa / Polona present the 1927 Gebethner i Wolff, Warsaw edition as Domena Publiczna. A work published abroad in 1927 had its United States copyright restored by the URAA for ninety-five years from publication, and that term ran out at the end of 2022. The music is Kaper’s own, printed under the name Asper; he died in 1983, so it remains protected in Poland and the European Union until the end of 2053. The words are by Andrzej Włast, who died in 1943, so their term ran out at the end of 2013. The cover is signed by Marian Walentynowicz, who died in 1967, so it remains protected there until the end of 2037. Both images are reproduced under the right of quotation (Polish Copyright Act, art. 29(1)) to document the edition. The images shown here are reduced to at most 800 px on the long side."
         }
       },
       "M228": {
@@ -10253,7 +10253,7 @@
           "title": "Declarations of Intention",
           "label": "4 February 1936 · Declarations of Intention",
           "shortDescription": "Bronisław and Eleonora Kaper file Declarations of Intention to become U.S. citizens in Los Angeles.",
-          "longDescription": "On 4 February 1936, Bronisław Kaper and Eleonora Kaper each filed a Declaration of Intention in the U.S. District Court for the Southern District of California, Los Angeles. Bronisław Kaper’s declaration records him as residing at Château des Fleurs, 6626 Franklin Ave., Hollywood. A Certificate of Arrival issued on 2 January 1936 had confirmed the Calexico entry, in a document valid, as its own form states, for naturalization purposes only; its number, 23-46078, recurs on the declaration and ties the two documents together.",
+          "longDescription": "On 4 February 1936, Bronisław Kaper and Eleonora Kaper each filed a Declaration of Intention in the U.S. District Court for the Southern District of California, Los Angeles. Bronisław Kaper’s declaration gives his address as 6626 Franklin Ave., Hollywood, the Château des Fleurs apartments. A Certificate of Arrival issued on 2 January 1936 had confirmed the Calexico entry, in a document valid, as its own form states, for naturalization purposes only; its number, 23-46078, recurs on the declaration and ties the two documents together.",
           "placeIds": [
             "PL004",
             "PL005",
