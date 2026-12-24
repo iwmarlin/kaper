@@ -116,6 +116,13 @@ class ImdbSourceTests(unittest.TestCase):
         self.assertEqual(self.sources["SRC0426"]["date"], "1931")
         self.assertIn("“Hi-De-Ho”", self.sources["SRC0149"]["researchNote"])
 
+    def test_swedish_discs_are_cited_as_discogs_names_them(self):
+        """Read on the Discogs pages on 24 December 2026."""
+        vernons = self.sources["SRC0990"]
+        self.assertTrue(vernons["fullCitation"].startswith("Vernons Orkester, vocals by Olle Björling."))
+        self.assertIn("issued in December 1933", vernons["fullCitation"])
+        self.assertIn("vocals by Sten Aller", self.sources["SRC0989"]["fullCitation"])
+
 
 if __name__ == "__main__":
     unittest.main()
