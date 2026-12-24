@@ -109,6 +109,13 @@ class ImdbSourceTests(unittest.TestCase):
             )
             self.assertEqual(["ORG090"], self.sources[source_id].get("organizationIds"))
 
+    def test_database_dates_are_those_the_databases_give(self):
+        """Compared on 24 December 2026: filmportal.de has Le chant du destin as
+        an Austrian film of 1933, and IMDb has Seitensprünge under 1931."""
+        self.assertEqual(self.sources["SRC0136"]["date"], "1933")
+        self.assertEqual(self.sources["SRC0426"]["date"], "1931")
+        self.assertIn("“Hi-De-Ho”", self.sources["SRC0149"]["researchNote"])
+
 
 if __name__ == "__main__":
     unittest.main()
