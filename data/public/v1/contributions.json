@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1405,
+  "count": 1406,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -1621,6 +1621,24 @@
       "sourceIds": [
         "SRC0161",
         "SRC0373"
+      ]
+    },
+    {
+      "id": "CON-F019-C-P009",
+      "role": "composer",
+      "evidenceContext": [
+        "film_credits"
+      ],
+      "sortOrder": 40,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-F019"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC0130"
       ]
     },
     {
@@ -8871,7 +8889,8 @@
         "P009"
       ],
       "sourceIds": [
-        "SRC0160"
+        "SRC0160",
+        "SRC1038"
       ]
     },
     {
@@ -8887,7 +8906,8 @@
         "P020"
       ],
       "sourceIds": [
-        "SRC0160"
+        "SRC0160",
+        "SRC1038"
       ]
     },
     {
@@ -8905,7 +8925,8 @@
         "ORG037"
       ],
       "sourceIds": [
-        "SRC0160"
+        "SRC0160",
+        "SRC1038"
       ]
     },
     {
