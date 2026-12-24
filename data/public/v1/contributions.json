@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1406,
+  "count": 1407,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -7504,6 +7504,28 @@
         "SRC0465"
       ],
       "scopeNote": "Named as co-composer in the printed sources. An online transfer of Theo Mackeben’s recording names Kaper alone."
+    },
+    {
+      "id": "CON-S026-L-P009",
+      "role": "lyricist",
+      "nameAsPrinted": "B. Kaper",
+      "displayCredit": "Words, as registered jointly with Rotter",
+      "evidenceContext": [
+        "copyright_catalogue"
+      ],
+      "sortOrder": 30,
+      "certainty": "probable",
+      "workIds": [
+        "W-S026"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC0292",
+        "SRC0465"
+      ],
+      "scopeNote": "The U.S. copyright entry of 1930 credits text and music to Fritz Rotter and B. Kaper together, and GEMA names both for the words as well as the music. Neither says which of them wrote the words, so Kaper’s share in them is probable at most."
     },
     {
       "id": "CON-S026-L-P020",
