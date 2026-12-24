@@ -148,6 +148,21 @@ class ImdbSourceTests(unittest.TestCase):
         self.assertIn("Paul Mann and Stephan Weiss", self.sources["SRC0700"]["researchNote"])
         self.assertIn("15 August 1932", self.sources["SRC0807"]["researchNote"])
 
+    def test_printed_music_in_berlin_is_cited_by_record_number(self):
+        added = [self.sources[f"SRC{n}"] for n in range(1071, 1096)]
+        for source in added:
+            with self.subTest(source=source["id"]):
+                number = source["primaryUrl"].rsplit("/", 1)[1]
+                self.assertIn(f"StabiKat, record no. {number}.", source["fullCitation"])
+                self.assertIn("ORG065", source["organizationIds"])
+                self.assertTrue(source["contributionIds"])
+        urls = [s["primaryUrl"] for s in self.sources.values() if "stabikat.de/Record/" in s.get("primaryUrl", "")]
+        self.assertEqual(len(urls), len(set(urls)))
+
+    def test_the_two_marriage_films_share_the_authors_of_the_play(self):
+        self.assertIn("Causa Kaiser", self.sources["SRC0161"]["researchNote"])
+        self.assertIn("Film-Kurier, no. 17, 20 January 1932", self.sources["SRC0165"]["researchNote"])
+
 
 if __name__ == "__main__":
     unittest.main()

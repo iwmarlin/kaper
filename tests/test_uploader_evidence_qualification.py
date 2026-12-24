@@ -45,8 +45,8 @@ class UploaderEvidenceQualificationTests(unittest.TestCase):
         credit_id = "CON-S009-PUB-ORG033"
         # Hofmeister, March 1929, p. 65 names Alrobi; SRC0103 (December 1929) is
         # the separate Seifert band arrangement and does not concern Alrobi.
-        # The copyright entry of 1931 (SRC1041) names Alrobi too.
-        self.assertEqual(self.contributions[credit_id]["sourceIds"], ["SRC1023", "SRC1041"])
+        # The copyright entry of 1931 (SRC1041) and the Berlin copy (SRC1087) name Alrobi too.
+        self.assertEqual(self.contributions[credit_id]["sourceIds"], ["SRC1023", "SRC1041", "SRC1087"])
         self.assertEqual(self.contributions[credit_id]["certainty"], "confirmed")
         self.assertNotIn(credit_id, self.sources["SRC0707"]["contributionIds"])
         removals = self.overrides["linkRemovals"]

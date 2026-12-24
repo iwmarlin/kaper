@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 970,
+  "count": 995,
   "records": [
     {
       "id": "SRC0001",
@@ -5782,7 +5782,7 @@
       "date": "1933",
       "dateRole": "described_item",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-07-13",
+      "accessDate": "2026-12-24",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0161-unifrance-mariage-a-responsabilite-limitee-1933",
@@ -5815,7 +5815,9 @@
         "CON-F018-D-P042",
         "CON-F018-PC-ORG008"
       ],
-      "primaryUrl": "https://www.unifrance.org/film/9992/mariage-a-responsabilite-limitee"
+      "primaryUrl": "https://www.unifrance.org/film/9992/mariage-a-responsabilite-limitee",
+      "researchNote": "The entry credits the music to Kaper, Walter Jurmann and André Mauprey, who wrote the French words. As authors of the original work it names “Hanns Eisler” and “Richard Starck”; the review of the German film in Film-Kurier (SRC0165) names Stärk and Eisler, without first names, as the authors of the play Causa Kaiser.",
+      "researchNoteType": "evidence_note"
     },
     {
       "id": "SRC0162",
@@ -5962,7 +5964,7 @@
       "date": "1932",
       "dateRole": "described_item",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-06-11",
+      "accessDate": "2026-12-24",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0165-weimar-talkies-ehe-mit-beschraenkter-haftung-1932",
@@ -5989,7 +5991,9 @@
         "CON-F008-D-P019",
         "CON-F008-PC-ORG012"
       ],
-      "primaryUrl": "https://weimar.humspace.ucla.edu/1932-premieres/marriage-with-limited-liability"
+      "primaryUrl": "https://weimar.humspace.ucla.edu/1932-premieres/marriage-with-limited-liability",
+      "researchNote": "The page reprints the review by Georg Herzberg in Film-Kurier, no. 17, 20 January 1932. It says that the story is based on the play Causa Kaiser by Stärk and Eisler, and credits two songs sung by Charlotte Susa to Dr. Kaper and Walter Jurmann, with words by Fritz Rotter.",
+      "researchNoteType": "evidence_note"
     },
     {
       "id": "SRC0166",
@@ -37991,6 +37995,847 @@
           "scheme": "usco_registration",
           "value": "E for. 55350"
         }
+      ]
+    },
+    {
+      "id": "SRC1071",
+      "shortCitation": "StabiKat, “In der Laubenkolonie” (Alrobi, 1930)",
+      "fullCitation": "“In der Lauben-Kolonie: Lied u. Foxtrot a. d. gleichnam. Aafa Tobis Tonfilm: Ges. u. Klav.” Berlin: Alrobi, 1930. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 216766; StabiKat, record no. 1916432689.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “In der Laubenkolonie”, 1930",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Alrobi, Berlin",
+      "date": "1930",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1071-stabikat-in-der-laubenkolonie-1930",
+      "organizationIds": [
+        "ORG033",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916432689",
+      "researchNote": "Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S021"
+      ],
+      "songIds": [
+        "S021"
+      ],
+      "contributionIds": [
+        "CON-S021-C-P009",
+        "CON-S021-PUB-ORG033"
+      ]
+    },
+    {
+      "id": "SRC1072",
+      "shortCitation": "StabiKat, “Der Korvettenkapitän” (Alrobi, 1930) [film songs]",
+      "fullCitation": "“Der Korvettenkapitän: <Blaue Jung’s von der Marine>: Ein Aafa-Tobis-Tonfilm: Ges. u. Klav.” Berlin: Alrobi, 1930. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 216767; StabiKat, record no. 1916432417.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Der Korvettenkapitän”, 1930 [film songs]",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Alrobi, Berlin",
+      "date": "1930",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1072-stabikat-der-korvettenkapitaen-1930",
+      "organizationIds": [
+        "ORG033",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916432417",
+      "researchNote": "The entry names no single song. Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-F003"
+      ],
+      "filmIds": [
+        "F003"
+      ],
+      "contributionIds": [
+        "CON-F003-C-P009"
+      ]
+    },
+    {
+      "id": "SRC1073",
+      "shortCitation": "StabiKat, “Melodie der Liebe” (Alrobi, 1932) [film songs]",
+      "fullCitation": "“Melodie der Liebe: Ein ... Film ...: Ges. u. Klav.” Berlin: Alrobi, 1932. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 220079; StabiKat, record no. 1916434479.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Melodie der Liebe”, 1932 [film songs]",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Alrobi, Berlin",
+      "date": "1932",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1073-stabikat-melodie-der-liebe-1932",
+      "organizationIds": [
+        "ORG033",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916434479",
+      "researchNote": "The entry credits the words to Fritz Rotter and the music to Kaper and Walter Jurmann. It names no single song. Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-F011"
+      ],
+      "filmIds": [
+        "F011"
+      ],
+      "contributionIds": [
+        "CON-F011-C-P009",
+        "CON-F011-C-P077"
+      ]
+    },
+    {
+      "id": "SRC1074",
+      "shortCitation": "StabiKat, “Ach, Otto, Otto...!” (Alrobi, 1930)",
+      "fullCitation": "“Ach, Otto, Otto ...: Lied u. Foxtrot: Ges. u. Klav.” Berlin: Alrobi, 1930. Staatsbibliothek zu Berlin, Musikabteilung; StabiKat, record no. 1916550037.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Ach, Otto, Otto...!”, 1930",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Alrobi, Berlin",
+      "date": "1930",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1074-stabikat-ach-otto-otto-1930",
+      "organizationIds": [
+        "ORG033",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916550037",
+      "researchNote": "Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S023"
+      ],
+      "songIds": [
+        "S023"
+      ],
+      "contributionIds": [
+        "CON-S023-C-P009",
+        "CON-S023-PUB-ORG033"
+      ]
+    },
+    {
+      "id": "SRC1075",
+      "shortCitation": "StabiKat, “Alraune” (Alrobi, 1930) [film songs]",
+      "fullCitation": "“Alraune: Ein Richard Oswald-Tonfilm: F. Ges. u. Klav.” Berlin: Alrobi, 1930. Staatsbibliothek zu Berlin, Musikabteilung; StabiKat, record no. 1916551009.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Alraune”, 1930 [film songs]",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Alrobi, Berlin",
+      "date": "1930",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1075-stabikat-alraune-1930",
+      "organizationIds": [
+        "ORG033",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916551009",
+      "researchNote": "The entry names no single song. Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-F002"
+      ],
+      "filmIds": [
+        "F002"
+      ],
+      "contributionIds": [
+        "CON-F002-C-P009"
+      ]
+    },
+    {
+      "id": "SRC1076",
+      "shortCitation": "StabiKat, “Ich will Dich Liebe lehren” (Brüll, 1932) [film songs, as “Der glückliche Herr Fünf”]",
+      "fullCitation": "“Der glückliche Herr Fünf: Ein Tonfilm ...: Ges. u. Klav.” Berlin: Brüll, 1932. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 221278; StabiKat, record no. 1916429904.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Ich will Dich Liebe lehren”, 1932 [film songs, as “Der glückliche Herr Fünf”]",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Brüll, Berlin",
+      "date": "1932",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1076-stabikat-ich-will-dich-liebe-lehren-1932",
+      "organizationIds": [
+        "ORG031",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916429904",
+      "researchNote": "The entry names no single song. Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-F022"
+      ],
+      "filmIds": [
+        "F022"
+      ],
+      "contributionIds": [
+        "CON-F022-C-P009"
+      ]
+    },
+    {
+      "id": "SRC1077",
+      "shortCitation": "StabiKat, “Ich steh’ im Schnee und wart’ auf dich” (Alrobi, 1931)",
+      "fullCitation": "“Ich steh’ im Schnee und wart’ auf dich: Lied u. Foxtrot: Ges. u. Klav.” Berlin: Alrobi, 1931. Staatsbibliothek zu Berlin, Musikabteilung; StabiKat, record no. 1916428762.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Ich steh’ im Schnee und wart’ auf dich”, 1931",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Alrobi, Berlin",
+      "date": "1931",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1077-stabikat-ich-steh-im-schnee-und-wart-auf-dich-1931",
+      "organizationIds": [
+        "ORG033",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916428762",
+      "researchNote": "Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S030"
+      ],
+      "songIds": [
+        "S030"
+      ],
+      "contributionIds": [
+        "CON-S030-C-P009",
+        "CON-S030-PUB-ORG033"
+      ]
+    },
+    {
+      "id": "SRC1078",
+      "shortCitation": "StabiKat, “Mein Gorilla hat ’ne Villa im Zoo” (Beboton-Verl., 1933)",
+      "fullCitation": "“Mein Gorilla hat ’ne Villa im Zoo ...: Paso doble a. d ... Tonfilm ‘Heut’ kommt’s drauf an’: Ges. u. Klav.” Berlin: Beboton-Verl., 1933. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 222007; StabiKat, record no. 1916432972.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Mein Gorilla hat ’ne Villa im Zoo”, 1933",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Beboton-Verl., Berlin",
+      "date": "1933",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1078-stabikat-mein-gorilla-hat-ne-villa-im-zoo-1933",
+      "organizationIds": [
+        "ORG044",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916432972",
+      "researchNote": "Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S080"
+      ],
+      "songIds": [
+        "S080"
+      ],
+      "contributionIds": [
+        "CON-S080-C-P009",
+        "CON-S080-PUB-ORG044"
+      ]
+    },
+    {
+      "id": "SRC1079",
+      "shortCitation": "StabiKat, “Einen Sonntag ohne Sorgen” (Alrobi, 1933)",
+      "fullCitation": "“Einen Sonntag ohne Sorgen ...: Lied u. Slow-Fox: Ges. u. Klav.” Berlin: Alrobi, 1933. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 224584; StabiKat, record no. 1916427650.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Einen Sonntag ohne Sorgen”, 1933",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Alrobi, Berlin",
+      "date": "1933",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1079-stabikat-einen-sonntag-ohne-sorgen-1933",
+      "organizationIds": [
+        "ORG033",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916427650",
+      "researchNote": "Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S099"
+      ],
+      "songIds": [
+        "S099"
+      ],
+      "contributionIds": [
+        "CON-S099-C-P009",
+        "CON-S099-PUB-ORG033"
+      ]
+    },
+    {
+      "id": "SRC1080",
+      "shortCitation": "StabiKat, “Es wird ein Frühling sein, und du wirst nicht mehr sein” (Meisel, 1930)",
+      "fullCitation": "“Es wird ein Frühling sein und du wirst nicht mehr sein: Slow-Fox: 1 Singst. u. Klav.” Berlin: Meisel, 1930. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 216232; StabiKat, record no. 1916428258.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Es wird ein Frühling sein, und du wirst nicht mehr sein”, 1930",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Meisel, Berlin",
+      "date": "1930",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1080-stabikat-es-wird-ein-fruehling-sein-und-du-wirst-nicht-mehr-sein-1930",
+      "organizationIds": [
+        "ORG049",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916428258",
+      "researchNote": "Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S014"
+      ],
+      "songIds": [
+        "S014"
+      ],
+      "contributionIds": [
+        "CON-S014-C-P009",
+        "CON-S014-PUB-ORG049"
+      ]
+    },
+    {
+      "id": "SRC1081",
+      "shortCitation": "StabiKat, “Gib nur acht, über Nacht kommt die Liebe” (Bohême-Verl., 1929)",
+      "fullCitation": "“Gib nur acht, über Nacht kommt die Liebe!: Lied u. Valse boston: (1 Singst. u. Klav.).” Vienna: Bohême-Verl., 1929. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 214856; StabiKat, record no. 1916430422.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Gib nur acht, über Nacht kommt die Liebe”, 1929",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Bohême-Verl., Vienna",
+      "date": "1929",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1081-stabikat-gib-nur-acht-ueber-nacht-kommt-die-liebe-1929",
+      "organizationIds": [
+        "ORG029",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916430422",
+      "researchNote": "Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S008"
+      ],
+      "songIds": [
+        "S008"
+      ],
+      "contributionIds": [
+        "CON-S008-C-P009",
+        "CON-S008-PUB-ORG029"
+      ]
+    },
+    {
+      "id": "SRC1082",
+      "shortCitation": "StabiKat, “Hab ich dir weh getan – pardon, verzeih” (Drei Masken Verl., 1930)",
+      "fullCitation": "“Hab’ ich Dir weh getan, pardon, verzeih ...: Lied u. Tango: Ges. u. Klav.” Berlin: Drei Masken Verl., 1930. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 217089; StabiKat, record no. 1916430791.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Hab ich dir weh getan – pardon, verzeih”, 1930",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Drei Masken Verl., Berlin",
+      "date": "1930",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1082-stabikat-hab-ich-dir-weh-getan-pardon-verzeih-1930",
+      "organizationIds": [
+        "ORG037",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916430791",
+      "researchNote": "Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S027"
+      ],
+      "songIds": [
+        "S027"
+      ],
+      "contributionIds": [
+        "CON-S027-C-P009",
+        "CON-S027-PUB-ORG037"
+      ]
+    },
+    {
+      "id": "SRC1083",
+      "shortCitation": "StabiKat, “Herr Lehmann, Herr Lehmann, was macht die Frau Gemahlin in Marienbad?” (Alrobi, 1930)",
+      "fullCitation": "“Herr Lehmann, Herr Lehmann, was macht die Frau Gemahlin in Marienbad: Lied u. Foxtrot: Ges. u. Klav.” Berlin: Alrobi, 1930. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 217090; StabiKat, record no. 1916431097.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Herr Lehmann, Herr Lehmann, was macht die Frau Gemahlin in Marienbad?”, 1930",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Alrobi, Berlin",
+      "date": "1930",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1083-stabikat-herr-lehmann-herr-lehmann-was-macht-die-frau-gemahlin-in-marien",
+      "organizationIds": [
+        "ORG033",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916431097",
+      "researchNote": "Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S025"
+      ],
+      "songIds": [
+        "S025"
+      ],
+      "contributionIds": [
+        "CON-S025-C-P009",
+        "CON-S025-PUB-ORG033"
+      ]
+    },
+    {
+      "id": "SRC1084",
+      "shortCitation": "StabiKat, “Nimm diesen Strauß Vergißmeinnicht” (Roehr, 1929)",
+      "fullCitation": "“Nimm diesen Strauss Vergissmeinnicht: Foxtrott u. Lied: (1 Singst. u. Klav.).” Berlin: Roehr, 1929. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 214680; StabiKat, record no. 1916448712.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Nimm diesen Strauß Vergißmeinnicht”, 1929",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Roehr, Berlin",
+      "date": "1929",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1084-stabikat-nimm-diesen-strauss-vergissmeinnicht-1929",
+      "organizationIds": [
+        "ORG065",
+        "ORG118"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916448712",
+      "researchNote": "Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S007"
+      ],
+      "songIds": [
+        "S007"
+      ],
+      "contributionIds": [
+        "CON-S007-C-P009",
+        "CON-S007-PUB-ORG118"
+      ]
+    },
+    {
+      "id": "SRC1085",
+      "shortCitation": "StabiKat, “Ehe mit beschränkter Haftung” (Edit. Brüll, 1931) [film songs]",
+      "fullCitation": "“Aus d. Tonfilm ... Ehe m. b. H.” Berlin: Edit. Brüll, 1931. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 219712; StabiKat, record no. 1916427324.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Ehe mit beschränkter Haftung”, 1931 [film songs]",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Edit. Brüll, Berlin",
+      "date": "1931",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1085-stabikat-ehe-mit-beschraenkter-haftung-1931",
+      "organizationIds": [
+        "ORG031",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916427324",
+      "researchNote": "The entry names no single song. Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-F008"
+      ],
+      "filmIds": [
+        "F008"
+      ],
+      "contributionIds": [
+        "CON-F008-C-P009"
+      ]
+    },
+    {
+      "id": "SRC1086",
+      "shortCitation": "StabiKat, “Ich weiß ein kleines Café” (Drei Masken, 1931)",
+      "fullCitation": "“Ich weiss ein kleines Café: Lied u. Tango: Ges. u. Klav.” Berlin: Drei Masken, 1931. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 217735; StabiKat, record no. 1916429300.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Ich weiß ein kleines Café”, 1931",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Drei Masken, Berlin",
+      "date": "1931",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1086-stabikat-ich-weiss-ein-kleines-cafe-1931",
+      "organizationIds": [
+        "ORG037",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916429300",
+      "researchNote": "Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S048"
+      ],
+      "songIds": [
+        "S048"
+      ],
+      "contributionIds": [
+        "CON-S048-C-P009",
+        "CON-S048-PUB-ORG037"
+      ]
+    },
+    {
+      "id": "SRC1087",
+      "shortCitation": "StabiKat, “Tränen weint jede Frau so gern” (Alrobi, 1929)",
+      "fullCitation": "“Tränen weint jede Frau so gern: Lied u. Tango: (1 Singst. u. Klav.).” Berlin: Alrobi, 1929. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 214679; StabiKat, record no. 1916449867.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Tränen weint jede Frau so gern”, 1929",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Alrobi, Berlin",
+      "date": "1929",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1087-stabikat-traenen-weint-jede-frau-so-gern-1929",
+      "organizationIds": [
+        "ORG033",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916449867",
+      "researchNote": "Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S009"
+      ],
+      "songIds": [
+        "S009"
+      ],
+      "contributionIds": [
+        "CON-S009-C-P009",
+        "CON-S009-PUB-ORG033"
+      ]
+    },
+    {
+      "id": "SRC1088",
+      "shortCitation": "StabiKat, “Schöne Frau, gute Nacht!” (Wiener Bohème-Verl., 1931)",
+      "fullCitation": "“Schöne Frau, gute Nacht ...: Lied u. Boston: Ges. u. Klav.” Vienna: Wiener Bohème-Verl., 1931. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 217087; StabiKat, record no. 1916449190.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Schöne Frau, gute Nacht!”, 1931",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Wiener Bohème-Verl., Vienna",
+      "date": "1931",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1088-stabikat-schoene-frau-gute-nacht-1931",
+      "organizationIds": [
+        "ORG029",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916449190",
+      "researchNote": "Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S041"
+      ],
+      "songIds": [
+        "S041"
+      ],
+      "contributionIds": [
+        "CON-S041-C-P009",
+        "CON-S041-PUB-ORG029"
+      ]
+    },
+    {
+      "id": "SRC1089",
+      "shortCitation": "StabiKat, “Du warst mir ein Roman” (Alrobi, 1931)",
+      "fullCitation": "“Du warst mir ein Roman: Lied u. Slow-Fox: (Ges. u. Klav.).” Berlin: Alrobi, 1931. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 217533-2; StabiKat, record no. 1846225744.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Du warst mir ein Roman”, 1931",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Alrobi, Berlin",
+      "date": "1931",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1089-stabikat-du-warst-mir-ein-roman-1931",
+      "organizationIds": [
+        "ORG033",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1846225744",
+      "researchNote": "Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S031"
+      ],
+      "songIds": [
+        "S031"
+      ],
+      "contributionIds": [
+        "CON-S031-C-P009",
+        "CON-S031-PUB-ORG033"
+      ]
+    },
+    {
+      "id": "SRC1090",
+      "shortCitation": "StabiKat, “Signorina, ich liebe dich” (Edit. Meisel & Co., 1933) [salon orchestra]",
+      "fullCitation": "“Signorina, ich liebe Dich: Tango a. d ... Tonfilm: Hochzeitsreise zu dritt: (Salon-Orch.).” Berlin: Edit. Meisel & Co., 1933. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS O. 70896; StabiKat, record no. 1915662796.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Signorina, ich liebe dich”, 1933 [salon orchestra]",
+      "creator": "Walter Jurmann",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Edit. Meisel & Co., Berlin",
+      "date": "1933",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1090-stabikat-signorina-ich-liebe-dich-1933",
+      "organizationIds": [
+        "ORG049",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1915662796",
+      "researchNote": "The entry is an edition for salon orchestra by Edition Meisel & Co. Hofmeister for December 1932 gives Monopol-Liederverlag as publisher of the song. Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S057"
+      ],
+      "songIds": [
+        "S057"
+      ],
+      "contributionIds": [
+        "CON-S057-C-P077"
+      ]
+    },
+    {
+      "id": "SRC1091",
+      "shortCitation": "StabiKat, “Ein Lied aus meiner Heimat” (Alberti, 1932) [vocal quartet]",
+      "fullCitation": "“Ein Lied aus meiner Heimat: Gesangsquartett.” Berlin: Alberti, 1932. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS O. 70197-1/9; StabiKat, record no. 190962392X.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Ein Lied aus meiner Heimat”, 1932 [vocal quartet]",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Alberti, Berlin",
+      "date": "1932",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1091-stabikat-ein-lied-aus-meiner-heimat-1932",
+      "organizationIds": [
+        "ORG054",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/190962392X",
+      "researchNote": "The entry is an edition for vocal quartet by Alberti. The song itself was published by Alrobi. Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S064"
+      ],
+      "songIds": [
+        "S064"
+      ],
+      "contributionIds": [
+        "CON-S064-C-P009"
+      ]
+    },
+    {
+      "id": "SRC1092",
+      "shortCitation": "StabiKat, “Seitensprünge” (Brüll, 1931) [film songs]",
+      "fullCitation": "“Seitensprünge: Tonfilm ...: (Ges. u. Klav.).” Berlin: Brüll, 1931. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 217574; StabiKat, record no. 1916449573.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Seitensprünge”, 1931 [film songs]",
+      "creator": "Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Brüll, Berlin",
+      "date": "1931",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1092-stabikat-seitenspruenge-1931",
+      "organizationIds": [
+        "ORG031",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1916449573",
+      "researchNote": "The entry names no single song. Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-F006"
+      ],
+      "filmIds": [
+        "F006"
+      ],
+      "contributionIds": [
+        "CON-F006-C-P009"
+      ]
+    },
+    {
+      "id": "SRC1093",
+      "shortCitation": "StabiKat, “Schade, daß Liebe ein Märchen ist” (Alberti, 1932)",
+      "fullCitation": "“Schade, dass Liebe ein Märchen ist!: Lied und Tango aus dem Tonfilm ‘Melodie der Liebe’.” Berlin: Alberti, 1932. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS O. 70197-1/9; StabiKat, record no. 1909620785.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Schade, daß Liebe ein Märchen ist”, 1932",
+      "creator": "Walter Jurmann",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Alberti, Berlin",
+      "date": "1932",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1093-stabikat-schade-dass-liebe-ein-maerchen-ist-1932",
+      "organizationIds": [
+        "ORG054",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1909620785",
+      "researchNote": "The entry has the same shelfmark as the edition of “Ein Lied aus meiner Heimat” for vocal quartet by Alberti. The song itself was published by Alrobi. Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S059"
+      ],
+      "songIds": [
+        "S059"
+      ],
+      "contributionIds": [
+        "CON-S059-C-P077"
+      ]
+    },
+    {
+      "id": "SRC1094",
+      "shortCitation": "StabiKat, “Ach, Otto, Otto...!” (Alrobi Musikverlag, 1931) [wind band, with “Das Lied ist aus”]",
+      "fullCitation": "“Das Lied ist aus ... (Frag’ nicht warum!): Lied und English Waltz aus dem gleichnamigen Super-Tonfilm.” Berlin: Alrobi Musikverlag, [1931]. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS O. 65570-8; StabiKat, record no. 1918443033.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Ach, Otto, Otto...!”, 1931 [wind band, with “Das Lied ist aus”]",
+      "creator": "Hermann Männecke; Robert Stolz; Fritz Rotter; Bronisław Kaper",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Alrobi Musikverlag, Berlin",
+      "date": "1931",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1094-stabikat-ach-otto-otto-1931",
+      "organizationIds": [
+        "ORG033",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/1918443033",
+      "researchNote": "The entry is made under Robert Stolz’s “Das Lied ist aus” and names Hermann Männecke, Stolz, Fritz Rotter and Kaper. Hofmeister for April 1931 lists the contents of no. 8 of the wind-band album Trara, arranged by Männecke, as two numbers from that film and “Ach, Otto, Otto” by Rotter and Kaper. Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S023"
+      ],
+      "songIds": [
+        "S023"
+      ],
+      "contributionIds": [
+        "CON-S023-C-P009",
+        "CON-S023-PUB-ORG033"
+      ]
+    },
+    {
+      "id": "SRC1095",
+      "shortCitation": "StabiKat, “Ein toller Einfall” (Ufaton-Verl., 1932) [film songs]",
+      "fullCitation": "“Ein toller Einfall: Ein Ufaton-Film: F. Ges. u. Klav.” Berlin: Ufaton-Verl., 1932. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 220339; StabiKat, record no. 191565307X.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "StabiKat: “Ein toller Einfall”, 1932 [film songs]",
+      "creator": "Walter Jurmann",
+      "repository": "Staatsbibliothek zu Berlin, Musikabteilung, Unter den Linden; StabiKat",
+      "publication": "Ufaton-Verl., Berlin",
+      "date": "1932",
+      "dateRole": "issue",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1095-stabikat-ein-toller-einfall-1932",
+      "organizationIds": [
+        "ORG036",
+        "ORG065"
+      ],
+      "primaryUrl": "https://stabikat.de/Record/191565307X",
+      "researchNote": "The entry names no single song. Read in the StabiKat list of results on 24 December 2026, not in the full record.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-F012"
+      ],
+      "filmIds": [
+        "F012"
+      ],
+      "contributionIds": [
+        "CON-F012-C-P077"
       ]
     }
   ],
