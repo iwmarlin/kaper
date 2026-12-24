@@ -895,13 +895,13 @@
     {
       "id": "SRC0037",
       "shortCitation": "Certificate of Arrival no. 23-46078 (1936)",
-      "fullCitation": "Certificate of Arrival no. 23-46078, Bronisław Kaper, 4 February 1936. U.S. immigration / naturalization record. National Archives Catalog, NAID 278166391, object page 269.",
+      "fullCitation": "Certificate of Arrival no. 23-46078, Bronisław Kaper, issued 2 January 1936. U.S. immigration / naturalization record. National Archives Catalog, NAID 278166391, object page 269.",
       "sourceType": "archival_document",
       "title": "Certificate of Arrival no. 23-46078",
       "creator": "U.S. Department of Labor, Immigration and Naturalization Service",
       "repository": "U.S. National Archives and Records Administration",
       "publication": "National Archives Catalog",
-      "date": "1936-02-04",
+      "date": "1936-01-02",
       "dateRole": "creation",
       "dateQualifier": "confirmed",
       "accessDate": "2026-06-26",
@@ -1171,7 +1171,9 @@
       "timelineEventIds": [
         "TE0038"
       ],
-      "primaryUrl": "https://bklyn.newspapers.com/image/577607013"
+      "primaryUrl": "https://bklyn.newspapers.com/image/577607013",
+      "researchNote": "The notice reports that Kaper and Jurmann, whom it calls Viennese composers, had been signed to new extended-term contracts at Metro-Goldwyn-Mayer.",
+      "researchNoteType": "evidence_note"
     },
     {
       "id": "SRC0049",
@@ -2737,13 +2739,13 @@
     },
     {
       "id": "SRC0082",
-      "shortCitation": "Chopin Music School public-performance notice — Nasz Przegląd",
-      "fullCitation": "[Chopin Music School public-performance notice]. Nasz Przegląd (Warsaw), 1925, p. 5. Biblioteka Narodowa / Polona.",
+      "shortCitation": "“Popis Wyższej Szkoły Muzycznej im. Fr. Chopina” — Nasz Przegląd",
+      "fullCitation": "M. Cent. “Popis Wyższej Szkoły Muzycznej im. Fr. Chopina.” Nasz Przegląd (Warsaw), vol. 3, no. 158, 10 June 1925, p. 5. Biblioteka Narodowa / Polona.",
       "sourceType": "press_item",
-      "title": "Chopin Music School public-performance notice",
+      "title": "Popis Wyższej Szkoły Muzycznej im. Fr. Chopina",
       "repository": "Biblioteka Narodowa / Polona",
       "publication": "Nasz Przegląd",
-      "date": "1925",
+      "date": "1925-06-10",
       "dateRole": "publication",
       "dateQualifier": "confirmed",
       "accessDate": "2026-06-07",
@@ -2768,7 +2770,8 @@
         "PL017"
       ],
       "primaryUrl": "https://polona.pl/item-view/a016bb91-4b47-4a19-b14e-03e373eb6cd7?page=4",
-      "accessUrl": "https://polona.pl/item-view/a016bb91-4b47-4a19-b14e-03e373eb6cd7?page=4&searchQuery=%22popis%20wy%C5%BCszej%22"
+      "accessUrl": "https://polona.pl/item-view/a016bb91-4b47-4a19-b14e-03e373eb6cd7?page=4&searchQuery=%22popis%20wy%C5%BCszej%22",
+      "creator": "M. Cent."
     },
     {
       "id": "SRC0083",
@@ -2803,10 +2806,10 @@
     },
     {
       "id": "SRC0084",
-      "shortCitation": "“Le cinéma de restauration” — Journal de Vichy",
-      "fullCitation": "“Le cinéma de restauration.” Journal de Vichy, 27 June 1936, scan leaf 3. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bd6t52695246j.",
+      "shortCitation": "“Le cinéma de la Restauration” — Journal de Vichy",
+      "fullCitation": "“Le cinéma de la Restauration.” Journal de Vichy, 27 June 1936, scan leaf 3. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bd6t52695246j.",
       "sourceType": "press_item",
-      "title": "Le cinéma de restauration",
+      "title": "Le cinéma de la Restauration",
       "repository": "Bibliothèque nationale de France / Gallica",
       "publication": "Journal de Vichy",
       "date": "1936-06-27",
@@ -13964,7 +13967,7 @@
         "M057"
       ],
       "primaryUrl": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/YQUZXHZNSSMCM6YFQE6EVK5F2PGICUGL?issuepage=6",
-      "researchNote": "The notice announces a concert of the ERKLA-Quartett at the Liederhalle in Stuttgart on 23 April 1929. It does not name Kaper.",
+      "researchNote": "The advertisement announces a concert of the ERKLA-Quartett at the Liederhalle in Stuttgart on 23 April 1929. It does not name Kaper.",
       "researchNoteType": "evidence_note"
     },
     {
@@ -16249,7 +16252,7 @@
     {
       "id": "SRC0442",
       "shortCitation": "Kaper at the Salabert studio — Paris-Soir",
-      "fullCitation": "[Photograph and caption showing Bronisław Kaper at the Salabert studio in Montrouge]. Paris-Soir, 23 December 1933, p. 8. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k76389483.",
+      "fullCitation": "[Report of a recording session by Henri Garat at the Salabert studio in Montrouge]. Paris-Soir, 23 December 1933, p. 8. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k76389483.",
       "sourceType": "press_item",
       "title": "Kaper at the Salabert studio",
       "repository": "Bibliothèque nationale de France / Gallica",
@@ -16280,7 +16283,7 @@
           "value": "ark:/12148/bpt6k76389483"
         }
       ],
-      "researchNote": "The clipping shows Bronisław Kaper at the Salabert studio in Montrouge during his Paris period.",
+      "researchNote": "The report describes a test recording: Garat slips an exclamation between two phrases and everyone laughs, “même les jeunes compositeurs Kaper et Jurmann” (even the young composers Kaper and Jurmann).",
       "researchNoteType": "evidence_note"
     },
     {
@@ -18006,6 +18009,7 @@
         "TE0008",
         "TE0011",
         "TE0012",
+        "TE0013",
         "TE0015",
         "TE0016",
         "TE0019",
@@ -22114,10 +22118,10 @@
     {
       "id": "SRC0617",
       "shortCitation": "“MM. Chantrier et Nazelle, les auteurs du Fruit Défendu” — La Rampe",
-      "fullCitation": "Unsigned photograph. “MM. Chantrier et Nazelle, les auteurs du Fruit Défendu.” La Rampe (Paris), 9 January 1921, p. 12. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k55821649.",
+      "fullCitation": "“MM. Chantrier et Nazelle, les auteurs du Fruit Défendu.” Photograph by Henri Manuel. La Rampe (Paris), 9 January 1921, p. 12. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k55821649.",
       "sourceType": "press_item",
       "title": "MM. Chantrier et Nazelle, les auteurs du Fruit Défendu",
-      "creator": "Photographer unidentified",
+      "creator": "Henri Manuel",
       "repository": "Bibliothèque nationale de France / Gallica",
       "publication": "La Rampe",
       "date": "1921-01-09",

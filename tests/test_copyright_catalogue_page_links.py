@@ -84,5 +84,22 @@ class WarsawPlateNumbersAndPrintedNamesTests(unittest.TestCase):
                 self.assertEqual(credits[f"CON-{song}-C-P009"]["nameAsPrinted"], printed)
 
 
+class StatementsReadFromTheScansTests(unittest.TestCase):
+    """Dates and credits that the reproduced documents themselves print."""
+
+    def test_documents_are_described_as_they_read(self):
+        def table(name):
+            path = ROOT / "data/public/v1" / f"{name}.json"
+            return {r["id"]: r for r in json.loads(path.read_text(encoding="utf-8"))["records"]}
+        sources, events, media = table("sources"), table("timeline-events"), table("media")
+        self.assertEqual(sources["SRC0037"]["date"], "1936-01-02")
+        self.assertEqual(sources["SRC0082"]["date"], "1925-06-10")
+        self.assertIn("to 29 October 1935", events["TE0036"]["longDescription"])
+        self.assertIn("three months later", events["TE0036"]["longDescription"])
+        self.assertIn("new extended-term contracts", media["M210"]["publicCaption"])
+        self.assertIn("Henri Manuel", media["M263"]["publicCreditLine"])
+        self.assertIn("cinéma de la Restauration", sources["SRC0084"]["title"])
+
+
 if __name__ == "__main__":
     unittest.main()
