@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1001,
+  "count": 1002,
   "records": [
     {
       "id": "SRC0001",
@@ -23138,34 +23138,6 @@
     },
     {
       "accessDate": "2026-08-06",
-      "creator": "Studio Harcourt",
-      "date": "1947",
-      "dateRole": "creation",
-      "dateQualifier": "confirmed",
-      "fullCitation": "Studio Harcourt. Portrait of Henri-Georges Clouzot, 1947. Réunion des musées nationaux, image 08-537855; digital image via Wikimedia Commons.",
-      "id": "SRC0645",
-      "mediaIds": [
-        "M292"
-      ],
-      "personIds": [
-        "P033"
-      ],
-      "primaryUrl": "https://commons.wikimedia.org/wiki/File:HGClouzot-1947-Harcourt.png",
-      "publication": "Réunion des musées nationaux",
-      "reliability": "high",
-      "repository": "Réunion des musées nationaux (photo.rmn.fr)",
-      "shortCitation": "Studio Harcourt portrait of Henri-Georges Clouzot, 1947",
-      "slug": "src0645-commons-studio-harcourt-henri-georges-clouzot-1947",
-      "sourceStatus": "verified",
-      "sourceType": "wikimedia_commons_file",
-      "title": "Henri-Georges Clouzot — portrait",
-      "organizationIds": [
-        "ORG090",
-        "ORG197"
-      ]
-    },
-    {
-      "accessDate": "2026-08-06",
       "creator": "Photographer unidentified",
       "date": "1949",
       "dateRole": "creation",
@@ -29992,9 +29964,6 @@
       ],
       "organizationIds": [
         "ORG064"
-      ],
-      "mediaIds": [
-        "M439"
       ],
       "primaryUrl": "https://anno.onb.ac.at/cgi-content/anno-plus?aid=bue&datum=19280203&seite=22",
       "researchNote": "The text identifies the sitter: “der Theaterdirektor Franz Wenzler als Rennfahrer. Oder der Rennfahrer Franz Wenzler als Theaterdirektor. Wie man will”. Wenzler directed the Wiener Kammerspiele from 1926. All the drawings are credited to Hans Schaukal, probably Johann Wolfgang Schaukal, son of the writer Richard von Schaukal, a theatre draughtsman in Vienna and Berlin from 1928 to 1931.",
@@ -39100,6 +39069,62 @@
       "workRelationIds": [
         "REL0130"
       ]
+    },
+    {
+      "id": "SRC1102",
+      "shortCitation": "Nationaal Archief / Anefo, Henri-Georges Clouzot in Amsterdam, 1953",
+      "fullCitation": "“Aankomst op Centraal Station van Henri George Clouzot met zijn vrouw Vera,” 18 November 1953. Photograph by Van Duinen for Anefo. Nationaal Archief, item 906-1177; digital image via Wikimedia Commons.",
+      "sourceType": "wikimedia_commons_file",
+      "title": "Henri-Georges and Véra Clouzot arriving at Amsterdam Centraal",
+      "creator": "Van Duinen / Anefo",
+      "repository": "Nationaal Archief, via Wikimedia Commons",
+      "publication": "Wikimedia Commons",
+      "date": "1953-11-18",
+      "dateRole": "creation",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1102-nationaal-archief-anefo-clouzot-amsterdam-1953",
+      "personIds": [
+        "P033"
+      ],
+      "mediaIds": [
+        "M484"
+      ],
+      "primaryUrl": "https://commons.wikimedia.org/wiki/File:Aankomst_op_Centraal_Station_van_Henri_George_Clouzot_met_zijn_vrouw_Vera,_Bestanddeelnr_906-1177.jpg",
+      "organizationIds": [
+        "ORG090"
+      ]
+    },
+    {
+      "id": "SRC1103",
+      "shortCitation": "Stahl, “Das Theaterjahr im Reich” — Velhagen & Klasings Monatshefte, March 1922",
+      "fullCitation": "Ernst Leopold Stahl, “Das Theaterjahr im Reich.” Velhagen & Klasings Monatshefte, March 1922; portrait captioned “Direktor Franz Wenzler vom Schauspielhaus in Zürich,” p. 65. Internet Archive.",
+      "sourceType": "press_item",
+      "title": "Das Theaterjahr im Reich",
+      "creator": "Ernst Leopold Stahl",
+      "repository": "Internet Archive",
+      "publication": "Velhagen & Klasings Monatshefte",
+      "date": "1922-03",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-24",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1103-velhagen-klasings-monatshefte-franz-wenzler-1922",
+      "personIds": [
+        "P019"
+      ],
+      "mediaIds": [
+        "M485"
+      ],
+      "primaryUrl": "https://archive.org/details/velhagen-klasings-monatshefte-1922-marz",
+      "organizationIds": [
+        "ORG067"
+      ],
+      "researchNote": "The Zürich director and the film director are the same person: the Universal Filmlexikon of 1932 (p. 238) says that Wenzler spent five years at the Schauspielhaus in Zürich and then ran the Kammerspiele in Vienna before he turned to film in 1931, with “Das Ekel”, “Die Nacht ohne Pause” and “Ehe m. b. H.”",
+      "researchNoteType": "identity_assessment"
     }
   ],
   "recordCount": null

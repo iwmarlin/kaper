@@ -7,15 +7,15 @@ import {
   normalizeSearch,
   renderError,
   safeExternalUrl,
-} from "./core.js?v=3f647cd85c";
-import { createCatalogueFilters } from "./catalogue-filters.js?v=3f647cd85c";
+} from "./core.js?v=f213bde03e";
+import { createCatalogueFilters } from "./catalogue-filters.js?v=f213bde03e";
 import {
   dateRoleLabel,
   renderSourceIndexRow,
   sourceTitle,
   sourceTypeLabel,
   sourceYear,
-} from "./catalogue-results.js?v=3f647cd85c";
+} from "./catalogue-results.js?v=f213bde03e";
 
 // This page is intentionally not part of NAV_ITEMS yet. It can be reviewed as
 // a direct route without changing the site's established primary pathways.

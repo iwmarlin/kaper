@@ -7037,15 +7037,6 @@
           "galleryStatus": "detail_only"
         }
       },
-      "M439": {
-        "reason": "Record the known copyright term of Hans Schaukal's caricature instead of presenting the local reproduction under a generic fair-use label.",
-        "fields": {
-          "rightsStatus": "restricted",
-          "rightsNote": "The caricature is credited to Hans Schaukal (1900–1981). Copyright in the underlying drawing runs through 31 December 2051 in life-plus-70 jurisdictions; ANNO does not supply a separate reuse licence for that work. The copy shown here is reduced to 608 × 800 px.",
-          "publicCreditLine": "Drawing by Hans Schaukal; Die Bühne, no. 203 (1928), p. 20; Österreichische Nationalbibliothek / ANNO.",
-          "galleryStatus": "detail_only"
-        }
-      },
       "M031": {
         "reason": "Replace two excluded duplicate records for the Mein Film review with the single canonical source SRC0086, and represent the gallery honestly as a mixed-rights container while directing users to the item-level statements.",
         "fields": {
@@ -7558,13 +7549,6 @@
         "reason": "The MCNY Collections Portal record and accession number have been identified; keep the image on detail pages because its copyright status and applicable reuse conditions remain unresolved.",
         "fields": {
           "rightsStatus": "copyright_undetermined",
-          "galleryStatus": "detail_only"
-        }
-      },
-      "M292": {
-        "reason": "Distinguish the Commons public-domain assessment in France from the restored United States copyright applicable to a 1947 Studio Harcourt collective work.",
-        "fields": {
-          "rightsStatus": "restricted",
           "galleryStatus": "detail_only"
         }
       },
@@ -18012,7 +17996,6 @@
             "SRC0642",
             "SRC0643",
             "SRC0644",
-            "SRC0645",
             "SRC0646",
             "SRC0647",
             "SRC0648",

@@ -578,10 +578,6 @@ VISUAL_CITATION_FIELDS: dict[str, str] = {
     "SRC0642": (
         "Photographer unidentified. Portrait of Edmund Goulding. Photoplay 22 (December 1922): 61. Digitized volume at the Internet Archive; digital image via Wikimedia Commons."
     ),
-    "SRC0645": (
-        "Studio Harcourt. Portrait of Henri-Georges Clouzot, 1947. Réunion des "
-        "musées nationaux, image 08-537855; digital image via Wikimedia Commons."
-    ),
     "SRC0647": (
         "Max Dupain. Studio portrait of the pianist Alexander Zakin, July 1947. "
         "Vintage gelatin silver print. Mitchell Library, State Library of New "
