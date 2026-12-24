@@ -78,9 +78,9 @@ REVIEWED_DATABASE_ACCESS_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "described_item",
         "dateQualifier": "confirmed",
         "dateDisplay": "1932 (production)",
-        "researchNote": "Unifrance gives 1932 as the year of production, which is the date recorded here, and 6 January 1933 as the date of the French release.",
+        "researchNote": "Unifrance gives 1932 as the year of production, which is the date recorded here, and 6 January 1933 as the date of the French release. It credits the music to Walter Jurmann, Kaper and Jean Boyer, and names Germain Fried, Erich Schmidt and Joe May as directors.",
         "researchNoteType": "date_assessment",
-        "accessDate": "2026-10-25"
+        "accessDate": "2026-12-24"
     },
     "SRC0478": {
         "date": "1931",

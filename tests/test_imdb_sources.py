@@ -170,6 +170,12 @@ class ImdbSourceTests(unittest.TestCase):
             with self.subTest(credit=credit):
                 self.assertNotIn(credit, self.sources[source_id]["contributionIds"])
 
+    def test_voyage_de_noces_companies_rest_on_unifrance_not_filmportal(self):
+        for credit in ("CON-F016-PC-ORG016", "CON-F016-PC-ORG024"):
+            with self.subTest(credit=credit):
+                self.assertIn(credit, self.sources["SRC0452"]["contributionIds"])
+                self.assertNotIn(credit, self.sources["SRC0127"]["contributionIds"])
+
 
 if __name__ == "__main__":
     unittest.main()

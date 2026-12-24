@@ -4475,8 +4475,6 @@
         "P077"
       ],
       "organizationIds": [
-        "ORG016",
-        "ORG024",
         "ORG072"
       ],
       "workIds": [
@@ -4489,11 +4487,11 @@
         "CON-F016-C-P009",
         "CON-F016-C-P077",
         "CON-F016-D-P015",
-        "CON-F016-D-P024",
-        "CON-F016-PC-ORG016",
-        "CON-F016-PC-ORG024"
+        "CON-F016-D-P024"
       ],
-      "primaryUrl": "https://www.filmportal.de/film/voyage-de-noces_05d1b9af818948ca9bd2106ec482fafd"
+      "primaryUrl": "https://www.filmportal.de/film/voyage-de-noces_05d1b9af818948ca9bd2106ec482fafd",
+      "researchNote": "The page names no production company. It credits Joe May with the artistic supervision, Jean Boyer with the dialogue and Lucien Boyer with the song lyrics, and dates a trade showing at the Marivaux in Paris to 15 December 1932, the first showing in Vienna to 29 December 1932 and the release at the Colisée in Paris to 6 January 1933.",
+      "researchNoteType": "evidence_note"
     },
     {
       "id": "SRC0128",
@@ -16552,11 +16550,13 @@
       "dateRole": "described_item",
       "dateQualifier": "confirmed",
       "dateDisplay": "1932 (production)",
-      "accessDate": "2026-10-25",
+      "accessDate": "2026-12-24",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0452-unifrance-voyage-de-noces-poster-1933",
       "organizationIds": [
+        "ORG016",
+        "ORG024",
         "ORG058"
       ],
       "workIds": [
@@ -16566,8 +16566,25 @@
         "M186"
       ],
       "primaryUrl": "https://en.unifrance.org/movie/35153/voyage-de-noces",
-      "researchNote": "Unifrance gives 1932 as the year of production, which is the date recorded here, and 6 January 1933 as the date of the French release.",
-      "researchNoteType": "date_assessment"
+      "researchNote": "Unifrance gives 1932 as the year of production, which is the date recorded here, and 6 January 1933 as the date of the French release. It credits the music to Walter Jurmann, Kaper and Jean Boyer, and names Germain Fried, Erich Schmidt and Joe May as directors.",
+      "researchNoteType": "date_assessment",
+      "contributionIds": [
+        "CON-F016-C-P009",
+        "CON-F016-C-P077",
+        "CON-F016-D-P015",
+        "CON-F016-D-P024",
+        "CON-F016-PC-ORG016",
+        "CON-F016-PC-ORG024"
+      ],
+      "personIds": [
+        "P009",
+        "P015",
+        "P024",
+        "P077"
+      ],
+      "filmIds": [
+        "F016"
+      ]
     },
     {
       "id": "SRC0453",
