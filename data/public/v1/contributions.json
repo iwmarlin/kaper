@@ -1340,7 +1340,8 @@
       ],
       "sourceIds": [
         "SRC0127",
-        "SRC0373"
+        "SRC0373",
+        "SRC0452"
       ]
     },
     {
@@ -1359,7 +1360,8 @@
       ],
       "sourceIds": [
         "SRC0127",
-        "SRC0373"
+        "SRC0373",
+        "SRC0452"
       ]
     },
     {
@@ -1376,7 +1378,8 @@
       ],
       "sourceIds": [
         "SRC0127",
-        "SRC0373"
+        "SRC0373",
+        "SRC0452"
       ]
     },
     {
@@ -1393,7 +1396,8 @@
       ],
       "sourceIds": [
         "SRC0127",
-        "SRC0373"
+        "SRC0373",
+        "SRC0452"
       ]
     },
     {
@@ -1411,9 +1415,10 @@
         "ORG016"
       ],
       "sourceIds": [
-        "SRC0127",
-        "SRC0373"
-      ]
+        "SRC0373",
+        "SRC0452"
+      ],
+      "scopeNote": "Named by Unifrance and Sieghardt’s filmography; filmportal.de gives no production company for this version."
     },
     {
       "id": "CON-F016-PC-ORG024",
@@ -1422,7 +1427,7 @@
       "evidenceContext": [
         "film_credits"
       ],
-      "certainty": "probable",
+      "certainty": "confirmed",
       "workIds": [
         "W-F016"
       ],
@@ -1430,10 +1435,10 @@
         "ORG024"
       ],
       "sourceIds": [
-        "SRC0127",
-        "SRC0373"
+        "SRC0373",
+        "SRC0452"
       ],
-      "scopeNote": "Named by Sieghardt’s filmography alone; filmportal.de gives no production company for this version."
+      "scopeNote": "Named by Unifrance and Sieghardt’s filmography; filmportal.de gives no production company for this version."
     },
     {
       "id": "CON-F017-C-P009",
