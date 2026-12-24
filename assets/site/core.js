@@ -959,7 +959,7 @@ export function mountSiteChrome(activePage) {
         <div>
           <p class="eyebrow">Research archive</p>
           <p class="site-footer__title">Bronisław Kaper, documented through 1939</p>
-          <p>The data behind these pages can be downloaded as JSON files.</p>
+          <p>The data can be downloaded as JSON files. Data and texts may be reused with credit, under <a href="cite.html#licence">CC BY 4.0</a>.</p>
         </div>
         <div>
           <p class="site-footer__heading">Explore</p>

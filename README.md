@@ -79,6 +79,13 @@ The repository's Pages source must be set to *GitHub Actions* for this. The
 full procedure, including Netlify previews, is in
 [`docs/deployment.md`](docs/deployment.md).
 
+## Licence
+
+The data and the editorial texts are published under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Pictures, documents,
+sheet music, sound files, quotations and the program code are not covered; see
+[`LICENSE.md`](LICENSE.md).
+
 ## Editorial rules and audits
 
 **Rules the data follows**

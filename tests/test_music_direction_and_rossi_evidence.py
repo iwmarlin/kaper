@@ -22,6 +22,15 @@ class MusicDirectionAndRossiEvidenceTests(unittest.TestCase):
         overrides = json.loads((ROOT / 'scripts/public_export_overrides.json').read_text())
         self.assertIn(ident, overrides['additions']['Contributions'])
 
+    def test_french_version_credits_both_composers_named_by_filmportal(self):
+        credits = records('contributions')
+        for ident, person in (('CON-F019-C-P009', 'P009'), ('CON-F019-C-P077', 'P077')):
+            with self.subTest(credit=ident):
+                self.assertEqual(credits[ident]['role'], 'composer')
+                self.assertEqual(credits[ident]['personIds'], [person])
+                self.assertIn('SRC0130', credits[ident]['sourceIds'])
+                self.assertIn(ident, records('works')['W-F019']['contributionIds'])
+
     def test_lavry_biography_is_retained_but_not_used_as_film_credit(self):
         credit = records('contributions')['CON-F006-MD-P147']
         source = records('sources')['SRC0610']
