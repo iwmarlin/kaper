@@ -12,9 +12,9 @@ import {
   periodValues,
   renderError,
   sortKey,
-} from "./core.js?v=f213bde03e";
-import { createCatalogueFilters } from "./catalogue-filters.js?v=f213bde03e";
-import { renderWorkIndexRow } from "./catalogue-results.js?v=f213bde03e";
+} from "./core.js?v=9ae9786079";
+import { createCatalogueFilters } from "./catalogue-filters.js?v=9ae9786079";
+import { renderWorkIndexRow } from "./catalogue-results.js?v=9ae9786079";
 
 mountSiteChrome("works");
 

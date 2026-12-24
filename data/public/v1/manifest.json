@@ -22,8 +22,8 @@
     },
     "overrides": {
       "file": "public_export_overrides.json",
-      "sha256": "ab3710262280fac3e3135a880ae366aa29c7a21650dd68c9c50dfa1f4a836fa0",
-      "appliedCount": 1179,
+      "sha256": "2928f75f0d34e17fb98249db9e3781f5b4ca01963846e2a5769f90befafea7fc",
+      "appliedCount": 1178,
       "additionCount": 348,
       "linkAdditionCount": 729,
       "linkRemovalCount": 302,
@@ -53,7 +53,7 @@
   "counts": {
     "People": 188,
     "Organizations": 242,
-    "Sources": 1002,
+    "Sources": 1003,
     "Media": 426,
     "Works": 312,
     "Films": 56,
@@ -70,7 +70,7 @@
     {
       "file": "build-report.json",
       "bytes": 114687,
-      "sha256": "a205b5965414ddc57aa347ea5b0e4871885bf1332c5311667ab7b79648dd4b18"
+      "sha256": "e7d0329a1b923ce48b54240cc4750da3e32fd17bfe280f26442e8d9ac0527843"
     },
     {
       "file": "contributions.json",
@@ -84,13 +84,13 @@
     },
     {
       "file": "media.json",
-      "bytes": 725324,
-      "sha256": "fe5c8d116ffcfed24fc070eec0e799aa62bd5e06dc3f9cb76d7b73d3d4e0088e"
+      "bytes": 725665,
+      "sha256": "d23fe157cf55abc92f64ceee047e0db24da783c62b0792c8a4117826842a1d2f"
     },
     {
       "file": "organizations.json",
-      "bytes": 203119,
-      "sha256": "1c55666a3d6e7e740c0139bee5afe2b287afcce7665e945c80afc6b79f1a0b65"
+      "bytes": 203138,
+      "sha256": "fc05f5b9f17d56b35dd1255f4386fd69914317a9305c9e9114ef3b8fefdba631"
     },
     {
       "file": "other-works.json",
@@ -99,8 +99,8 @@
     },
     {
       "file": "people.json",
-      "bytes": 228700,
-      "sha256": "287e7963b2802790deb28b92777722aeb8a886ebbe2f8cf5e3e966c49841b92c"
+      "bytes": 228738,
+      "sha256": "382d1e1966f49dcd7d627ac9077694347686ab07e8e01918c579f5d9e683ee2f"
     },
     {
       "file": "person-name-variants.json",
@@ -119,8 +119,8 @@
     },
     {
       "file": "sources.json",
-      "bytes": 1563680,
-      "sha256": "40fc2c9934e3a6cbcbfe6b39a1bc41be18f1a6ed131d229e711c7e861006420a"
+      "bytes": 1564945,
+      "sha256": "6378a4f8243b28d3fb2bd03af1b8be14a43f9b11671c5acee53f18f74e444944"
     },
     {
       "file": "timeline-events.json",
