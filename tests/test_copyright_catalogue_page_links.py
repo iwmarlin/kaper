@@ -28,7 +28,7 @@ class CopyrightCataloguePageLinkTests(unittest.TestCase):
         ]
 
     def test_every_entry_opens_on_its_page(self):
-        self.assertEqual(len(self.cce), 93)
+        self.assertEqual(len(self.cce), 125)
         for source in self.cce:
             with self.subTest(source=source["id"]):
                 self.assertRegex(source["primaryUrl"], r"/page/n?\d+")
@@ -52,6 +52,7 @@ class CopyrightCataloguePageLinkTests(unittest.TestCase):
             ("SRC0467", "July 23, 1930"), ("SRC0473", "E for. 15343"),
             ("SRC0872", "E for. 22553"), ("SRC0986", "E for. 24182"),
             ("SRC0987", "E for. 31725"), ("SRC1038", "Dec. 8, 1930"),
+            ("SRC1050", "May 13, 1932"), ("SRC1065", "E for. 43973"),
         ):
             with self.subTest(source=source_id):
                 source = by_id[source_id]
@@ -122,6 +123,29 @@ class StatementsReadFromTheScansTests(unittest.TestCase):
             records = {r["id"]: r for r in json.loads(path.read_text(encoding="utf-8"))["records"]}
             with self.subTest(table=table):
                 self.assertEqual(records[record_id]["year"], 1938)
+
+    def test_songs_found_through_the_volume_indexes_cite_their_entries(self):
+        def table(name):
+            path = ROOT / "data/public/v1" / f"{name}.json"
+            return {r["id"]: r for r in json.loads(path.read_text(encoding="utf-8"))["records"]}
+        sources, works, credits = table("sources"), table("works"), table("contributions")
+        new = [f"SRC{number}" for number in range(1039, 1071)]
+        for source_id in new:
+            with self.subTest(source=source_id):
+                source = sources[source_id]
+                number = re.search(r"no\. (\d+)", source["shortCitation"]).group(1)
+                self.assertIn(f"entry no. {number}: “", source["fullCitation"])
+                self.assertIn(source["identifiers"][0]["value"], source["fullCitation"])
+                for work_id in source["workIds"]:
+                    self.assertIn(source_id, works[work_id]["sourceIds"])
+                for credit_id in source["contributionIds"]:
+                    self.assertIn(source_id, credits[credit_id]["sourceIds"])
+
+    def test_marischka_is_an_author_of_ninon_by_the_entry_of_1933(self):
+        path = ROOT / "data/public/v1/contributions.json"
+        credits = {r["id"]: r for r in json.loads(path.read_text(encoding="utf-8"))["records"]}
+        credit = credits["CON-S076-L-P017"]
+        self.assertEqual((credit["certainty"], credit["sourceIds"]), ("confirmed", ["SRC0373", "SRC1064"]))
 
 
 if __name__ == "__main__":
