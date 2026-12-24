@@ -229,7 +229,10 @@ class RecordPayloadBuilder:
                 compact_sources[record_id] = source
                 continue
             compact = selected_fields(source, evidence_source_fields)
-            if not compact.get("shortCitation") and not compact.get("title"):
+            if compact.get("shortCitation"):
+                # The credit lists print the short citation; the title is only a fallback.
+                compact.pop("title", None)
+            elif not compact.get("title"):
                 compact["fullCitation"] = source.get("fullCitation", "")
             compact_sources[record_id] = compact
         bundle["sources"] = compact_sources
