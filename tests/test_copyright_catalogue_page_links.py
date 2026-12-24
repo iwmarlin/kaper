@@ -67,5 +67,22 @@ class CopyrightCataloguePageLinkTests(unittest.TestCase):
                     self.assertTrue(match.group(1).endswith("libr"))
 
 
+class WarsawPlateNumbersAndPrintedNamesTests(unittest.TestCase):
+    """The covers and music pages print Br. Aspera (Altschuler, 1926) and
+    B. Aspera (Gebethner i Wolff, 1927); none of them spells out Bruno."""
+
+    def test_editions_are_cited_as_printed(self):
+        def table(name):
+            path = ROOT / "data/public/v1" / f"{name}.json"
+            return {r["id"]: r for r in json.loads(path.read_text(encoding="utf-8"))["records"]}
+        sources, credits = table("sources"), table("contributions")
+        self.assertIn("Plate no. G. 6593 W.", sources["SRC0055"]["fullCitation"])
+        self.assertIn("Plate no. G 6607 W.", sources["SRC0053"]["fullCitation"])
+        for song, printed in (("S001", "Br. Asper"), ("S002", "Br. Asper"), ("S003", "Br. Asper"),
+                              ("S005", "B. Asper"), ("S006", "B. Asper")):
+            with self.subTest(song=song):
+                self.assertEqual(credits[f"CON-{song}-C-P009"]["nameAsPrinted"], printed)
+
+
 if __name__ == "__main__":
     unittest.main()
