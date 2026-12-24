@@ -22,7 +22,7 @@
     },
     "overrides": {
       "file": "public_export_overrides.json",
-      "sha256": "83ab798333160b7da3f596ea8ab214720adf5178bfc7d29d42ddb291fce87293",
+      "sha256": "83199a7af09f5da02e551ea9deede7c3e4ce5f2ef26e875dfeca860fd4bd389b",
       "appliedCount": 1181,
       "additionCount": 348,
       "linkAdditionCount": 729,
@@ -80,12 +80,12 @@
     {
       "file": "films.json",
       "bytes": 38702,
-      "sha256": "f41238f4e84ea15da6979e39f376b290061f422d47dfbae6a74a1060148a8609"
+      "sha256": "638c80354595da8ad89475d2c6c9bbc5be574e6b6381f876b8dcc54373f20173"
     },
     {
       "file": "media.json",
-      "bytes": 725286,
-      "sha256": "2907b5e03bb960aae1a332a0f7b1e934882140e5aec1e1667ab425cfbcc71fd1"
+      "bytes": 725314,
+      "sha256": "bd5b202f0d6875bf8c737d77332ff21ebb55d021f499e7a8a0e721feaf016262"
     },
     {
       "file": "organizations.json",
@@ -109,8 +109,8 @@
     },
     {
       "file": "places.json",
-      "bytes": 44481,
-      "sha256": "2c9d9304f1aff383910433535afa12f68d70aabc7e8f31e797ebd9cb2ea21976"
+      "bytes": 44655,
+      "sha256": "70da26613222fed7bcae5d7b44ba7e9db5614c4fec1eaeb530a165b3aae0e066"
     },
     {
       "file": "songs.json",
@@ -119,13 +119,13 @@
     },
     {
       "file": "sources.json",
-      "bytes": 1457633,
-      "sha256": "9e1e896cbd3ac6f4777eddcdd08a5432992166d86ffd02f5f0aa02d8bfeb1d81"
+      "bytes": 1458090,
+      "sha256": "bf7287d79d5312f72661b6b56212e30bd17aa5ce8a983bf26a3eebbdacefe937"
     },
     {
       "file": "timeline-events.json",
-      "bytes": 98150,
-      "sha256": "86ca1f03d0f08b39eab2f2451d8e27956b5d809d1908646307a026c27ae0eb25"
+      "bytes": 98239,
+      "sha256": "17792fbb7ef858aaa639eea6ce11185d3b642e0ecc7606aebecf797ccf9609b5"
     },
     {
       "file": "title-variants.json",
@@ -140,7 +140,7 @@
     {
       "file": "works.json",
       "bytes": 308442,
-      "sha256": "50cd97b393a2add70ede07c77d220445c5990e1db2e672104c6ec34e243c5e8a"
+      "sha256": "234eb35d06abdfd318490d001ee91e81d29548a39eae429ecfb54625a7b6c226"
     }
   ]
 }
