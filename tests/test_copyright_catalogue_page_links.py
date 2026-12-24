@@ -147,6 +147,14 @@ class StatementsReadFromTheScansTests(unittest.TestCase):
         credit = credits["CON-S076-L-P017"]
         self.assertEqual((credit["certainty"], credit["sourceIds"]), ("confirmed", ["SRC0373", "SRC1064"]))
 
+    def test_kaper_is_a_probable_author_of_the_words_of_the_birthday_song(self):
+        path = ROOT / "data/public/v1/contributions.json"
+        credits = {r["id"]: r for r in json.loads(path.read_text(encoding="utf-8"))["records"]}
+        credit = credits["CON-S026-L-P009"]
+        self.assertEqual((credit["role"], credit["certainty"], credit["sourceIds"]),
+                         ("lyricist", "probable", ["SRC0292", "SRC0465"]))
+        self.assertEqual(credits["CON-S026-L-P020"]["certainty"], "confirmed")
+
 
 if __name__ == "__main__":
     unittest.main()

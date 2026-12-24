@@ -63,19 +63,19 @@
     "Work Relations": 214,
     "Timeline Events": 55,
     "Places": 45,
-    "Contributions": 1406,
+    "Contributions": 1407,
     "Person Name Variants": 78
   },
   "files": [
     {
       "file": "build-report.json",
       "bytes": 114686,
-      "sha256": "8169fd6a5e92e5c98b6c93b9ff2d3c455fda8be557308d6d9f94ffb4c7548db8"
+      "sha256": "809b5ea443696d5f8ec57fe64dec5ef64c6df4b0e7d6850c81de5510bf29f99c"
     },
     {
       "file": "contributions.json",
-      "bytes": 557254,
-      "sha256": "333f4390aa2c499075dd603f969e4e440b081f3b116284ab3e7aa9d43cbd939e"
+      "bytes": 557967,
+      "sha256": "0dc5f59de4ccd66c8da5134ddc0a07d87d75657dd99bd215f66565f15dc5f218"
     },
     {
       "file": "films.json",
@@ -99,8 +99,8 @@
     },
     {
       "file": "people.json",
-      "bytes": 228464,
-      "sha256": "dd3065cd2eb1e498dcbe19686fd32c00f05a9b4de729c75093b54157e7dd48dd"
+      "bytes": 228491,
+      "sha256": "814b4c68314ecfcb91114ff971768b00ba5d234ba02df012bd95cde13feb07cd"
     },
     {
       "file": "person-name-variants.json",
@@ -119,8 +119,8 @@
     },
     {
       "file": "sources.json",
-      "bytes": 1513369,
-      "sha256": "d861323c8873f8b8dec5d5b313d9afdcd6a20871b52da74febf285d6737b5dde"
+      "bytes": 1513423,
+      "sha256": "823af29e07324ea622ed897b672a2c65f18eac0c3b8d934e65a27d91a64e95dd"
     },
     {
       "file": "timeline-events.json",
@@ -139,8 +139,8 @@
     },
     {
       "file": "works.json",
-      "bytes": 309069,
-      "sha256": "28a6a3e1aa037f6ab72e62b9a0b01086f4ac275a66dd5676d8740b7d634f9a89"
+      "bytes": 309096,
+      "sha256": "ad2b0f71d3877cf8cb5582b80c75877b4992b4458cae204b67d318d8e7d445a3"
     }
   ]
 }
