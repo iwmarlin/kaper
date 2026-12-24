@@ -130,6 +130,15 @@ class ImdbSourceTests(unittest.TestCase):
                 self.assertIn(iswc, self.sources[source_id]["fullCitation"])
         self.assertIn("Be 10225 for", self.sources["SRC0700"]["researchNote"])
 
+    def test_washington_press_items_give_the_printed_page(self):
+        for source_id, title, page in (("SRC0049", "“Studies Music.”", "13 July 1937, p. 22."),
+                                       ("SRC0050", "“Song Assignment.”", "4 July 1937, part 4, p. F-4."),
+                                       ("SRC0052", "Ed Sullivan, “Hollywood", "31 October 1938, p. 14.")):
+            with self.subTest(source=source_id):
+                citation = self.sources[source_id]["fullCitation"]
+                self.assertTrue(citation.startswith(title))
+                self.assertIn(page, citation)
+
 
 if __name__ == "__main__":
     unittest.main()
