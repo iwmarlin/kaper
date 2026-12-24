@@ -1382,7 +1382,7 @@
     {
       "id": "SRC0055",
       "shortCitation": "Ja nie mam głosu! (Warszawa: Gebethner i Wolff, 1927)",
-      "fullCitation": "Ja nie mam głosu! Foxtrot. Słowa Andrzej Włast; muzyka B. Aspera. Piosenka, którą śpiewa w „Perskiem Oku” Zula Pogorzelska. Warszawa: Gebethner i Wolff, 1927. Copyright 1927 by Gebethner and Wolff, Warszawa. Plate no. G. 6593 W. Biblioteka Narodowa / Polona.",
+      "fullCitation": "Ja nie mam głosu! Foxtrot. Słowa Andrzej Włast; muzyka B. Aspera. Piosenka, którą śpiewa w „Perskiem Oku” Zula Pogorzelska. Warszawa: Gebethner i Wolff, 1927. Copyright 1927 by Gebethner and Wolff, Warszawa. Plate no. G. 6593 W. Cover by Marian Walentynowicz. Biblioteka Narodowa / Polona.",
       "sourceType": "sheet_music",
       "title": "Ja nie mam głosu!",
       "creator": "B. Asper (Bronisław Kaper) (music); Andrzej Włast (words)",
@@ -1426,7 +1426,14 @@
         "PNV0001",
         "PNV0011"
       ],
-      "primaryUrl": "https://polona.pl/preview/1f7b5727-51d9-4d10-8f22-1e6daf03fdaf"
+      "primaryUrl": "https://polona.pl/preview/1f7b5727-51d9-4d10-8f22-1e6daf03fdaf",
+      "additionalLinks": [
+        {
+          "label": "Małopolska Biblioteka Cyfrowa — copy of the Wojewódzka Biblioteka Publiczna w Krakowie, with the cover",
+          "url": "http://old.mbc.malopolska.pl/dlibra/docmetadata?id=5417",
+          "role": "institutional_record"
+        }
+      ]
     },
     {
       "id": "SRC0056",
@@ -13973,12 +13980,12 @@
     {
       "id": "SRC0370",
       "shortCitation": "“Un cocktail avec Jan Kiepura” — L’Afrique du Nord illustrée",
-      "fullCitation": "“Un cocktail avec Jan Kiepura.” L’Afrique du Nord illustrée: journal hebdomadaire d’actualités nord-africaines: Algérie, Tunisie, Maroc, 1934, scan leaf 56. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k57957694.",
+      "fullCitation": "“Un cocktail avec Jan Kiepura.” L’Afrique du Nord illustrée: journal hebdomadaire d’actualités nord-africaines: Algérie, Tunisie, Maroc, 17 February 1934, scan leaf 56. Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k57957694.",
       "sourceType": "press_item",
       "title": "Un cocktail avec Jan Kiepura",
       "repository": "Bibliothèque nationale de France / Gallica",
       "publication": "L’Afrique du Nord illustrée: journal hebdomadaire d’actualités nord-africaines: Algérie, Tunisie, Maroc",
-      "date": "1934",
+      "date": "1934-02-17",
       "dateRole": "publication",
       "dateQualifier": "confirmed",
       "accessDate": "2026-06-16",
@@ -14007,7 +14014,7 @@
           "value": "ark:/12148/bpt6k57957694"
         }
       ],
-      "researchNote": "The item reports a reception given by the Alliance Cinématographique Européenne for Jan Kiepura at the Hôtel George V on 17 February 1934 and names Bronisław Kaper and Walter Jurmann as composers of the music for Tout pour l’Amour.",
+      "researchNote": "The item reports a reception given by the Alliance Cinématographique Européenne for Jan Kiepura at the Hôtel George V, without giving its date, and names Bronisław Kaper and Walter Jurmann as composers of the music for Tout pour l’Amour.",
       "researchNoteType": "evidence_note"
     },
     {
@@ -16477,12 +16484,12 @@
     {
       "id": "SRC0451",
       "shortCitation": "Press illustration for On a volé un homme — L’Image",
-      "fullCitation": "[Press illustration for On a volé un homme]. L’Image: magazine hebdomadaire, 1 January 1933, p. 23 (Gallica scan f22). Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k974490z.",
+      "fullCitation": "[Press illustration for On a volé un homme]. L’Image: magazine hebdomadaire, 2e année, no. 94 [late 1933], p. 23 (Gallica scan f22). Bibliothèque nationale de France / Gallica. ARK: ark:/12148/bpt6k974490z.",
       "sourceType": "press_item",
       "title": "Press illustration for On a volé un homme",
       "repository": "Bibliothèque nationale de France / Gallica",
       "publication": "L’Image : magazine hebdomadaire",
-      "date": "1933-01-01",
+      "date": "1933",
       "dateRole": "publication",
       "dateQualifier": "confirmed",
       "accessDate": "2026-09-17",
@@ -16504,7 +16511,10 @@
           "scheme": "ark",
           "value": "ark:/12148/bpt6k974490z"
         }
-      ]
+      ],
+      "researchNote": "The cover reads “Le vendredi, 2e année, no 94”. Gallica enters the issue under 1 January 1933, a date that stands only for the year: that day was a Sunday, and a weekly that began in 1932 cannot have reached no. 94 before October 1933.",
+      "dateDisplay": "late 1933",
+      "researchNoteType": "date_assessment"
     },
     {
       "id": "SRC0452",

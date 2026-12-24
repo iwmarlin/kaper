@@ -100,6 +100,16 @@ class StatementsReadFromTheScansTests(unittest.TestCase):
         self.assertIn("Henri Manuel", media["M263"]["publicCreditLine"])
         self.assertIn("cinéma de la Restauration", sources["SRC0084"]["title"])
 
+    def test_issue_dates_are_not_taken_for_dates_of_events(self):
+        def table(name):
+            path = ROOT / "data/public/v1" / f"{name}.json"
+            return {r["id"]: r for r in json.loads(path.read_text(encoding="utf-8"))["records"]}
+        sources, events = table("sources"), table("timeline-events")
+        self.assertEqual(sources["SRC0370"]["date"], "1934-02-17")
+        self.assertIn("does not give the day", events["TE0032"]["longDescription"])
+        self.assertEqual(sources["SRC0451"]["date"], "1933")
+        self.assertIn("no. 94", sources["SRC0451"]["fullCitation"])
+
 
 if __name__ == "__main__":
     unittest.main()
