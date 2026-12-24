@@ -336,7 +336,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "date": "1930",
         "dateRole": "recording",
         "dateQualifier": "reported",
-        "researchNote": "The label names the orchestra, the singer’s refrain, the title and the authors. The uploader dates the recording to Berlin, 1930; the date of issue is not known.",
+        "researchNote": "The label names the orchestra, the singer’s refrain, the title and the authors. The uploader dates the recording to Berlin, 1930. The other side of no. 23179 is “Eine Freundin, so goldig wie du”, by Paul Godwin’s orchestra with Monosson, for which the title list at musiktiteldb.de gives a session in the Schumann-Saal, Berlin, on 15 March 1930 and issue in July 1930. The Staatsbibliothek zu Berlin catalogues a Grammophon disc of that title, [1930], and names Kaper, Rotter and Monosson among the contributors (StabiKat record no. 1826706089).",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26"
     },
@@ -1281,7 +1281,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
             "Tanzmusik, vol. 8."
         ),
         "researchNote": (
-            "The entry lists Grammophon 885, matrix 1703 BN3, and names Leo Monosson as the singer of the refrain, without a date. A separate row has Polydor 24622, matrix 1704 BN3, without a singer. Bob Handers was a joint pseudonym of Kaper and Jurmann."
+            "The entry lists Grammophon 885, matrix 1703 BN3, names Leo Monosson as the singer of the refrain and dates the session to 15 August 1932. A separate row has Polydor 24622, matrix 1704 BN3, from the same session, without a singer. Bob Handers was a joint pseudonym of Kaper and Jurmann."
         ),
         "researchNoteType": "identity_assessment",
     },

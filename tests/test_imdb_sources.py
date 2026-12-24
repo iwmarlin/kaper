@@ -139,6 +139,15 @@ class ImdbSourceTests(unittest.TestCase):
                 self.assertTrue(citation.startswith(title))
                 self.assertIn(page, citation)
 
+    def test_stabikat_shelfmarks_and_the_other_side_of_the_monosson_disc(self):
+        for source_id, shelfmark in (("SRC0505", "DMS 213056-11;"), ("SRC0508", "DMS 213056-9;"),
+                                     ("SRC0509", "DMS 213056-7;"), ("SRC0510", "DMS 213056-6;")):
+            with self.subTest(source=source_id):
+                self.assertIn(shelfmark, self.sources[source_id]["fullCitation"])
+        self.assertIn("1826706089", self.sources["SRC0003"]["researchNote"])
+        self.assertIn("Paul Mann and Stephan Weiss", self.sources["SRC0700"]["researchNote"])
+        self.assertIn("15 August 1932", self.sources["SRC0807"]["researchNote"])
+
 
 if __name__ == "__main__":
     unittest.main()
