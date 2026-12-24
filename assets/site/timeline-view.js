@@ -1,11 +1,11 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=f213bde03e";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=9ae9786079";
 import {
   escapeHtml,
   periodBadge,
   recordUrl,
   renderMediaDisclosure,
   responsiveImage,
-} from "./core.js?v=f213bde03e";
+} from "./core.js?v=9ae9786079";
 
 // The timeline page and the build both render the chronology from this module,
 // so the printed first view and the interactive one cannot describe the same

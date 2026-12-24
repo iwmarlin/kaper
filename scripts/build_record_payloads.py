@@ -72,6 +72,19 @@ def portrait_belongs_to(media: dict, person: dict, source: dict) -> bool:
     return len(person_ids) == 1 and person_ids[0] == person.get("id")
 
 
+def group_portrait_names(media: dict, person: dict) -> bool:
+    """Whether a group portrait's slug names this person among its sitters.
+
+    Used only for a person who has no portrait of their own.
+    """
+    slug = str(person.get("slug") or "")
+    return (
+        media.get("category") == "portrait"
+        and bool(slug)
+        and f"-{slug}-" in f"-{media.get('slug') or ''}"
+    )
+
+
 class RecordPayloadBuilder:
     def __init__(self, public_root: Path) -> None:
         self.public_root = public_root
@@ -303,13 +316,20 @@ class RecordPayloadBuilder:
             for contribution in contributions:
                 self.add(bundle, "sources", record_ids(contribution, "sourceIds"))
             sources = self.add(bundle, "sources", record_ids(root, "sourceIds"))
-            for source in sources:
+            portrait_ids = [
+                media_id
+                for source in sources
+                for media_id in record_ids(source, "mediaIds")
+                if portrait_belongs_to(self.indexes["media"].get(media_id, {}), root, source)
+            ]
+            if not portrait_ids:
                 portrait_ids = [
                     media_id
+                    for source in sources
                     for media_id in record_ids(source, "mediaIds")
-                    if portrait_belongs_to(self.indexes["media"].get(media_id, {}), root, source)
+                    if group_portrait_names(self.indexes["media"].get(media_id, {}), root)
                 ]
-                self.add_media_with_sources(bundle, portrait_ids)
+            self.add_media_with_sources(bundle, portrait_ids)
             self.add(bundle, "personNameVariants", record_ids(root, "nameVariantIds"))
             self.compact_person_relations(bundle, root)
         elif record_type == "organization":

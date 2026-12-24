@@ -15,6 +15,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+from build_record_payloads import group_portrait_names
 from build_static_records import esc, featurable_media, og_image_for, responsive_image_mapping
 
 
@@ -215,6 +216,9 @@ def portrait_for(person: dict, sources: dict[str, dict], media: dict[str, dict],
                 reachable.append((item, source))
     own = next((item for item, _ in reachable if str(item.get("slug") or "").startswith(f"{person.get('slug')}-")), None)
     selected = own or next((item for item, source in reachable if source.get("personIds") == [person["id"]]), None)
+    if not selected:
+        # A group portrait serves a sitter it names who has no other portrait.
+        selected = next((item for item, _ in reachable if group_portrait_names(item, person)), None)
     if not selected:
         return None
     # The index shows the portrait small and unattributed; carrying the medium's
