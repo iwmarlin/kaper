@@ -110,6 +110,19 @@ class StatementsReadFromTheScansTests(unittest.TestCase):
         self.assertEqual(sources["SRC0451"]["date"], "1933")
         self.assertIn("no. 94", sources["SRC0451"]["fullCitation"])
 
+    def test_the_hotel_in_new_york_rests_on_the_press_of_the_day(self):
+        path = ROOT / "data/public/v1/places.json"
+        places = {r["id"]: r for r in json.loads(path.read_text(encoding="utf-8"))["records"]}
+        self.assertIn("SRC0550", places["PL045"]["sourceIds"])
+        self.assertIn("“at the Edison”", places["PL045"]["publicNote"])
+
+    def test_birthright_carries_the_year_its_own_source_gives(self):
+        for table, record_id in (("works", "W-F051"), ("films", "F051")):
+            path = ROOT / "data/public/v1" / f"{table}.json"
+            records = {r["id"]: r for r in json.loads(path.read_text(encoding="utf-8"))["records"]}
+            with self.subTest(table=table):
+                self.assertEqual(records[record_id]["year"], 1938)
+
 
 if __name__ == "__main__":
     unittest.main()
