@@ -139,7 +139,7 @@
       "personIds": [
         "P166"
       ],
-      "researchNote": "The label names the orchestra, the singer’s refrain, the title and the authors. The uploader dates the recording to Berlin, 1930; the date of issue is not known.",
+      "researchNote": "The label names the orchestra, the singer’s refrain, the title and the authors. The uploader dates the recording to Berlin, 1930. The other side of no. 23179 is “Eine Freundin, so goldig wie du”, by Paul Godwin’s orchestra with Monosson, for which the title list at musiktiteldb.de gives a session in the Schumann-Saal, Berlin, on 15 March 1930 and issue in July 1930. The Staatsbibliothek zu Berlin catalogues a Grammophon disc of that title, [1930], and names Kaper, Rotter and Monosson among the contributors (StabiKat record no. 1826706089).",
       "researchNoteType": "discographic_note"
     },
     {
@@ -1178,7 +1178,7 @@
     {
       "id": "SRC0049",
       "shortCitation": "Gus Kahn studies with Kaper and Jurmann — The Washington Daily News",
-      "fullCitation": "[Item on Gus Kahn studying with Bronisław Kaper and Walter Jurmann]. The Washington Daily News (Washington, DC), 13 July 1937, p. 9. Library of Congress / Chronicling America.",
+      "fullCitation": "“Studies Music.” [Item on Gus Kahn studying with Bronisław Kaper and Walter Jurmann]. The Washington Daily News (Washington, DC), 13 July 1937, p. 22. Library of Congress / Chronicling America.",
       "sourceType": "press_item",
       "title": "Gus Kahn studies with Kaper and Jurmann",
       "repository": "Library of Congress / Chronicling America",
@@ -1186,7 +1186,7 @@
       "date": "1937-07-13",
       "dateRole": "publication",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-06-09",
+      "accessDate": "2026-12-24",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0049-washington-daily-news-1937",
@@ -1200,12 +1200,14 @@
       "timelineEventIds": [
         "TE0040"
       ],
-      "primaryUrl": "https://www.loc.gov/item/sn82016181/1937-07-13/ed-1"
+      "primaryUrl": "https://www.loc.gov/item/sn82016181/1937-07-13/ed-1",
+      "researchNote": "The link opens the issue; the item is on page image 22. It prints Jurmann’s name as “Jurrman”.",
+      "researchNoteType": "evidence_note"
     },
     {
       "id": "SRC0050",
       "shortCitation": "Kahn, Kaper and Jurmann song assignment — Evening Star",
-      "fullCitation": "[Notice concerning a song assignment for Gus Kahn, Bronisław Kaper and Walter Jurmann]. Evening Star (Washington, DC), Sunday ed., 4 July 1937. Library of Congress / Chronicling America.",
+      "fullCitation": "“Song Assignment.” [Notice concerning a song assignment for Gus Kahn, Bronisław Kaper and Walter Jurmann]. Evening Star (Washington, DC), Sunday ed. (The Sunday Star), 4 July 1937, part 4, p. F-4. Library of Congress / Chronicling America.",
       "sourceType": "press_item",
       "title": "Kahn, Kaper and Jurmann song assignment",
       "repository": "Library of Congress / Chronicling America",
@@ -1213,7 +1215,7 @@
       "date": "1937-07-04",
       "dateRole": "publication",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-06-09",
+      "accessDate": "2026-12-24",
       "reliability": "medium",
       "sourceStatus": "verified",
       "slug": "src0050-evening-star-1937",
@@ -1224,7 +1226,9 @@
         "M034",
         "M141"
       ],
-      "primaryUrl": "https://www.loc.gov/item/sn83045462/1937-07-04/ed-1"
+      "primaryUrl": "https://www.loc.gov/item/sn83045462/1937-07-04/ed-1",
+      "researchNote": "The link opens the issue; the notice is on page image 44 of 82.",
+      "researchNoteType": "evidence_note"
     },
     {
       "id": "SRC0051",
@@ -1260,7 +1264,7 @@
     {
       "id": "SRC0052",
       "shortCitation": "Bronisław Kaper’s “Machine Gun Department” anecdote — The Washington Times",
-      "fullCitation": "[Bronisław Kaper’s “Machine Gun Department” anecdote]. The Washington Times (Washington, DC), 31 October 1938, p. 14. Library of Congress / Chronicling America.",
+      "fullCitation": "Ed Sullivan, “Hollywood: Department Stores” [column with Bronisław Kaper’s “Machine Gun Department” anecdote]. The Washington Times (Washington, DC), 31 October 1938, p. 14. Library of Congress / Chronicling America.",
       "sourceType": "press_item",
       "title": "Bronisław Kaper’s “Machine Gun Department” anecdote",
       "repository": "Library of Congress / Chronicling America",
@@ -1268,7 +1272,7 @@
       "date": "1938-10-31",
       "dateRole": "publication",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-06-09",
+      "accessDate": "2026-12-24",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0052-washington-times-1938",
@@ -1279,7 +1283,9 @@
         "M034",
         "M142"
       ],
-      "primaryUrl": "https://www.loc.gov/item/sn84026749/1938-10-31/ed-1"
+      "primaryUrl": "https://www.loc.gov/item/sn84026749/1938-10-31/ed-1",
+      "researchNote": "The link opens the issue; the column is on page image 14 and is datelined Hollywood, 28 October. It names “Mutiny On the Bounty”, “San Francisco”, “Escapade” and “The Great Waltz” as pictures Kaper had scored. The credit for “The Great Waltz” has not been confirmed.",
+      "researchNoteType": "evidence_note"
     },
     {
       "id": "SRC0053",
@@ -5612,7 +5618,7 @@
       "dateEnd": "1931",
       "dateRole": "issue",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-07-13",
+      "accessDate": "2026-12-24",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0154-jazz-drops-1-5-1930-1931",
@@ -5660,7 +5666,7 @@
       "dateRole": "issue",
       "dateQualifier": "confirmed",
       "primaryUrl": "https://stabikat.de/Record/1916427405",
-      "accessDate": "2026-08-30",
+      "accessDate": "2026-12-24",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0155-jazz-tricks-1-5-1932",
@@ -18764,7 +18770,7 @@
     {
       "id": "SRC0505",
       "shortCitation": "Kaper, “Fiesta (Bianca)” (Alberti, 1932)",
-      "fullCitation": "Bronisław Kaper, “Fiesta: <Bianca>: Rumba: Transcr. f. 2 Pianos.” In Cocktails. Berlin: Alberti, 1932. Staatsbibliothek zu Berlin / StabiKat, record no. 1916429416.",
+      "fullCitation": "Bronisław Kaper, “Fiesta: <Bianca>: Rumba: Transcr. f. 2 Pianos.” In Cocktails. Berlin: Alberti, 1932. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 213056-11; StabiKat, record no. 1916429416.",
       "sourceType": "sheet_music_catalogue",
       "title": "Fiesta (Bianca): Rumba: Transcr. f. 2 Pianos",
       "creator": "Bronisław Kaper",
@@ -18773,7 +18779,7 @@
       "date": "1932",
       "dateRole": "issue",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-07-13",
+      "accessDate": "2026-12-24",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0505-fiesta-bianca-rumba-1932",
@@ -18880,7 +18886,7 @@
     {
       "id": "SRC0508",
       "shortCitation": "Kaper, “Austrian Cocktail” (Alrobi, 1930)",
-      "fullCitation": "Bronisław Kaper, “Austrian Cocktail: Foxtrot Transcription on Famous Strauss Melodies: For 2 Pianos.” Transcription for two pianos by Dr. B. Kaper. Berlin: Alrobi, 1930. Staatsbibliothek zu Berlin / StabiKat, record no. 1916551769.",
+      "fullCitation": "Bronisław Kaper, “Austrian Cocktail: Foxtrot Transcription on Famous Strauss Melodies: For 2 Pianos.” Transcription for two pianos by Dr. B. Kaper. Berlin: Alrobi, 1930. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 213056-9; StabiKat, record no. 1916551769.",
       "sourceType": "sheet_music_catalogue",
       "title": "Austrian Cocktail: Foxtrot Transcription on famous Strauss melodies: For 2 Pianos",
       "creator": "Johann Strauss II (music); Bronisław Kaper (transcription for two pianos)",
@@ -18889,7 +18895,7 @@
       "date": "1930",
       "dateRole": "issue",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-07-13",
+      "accessDate": "2026-12-24",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0508-austrian-cocktail-1930",
@@ -18918,7 +18924,7 @@
     {
       "id": "SRC0509",
       "shortCitation": "Kaper, “Russian Cocktail” (Alrobi, 1930)",
-      "fullCitation": "Bronisław Kaper, “Russian Cocktail: Foxtrot Transcription on Celebrated Tchaikovsky Melodies: For 2 Pianos.” Transcription for two pianos by Dr. B. Kaper. Berlin: Alrobi, 1930. Staatsbibliothek zu Berlin / StabiKat, record no. 1916551904.",
+      "fullCitation": "Bronisław Kaper, “Russian Cocktail: Foxtrot Transcription on Celebrated Tchaikovsky Melodies: For 2 Pianos.” Transcription for two pianos by Dr. B. Kaper. Berlin: Alrobi, 1930. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 213056-7; StabiKat, record no. 1916551904.",
       "sourceType": "sheet_music_catalogue",
       "title": "Russian Cocktail: Foxtrot Transcription on celebrates Tschaikowsky melodies: For 2 Pianos",
       "creator": "Pyotr Ilyich Tchaikovsky (music); Bronisław Kaper (transcription for two pianos)",
@@ -18927,7 +18933,7 @@
       "date": "1930",
       "dateRole": "issue",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-07-13",
+      "accessDate": "2026-12-24",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0509-russian-cocktail-1930",
@@ -18957,7 +18963,7 @@
     {
       "id": "SRC0510",
       "shortCitation": "Jolson, “Sonny Boy” (Alberti, 1929; transcription by Dr. B. Kaper)",
-      "fullCitation": "Al Jolson, “Sonny Boy.” In Cocktails; transcription credited to Dr. B. Kaper. Berlin: Alberti, 1929. Staatsbibliothek zu Berlin / StabiKat, record no. 1378200454.",
+      "fullCitation": "Al Jolson, “Sonny Boy.” In Cocktails; transcription credited to Dr. B. Kaper. Berlin: Alberti, 1929. Staatsbibliothek zu Berlin, Musikabteilung, shelfmark DMS 213056-6; StabiKat, record no. 1378200454.",
       "sourceType": "sheet_music_catalogue",
       "title": "Sonny Boy — Alberti edition, 1929",
       "creator": "Al Jolson; Bronisław Kaper (transcription for two pianos)",
@@ -18966,7 +18972,7 @@
       "date": "1929",
       "dateRole": "issue",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-07-13",
+      "accessDate": "2026-12-24",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0510-sonny-boy-1929",
@@ -24847,7 +24853,7 @@
         "CON-S082-P-P153"
       ],
       "primaryUrl": "https://www.discogs.com/release/28872088",
-      "researchNote": "Discogs credits “In 24 Stunden”, a tango from the film, to B. Kaper and Walter Jurmann for the music and Fritz Rotter for the words. It gives matrix Be 10225 for “In 24 Stunden” and Be 10224 for the other side. The date and place of recording and the issue in April 1933 are those of the Odeon label list at musiktiteldb.de.",
+      "researchNote": "Discogs credits “In 24 Stunden”, a tango from the film, to B. Kaper and Walter Jurmann for the music and Fritz Rotter for the words. It gives matrix Be 10225 for “In 24 Stunden” and Be 10224 for the other side. Hofmeister for April 1933 (p. 80) lists “Ich bin der Hans im Glück” under Paul Mann and Stephan Weiss, with words by Fritz Rotter. The date and place of recording and the issue in April 1933 are those of the Odeon label list at musiktiteldb.de.",
       "researchNoteType": "discographic_note"
     },
     {
@@ -29080,7 +29086,7 @@
       "songIds": [
         "S072"
       ],
-      "researchNote": "The entry lists Grammophon 885, matrix 1703 BN3, and names Leo Monosson as the singer of the refrain, without a date. A separate row has Polydor 24622, matrix 1704 BN3, without a singer. Bob Handers was a joint pseudonym of Kaper and Jurmann.",
+      "researchNote": "The entry lists Grammophon 885, matrix 1703 BN3, names Leo Monosson as the singer of the refrain and dates the session to 15 August 1932. A separate row has Polydor 24622, matrix 1704 BN3, from the same session, without a singer. Bob Handers was a joint pseudonym of Kaper and Jurmann.",
       "researchNoteType": "identity_assessment",
       "organizationIds": [
         "ORG173"

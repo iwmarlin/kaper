@@ -130,6 +130,24 @@ class ImdbSourceTests(unittest.TestCase):
                 self.assertIn(iswc, self.sources[source_id]["fullCitation"])
         self.assertIn("Be 10225 for", self.sources["SRC0700"]["researchNote"])
 
+    def test_washington_press_items_give_the_printed_page(self):
+        for source_id, title, page in (("SRC0049", "“Studies Music.”", "13 July 1937, p. 22."),
+                                       ("SRC0050", "“Song Assignment.”", "4 July 1937, part 4, p. F-4."),
+                                       ("SRC0052", "Ed Sullivan, “Hollywood", "31 October 1938, p. 14.")):
+            with self.subTest(source=source_id):
+                citation = self.sources[source_id]["fullCitation"]
+                self.assertTrue(citation.startswith(title))
+                self.assertIn(page, citation)
+
+    def test_stabikat_shelfmarks_and_the_other_side_of_the_monosson_disc(self):
+        for source_id, shelfmark in (("SRC0505", "DMS 213056-11;"), ("SRC0508", "DMS 213056-9;"),
+                                     ("SRC0509", "DMS 213056-7;"), ("SRC0510", "DMS 213056-6;")):
+            with self.subTest(source=source_id):
+                self.assertIn(shelfmark, self.sources[source_id]["fullCitation"])
+        self.assertIn("1826706089", self.sources["SRC0003"]["researchNote"])
+        self.assertIn("Paul Mann and Stephan Weiss", self.sources["SRC0700"]["researchNote"])
+        self.assertIn("15 August 1932", self.sources["SRC0807"]["researchNote"])
+
 
 if __name__ == "__main__":
     unittest.main()
