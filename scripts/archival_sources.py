@@ -22,7 +22,7 @@ REVIEWED_ARCHIVAL_FIELDS = {
     },
     "SRC0110": {
         "fullCitation": "Archiwum Uniwersytetu Warszawskiego. Bronisław Kaper student file, RP 6854. Archival file; consulted in the archive.",
-        "researchNote": "The file holds portraits, matriculation and study records, and a police certificate of 21 April 1920 that gives Kaper’s religion as Mosaic. The student record book is on fols. 38–39. The year 1920 is that of these papers, not of the whole file. The matura certificate in the file states that he was admitted to the fifth class on a certificate from Skrynnikow’s former school, with the date 1 September 1915.",
+        "researchNote": "The file holds portraits, matriculation and study records, and a police certificate of 21 April 1920 that gives Kaper’s religion as Mosaic. The student record book is on fols. 38–39. The year 1920 is that of these papers, not of the whole file. The matura certificate in the file states that he was admitted to the fifth class on 1 September 1915, on a certificate from Skrynnikow’s former school.",
         "researchNoteType": "evidence_note"
     },
     "SRC0313": {

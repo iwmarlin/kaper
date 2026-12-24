@@ -10,12 +10,12 @@ def records(name):
 
 
 class StaszicSchoolEvidenceTest(unittest.TestCase):
-    def test_school_opening_is_not_presented_as_personal_admission(self):
+    def test_admission_date_comes_from_the_matura_certificate_not_the_school_report(self):
         event = records('timeline-events')['TE0002']
         source = records('sources')['SRC0948']
         media = records('media')['M464']
-        self.assertEqual(event['displayDate'], '1915/16 school year')
-        self.assertEqual(event['dateStart'], '1915-01-01')
+        self.assertEqual(event['displayDate'], '1 September 1915')
+        self.assertEqual(event['dateStart'], '1915-09-01')
         self.assertIn('6 September', event['longDescription'])
         self.assertIn('without naming them', event['longDescription'])
         self.assertIn('It does not name them', source['researchNote'])
