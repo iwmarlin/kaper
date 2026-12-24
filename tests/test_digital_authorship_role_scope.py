@@ -47,7 +47,7 @@ class DigitalAuthorshipRoleScopeTests(unittest.TestCase):
         for cid in ("CON-S071-C-P009", "CON-S071-C-P077"):
             c = self.credits[cid]
             self.assertEqual(c["nameAsPrinted"], "Bob Henders")
-            self.assertEqual(c["sourceIds"], ["SRC0209", "SRC0790"])
+            self.assertEqual(c["sourceIds"], ["SRC0209", "SRC0790", "SRC1053"])
             self.assertEqual(c["certainty"], "confirmed")
             # The pseudonym record has no page; the note names it in words.
             self.assertIn("a pseudonym shared by Kaper and Jurmann", c["scopeNote"])

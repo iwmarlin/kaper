@@ -29,7 +29,7 @@ class SieghardtComparisonTests(unittest.TestCase):
         self.assertIn("p. 221", credit["evidenceLocator"])
 
     def test_authors_sieghardt_adds_are_probable(self):
-        for credit_id in ("CON-S076-L-P017", "CON-S079-L-P033", "CON-S079-L-P206", "CON-S113-L-P049",
+        for credit_id in ("CON-S079-L-P033", "CON-S079-L-P206", "CON-S113-L-P049",
                           "CON-S112-L-P049", "CON-S114-L-P052", "CON-S137-C-P135",
                           "CON-S138-C-P135", "CON-S140-C-P135"):
             credit = self.credits[credit_id]
