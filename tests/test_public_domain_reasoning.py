@@ -26,7 +26,7 @@ def media_records() -> list[dict]:
 
 
 class RestoredCopyrightTests(unittest.TestCase):
-    """The archive states the rule on M292: a work still protected in its source
+    """The archive states the rule on M359: a work still protected in its source
     country on 1 January 1996 had its United States copyright restored by the
     URAA for ninety-five years from publication. Four public-domain notes
     computed a source-country term that ran past that date and stopped there,

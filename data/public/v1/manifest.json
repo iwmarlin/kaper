@@ -10,7 +10,7 @@
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "covers": "The data and the archive’s own texts. Pictures, documents, sheet music, sound files and quoted passages are not covered."
   },
-  "publicDataUpdatedAt": "2026-12-24",
+  "publicDataUpdatedAt": "2026-12-25",
   "generator": {
     "file": "export_public_data.py",
     "sha256": "f117cb633528e166568a9dfe992373730b5cbfac16d1e08eed16b98606f48536"
@@ -22,8 +22,8 @@
     },
     "overrides": {
       "file": "public_export_overrides.json",
-      "sha256": "736d800cc4e6346759b6cf23828eecc1e10b695de1bcb63be14fa7f8318c9b63",
-      "appliedCount": 1181,
+      "sha256": "ab3710262280fac3e3135a880ae366aa29c7a21650dd68c9c50dfa1f4a836fa0",
+      "appliedCount": 1179,
       "additionCount": 348,
       "linkAdditionCount": 729,
       "linkRemovalCount": 302,
@@ -53,7 +53,7 @@
   "counts": {
     "People": 188,
     "Organizations": 242,
-    "Sources": 1001,
+    "Sources": 1002,
     "Media": 426,
     "Works": 312,
     "Films": 56,
@@ -70,7 +70,7 @@
     {
       "file": "build-report.json",
       "bytes": 114687,
-      "sha256": "c38e9de42911ea51e2c3ac560d91cd6db3d720bada51e44a434a02a6304fab06"
+      "sha256": "a205b5965414ddc57aa347ea5b0e4871885bf1332c5311667ab7b79648dd4b18"
     },
     {
       "file": "contributions.json",
@@ -84,13 +84,13 @@
     },
     {
       "file": "media.json",
-      "bytes": 725314,
-      "sha256": "bd5b202f0d6875bf8c737d77332ff21ebb55d021f499e7a8a0e721feaf016262"
+      "bytes": 725324,
+      "sha256": "fe5c8d116ffcfed24fc070eec0e799aa62bd5e06dc3f9cb76d7b73d3d4e0088e"
     },
     {
       "file": "organizations.json",
       "bytes": 203119,
-      "sha256": "cce0d439fb031d51112d966fb19b97e045fecd816b210bff147a034e5dfe483a"
+      "sha256": "1c55666a3d6e7e740c0139bee5afe2b287afcce7665e945c80afc6b79f1a0b65"
     },
     {
       "file": "other-works.json",
@@ -99,8 +99,8 @@
     },
     {
       "file": "people.json",
-      "bytes": 228681,
-      "sha256": "f682ae21b0907e9874f61c765e1699f0b4bf8e5735b0bbb2f7f8a4fced632831"
+      "bytes": 228700,
+      "sha256": "287e7963b2802790deb28b92777722aeb8a886ebbe2f8cf5e3e966c49841b92c"
     },
     {
       "file": "person-name-variants.json",
@@ -119,8 +119,8 @@
     },
     {
       "file": "sources.json",
-      "bytes": 1562100,
-      "sha256": "c28bb189cdb0157e63e98266da26c7cd3e3b438cb843cba5c7874c6b36d752bf"
+      "bytes": 1563680,
+      "sha256": "40fc2c9934e3a6cbcbfe6b39a1bc41be18f1a6ed131d229e711c7e861006420a"
     },
     {
       "file": "timeline-events.json",
