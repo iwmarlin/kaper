@@ -1,4 +1,4 @@
-import { escapeHtml } from "./core.js?v=2bf6e66e49";
+import { escapeHtml } from "./core.js?v=1e6f22371a";
 
 const INDEX_RETURN_PREFIX = "kaper:index-return:";
 
