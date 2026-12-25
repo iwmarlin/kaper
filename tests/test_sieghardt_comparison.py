@@ -122,7 +122,7 @@ class SieghardtComparisonTests(unittest.TestCase):
         self.assertNotIn("CON-F018-C-P005", self.credits)
         self.assertEqual(self.credits["CON-F018-L-P005"]["role"], "lyricist")
         self.assertIn("SRC0978", works["W-F057"]["sourceIds"])
-        self.assertIn("No document of the time credits", works["W-F057"]["publicNote"])
+        self.assertIn("No document of the time credits", table("films")["F057"]["attributionNote"])
         self.assertIn("Signorina! Serenade", table("sources")["SRC0409"]["researchNote"])
         self.assertIn("SRC0409", works["W-S078"]["sourceIds"])
 

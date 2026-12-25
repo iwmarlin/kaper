@@ -119,6 +119,18 @@ class FilmCreditAttributionTests(unittest.TestCase):
             shown += 1
         self.assertGreaterEqual(shown, 30, "the attribution notes must reach the page")
 
+    def test_the_two_notes_do_not_say_the_same_thing_twice(self):
+        """The card prints both: Balalaika named its one song in each."""
+        works = {work["id"]: work for work in read_records("works.json")}
+        for work_id, film, _ in self.films_with_pages():
+            note = film.get("publicNote") or works[work_id].get("publicNote") or ""
+            attribution = film.get("attributionNote") or ""
+            quoted = lambda text: set(re.findall(r"“([^”]+)”", text))
+            self.assertFalse(
+                quoted(note) & quoted(attribution),
+                f"{work_id} names the same title in both of its notes",
+            )
+
     def test_the_films_the_gap_was_found_on(self):
         # Mutiny on the Bounty read as a confirmed composer credit; Kaper wrote
         # one song for it. A Night at the Opera names the film's actual
