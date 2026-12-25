@@ -1010,9 +1010,10 @@ export function responsiveImage(assetPath, alt, {
   className = "",
   eager = false,
   sizes = "(max-width: 680px) calc(100vw - 2rem), (max-width: 1100px) 48vw, 28rem",
+  position = "",
 } = {}) {
   const title = escapeHtml(alt || "Image");
-  const imageClass = className ? ` class="${escapeHtml(className)}"` : "";
+  const imageClass = `${className ? ` class="${escapeHtml(className)}"` : ""}${position ? ` style="object-position: ${escapeHtml(position)}"` : ""}`;
   const profile = imageDerivatives[assetPath];
   if (!profile) {
     return `<img${imageClass} src="${escapeHtml(assetPath)}" alt="${title}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;

@@ -33,6 +33,17 @@ class PersonIndexPortraitTests(unittest.TestCase):
                                      r'href="records/media/M\d+/"', a)]
         self.assertEqual(unlinked, [], "a portrait is shown with no way to its credit")
 
+    def test_a_thumbnail_is_cropped_to_the_person_it_names(self) -> None:
+        # Sidney Clare stands at the left; the middle of the picture is Hoagy Carmichael.
+        html = (ROOT / "people.html").read_text(encoding="utf-8")
+        payload = json.loads((ROOT / "data/site/indexes/people.json").read_text(encoding="utf-8"))
+        items = payload if isinstance(payload, list) else next(v for v in payload.values() if isinstance(v, list))
+        positions = {item["displayName"]: item["portrait"].get("position") for item in items if item.get("portrait")}
+        self.assertEqual(positions["Sidney Clare"], "0% 22%")
+        self.assertEqual(positions["Pete Wendling"], "100% 22%")
+        self.assertIsNone(positions["Fritz Rotter"])
+        self.assertIn('style="object-position: 0% 22%"', html)
+
     def test_the_index_payload_carries_the_medium_behind_each_portrait(self) -> None:
         items = [item for item in self.index.get("records", [])
                  if isinstance(item, dict) and item.get("portrait")]

@@ -209,6 +209,16 @@ def person_functions(person: dict, contributions: dict[str, dict]) -> list[str]:
     return [family for family in FUNCTION_ORDER if family in described]
 
 
+# The index crops each portrait around the middle of its upper part. In these
+# photographs that spot shows somebody else, or cuts the sitter's face.
+PORTRAIT_POSITIONS = {
+    "M253": "center 0%",  # Georg Jacoby, full length
+    "M444": "0% 22%",  # Sidney Clare, on the left
+    "M447": "100% 22%",  # Pete Wendling, on the right
+    "M448": "0% 22%",  # Harry Richman, on the left
+}
+
+
 def portrait_for(person: dict, sources: dict[str, dict], media: dict[str, dict], root: Path) -> dict | None:
     """Return the portrait the people index shows for one person.
 
@@ -239,11 +249,14 @@ def portrait_for(person: dict, sources: dict[str, dict], media: dict[str, dict],
         return None
     # The index shows the portrait small and unattributed; carrying the medium's
     # id lets the row link to the record that holds its credit and licence.
-    return {
+    portrait = {
         "mediaId": selected["id"],
         "assetPath": selected["assetPath"],
         "altText": selected.get("altText") or person.get("displayName"),
     }
+    if selected["id"] in PORTRAIT_POSITIONS:
+        portrait["position"] = PORTRAIT_POSITIONS[selected["id"]]
+    return portrait
 
 
 def people_index(root: Path, data_root: Path, schema_version: str) -> dict:
