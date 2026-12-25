@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 226,
+  "count": 227,
   "records": [
     {
       "id": "S001",
@@ -6143,6 +6143,32 @@
         "european"
       ],
       "lyricistAsPrinted": "Andrzej Włast"
+    },
+    {
+      "id": "S244",
+      "title": "När?",
+      "genre": "foxtrot",
+      "lyricistAsPrinted": "Langton & Karl Lennart",
+      "jurmannCollaboration": true,
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "slug": "nar",
+      "year": 1937,
+      "period": "hollywood",
+      "certainty": "confirmed",
+      "periods": [
+        "hollywood"
+      ],
+      "publicNote": "Swedish version of “Someone to Care for Me” from Three Smart Girls, with words by Langton and Karl Lennart, a pseudonym of the publisher Lennart Reuterskiöld. The refrain opens “När skall jag finna den man som älskar mig?”. Reuter & Reuter of Stockholm printed it in 1937 with the English words beside the Swedish, and Olle Thalén recorded it there on 23 April 1937 with the Scala Jazzorkester.",
+      "workIds": [
+        "W-S244"
+      ],
+      "sourceIds": [
+        "SRC1114",
+        "SRC1115",
+        "SRC1117"
+      ],
+      "publisherAsPrinted": "Reuter & Reuter"
     }
   ],
   "recordCount": null

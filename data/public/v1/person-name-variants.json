@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 80,
+  "count": 81,
   "records": [
     {
       "id": "PNV0001",
@@ -1921,6 +1921,26 @@
       "sourceIds": [
         "SRC1110",
         "SRC1112"
+      ]
+    },
+    {
+      "id": "PNV0088",
+      "variantName": "Karl Lennart",
+      "variantType": "pseudonym",
+      "identityScope": "single_person",
+      "evidenceContext": "sheet_music_or_printed_credit",
+      "attestedWording": "Karl Lennart",
+      "certainty": "confirmed",
+      "publicNote": "A pseudonym of Lennart Reuterskiöld, also written Karl-Lennart. LIBRIS calls it the one he used most often.",
+      "personIds": [
+        "P218"
+      ],
+      "workIds": [
+        "W-S244"
+      ],
+      "sourceIds": [
+        "SRC1116",
+        "SRC1114"
       ]
     }
   ]

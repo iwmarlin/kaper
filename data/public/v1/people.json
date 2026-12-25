@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 187,
+  "count": 189,
   "records": [
     {
       "id": "P001",
@@ -962,7 +962,8 @@
         "CON-S240-C-P009",
         "CON-S241-C-P009",
         "CON-S242-C-P009",
-        "CON-S243-C-P009"
+        "CON-S243-C-P009",
+        "CON-S244-C-P009"
       ],
       "nameVariantIds": [
         "PNV0001",
@@ -1295,7 +1296,8 @@
         "W-S240",
         "W-S241",
         "W-S242",
-        "W-S243"
+        "W-S243",
+        "W-S244"
       ],
       "birthYear": 1902,
       "deathYear": 1983,
@@ -4641,7 +4643,8 @@
         "CON-S237-C-P077",
         "CON-S238-C-P077",
         "CON-S239-C-P077",
-        "CON-S243-C-P077"
+        "CON-S243-C-P077",
+        "CON-S244-C-P077"
       ],
       "nameVariantIds": [
         "PNV0005",
@@ -4862,7 +4865,8 @@
         "W-S237",
         "W-S238",
         "W-S239",
-        "W-S243"
+        "W-S243",
+        "W-S244"
       ],
       "birthYear": 1903,
       "deathYear": 1971,
@@ -9874,6 +9878,65 @@
       ],
       "workIds": [
         "W-S238"
+      ]
+    },
+    {
+      "id": "P218",
+      "displayName": "Lennart Reuterskiöld",
+      "sortName": "Reuterskiöld, Lennart",
+      "authorizedName": "Reuterskiöld, Lennart",
+      "authorizedNameSource": "LIBRIS",
+      "slug": "lennart-reuterskiold",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist",
+        "publisher"
+      ],
+      "birthYear": 1898,
+      "deathYear": 1986,
+      "lifeDatesCertainty": "confirmed",
+      "authorities": [
+        {
+          "scheme": "isni",
+          "url": "https://isni.org/isni/0000000054831660"
+        },
+        {
+          "scheme": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q16945471"
+        }
+      ],
+      "contributionIds": [
+        "CON-S244-L-P218"
+      ],
+      "workIds": [
+        "W-S244"
+      ],
+      "sourceIds": [
+        "SRC1116"
+      ],
+      "nameVariantIds": [
+        "PNV0088"
+      ]
+    },
+    {
+      "id": "P219",
+      "displayName": "Helge Langton",
+      "sortName": "Langton, Helge",
+      "authorizedName": "Langton, Helge",
+      "authorizedNameSource": "local heading",
+      "slug": "helge-langton",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist"
+      ],
+      "contributionIds": [
+        "CON-S244-L-P219"
+      ],
+      "workIds": [
+        "W-S244"
+      ],
+      "sourceIds": [
+        "SRC1117"
       ]
     }
   ],
