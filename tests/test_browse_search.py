@@ -108,6 +108,7 @@ class WorkSearchIndexTests(unittest.TestCase):
             peopleById: indexById(read("people.json")),
             contributionsById: indexById(read("contributions.json")),
             titleVariantsById: indexById(read("title-variants.json")),
+            organizationsById: indexById(read("organizations.json")),
             subtypeByWorkId,
           }};
           const index = works.map((work) => ({{ id: work.id, text: workSearchText(work, lookup) }}));
@@ -123,6 +124,8 @@ class WorkSearchIndexTests(unittest.TestCase):
             filmCompany: hits("Metro-Goldwyn"),
             recordLabel: hits("Odeon"),
             sheetPublisher: hits("Alrobi"),
+            holdingArchive: hits("American Heritage Center"),
+            total: works.length,
           }}));
         """)
 
@@ -139,15 +142,30 @@ class WorkSearchIndexTests(unittest.TestCase):
     def test_punctuation_in_a_title_does_not_block_the_query(self) -> None:
         self.assertIn("W-S118", self.payload["punctuatedTitle"])
 
-    def test_organizations_do_not_answer_for_their_works(self) -> None:
-        """Labels, studios and publishers have records of their own.
+    def test_a_company_finds_the_works_that_credit_it(self) -> None:
+        """Publishers, labels and studios are credited on the record itself."""
+        self.assertIn("W-F036", self.payload["filmCompany"])
+        for name in ("filmCompany", "recordLabel", "sheetPublisher"):
+            with self.subTest(company=name):
+                self.assertTrue(self.payload[name])
+                # No house may stand for so much of the catalogue that its
+                # name stops being a useful search.
+                self.assertLess(len(self.payload[name]), self.payload["total"] / 4)
 
-        Indexing them here would return a third of the catalogue for a single
-        house name and duplicate what the organization page already gathers.
-        """
-        self.assertEqual(self.payload["filmCompany"], [])
-        self.assertEqual(self.payload["recordLabel"], [])
-        self.assertEqual(self.payload["sheetPublisher"], [])
+    def test_an_archive_that_holds_a_manuscript_does_not_answer(self) -> None:
+        self.assertEqual(self.payload["holdingArchive"], [])
+
+    def test_the_built_index_follows_the_same_rule(self) -> None:
+        index = json.loads((ROOT / "data/site/indexes/works.json").read_text(encoding="utf-8"))["records"]
+        for query, key in (
+            ("Metro-Goldwyn", "filmCompany"),
+            ("Odeon", "recordLabel"),
+            ("Alrobi", "sheetPublisher"),
+            ("American Heritage Center", "holdingArchive"),
+        ):
+            with self.subTest(company=query):
+                found = [item["id"] for item in index if query.lower() in item["searchSupplement"].lower()]
+                self.assertEqual(sorted(found), sorted(self.payload[key]))
 
 
 if __name__ == "__main__":

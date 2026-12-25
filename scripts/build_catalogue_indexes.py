@@ -65,6 +65,14 @@ WORK_CREDIT_ROLES = {
 }
 
 
+# The houses named under "Contributors and credits": a reader looks for a work by
+# its publisher, label or studio. An archive that holds a manuscript is credited
+# too, but it had no part in the work.
+SEARCHABLE_HOUSE_ROLES = {
+    "publisher", "record_label", "production_company", "performer", "copyright_claimant",
+}
+
+
 def read_json(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -130,6 +138,7 @@ def works_index(data_root: Path, schema_version: str) -> dict:
     people = {item["id"]: item for item in records(data_root, "people.json")}
     contributions = {item["id"]: item for item in records(data_root, "contributions.json")}
     variants = {item["id"]: item for item in records(data_root, "title-variants.json")}
+    organizations = {item["id"]: item for item in records(data_root, "organizations.json")}
     subtype_by_work: dict[str, dict] = {}
     for filename in ("films.json", "songs.json", "other-works.json"):
         for subtype in records(data_root, filename):
@@ -147,9 +156,16 @@ def works_index(data_root: Path, schema_version: str) -> dict:
             variant_parts.extend((variant.get("variantTitle"), variant.get("titleAsSource")))
         for contribution_id in work.get("contributionIds") or []:
             contribution = contributions.get(contribution_id, {})
-            if not contribution.get("personIds"):
+            houses = (
+                contribution.get("organizationIds") or []
+                if contribution.get("role") in SEARCHABLE_HOUSE_ROLES
+                else []
+            )
+            if not contribution.get("personIds") and not houses:
                 continue
             search_parts.append(contribution.get("nameAsPrinted"))
+            for organization_id in houses:
+                search_parts.append(organizations.get(organization_id, {}).get("displayName"))
             for person_id in contribution.get("personIds") or []:
                 person = people.get(person_id, {})
                 search_parts.extend((person.get("displayName"), person.get("authorizedName")))
