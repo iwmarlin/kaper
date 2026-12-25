@@ -11,9 +11,9 @@ import {
   periodValues,
   recordUrl,
   renderError,
-} from "./core.js?v=6fd922d803";
-import { createQueryState } from "./catalogue-filters.js?v=6fd922d803";
-import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=6fd922d803";
+} from "./core.js?v=e485a5f320";
+import { createQueryState } from "./catalogue-filters.js?v=e485a5f320";
+import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=e485a5f320";
 import {
   eventCount,
   evidenceSummary,
@@ -21,7 +21,7 @@ import {
   placeListContent,
   precisionMeta,
   sortPlaces,
-} from "./map-places.js?v=6fd922d803";
+} from "./map-places.js?v=e485a5f320";
 
 mountSiteChrome("map");
 
@@ -29,14 +29,11 @@ const listTarget = document.querySelector("#place-list");
 const countTarget = document.querySelector("#place-count");
 const resetButton = document.querySelector("#map-reset");
 const totalTarget = document.querySelector("#map-total");
-// The records name cities in English. A reader may know them by the name used
-// in the city itself, on the documents or in Polish.
+// The records name cities in English. A reader may also type the local
+// name, which the documents of the time print.
 const CITY_NAMES_ELSEWHERE = Object.freeze({
-  Warsaw: "Warszawa Warschau Varsovie",
-  Paris: "Paryż",
-  Vienna: "Wien Wiedeń",
-  London: "Londyn",
-  "New York": "Nowy Jork",
+  Warsaw: "Warszawa",
+  Vienna: "Wien",
 });
 const search = document.querySelector("#place-search");
 const selectionPanel = document.querySelector("#place-selection");
