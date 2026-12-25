@@ -99,7 +99,7 @@ class WorksAuditFixTests(unittest.TestCase):
         sources = table("sources")
         for record in (table("films")["F039"], self.works["W-F039"]):
             self.assertIn("SRC0967", record["sourceIds"])
-            self.assertIn("names Earl Haley and Maurice Kusell", record["publicNote"])
+            self.assertIn("names directors, Earl Haley and Maurice Kusell", record["publicNote"])
         for credit_id in ("CON-F039-D-P207", "CON-F039-D-P208"):
             credit = self.credits[credit_id]
             self.assertEqual((credit["role"], credit["certainty"], credit["sourceIds"]),

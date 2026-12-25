@@ -69,7 +69,7 @@ class RecordingCatalogueReviewTests(unittest.TestCase):
         self.assertIn("SRC0630", self.tables["works"]["W-S123"]["sourceIds"])
         self.assertIn("W-S123", self.tables["sources"]["SRC0630"]["workIds"])
         self.assertIn("What Rey contributed is not known", source["researchNote"])
-        self.assertIn("what he contributed is not known", self.tables["works"]["W-S123"]["publicNote"])
+        self.assertIn("What he contributed is not known", self.tables["works"]["W-S123"]["publicNote"])
         self.assertIn("G. Rey, composers", source["fullCitation"])
 
     def test_tahiti_static_metadata_does_not_make_rey_an_original_composer(self):

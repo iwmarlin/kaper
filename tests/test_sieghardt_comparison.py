@@ -62,7 +62,7 @@ class SieghardtComparisonTests(unittest.TestCase):
             credit = self.credits[credit_id]
             self.assertEqual((credit["certainty"], credit["sourceIds"][0]), ("confirmed", source_id))
         self.assertIn("SRC0973", self.credits["CON-S106-L-P006"]["sourceIds"])
-        self.assertIn("André de Badet alone", self.songs["S106"]["publicNote"])
+        self.assertIn("names only André de Badet", self.songs["S106"]["publicNote"])
 
     def test_signorina_and_madonna_are_one_work(self):
         works, relations = table("works"), table("work-relations")
