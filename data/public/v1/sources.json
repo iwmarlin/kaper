@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1021,
+  "count": 1024,
   "records": [
     {
       "id": "SRC0001",
@@ -39715,6 +39715,92 @@
       "reliability": "high",
       "organizationIds": [
         "ORG248"
+      ]
+    },
+    {
+      "id": "SRC1123",
+      "shortCitation": "Nils Perne, 1930 (Wikimedia Commons)",
+      "fullCitation": "Nils Perne. Portrait photograph, 1930. Wikimedia Commons, File:Nils Perne-1930.jpg.",
+      "sourceType": "wikimedia_commons_file",
+      "title": "Nils Perne, 1930",
+      "creator": "Photographer unidentified",
+      "repository": "Wikimedia Commons",
+      "publication": "Wikimedia Commons",
+      "date": "1930",
+      "dateRole": "creation",
+      "dateQualifier": "reported",
+      "accessDate": "2026-12-25",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1123-nils-perne-1930",
+      "personIds": [
+        "P221"
+      ],
+      "mediaIds": [
+        "M494"
+      ],
+      "primaryUrl": "https://commons.wikimedia.org/wiki/File:Nils_Perne-1930.jpg",
+      "organizationIds": [
+        "ORG090"
+      ],
+      "researchNote": "The file page gives as its source LIBRIS record 2251807, Hemmets årsbok (Stockholm: Åhlén & Holm), with the year 1930.",
+      "researchNoteType": "evidence_note"
+    },
+    {
+      "id": "SRC1124",
+      "shortCitation": "Sven-Olof Sandberg, about 1945 (Wikimedia Commons)",
+      "fullCitation": "Sven-Olof Sandberg. Portrait photograph, about 1945. Wikimedia Commons, File:Sven-Olof Sandberg-1945.jpg.",
+      "sourceType": "wikimedia_commons_file",
+      "title": "Sven-Olof Sandberg, about 1945",
+      "creator": "Photographer unidentified",
+      "repository": "Wikimedia Commons",
+      "publication": "Wikimedia Commons",
+      "date": "1945",
+      "dateRole": "creation",
+      "dateQualifier": "approximate",
+      "accessDate": "2026-12-25",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1124-sven-olof-sandberg-1945",
+      "personIds": [
+        "P220"
+      ],
+      "mediaIds": [
+        "M495"
+      ],
+      "primaryUrl": "https://commons.wikimedia.org/wiki/File:Sven-Olof_Sandberg-1945.jpg",
+      "organizationIds": [
+        "ORG090"
+      ],
+      "dateDisplay": "about 1945",
+      "researchNote": "The file page gives as its source record 001470175 of Svensk mediedatabas, the 1974 record Operaminnen.",
+      "researchNoteType": "evidence_note"
+    },
+    {
+      "id": "SRC1125",
+      "shortCitation": "Jacqueline Boyer and Georg Eliasson at Solliden, 1960 (Wikimedia Commons)",
+      "fullCitation": "Lennart Edling. Jacqueline Boyer and Georg “Tuppen” Eliasson, Solliden, Stockholm, June 1960. Press photograph, IMS Vintage Photos. Wikimedia Commons, File:Jacqueline-Boyer-and-Georg-Axel-Edvard-Eliasson-at-Solliden-352029995230.jpg.",
+      "sourceType": "wikimedia_commons_file",
+      "title": "Jacqueline Boyer and Georg Eliasson at Solliden, 1960",
+      "creator": "Lennart Edling",
+      "repository": "Wikimedia Commons",
+      "publication": "Wikimedia Commons",
+      "date": "1960-06",
+      "dateRole": "creation",
+      "dateQualifier": "reported",
+      "accessDate": "2026-12-25",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1125-georg-eliasson-1960",
+      "personIds": [
+        "P222"
+      ],
+      "mediaIds": [
+        "M496"
+      ],
+      "primaryUrl": "https://commons.wikimedia.org/wiki/File:Jacqueline-Boyer-and-Georg-Axel-Edvard-Eliasson-at-Solliden-352029995230.jpg",
+      "organizationIds": [
+        "ORG090"
       ]
     }
   ],
