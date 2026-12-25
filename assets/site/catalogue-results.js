@@ -18,7 +18,7 @@ import {
   typeBadge,
   responsiveImage,
   registerImageDerivatives,
-} from "./core.js?v=1e3540bf67";
+} from "./core.js?v=cb4c7cadf4";
 
 // Build-time prerendering and browser rendering must configure the exact same
 // core module instance. Query-stamped ES module URLs are distinct module keys
@@ -114,6 +114,7 @@ export function renderPersonIndexRow(person) {
     ? responsiveImage(person.portrait.assetPath, person.portrait.altText || person.displayName, {
       className: "person-row__portrait",
       sizes: "4rem",
+      position: person.portrait.position || "",
     })
     : "";
   const avatar = person.portrait
