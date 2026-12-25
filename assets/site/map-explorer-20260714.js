@@ -11,9 +11,9 @@ import {
   periodValues,
   recordUrl,
   renderError,
-} from "./core.js?v=76da3d825b";
-import { createQueryState } from "./catalogue-filters.js?v=76da3d825b";
-import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=76da3d825b";
+} from "./core.js?v=e485a5f320";
+import { createQueryState } from "./catalogue-filters.js?v=e485a5f320";
+import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=e485a5f320";
 import {
   eventCount,
   evidenceSummary,
@@ -21,7 +21,7 @@ import {
   placeListContent,
   precisionMeta,
   sortPlaces,
-} from "./map-places.js?v=76da3d825b";
+} from "./map-places.js?v=e485a5f320";
 
 mountSiteChrome("map");
 
@@ -29,6 +29,12 @@ const listTarget = document.querySelector("#place-list");
 const countTarget = document.querySelector("#place-count");
 const resetButton = document.querySelector("#map-reset");
 const totalTarget = document.querySelector("#map-total");
+// The records name cities in English. A reader may also type the local
+// name, which the documents of the time print.
+const CITY_NAMES_ELSEWHERE = Object.freeze({
+  Warsaw: "Warszawa",
+  Vienna: "Wien",
+});
 const search = document.querySelector("#place-search");
 const selectionPanel = document.querySelector("#place-selection");
 const selectionKicker = document.querySelector("#place-selection-kicker");
@@ -584,8 +590,10 @@ try {
     const query = normalizeSearch(search.value.trim());
     const filtered = sortPlaces(publicPlaces.filter((place) => (
       !query || indexText([
+        place.id,
         place.displayName,
         place.city,
+        CITY_NAMES_ELSEWHERE[place.city],
         place.region,
         place.country,
         place.placeType,

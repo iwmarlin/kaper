@@ -1,4 +1,4 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=76da3d825b";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=e485a5f320";
 import {
   compareText,
   debounce,
@@ -13,12 +13,12 @@ import {
   PERIOD_ORDER,
   PERSON_FUNCTION_ORDER,
   renderError,
-} from "./core.js?v=76da3d825b";
-import { createCatalogueFilters } from "./catalogue-filters.js?v=76da3d825b";
+} from "./core.js?v=e485a5f320";
+import { createCatalogueFilters } from "./catalogue-filters.js?v=e485a5f320";
 import {
   registerCatalogueImageDerivatives,
   renderPersonIndexRow,
-} from "./catalogue-results.js?v=76da3d825b";
+} from "./catalogue-results.js?v=e485a5f320";
 
 registerCatalogueImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("people");
@@ -64,7 +64,7 @@ try {
   const { records: people } = await loadSiteIndex("people");
   const indexed = people.map((person) => ({
     ...person,
-    _search: indexText([person.displayName, person.searchSupplement].filter(Boolean).join(" ")),
+    _search: indexText([person.id, person.displayName, person.searchSupplement].filter(Boolean).join(" ")),
   }));
 
   const availableFunctions = new Set(indexed.flatMap((person) => person.functions));
