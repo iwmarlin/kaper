@@ -35,8 +35,8 @@ import {
   sourceTypePluralLabel,
   typeBadge,
   updateMeta,
-} from "./core.js?v=b2e088b643";
-import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=b2e088b643";
+} from "./core.js?v=b5d3020c02";
+import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=b5d3020c02";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -922,9 +922,8 @@ function renderWork(work, data, indexes) {
   const subtypeFacts = subtype ? `
     ${fact("Instrumentation", subtype.instrumentation)}${fact("Material status", subtype.materialStatus)}${fact("Shelfmark", subtype.shelfmark)}` : "";
   // publicText takes the first note it is given, so the attribution note is
-  // added beside it rather than through it: on every film that carries a
-  // public note it carries an attribution note too, and the two say different
-  // things. It is framed as editorial context, which is what it is.
+  // added beside it rather than through it: the first describes the film, the
+  // second Kaper's part in it, and neither repeats the other. It is framed as editorial context, which is what it is.
   const attributionNote = isFilm && subtype?.attributionNote
     ? `<div class="scope-note">${linkRecordIds(subtype.attributionNote)}</div>`
     : "";
@@ -2095,7 +2094,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=b2e088b643"),
+      import("./image-derivatives.js?v=b5d3020c02"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);
