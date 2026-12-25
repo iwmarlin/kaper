@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 227,
+  "count": 229,
   "records": [
     {
       "id": "S001",
@@ -6169,6 +6169,52 @@
         "SRC1117"
       ],
       "publisherAsPrinted": "Reuter & Reuter"
+    },
+    {
+      "id": "S245",
+      "title": "I kärlekens rike",
+      "genre": "foxtrot",
+      "lyricistAsPrinted": "S. O. Sandberg",
+      "jurmannCollaboration": true,
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "slug": "i-karlekens-rike",
+      "year": 1937,
+      "period": "hollywood",
+      "certainty": "confirmed",
+      "periods": [
+        "hollywood"
+      ],
+      "publicNote": "Swedish version of “Un baiser de femme sous un ciel de feu” by the singer Sven-Olof Sandberg, who recorded it in Stockholm on 5 February 1937. The record is known from the catalogue of the National Library of Sweden, which calls it a “foxtrotromans”; no printed edition has been found.",
+      "workIds": [
+        "W-S245"
+      ],
+      "sourceIds": [
+        "SRC1118"
+      ]
+    },
+    {
+      "id": "S246",
+      "title": "Nu är vi på gott humör",
+      "genre": "foxtrot",
+      "lyricistAsPrinted": "Nils-Georg",
+      "jurmannCollaboration": true,
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "slug": "nu-ar-vi-pa-gott-humor",
+      "year": 1932,
+      "period": "european",
+      "certainty": "confirmed",
+      "periods": [
+        "european"
+      ],
+      "publicNote": "Swedish version of “Heut’ bin ich gut aufgelegt” from Ein toller Einfall, with words by Nils-Georg, the joint pseudonym of Nils Perne and Georg Eliasson. The quartet Fyrväpplingen recorded it in Stockholm on 8 September 1932. The record is known from the catalogue of the National Library of Sweden; no printed edition has been found.",
+      "workIds": [
+        "W-S246"
+      ],
+      "sourceIds": [
+        "SRC1119"
+      ]
     }
   ],
   "recordCount": null

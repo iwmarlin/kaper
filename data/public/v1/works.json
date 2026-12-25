@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 313,
+  "count": 315,
   "records": [
     {
       "id": "W-F001",
@@ -5922,7 +5922,8 @@
         "ORG036"
       ],
       "relationIds": [
-        "REL0021"
+        "REL0021",
+        "REL0230"
       ],
       "songIds": [
         "S053"
@@ -8780,7 +8781,8 @@
         "ORG151"
       ],
       "relationIds": [
-        "REL0076"
+        "REL0076",
+        "REL0229"
       ],
       "songIds": [
         "S115"
@@ -13986,6 +13988,79 @@
       ],
       "nameVariantIds": [
         "PNV0088"
+      ]
+    },
+    {
+      "id": "W-S245",
+      "title": "I kärlekens rike",
+      "sortTitle": "I kärlekens rike",
+      "workType": "Song",
+      "publicScope": "standalone_page",
+      "slug": "i-karlekens-rike",
+      "year": 1937,
+      "period": "hollywood",
+      "certainty": "confirmed",
+      "periods": [
+        "hollywood"
+      ],
+      "publicNote": "Swedish version of “Un baiser de femme sous un ciel de feu” by the singer Sven-Olof Sandberg, who recorded it in Stockholm on 5 February 1937. The record is known from the catalogue of the National Library of Sweden, which calls it a “foxtrotromans”; no printed edition has been found.",
+      "sourceIds": [
+        "SRC1118"
+      ],
+      "contributionIds": [
+        "CON-S245-C-P009",
+        "CON-S245-C-P077",
+        "CON-S245-L-P220"
+      ],
+      "personIds": [
+        "P009",
+        "P077",
+        "P220"
+      ],
+      "relationIds": [
+        "REL0229"
+      ],
+      "songIds": [
+        "S245"
+      ]
+    },
+    {
+      "id": "W-S246",
+      "title": "Nu är vi på gott humör",
+      "sortTitle": "Nu är vi på gott humör",
+      "workType": "Song",
+      "publicScope": "standalone_page",
+      "slug": "nu-ar-vi-pa-gott-humor",
+      "year": 1932,
+      "period": "european",
+      "certainty": "confirmed",
+      "periods": [
+        "european"
+      ],
+      "publicNote": "Swedish version of “Heut’ bin ich gut aufgelegt” from Ein toller Einfall, with words by Nils-Georg, the joint pseudonym of Nils Perne and Georg Eliasson. The quartet Fyrväpplingen recorded it in Stockholm on 8 September 1932. The record is known from the catalogue of the National Library of Sweden; no printed edition has been found.",
+      "sourceIds": [
+        "SRC1119"
+      ],
+      "contributionIds": [
+        "CON-S246-C-P009",
+        "CON-S246-C-P077",
+        "CON-S246-L-P221",
+        "CON-S246-L-P222"
+      ],
+      "personIds": [
+        "P009",
+        "P077",
+        "P221",
+        "P222"
+      ],
+      "relationIds": [
+        "REL0230"
+      ],
+      "songIds": [
+        "S246"
+      ],
+      "nameVariantIds": [
+        "PNV0089"
       ]
     }
   ],

@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1016,
+  "count": 1021,
   "records": [
     {
       "id": "SRC0001",
@@ -39547,6 +39547,174 @@
       ],
       "songIds": [
         "S244"
+      ]
+    },
+    {
+      "id": "SRC1118",
+      "shortCitation": "Scala 53, “I kärlekens rike” [Sven-Olof Sandberg] (1937)",
+      "fullCitation": "Sven-Olof Sandberg with orchestra. “I kärlekens rike (Un baisse de femme)” / “Viska tre ord (The fascination waltz).” Scala 53, Sweden, 10-inch 78 rpm shellac disc; side A foxtrot romance, matrix Sca 40-1, recorded in Stockholm on 5 February 1937 and issued in April 1937. Kungliga biblioteket, Svensk mediedatabas, record 000087892.",
+      "title": "I kärlekens rike — Scala 53",
+      "creator": "Sven-Olof Sandberg",
+      "publication": "Scala",
+      "date": "1937-02-05",
+      "slug": "src1118-smdb-scala-53-i-karlekens-rike-1937",
+      "primaryUrl": "https://smdb.kb.se/catalog/id/000087892",
+      "researchNote": "The catalogue transcribes the credit as “Jurman Kaper -- S. O. Sandberg”. It names the orchestra as that of Einar Groth and the arranger as Hanns Bingang, and lists reissues on Scala 1001 and on the Danish labels Corona, Helofon and Tono.",
+      "sourceType": "sound_recording_catalogue",
+      "repository": "Kungliga biblioteket / Svensk mediedatabas",
+      "dateRole": "recording",
+      "dateQualifier": "confirmed",
+      "researchNoteType": "discographic_note",
+      "accessDate": "2026-12-25",
+      "sourceStatus": "verified",
+      "reliability": "high",
+      "organizationIds": [
+        "ORG248"
+      ],
+      "workIds": [
+        "W-S245"
+      ],
+      "songIds": [
+        "S245"
+      ],
+      "workRelationIds": [
+        "REL0229"
+      ],
+      "contributionIds": [
+        "CON-S245-C-P009",
+        "CON-S245-C-P077",
+        "CON-S245-L-P220"
+      ]
+    },
+    {
+      "id": "SRC1119",
+      "shortCitation": "Odeon D 2438, “Nu är vi på gott humör” [Fyrväpplingen] (1932)",
+      "fullCitation": "Odeonorkestern with the quartet Fyrväpplingen. “Mot sjunde himlen (Ins blaue Leben)” / “Nu är vi på gott humör (Heut’ bin ich gut aufgelegt).” Odeon D 2438 (A 255035), Sweden, 78 rpm shellac disc; side B foxtrot, matrix Sto 5092, recorded in Stockholm on 8 September 1932 and issued in December 1932. Kungliga biblioteket, Svensk mediedatabas, record 000100434.",
+      "title": "Nu är vi på gott humör — Odeon D 2438",
+      "creator": "Odeonorkestern; Fyrväpplingen",
+      "publication": "Odeon",
+      "date": "1932-09-08",
+      "slug": "src1119-smdb-odeon-d-2438-nu-ar-vi-pa-gott-humor-1932",
+      "primaryUrl": "https://smdb.kb.se/catalog/id/000100434",
+      "researchNote": "The catalogue transcribes the credit as “Jurmann -- Kaper -- Nils-Georg” and gives “Heut’ bin ich gut aufgelegt” as the original title.",
+      "nameVariantIds": [
+        "PNV0089"
+      ],
+      "sourceType": "sound_recording_catalogue",
+      "repository": "Kungliga biblioteket / Svensk mediedatabas",
+      "dateRole": "recording",
+      "dateQualifier": "confirmed",
+      "researchNoteType": "discographic_note",
+      "accessDate": "2026-12-25",
+      "sourceStatus": "verified",
+      "reliability": "high",
+      "organizationIds": [
+        "ORG248"
+      ],
+      "workIds": [
+        "W-S246"
+      ],
+      "songIds": [
+        "S246"
+      ],
+      "workRelationIds": [
+        "REL0230"
+      ],
+      "contributionIds": [
+        "CON-S246-C-P009",
+        "CON-S246-C-P077",
+        "CON-S246-L-P221",
+        "CON-S246-L-P222"
+      ]
+    },
+    {
+      "id": "SRC1120",
+      "shortCitation": "LIBRIS, authority record “Sandberg, Sven-Olof, 1905–1974”",
+      "fullCitation": "Kungliga biblioteket. LIBRIS authority record 214415, “Sandberg, Sven-Olof, 1905–1974”. Created 18 December 2002, updated 2 October 2012.",
+      "sourceType": "authority_record",
+      "title": "LIBRIS authority record: Sandberg, Sven-Olof, 1905–1974",
+      "creator": "Kungliga biblioteket",
+      "repository": "Kungliga biblioteket / LIBRIS",
+      "publication": "LIBRIS",
+      "date": "2002-12-18",
+      "dateRole": "record_creation",
+      "dateQualifier": "confirmed",
+      "slug": "src1120-libris-authority-sven-olof-sandberg",
+      "personIds": [
+        "P220"
+      ],
+      "primaryUrl": "https://libris.kb.se/mkz123d50p7k8t5",
+      "researchNote": "The record describes Sandberg as a Swedish singer (baritone), recording artist and lyricist.",
+      "researchNoteType": "authority_note",
+      "authoritySubject": "person",
+      "identityRelation": "same",
+      "accessDate": "2026-12-25",
+      "sourceStatus": "verified",
+      "reliability": "high",
+      "organizationIds": [
+        "ORG248"
+      ]
+    },
+    {
+      "id": "SRC1121",
+      "shortCitation": "LIBRIS, authority record “Eliasson, Georg”",
+      "fullCitation": "Kungliga biblioteket. LIBRIS authority record 336860, “Eliasson, Georg”. Created 26 August 2010.",
+      "sourceType": "authority_record",
+      "title": "LIBRIS authority record: Eliasson, Georg",
+      "creator": "Kungliga biblioteket",
+      "repository": "Kungliga biblioteket / LIBRIS",
+      "publication": "LIBRIS",
+      "date": "2010-08-26",
+      "dateRole": "record_creation",
+      "dateQualifier": "confirmed",
+      "slug": "src1121-libris-authority-georg-eliasson",
+      "personIds": [
+        "P222"
+      ],
+      "primaryUrl": "https://libris.kb.se/42gkq4xn15h4k4f",
+      "researchNote": "The record describes Eliasson as a lyricist, revue author, broadcaster and publisher, and says that the pseudonym Nils-Georg was shared with Nils Perne until 1935 and was afterwards Eliasson’s alone.",
+      "researchNoteType": "authority_note",
+      "authoritySubject": "person",
+      "identityRelation": "same",
+      "nameVariantIds": [
+        "PNV0089"
+      ],
+      "accessDate": "2026-12-25",
+      "sourceStatus": "verified",
+      "reliability": "high",
+      "organizationIds": [
+        "ORG248"
+      ]
+    },
+    {
+      "id": "SRC1122",
+      "shortCitation": "LIBRIS, authority record “Perne, Nils, 1905–1965”",
+      "fullCitation": "Kungliga biblioteket. LIBRIS authority record 83254, “Perne, Nils, 1905–1965”. Created 12 December 2001, updated 11 January 2023.",
+      "sourceType": "authority_record",
+      "title": "LIBRIS authority record: Perne, Nils, 1905–1965",
+      "creator": "Kungliga biblioteket",
+      "repository": "Kungliga biblioteket / LIBRIS",
+      "publication": "LIBRIS",
+      "date": "2001-12-12",
+      "dateRole": "record_creation",
+      "dateQualifier": "confirmed",
+      "slug": "src1122-libris-authority-nils-perne",
+      "personIds": [
+        "P221"
+      ],
+      "primaryUrl": "https://libris.kb.se/ljx0w6m41qdqnjr",
+      "researchNote": "The record gives Perne’s dates as 4 May 1905 – 27 December 1965 and the pseudonyms Jokern and Nils-Georg.",
+      "researchNoteType": "authority_note",
+      "authoritySubject": "person",
+      "identityRelation": "same",
+      "nameVariantIds": [
+        "PNV0089"
+      ],
+      "accessDate": "2026-12-25",
+      "sourceStatus": "verified",
+      "reliability": "high",
+      "organizationIds": [
+        "ORG248"
       ]
     }
   ],

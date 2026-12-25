@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1412,
+  "count": 1419,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -26921,6 +26921,145 @@
       ],
       "evidenceContext": [
         "sheet_music"
+      ]
+    },
+    {
+      "id": "CON-S245-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "Kaper",
+      "sortOrder": 10,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S245"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC1118"
+      ],
+      "evidenceContext": [
+        "online_catalogue"
+      ]
+    },
+    {
+      "id": "CON-S245-C-P077",
+      "role": "composer",
+      "nameAsPrinted": "Jurman",
+      "sortOrder": 11,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S245"
+      ],
+      "personIds": [
+        "P077"
+      ],
+      "sourceIds": [
+        "SRC1118"
+      ],
+      "evidenceContext": [
+        "online_catalogue"
+      ]
+    },
+    {
+      "id": "CON-S245-L-P220",
+      "role": "lyricist",
+      "nameAsPrinted": "S. O. Sandberg",
+      "sortOrder": 1,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S245"
+      ],
+      "personIds": [
+        "P220"
+      ],
+      "sourceIds": [
+        "SRC1118"
+      ],
+      "evidenceContext": [
+        "online_catalogue"
+      ]
+    },
+    {
+      "id": "CON-S246-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "Kaper",
+      "sortOrder": 10,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S246"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC1119"
+      ],
+      "evidenceContext": [
+        "online_catalogue"
+      ]
+    },
+    {
+      "id": "CON-S246-C-P077",
+      "role": "composer",
+      "nameAsPrinted": "Jurmann",
+      "sortOrder": 11,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S246"
+      ],
+      "personIds": [
+        "P077"
+      ],
+      "sourceIds": [
+        "SRC1119"
+      ],
+      "evidenceContext": [
+        "online_catalogue"
+      ]
+    },
+    {
+      "id": "CON-S246-L-P221",
+      "role": "lyricist",
+      "nameAsPrinted": "Nils-Georg",
+      "sortOrder": 1,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S246"
+      ],
+      "personIds": [
+        "P221"
+      ],
+      "sourceIds": [
+        "SRC1119"
+      ],
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "nameVariantIds": [
+        "PNV0089"
+      ]
+    },
+    {
+      "id": "CON-S246-L-P222",
+      "role": "lyricist",
+      "nameAsPrinted": "Nils-Georg",
+      "sortOrder": 2,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S246"
+      ],
+      "personIds": [
+        "P222"
+      ],
+      "sourceIds": [
+        "SRC1119"
+      ],
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "nameVariantIds": [
+        "PNV0089"
       ]
     }
   ]
