@@ -194,6 +194,36 @@ class MediaRecordPresentationTests(unittest.TestCase):
         self.assertNotIn("record-leading", markup)
         self.assertIn("record-layout--single", markup)
 
+    def test_a_print_with_two_pictures_shows_both(self) -> None:
+        """A cover stored second was described on the page and never shown."""
+        media = {
+            "id": "MTEST",
+            "title": "Song — sheet music",
+            "mediaType": "sheet music",
+            "category": "sheet music",
+            "storageType": "multi_local_assets",
+            "assetPath": "assets/images/cover.jpg",
+            "assetPaths": ["assets/images/cover.jpg", "assets/images/music.jpg"],
+            "altText": "Cover",
+            "rightsStatus": "mixed_rights",
+        }
+        view, markup = render_media(media)
+        self.assertIn("assets/images/cover.jpg", view["leading"])
+        self.assertIn("assets/images/music.jpg", view["main"])
+        self.assertNotIn("assets/images/cover.jpg", view["main"])
+        self.assertIn("Image 2 of 2", markup)
+
+    def test_the_covers_of_two_1927_prints_lead_their_records(self) -> None:
+        media = json.loads((ROOT / "data/public/v1/media.json").read_text(encoding="utf-8"))["records"]
+        by_id = {item["id"]: item for item in media}
+        for media_id, cover in (
+            ("M126", "assets/images/sheet-music/to-musza.png"),
+            ("M206", "assets/images/sheet-music/ja-nie-mam-glosu.jpg"),
+        ):
+            with self.subTest(media_id=media_id):
+                self.assertEqual(by_id[media_id]["assetPath"], cover)
+                self.assertEqual(by_id[media_id]["assetPaths"][0], cover)
+
     def test_lightbox_controls_are_initialized_and_hidden_in_print(self) -> None:
         renderer = RENDERER.read_text(encoding="utf-8")
         styles = (ROOT / "assets/site/styles.css").read_text(encoding="utf-8")
