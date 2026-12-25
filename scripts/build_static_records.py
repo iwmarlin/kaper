@@ -52,6 +52,9 @@ LEGACY_WITHDRAWN_REDIRECTS[("event", "TE0045")] = ("event", "TE0005")
 # Maxim-Film GmbH (ORG007) was withdrawn in November 2026: no source names it
 # among the producers of Ihre Majestät die Liebe, whose page replaces it.
 LEGACY_WITHDRAWN_REDIRECTS[("organization", "ORG007")] = ("work", "W-F004")
+# Per Silja (P217) and Arne Olovson (P212) proved in December 2026 to be two
+# pseudonyms of the publisher Einar Rosenborg, who keeps the address P212.
+LEGACY_WITHDRAWN_REDIRECTS[("person", "P217")] = ("person", "P212")
 # Each old (kind, id) maps to the (kind, id) whose page replaces it.
 LEGACY_REDIRECTS = (
     {("source", old): ("source", new) for old, new in LEGACY_SOURCE_REDIRECTS.items()}
@@ -912,8 +915,8 @@ def static_page(
         page_title = f"{title} ({label.lower()})"
     browser_title = f"{page_title} | {PAGE_TITLE_SUFFIX}"
     record_id = record["id"]
-    style_version = "1e6f22371a"
-    record_script_version = "1e6f22371a"
+    style_version = "ae643dbb3a"
+    record_script_version = "ae643dbb3a"
     route = f"records/{record_type}/{quote(record_id, safe='')}/"
     canonical = f"{ORIGIN}{route}"
     og_image = og_image_for(record_type, record, tables, image_mapping)
@@ -951,8 +954,8 @@ def static_page(
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/kaper-sans.woff2?v=1e6f22371a" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/kaper-serif.woff2?v=1e6f22371a" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/kaper-sans.woff2?v=ae643dbb3a" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/kaper-serif.woff2?v=ae643dbb3a" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site/styles.css?v={style_version}">
   <title>{esc(browser_title)}</title>
   {ld_json}

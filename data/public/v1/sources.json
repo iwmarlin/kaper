@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1008,
+  "count": 1011,
   "records": [
     {
       "id": "SRC0001",
@@ -35344,7 +35344,7 @@
         "CON-S238-PUB-ORG250",
         "CON-S239-C-P009",
         "CON-S239-C-P077",
-        "CON-S239-L-P217",
+        "CON-S239-L-P212",
         "CON-S239-PUB-ORG250"
       ]
     },
@@ -39292,6 +39292,89 @@
       "primaryUrl": "https://commons.wikimedia.org/wiki/File:Bonnal_%C3%A0_l%27orgue_de_St-Andre_%C3%A0_Bayonne_en_1933.jpg",
       "organizationIds": [
         "ORG090"
+      ]
+    },
+    {
+      "id": "SRC1110",
+      "shortCitation": "Englund, “O Einar Rosenborg”, Svenskt biografiskt lexikon",
+      "fullCitation": "Björn Englund. “O Einar Rosenborg.” Svenskt biografiskt lexikon, vol. 30 (1998–2000), p. 495. Stockholm: Riksarkivet. urn:sbl:6914.",
+      "sourceType": "online_database",
+      "title": "Svenskt biografiskt lexikon — O Einar Rosenborg",
+      "creator": "Björn Englund",
+      "repository": "Riksarkivet",
+      "publication": "Svenskt biografiskt lexikon, vol. 30",
+      "date": "1998",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "dateDisplay": "1998–2000",
+      "slug": "src1110-sbl-englund-einar-rosenborg",
+      "primaryUrl": "https://sok.riksarkivet.se/sbl/Presentation.aspx?id=6914",
+      "nameVariantIds": [
+        "PNV0086",
+        "PNV0087"
+      ],
+      "researchNote": "Rosenborg was born in Gävle on 26 October 1882 and died in Stockholm on 1 December 1960. He was managing director of Carl Gehrmans musikförlag from 1930 to 1953 and translated more than 200 popular songs under sixteen pseudonyms. The list of printed translations gives, under Arne Olovson, “B Kaper o German [fel för W Jurmann], Å, denna tango” (1932) and “B Kaper o W Jurmann, En sång till dig, 1933, Ninon”, and under Per Silja, “B Kaper o W Jurmann, Signorina, 1933”. The correction of German to Jurmann is mistaken: Fritz German was a pseudonym of Hermann Scheibenhofer.",
+      "researchNoteType": "evidence_note",
+      "accessDate": "2026-12-25",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "personIds": [
+        "P212"
+      ],
+      "organizationIds": [
+        "ORG247"
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "SRC1111",
+      "shortCitation": "Publicistklubbens porträttmatrikel 1936, p. 483 (Einar Rosenborg)",
+      "fullCitation": "“Rosenborg, Olof Einar.” Publicistklubbens porträttmatrikel 1936, edited by Waldemar von Sydow, p. 483. Stockholm: Publicistklubbens förlag. Portrait captioned “Einar Rosenborg”. Digitized by Project Runeberg.",
+      "sourceType": "book",
+      "title": "Publicistklubbens porträttmatrikel 1936 — Olof Einar Rosenborg, p. 483",
+      "creator": "Waldemar von Sydow (editor)",
+      "repository": "Project Runeberg",
+      "publication": "Publicistklubbens förlag, Stockholm",
+      "date": "1936",
+      "dateRole": "publication",
+      "dateQualifier": "reported",
+      "slug": "src1111-publicistklubben-1936-einar-rosenborg",
+      "primaryUrl": "https://runeberg.org/pk/1936/0493.html",
+      "accessDate": "2026-12-25",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "personIds": [
+        "P212"
+      ],
+      "mediaIds": [
+        "M492"
+      ]
+    },
+    {
+      "id": "SRC1112",
+      "shortCitation": "LIBRIS, Så söt som du (1935) — note on the pseudonym Per Silja",
+      "fullCitation": "N. Brodszky. Så söt som du: tango ur Franziska Gaál-filmen “Peter”. Swedish words by Per Silja, German words by Fritz Rotter. ©1935. 3 pp. Kungliga biblioteket, LIBRIS record dsxqd5p6bdwkl0f8, with the note “Per Silja är pseudonym för Olof Einar Rosenborg”.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "Så söt som du — LIBRIS record with the pseudonym Per Silja",
+      "creator": "Kungliga biblioteket",
+      "repository": "Kungliga biblioteket / LIBRIS",
+      "date": "1935",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "slug": "src1112-libris-sa-sot-som-du-per-silja",
+      "primaryUrl": "https://libris.kb.se/dsxqd5p6bdwkl0f8",
+      "nameVariantIds": [
+        "PNV0087"
+      ],
+      "accessDate": "2026-12-25",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "personIds": [
+        "P212"
+      ],
+      "mediaIds": [],
+      "organizationIds": [
+        "ORG248"
       ]
     }
   ],
