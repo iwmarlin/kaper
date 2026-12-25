@@ -17,7 +17,7 @@ class StaszicSchoolEvidenceTest(unittest.TestCase):
         self.assertEqual(event['displayDate'], '1 September 1915')
         self.assertEqual(event['dateStart'], '1915-09-01')
         self.assertIn('6 September', event['longDescription'])
-        self.assertIn('without naming them', event['longDescription'])
+        self.assertIn('does not name them', event['longDescription'])
         self.assertIn('It does not name them', source['researchNote'])
         self.assertIn('M464', event['mediaIds'])
         self.assertIn('M464', source['mediaIds'])
