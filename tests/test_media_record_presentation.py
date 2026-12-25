@@ -194,6 +194,23 @@ class MediaRecordPresentationTests(unittest.TestCase):
         self.assertNotIn("record-leading", markup)
         self.assertIn("record-layout--single", markup)
 
+    def test_a_description_that_repeats_the_caption_is_printed_once(self) -> None:
+        text = "“Herr Doktor!” played by an orchestra. The label shows Electrola E.G. 2400 and credits five people."
+        base = {
+            "id": "MTEST", "title": "Recording", "category": "x", "rightsStatus": "restricted",
+            "description": text, "publicCaption": text,
+        }
+        _, audio = render_media({
+            **base, "mediaType": "audio", "storageType": "external", "externalUrl": "https://example.org/a",
+        })
+        _, image = render_media({
+            **base, "mediaType": "image", "storageType": "local", "assetPath": "assets/images/one.jpg",
+        })
+        for markup in (audio, image):
+            self.assertEqual(markup.count(text), 1)
+            # Abbreviations and quotation marks survive the split into sentences.
+            self.assertNotIn("E. G.", markup)
+
     def test_a_print_with_two_pictures_shows_both(self) -> None:
         """A cover stored second was described on the page and never shown."""
         media = {

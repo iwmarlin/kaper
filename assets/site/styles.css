@@ -17,7 +17,7 @@
    the swashed display forms can never appear by accident. */
 @font-face {
   font-family: "Fraunces";
-  src: url("../fonts/kaper-serif.woff2?v=b5d3020c02") format("woff2");
+  src: url("../fonts/kaper-serif.woff2?v=1e3540bf67") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Fraunces";
-  src: url("../fonts/kaper-serif-italic.woff2?v=b5d3020c02") format("woff2");
+  src: url("../fonts/kaper-serif-italic.woff2?v=1e3540bf67") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Archivo";
-  src: url("../fonts/kaper-sans.woff2?v=b5d3020c02") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=1e3540bf67") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@
 
 @font-face {
   font-family: "Archivo";
-  src: url("../fonts/kaper-sans-italic.woff2?v=b5d3020c02") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=1e3540bf67") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -3593,7 +3593,9 @@ main {
 .source-row__meta .badge--reliability {
   display: inline-block;
   margin-top: 0.2rem;
-  font-size: var(--fs-2);
+  padding-inline: 0.4rem;
+  font-size: var(--fs-1);
+  letter-spacing: 0.02em;
 }
 
 @media (max-width: 560px) {
@@ -3839,7 +3841,9 @@ html:not(.js) .source-group__head {
 
 .record-media.record-media--primary .record-media__visual {
   display: grid;
-  min-height: clamp(18rem, 48vw, 34rem);
+  /* The picture sets the height. A fixed minimum left a strip cut from a
+     register or a newspaper alone in the middle of an empty frame. */
+  min-height: 7rem;
   place-items: center;
   padding: clamp(0.7rem, 2.2vw, 1.5rem);
   background:
@@ -4441,10 +4445,6 @@ button.record-gallery__image {
   .record-hero__grid,
   .record-layout {
     grid-template-columns: 1fr;
-  }
-
-  .record-media--primary .record-media__visual {
-    min-height: min(72vw, 30rem);
   }
 
   .page-hero--compact .page-hero__grid {

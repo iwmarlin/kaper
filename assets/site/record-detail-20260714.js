@@ -35,8 +35,8 @@ import {
   sourceTypePluralLabel,
   typeBadge,
   updateMeta,
-} from "./core.js?v=b5d3020c02";
-import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=b5d3020c02";
+} from "./core.js?v=1e3540bf67";
+import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=1e3540bf67";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -802,9 +802,20 @@ function publicText(...values) {
 
 const MEDIA_CONTEXT_INTERNAL_PATTERN = /\b(?:source metadata|source route|local asset|archival (?:reference|signature)|rights (?:note|marked|status|expired|remain)|publication status|asset paths?|recorded in SRC\d+|linked through SRC\d+|source\s*:?\s*SRC\d+|linked works?\s*:|related works?\s*:|via IMDb|NB\s*:|verify|verification remains open|needs? (?:review|verification))\b/i;
 
+/** True when every word of the second text is already in the first. */
+function textCovers(text, repeated) {
+  const words = (value) => normalizeSearch(value).replace(/[^a-z0-9]+/g, " ").trim().split(/\s+/).filter(Boolean);
+  const known = new Set([...words(text), "film", "excerpt"]);
+  const candidate = words(repeated);
+  return candidate.length > 0 && candidate.every((word) => known.has(word));
+}
+
 function mediaContext(media) {
+  // A sentence ends at a full stop only where a space follows: “E.G. 2400” and
+  // “Herr Doktor!” are not two sentences each, and rejoining them with a space
+  // printed “E. G. 2400” and a stranded quotation mark.
   const sentences = String(media.description || "")
-    .match(/[^.!?]+[.!?]+|[^.!?]+$/g)
+    .match(/\S[\s\S]*?(?:[.!?][”’"')\]]*(?=\s|$)|$)/g)
     ?.map((sentence) => sentence
       .replace(/\s+(?:current\s+)?source(?:\s+route|\s+PDF)?\s*:.*$/i, "")
       .replace(/\s+source\s+SRC\d+.*$/i, "")
@@ -1160,12 +1171,19 @@ function renderMedia(media, data, indexes) {
       fullWidth: true,
     };
   }
-  const context = mediaContext(media);
+  const fullContext = mediaContext(media);
   const isLocalVisual = Boolean(
     media.assetPath
     && media.storageType !== "external"
     && ["image", "sheet music"].includes(media.mediaType)
   );
+  // The description and the caption are often one text. It is printed once:
+  // under the picture where the archive shows one, and as the opening paragraph
+  // where the figure is only a tile that leads to a recording elsewhere.
+  const context = isLocalVisual && textCovers(media.publicCaption, fullContext) ? "" : fullContext;
+  const figureCaption = !isLocalVisual && textCovers(context, media.publicCaption)
+    ? ""
+    : media.publicCaption || media.title;
   const enlargement = isLocalVisual ? imageEnlargement(media.assetPath) : null;
   const enlargementPath = enlargement?.path || "";
   // The presentation offers more room than most of these scans have pixels.
@@ -1182,9 +1200,9 @@ function renderMedia(media, data, indexes) {
           : "(max-width: 900px) calc(100vw - 2rem), 20rem",
       })}
     </div>
-    <figcaption><span>${escapeHtml(media.publicCaption || media.title)}</span>${enlargementPath ? `<button class="record-media__expand" type="button" data-media-lightbox-open aria-haspopup="dialog" aria-controls="media-lightbox-${escapeHtml(media.id)}">
+    ${figureCaption || enlargementPath ? `<figcaption>${figureCaption ? `<span>${escapeHtml(figureCaption)}</span>` : ""}${enlargementPath ? `<button class="record-media__expand" type="button" data-media-lightbox-open aria-haspopup="dialog" aria-controls="media-lightbox-${escapeHtml(media.id)}">
       <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M7 3H3v4M13 3h4v4M17 13v4h-4M7 17H3v-4"/></svg><span>Open viewer</span>
-    </button>` : ""}</figcaption>
+    </button>` : ""}</figcaption>` : ""}
   </figure>`;
   const mediaLightbox = enlargementPath ? `<dialog class="media-lightbox" id="media-lightbox-${escapeHtml(media.id)}" data-media-lightbox aria-labelledby="media-lightbox-title-${escapeHtml(media.id)}">
     <div class="media-lightbox__panel">
@@ -2094,7 +2112,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=b5d3020c02"),
+      import("./image-derivatives.js?v=1e3540bf67"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);
