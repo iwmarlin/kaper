@@ -1,4 +1,4 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=76da3d825b";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=6fd922d803";
 import {
   debounce,
   humanize,
@@ -12,15 +12,15 @@ import {
   periodValues,
   renderError,
   rightsLabel,
-} from "./core.js?v=76da3d825b";
-import { createCatalogueFilters } from "./catalogue-filters.js?v=76da3d825b";
+} from "./core.js?v=6fd922d803";
+import { createCatalogueFilters } from "./catalogue-filters.js?v=6fd922d803";
 import {
   curatedMediaOrder,
   registerCatalogueImageDerivatives,
   renderMediaIndexCard,
   renderMediaResultsCount,
   sortMediaIndex,
-} from "./catalogue-results.js?v=76da3d825b";
+} from "./catalogue-results.js?v=6fd922d803";
 
 registerCatalogueImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("media");
@@ -131,7 +131,7 @@ try {
   );
   const indexed = media.map((item) => ({
     ...item,
-    _search: indexText([item.title, item.category, item.publicCaption, item.description, item.publicCreditLine, ...periodValues(item), item.category].filter(Boolean).join(" ")),
+    _search: indexText([item.id, item.title, item.category, item.publicCaption, item.description, item.publicCreditLine, ...periodValues(item), item.category].filter(Boolean).join(" ")),
   }));
   const scopeCounts = new Map([
     ["selected", indexed.filter((item) => item.galleryStatus === "selected").length],

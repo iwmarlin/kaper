@@ -12,9 +12,9 @@ import {
   periodValues,
   renderError,
   sortKey,
-} from "./core.js?v=76da3d825b";
-import { createCatalogueFilters } from "./catalogue-filters.js?v=76da3d825b";
-import { renderWorkIndexRow } from "./catalogue-results.js?v=76da3d825b";
+} from "./core.js?v=6fd922d803";
+import { createCatalogueFilters } from "./catalogue-filters.js?v=6fd922d803";
+import { renderWorkIndexRow } from "./catalogue-results.js?v=6fd922d803";
 
 mountSiteChrome("works");
 
@@ -77,6 +77,7 @@ try {
   const indexedWorks = works.map((work) => ({
     ...work,
     _search: indexText([
+      work.id,
       work.title,
       work.sortTitle,
       work.searchVariants,

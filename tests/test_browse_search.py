@@ -62,6 +62,33 @@ class SearchNormalizationTests(unittest.TestCase):
                 self.assertIn("_search: indexText([", text)
                 self.assertNotIn("_search: normalizeSearch([", text)
 
+    def test_every_listing_answers_to_a_record_identifier(self) -> None:
+        """The citation page tells readers that every record has one."""
+        for name, field in (
+            ("works.js", "work.id"),
+            ("people.js", "person.id"),
+            ("sources.js", "source.id"),
+            ("gallery.js", "item.id"),
+            ("timeline-20260714.js", "event.id"),
+            ("map-explorer-20260714.js", "place.id"),
+        ):
+            text = (ROOT / "assets/site" / name).read_text(encoding="utf-8")
+            index = text.split("indexText([", 1)[1].split("]", 1)[0]
+            with self.subTest(script=name):
+                self.assertIn(field, index)
+
+    def test_the_map_knows_a_city_by_its_other_names(self) -> None:
+        text = (ROOT / "assets/site/map-explorer-20260714.js").read_text(encoding="utf-8")
+        cities = {
+            place.get("city")
+            for place in json.loads((ROOT / "data/public/v1/places.json").read_text(encoding="utf-8"))["records"]
+        }
+        block = text.split("CITY_NAMES_ELSEWHERE = Object.freeze({", 1)[1].split("});", 1)[0]
+        named = {line.split(":", 1)[0].strip().strip('"') for line in block.splitlines() if ":" in line}
+        self.assertTrue(named)
+        self.assertLessEqual(named, cities)
+        self.assertIn("CITY_NAMES_ELSEWHERE[place.city]", text)
+
 
 class WorkSearchIndexTests(unittest.TestCase):
     """The Works index answers for the record as the reader sees it."""
