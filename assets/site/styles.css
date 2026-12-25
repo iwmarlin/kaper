@@ -17,7 +17,7 @@
    the swashed display forms can never appear by accident. */
 @font-face {
   font-family: "Fraunces";
-  src: url("../fonts/kaper-serif.woff2?v=0f3e195836") format("woff2");
+  src: url("../fonts/kaper-serif.woff2?v=f5b9081130") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Fraunces";
-  src: url("../fonts/kaper-serif-italic.woff2?v=0f3e195836") format("woff2");
+  src: url("../fonts/kaper-serif-italic.woff2?v=f5b9081130") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Archivo";
-  src: url("../fonts/kaper-sans.woff2?v=0f3e195836") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=f5b9081130") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@
 
 @font-face {
   font-family: "Archivo";
-  src: url("../fonts/kaper-sans-italic.woff2?v=0f3e195836") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=f5b9081130") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -1077,6 +1077,14 @@ main {
   align-items: end;
 }
 
+/* Five facets need 720px before any of them has a pixel to spare, so the
+   search field beside them gives a little of its own width. */
+@media (min-width: 1101px) {
+  .filters__shell--works {
+    grid-template-columns: minmax(15rem, 1.33fr) minmax(0, 3.67fr);
+  }
+}
+
 .filters__advanced {
   display: grid;
   gap: 0.75rem;
@@ -1086,9 +1094,9 @@ main {
 /* Five facets, and their labels are not the same length: equal columns cut
    "Hollywood · 1935–1939" short — as they already did with four — and left the
    sort option a pixel of room. The tracks are weighted by what each control
-   has to say. */
+   has to say, "All types" and "All years" included. */
 .filters__advanced--works {
-  grid-template-columns: 0.85fr 1.9fr 0.85fr 1fr 1.45fr;
+  grid-template-columns: 1.08fr 2.15fr 1.08fr 1.22fr 1.66fr;
 }
 
 /* Two facets, and the category names are the longer of the two: "Music &
@@ -1263,6 +1271,12 @@ main {
 .field--clearable > input {
   grid-area: 2 / 1;
   padding-right: 2.75rem;
+}
+
+/* The clear button appears with the first letter typed. Until then its room
+   belongs to the hint, which a narrow phone would otherwise cut short. */
+.field--clearable > input:placeholder-shown {
+  padding-right: 0.68rem;
 }
 
 .field__clear {
