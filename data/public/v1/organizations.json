@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 242,
+  "count": 243,
   "records": [
     {
       "id": "ORG001",
@@ -8188,7 +8188,11 @@
       "sourceIds": [
         "SRC0988",
         "SRC0991",
-        "SRC1112"
+        "SRC1112",
+        "SRC1114",
+        "SRC1115",
+        "SRC1116",
+        "SRC1117"
       ]
     },
     {
@@ -8292,6 +8296,31 @@
         "SRC0997",
         "SRC0998",
         "SRC0999"
+      ]
+    },
+    {
+      "id": "ORG253",
+      "displayName": "Reuter & Reuter",
+      "authorizedName": "Reuter & Reuter",
+      "authorizedNameSource": "local heading",
+      "types": [
+        "publisher"
+      ],
+      "city": [
+        "Stockholm"
+      ],
+      "country": "Sweden",
+      "slug": "reuter-and-reuter",
+      "publicNote": "Stockholm music publisher of “När?”, the Swedish version of “Someone to Care for Me”, issued in 1937.",
+      "sourceIds": [
+        "SRC1114",
+        "SRC1117"
+      ],
+      "contributionIds": [
+        "CON-S244-PUB-ORG253"
+      ],
+      "workIds": [
+        "W-S244"
       ]
     }
   ]

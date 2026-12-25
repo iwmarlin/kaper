@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1407,
+  "count": 1412,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -26833,6 +26833,95 @@
         "online_catalogue"
       ],
       "scopeNote": "Issued the Tola Mankiewiczówna recording as Columbia DM 1619, matrix WJ.269."
+    },
+    {
+      "id": "CON-S244-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "Bronislau Kaper",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S244"
+      ],
+      "sourceIds": [
+        "SRC1114",
+        "SRC1115"
+      ],
+      "sortOrder": 10,
+      "personIds": [
+        "P009"
+      ]
+    },
+    {
+      "id": "CON-S244-C-P077",
+      "role": "composer",
+      "nameAsPrinted": "Walter Jurmann",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S244"
+      ],
+      "sourceIds": [
+        "SRC1114",
+        "SRC1115"
+      ],
+      "sortOrder": 11,
+      "personIds": [
+        "P077"
+      ]
+    },
+    {
+      "id": "CON-S244-L-P218",
+      "role": "lyricist",
+      "nameAsPrinted": "Karl Lennart",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S244"
+      ],
+      "sourceIds": [
+        "SRC1114",
+        "SRC1115"
+      ],
+      "sortOrder": 2,
+      "personIds": [
+        "P218"
+      ],
+      "nameVariantIds": [
+        "PNV0088"
+      ]
+    },
+    {
+      "id": "CON-S244-L-P219",
+      "role": "lyricist",
+      "nameAsPrinted": "Langton",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S244"
+      ],
+      "sourceIds": [
+        "SRC1114",
+        "SRC1115"
+      ],
+      "sortOrder": 1,
+      "personIds": [
+        "P219"
+      ]
+    },
+    {
+      "id": "CON-S244-PUB-ORG253",
+      "role": "publisher",
+      "nameAsPrinted": "Reuter & Reuter",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S244"
+      ],
+      "sourceIds": [
+        "SRC1114"
+      ],
+      "organizationIds": [
+        "ORG253"
+      ],
+      "evidenceContext": [
+        "sheet_music"
+      ]
     }
   ]
 }
