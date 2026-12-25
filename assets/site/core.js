@@ -651,19 +651,23 @@ export function nameKey(record) {
  * Free-text index for one Work.
  *
  * A reader searches for what the record shows: the title in any of the forms
- * the sources print, and the people credited on it — the singer and the
- * conductor as much as the composer. Credits carried by an organization are
- * left out on purpose. A label or an ensemble belongs to one issue of one
- * recording, not to the work, and a house name such as Metro-Goldwyn-Mayer or
- * Alrobi would answer a third of the catalogue at once; those records have
- * pages of their own that gather their works properly.
+ * the sources print, and everyone credited on it — the singer and the
+ * conductor as much as the composer, and the publisher, label, ensemble or
+ * studio. The archives that hold a manuscript are left out: they had no part
+ * in the work. scripts/build_catalogue_indexes.py builds the index the page
+ * loads by the same rule.
  */
+const SEARCHABLE_HOUSE_ROLES = new Set([
+  "publisher", "record_label", "production_company", "performer", "copyright_claimant",
+]);
+
 export function workSearchText(work, lookup = {}) {
   const {
     peopleById = new Map(),
     subtypeByWorkId = new Map(),
     contributionsById = new Map(),
     titleVariantsById = new Map(),
+    organizationsById = new Map(),
   } = lookup;
   const subtype = subtypeByWorkId.get(work.id) || {};
   const variantIds = [
@@ -679,8 +683,12 @@ export function workSearchText(work, lookup = {}) {
   for (const contributionId of getIds(work, "contributionIds")) {
     const contribution = contributionsById.get(contributionId);
     const personIds = getIds(contribution, "personIds");
-    if (!personIds.length) continue;
+    const houseIds = SEARCHABLE_HOUSE_ROLES.has(contribution?.role)
+      ? getIds(contribution, "organizationIds")
+      : [];
+    if (!personIds.length && !houseIds.length) continue;
     creditNames.push(contribution.nameAsPrinted);
+    for (const houseId of houseIds) creditNames.push(organizationsById.get(houseId)?.displayName);
     for (const personId of personIds) {
       const person = peopleById.get(personId);
       if (person) creditNames.push(person.displayName, person.authorizedName);

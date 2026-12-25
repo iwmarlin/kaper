@@ -35,8 +35,8 @@ import {
   sourceTypePluralLabel,
   typeBadge,
   updateMeta,
-} from "./core.js?v=e485a5f320";
-import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=e485a5f320";
+} from "./core.js?v=0f3e195836";
+import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=0f3e195836";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -1307,6 +1307,7 @@ function renderPerson(person, data, indexes) {
     // panel, while the authority links took a section heading of their own for
     // three links.
     main: [
+      section("About this person", publicText(person.publicNote)),
       section("Life dates and sources", dateEvidence),
       section(
         "Names and authority records",
@@ -1348,6 +1349,7 @@ function renderPerson(person, data, indexes) {
       includeFullRightsNote: false,
       includeResolutionLabel: true,
     })}` : ""}${contentsRail([
+      { title: "About this person", count: person.publicNote ? 1 : 0 },
       { title: "Life dates and sources", count: dateEvidence ? dateSources.length : 0 },
       { title: "Names and authority records", count: authoritySources.length },
       { title: "Pseudonyms and other names", count: identities.length },
@@ -2086,7 +2088,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=e485a5f320"),
+      import("./image-derivatives.js?v=0f3e195836"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);

@@ -18,7 +18,7 @@
   "publicInputs": {
     "allowlist": {
       "file": "public_export_config.json",
-      "sha256": "a065bd4d6e532408422e39b2c128c5739a4d440ad1bcbf2876b2d950b66e9e8f"
+      "sha256": "f5f9d457a69a4cf15ec7d7d273af6400489374a3c34abcd6dee4a9a6a265e09e"
     },
     "overrides": {
       "file": "public_export_overrides.json",
@@ -99,8 +99,8 @@
     },
     {
       "file": "people.json",
-      "bytes": 233610,
-      "sha256": "eb09732896e273c41bebad28b6063dc0e36578115dd4e933b9349a97c257df91"
+      "bytes": 233869,
+      "sha256": "964719f835542b967f569c1ec03f216ff6b44ca7311bb4eee356b8567f2c3cc5"
     },
     {
       "file": "person-name-variants.json",
