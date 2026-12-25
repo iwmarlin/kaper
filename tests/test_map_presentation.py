@@ -174,7 +174,7 @@ class EvidenceWordingTests(unittest.TestCase):
         page = PAGE.read_text(encoding="utf-8")
         note = re.search(r'<div class="scope-note">(.*?)</div>', page, re.S).group(1)
         self.assertIn("dated event", note)
-        self.assertIn("work documented", note)
+        self.assertIn("work is documented", note)
 
     def test_the_method_note_is_read_in_parts(self) -> None:
         page = PAGE.read_text(encoding="utf-8")
