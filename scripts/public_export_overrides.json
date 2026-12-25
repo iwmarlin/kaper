@@ -12,15 +12,15 @@
       "F052": {
         "reason": "Correct a conflation of two distinct 1936 shorts titled Little Boy Blue. Buxbaum/Sieghardt documents the animated film produced and directed by Ub Iwerks, with Jurmann background cues, additional music by Carl W. Stalling, and a companion catalogue statement associating the cues with Kaper and Jurmann; it does not name Harold S. Bucquet. The credit type still read composer while both contributions, both scope notes and the attribution note all describe background cues, so it is recorded as background_music, the value the field already carries on two other films.",
         "fields": {
-          "attributionNote": "The credit to Kaper is probable: it rests on Sieghardt’s filmography (p. 226) alone. The Walter Jurmann catalogue names only Jurmann, and the copyright registration and MGM’s release schedule name no composer.",
+          "attributionNote": "The credit to Kaper is probable, because only Sieghardt’s filmography (p. 226) names him. The Walter Jurmann catalogue names Jurmann alone. The copyright registration and MGM’s release schedule name no composer.",
           "creditType": "background_music",
-          "publicNote": "MGM one-reel Miniature after Eugene Field’s poem, directed by Harold S. Bucquet, registered by Metro-Goldwyn-Mayer on 22 May 1936 and released on 23 May. Sieghardt’s filmography describes this film, produced by Jack Chertok and with Chic Sale, and credits its background music to Jurmann with Kaper, who were then under contract at MGM. His release date, 30 July 1936, and the “animated short” of Görner’s work list and the Jurmann catalogue belong to another Little Boy Blue of 1936, Ub Iwerks’s ComiColor cartoon released by Celebrity Productions that day."
+          "publicNote": "An MGM one-reel Miniature after Eugene Field’s poem, directed by Harold S. Bucquet. Metro-Goldwyn-Mayer registered it on 22 May 1936 and released it on 23 May. Sieghardt’s filmography describes this film, produced by Jack Chertok and with Chic Sale, and credits its background music to Jurmann with Kaper, who were then under contract at MGM. The release date that Sieghardt gives, 30 July 1936, belongs to another Little Boy Blue, a ComiColor cartoon by Ub Iwerks that Celebrity Productions released that day. The words “animated short” in Görner’s work list and the Jurmann catalogue also belong to that cartoon, not to this film."
         }
       },
       "F004": {
         "reason": "Describe Benjamin Kapper neutrally as an attested source form; uncertainty concerns Kaper's film role and corroboration, not whether the form appears in IMDb.",
         "fields": {
-          "attributionNote": "Kaper’s part in the film is probable, and what he did for it is not known. His credit for the French version, Son altesse l’amour, does not establish one for the German film."
+          "attributionNote": "Kaper’s part in the film is probable, and what he did for it is not known. He is credited for the French version, Son altesse l’amour, but that does not prove that he worked on the German film."
         }
       },
       "F030": {
@@ -32,13 +32,13 @@
       "F040": {
         "reason": "Replace database-facing wording and technical source identifiers with a concise, source-specific account of the documented music credits.",
         "fields": {
-          "attributionNote": "The Walter Jurmann catalogue names nine cues for Trouble for Two: “Miss Vandeleur”, “Second Deal”, “Suicide Club”, “The Bomb” and “A Trader”, which were used, and “First Deal”, “The Duel”, “The Hideout” and “The Next Morning”, which were not. Most are described as written with Kaper and Franz Waxman. Waxman is credited with the score; IMDb calls the additional music stock music."
+          "attributionNote": "The Walter Jurmann catalogue names nine cues for Trouble for Two. Five were used: “Miss Vandeleur”, “Second Deal”, “Suicide Club”, “The Bomb” and “A Trader”. Four were not: “First Deal”, “The Duel”, “The Hideout” and “The Next Morning”. The catalogue describes most of them as written with Kaper and Franz Waxman. Waxman is credited with the score, and IMDb calls the additional music stock music."
         }
       },
       "F013": {
         "reason": "Reconcile the complementary music attributions documented by Filmportal and the official Walter Jurmann catalogue without collapsing a general film credit, background music and song authorship into one unsupported claim.",
         "fields": {
-          "attributionNote": "filmportal.de credits the music to Kaper and Friedrich Jung. The Walter Jurmann catalogue gives the background music and the song “Solange wir gute Freunde sind” to Kaper and Jurmann. The two accounts have not been reconciled."
+          "attributionNote": "The sources disagree about the music. filmportal.de credits it to Kaper and Friedrich Jung, while the Walter Jurmann catalogue gives the background music and the song “Solange wir gute Freunde sind” to Kaper and Jurmann."
         }
       },
       "F056": {
@@ -64,7 +64,7 @@
       "REL0178": {
         "reason": "Distinguish the ten titles printed on the original two-booklet Cocktails cover from Fiesta, a later associated issue explicitly headed ‘Ein neuer Cocktail’ in the surviving 1932 score.",
         "fields": {
-          "publicNote": "“Fiesta (Bianca)” was added to the series in 1932 under the heading “Ein neuer Cocktail”; it is not in the contents of the two original booklets."
+          "publicNote": "“Fiesta (Bianca)” was added to the series in 1932 under the heading “Ein neuer Cocktail”. It is not in the two original booklets."
         }
       },
       "REL0196": {
@@ -77,13 +77,13 @@
     "Works": {
       "W-S123": {
         "fields": {
-          "publicNote": "The 1935 copyright entry and the 1936 French sheet-music catalogue name Kaper and Jurmann as composers. A BnF catalogue of the Pathé recording “O chant d’amour de Tahiti !” also lists Georges Rey as a composer; what he contributed is not known."
+          "publicNote": "The 1935 copyright entry and the 1936 French sheet-music catalogue name Kaper and Jurmann as composers. The BnF’s catalogue entry for the Pathé recording “O chant d’amour de Tahiti !” also lists Georges Rey as a composer. What he contributed is not known."
         },
         "reason": "Distinguish the source-specific recording catalogue attribution from the composer credits for the 1935 song without assuming the cause of the discrepancy."
       },
       "W-S116": {
         "fields": {
-          "publicNote": "The Salabert 3384 label names Éditions Echo as publisher. Salabert issued the record."
+          "publicNote": "The label of Salabert 3384 names Éditions Echo as the publisher of the song. The record itself was issued by Salabert."
         },
         "reason": "Individually reviewed publisher evidence and printed 60-series label numbers, 26 October 2026; do not equate record imprints with sheet-music publishers."
       },
@@ -96,7 +96,7 @@
       "W-F052": {
         "reason": "Replace the mixed live-action/animated description with the Buxbaum/Sieghardt record for the Ub Iwerks animated short and its source-specific music credits.",
         "fields": {
-          "publicNote": "MGM one-reel Miniature after Eugene Field’s poem, directed by Harold S. Bucquet, registered by Metro-Goldwyn-Mayer on 22 May 1936 and released on 23 May. Sieghardt’s filmography describes this film, produced by Jack Chertok and with Chic Sale, and credits its background music to Jurmann with Kaper, who were then under contract at MGM. His release date, 30 July 1936, and the “animated short” of Görner’s work list and the Jurmann catalogue belong to another Little Boy Blue of 1936, Ub Iwerks’s ComiColor cartoon released by Celebrity Productions that day."
+          "publicNote": "An MGM one-reel Miniature after Eugene Field’s poem, directed by Harold S. Bucquet. Metro-Goldwyn-Mayer registered it on 22 May 1936 and released it on 23 May. Sieghardt’s filmography describes this film, produced by Jack Chertok and with Chic Sale, and credits its background music to Jurmann with Kaper, who were then under contract at MGM. The release date that Sieghardt gives, 30 July 1936, belongs to another Little Boy Blue, a ComiColor cartoon by Ub Iwerks that Celebrity Productions released that day. The words “animated short” in Görner’s work list and the Jurmann catalogue also belong to that cartoon, not to this film."
         }
       },
       "W-S196": {
@@ -166,7 +166,7 @@
       "W-O002": {
         "reason": "Retain only the manuscript evidence not represented by the structured material and holding fields.",
         "fields": {
-          "publicNote": "The title page bears Kaper’s name; the first page of music is marked “Mus. B. Asper”."
+          "publicNote": "The title page gives Kaper’s name, but the first page of music is marked “Mus. B. Asper”."
         }
       },
       "W-O003": {
@@ -199,7 +199,7 @@
       "W-O007": {
         "reason": "Distinguish the ten transcriptions printed on the original two-booklet cover from Fiesta, the later 1932 issue headed ‘Ein neuer Cocktail’ and retained as an associated work.",
         "fields": {
-          "publicNote": "The original cover lists ten transcriptions in two booklets of five and credits “Transcriptions by Dr. B. Kaper”. “Fiesta (Bianca)”, published in 1932 under the heading “Ein neuer Cocktail”, was added to the series later and is listed here under Related works."
+          "publicNote": "The original cover lists ten transcriptions in two booklets of five and credits “Transcriptions by Dr. B. Kaper”. “Fiesta (Bianca)” was added to the series in 1932, under the heading “Ein neuer Cocktail”. It is listed here under Related works."
         }
       },
       "W-O008": {
@@ -466,7 +466,7 @@
       "O002": {
         "reason": "Retain only the manuscript evidence not represented by the structured material and holding fields.",
         "fields": {
-          "publicNote": "The title page bears Kaper’s name; the first page of music is marked “Mus. B. Asper”."
+          "publicNote": "The title page gives Kaper’s name, but the first page of music is marked “Mus. B. Asper”."
         }
       },
       "O003": {
@@ -499,7 +499,7 @@
       "O007": {
         "reason": "Distinguish the ten transcriptions printed on the original two-booklet cover from Fiesta, the later 1932 issue headed ‘Ein neuer Cocktail’ and retained as an associated work.",
         "fields": {
-          "publicNote": "The original cover lists ten transcriptions in two booklets of five and credits “Transcriptions by Dr. B. Kaper”. “Fiesta (Bianca)”, published in 1932 under the heading “Ein neuer Cocktail”, was added to the series later and is listed here under Related works."
+          "publicNote": "The original cover lists ten transcriptions in two booklets of five and credits “Transcriptions by Dr. B. Kaper”. “Fiesta (Bianca)” was added to the series in 1932, under the heading “Ein neuer Cocktail”. It is listed here under Related works."
         }
       },
       "O008": {
@@ -8717,7 +8717,7 @@
       "CON-O019-P-P009": {
         "reason": "Restrict the recording credit to its linked witness: do not infer piano-part allocation, add an unlinked oral-history claim or assert an undocumented session location.",
         "fields": {
-          "scopeNote": "Recorded the piece with Hermann Biek as a two-piano duet for Polydor 21768. The label names him as Dr. Kaper; it does not say who played the first and who the second part."
+          "scopeNote": "Recorded the piece with Hermann Biek as a two-piano duet for Polydor 21768. The label names him as Dr. Kaper. It does not say who played the first part and who the second."
         }
       },
       "CON-S082-P-P153": {
@@ -8767,7 +8767,7 @@
             "film_song",
             "online_recording"
           ],
-          "scopeNote": "Recorded the song for A Day at the Races; the title supplied by WaterTower Music calls the track an outtake, and it is not in the finished film."
+          "scopeNote": "Recorded the song for A Day at the Races. The title supplied by WaterTower Music calls the track an outtake, and it is not in the finished film."
         }
       },
       "CON-S162-P-P173": {
@@ -8795,7 +8795,7 @@
             "discography",
             "online_recording"
           ],
-          "scopeNote": "According to Bolig’s discography, led his orchestra, with Lew Sherwood singing, on Victor 25029 (matrix BS-89700-1), recorded on 29 April 1935 and issued on 8 May 1935."
+          "scopeNote": "According to Bolig’s discography he led his orchestra, with Lew Sherwood singing, on Victor 25029 (matrix BS-89700-1). It was recorded on 29 April 1935 and issued on 8 May 1935."
         }
       },
       "CON-S059-P-P118": {
@@ -8879,7 +8879,7 @@
             "online_catalogue"
           ],
           "publicNote": "The BnF entry for the voice-only edition names Léo Lelièvre (1899–1966) among the lyricists. The entry for the voice-and-piano edition names Varna and Marc-Cab without him. The two editions have not been compared.",
-          "scopeNote": "The BnF’s entry for the voice-only edition names Léo Lelièvre (1899–1966); its entry for the voice-and-piano edition does not mention him, and the disc catalogue gives “Lelievre” without a forename. The credit is therefore probable."
+          "scopeNote": "The BnF’s entry for the voice-only edition names Léo Lelièvre (1899–1966). Its entry for the voice-and-piano edition does not mention him, and the disc catalogue gives “Lelievre” without a forename. The credit is therefore probable."
         },
         "reason": "Distinguish the BnF record's qualified identification of Léo Lelièvre from the catalogue entry that omits him and the disc catalogue's surname-only credit."
       },
@@ -8906,7 +8906,7 @@
             "online_catalogue",
             "discography"
           ],
-          "scopeNote": "Sings on Odeon O-4661 with an orchestra under Dr. Weissmann (matrix Be 10221-4, catalogued by the DNB). A discography places a session for this title in 1933; whether it produced this take is not known."
+          "scopeNote": "Sings on Odeon O-4661 with an orchestra under Dr. Weissmann (matrix Be 10221-4, catalogued by the DNB). A discography lists a session for this title in 1933. It is not known whether this take was made there."
         },
         "reason": "Review of nine recording catalogues, 26 October 2026: distinguish library descriptions, independent matrix evidence, legal deposit and recording dates; retain qualified transfer identifications."
       },
@@ -8922,7 +8922,7 @@
             "sheet_music",
             "online_catalogue"
           ],
-          "scopeNote": "Named as publisher in the BnF’s sheet-music catalogue; Phonobase (record 15273) gives “Coda, Heugel, Paris (1934)”."
+          "scopeNote": "The BnF’s sheet-music catalogue names the firm as publisher. Phonobase (record 15273) gives “Coda, Heugel, Paris (1934)”."
         },
         "reason": "Individually reviewed publisher evidence and printed 60-series label numbers, 26 October 2026; do not equate record imprints with sheet-music publishers."
       },
@@ -9242,7 +9242,7 @@
         "reason": "Qualify uploader-only performance and label claims while preserving independently corroborated catalogue and discographic evidence.",
         "fields": {
           "certainty": "probable",
-          "scopeNote": "The uploader describes the recording as a Syrena issue of 1926. Iwona Lindstedt identifies it as Syrena 17901; the label has not been seen.",
+          "scopeNote": "The uploader describes the recording as a Syrena issue of 1926. Iwona Lindstedt identifies it as Syrena 17901. The label has not been seen.",
           "evidenceContext": [
             "online_recording"
           ]
@@ -9252,7 +9252,7 @@
         "reason": "Qualify uploader-only performance and label claims while preserving independently corroborated catalogue and discographic evidence.",
         "fields": {
           "certainty": "probable",
-          "scopeNote": "The uploader names Henryk Gold as leader of the ensemble in an instrumental Syrena recording of 1926. Iwona Lindstedt identifies the disc as Syrena 17901; the label has not been seen.",
+          "scopeNote": "The uploader names Henryk Gold as leader of the ensemble in an instrumental Syrena recording of 1926. Iwona Lindstedt identifies the disc as Syrena 17901. The label has not been seen.",
           "evidenceContext": [
             "online_recording"
           ]
@@ -9315,7 +9315,7 @@
           "evidenceContext": [
             "online_recording"
           ],
-          "scopeNote": "Named on the Jube Pops digital reissue; the original label has not been seen."
+          "scopeNote": "Named on the Jube Pops digital reissue. The original label has not been seen."
         }
       },
       "CON-S058-CON-P165": {
@@ -9324,7 +9324,7 @@
           "evidenceContext": [
             "online_recording"
           ],
-          "scopeNote": "Named as conductor in the metadata of the Jube Pops digital reissue; the original label has not been seen."
+          "scopeNote": "Named as conductor in the metadata of the Jube Pops digital reissue. The original label has not been seen."
         }
       },
       "CON-S058-P-P164": {
@@ -9342,7 +9342,7 @@
           "evidenceContext": [
             "online_recording"
           ],
-          "scopeNote": "Named on the Jube Pops digital reissue; the original label has not been seen."
+          "scopeNote": "Named on the Jube Pops digital reissue. The original label has not been seen."
         }
       },
       "CON-S084-CON-P165": {
@@ -9351,7 +9351,7 @@
           "evidenceContext": [
             "online_recording"
           ],
-          "scopeNote": "Named as conductor in the metadata of the Jube Pops digital reissue; the original label has not been seen."
+          "scopeNote": "Named as conductor in the metadata of the Jube Pops digital reissue. The original label has not been seen."
         }
       },
       "CON-S084-P-P164": {
@@ -9390,7 +9390,7 @@
           "evidenceContext": [
             "online_recording"
           ],
-          "scopeNote": "Named by the uploader; the label is not shown."
+          "scopeNote": "Named by the uploader. The label is not shown."
         }
       },
       "CON-S067-CON-P165": {
@@ -9400,7 +9400,7 @@
           "evidenceContext": [
             "online_recording"
           ],
-          "scopeNote": "Named by the uploader as leader of the orchestra; the label is not shown."
+          "scopeNote": "Named by the uploader as leader of the orchestra. The label is not shown."
         }
       },
       "CON-S067-P-ORG119": {
@@ -9410,7 +9410,7 @@
           "evidenceContext": [
             "online_recording"
           ],
-          "scopeNote": "Named by the uploader; the label is not shown."
+          "scopeNote": "Named by the uploader. The label is not shown."
         }
       },
       "CON-S033-LAB-ORG138": {
@@ -9534,7 +9534,7 @@
           "evidenceContext": [
             "online_recording"
           ],
-          "scopeNote": "Named by the uploader; the label is not shown."
+          "scopeNote": "Named by the uploader. The label is not shown."
         }
       },
       "CON-S218-L-P175": {
@@ -9544,7 +9544,7 @@
           "evidenceContext": [
             "online_recording"
           ],
-          "scopeNote": "Named by the uploader; the label is not shown. The Biblioteka Narodowa lists a Polish “San Francisco” only on Odeon, with words by Zenon Friedwald, and has no Syrena issue. There may have been two Polish texts."
+          "scopeNote": "Named by the uploader. The label is not shown. The Biblioteka Narodowa lists a Polish “San Francisco” only on Odeon, with words by Zenon Friedwald, and has no Syrena issue. There may have been two Polish texts."
         }
       },
       "CON-S218-C-P077": {
@@ -9554,7 +9554,7 @@
           "evidenceContext": [
             "online_recording"
           ],
-          "scopeNote": "Named by the uploader; the label is not shown."
+          "scopeNote": "Named by the uploader. The label is not shown."
         }
       },
       "CON-S218-C-P009": {
@@ -9564,14 +9564,14 @@
           "evidenceContext": [
             "online_recording"
           ],
-          "scopeNote": "Named by the uploader; the label is not shown."
+          "scopeNote": "Named by the uploader. The label is not shown."
         }
       },
       "CON-S009-LAB-ORG126": {
         "reason": "Separate consulted score imprints and uploader-supplied recording claims from verified label evidence.",
         "fields": {
           "certainty": "probable",
-          "scopeNote": "Named in the description of the upload; the label is not shown.",
+          "scopeNote": "Named in the description of the upload. The label is not shown.",
           "evidenceContext": [
             "online_recording"
           ]
@@ -9584,7 +9584,7 @@
           "evidenceContext": [
             "online_recording"
           ],
-          "scopeNote": "Named in the description of the upload; the label is not shown."
+          "scopeNote": "Named in the description of the upload. The label is not shown."
         }
       },
       "CON-S009-CON-P165": {
@@ -9615,7 +9615,7 @@
         "reason": "Distinguish the AFI synopsis from the edited video and its restored soundtrack.",
         "fields": {
           "evidenceContext": ["filmographic_database", "online_recording"],
-          "scopeNote": "Sings the song in the film: in the AFI Catalog’s synopsis her character, Mary, performs “San Francisco” at the Chickens Ball. The linked video is edited from the film, with a soundtrack that its uploader describes as restored and sweetened."
+          "scopeNote": "Sings the song in the film. According to the AFI Catalog’s synopsis her character, Mary, performs “San Francisco” at the Chickens Ball. The linked video is edited from the film, and its uploader describes the soundtrack as restored and sweetened."
         }
       },
       "CON-S161-P-P138": {
@@ -9648,13 +9648,13 @@
       "CON-S098-P-P203": {
         "reason": "Distinguish the discographic listing from what the photographed Polydor label actually identifies.",
         "fields": {
-          "scopeNote": "Sings on Polydor 522987 with Wal Berg’s orchestra; the Frémeaux & Associés discography dates the session to 18 October 1934 (matrix 1444 WPP). The BnF gives 28 September 1934 for a recording on another reissue, which may or may not be the same. The linked transfer shows a Polydor 47019 B label."
+          "scopeNote": "Sings on Polydor 522987 with Wal Berg’s orchestra. The Frémeaux & Associés discography dates the session to 18 October 1934 (matrix 1444 WPP). The BnF gives 28 September 1934 for a recording on another reissue, which may or may not be the same. The linked transfer shows a Polydor 47019 B label."
         }
       },
       "CON-S098-LAB-ORG155": {
         "reason": "Record both independently documented Polydor issue numbers without treating them as the same physical copy.",
         "fields": {
-          "scopeNote": "Issued the recording as Polydor 522987, according to Frémeaux & Associés; the linked transfer shows a label numbered 47019 B."
+          "scopeNote": "According to Frémeaux & Associés the recording was issued as Polydor 522987. The linked transfer shows a label numbered 47019 B."
         }
       },
       "CON-S009-P-P086": {
@@ -9669,14 +9669,14 @@
       "CON-S097-C-P077": {
         "reason": "Identify the published Buxbaum/Sieghardt work catalogue as the primary evidence for the three-composer attribution, with the official Jurmann Songs page retained as online corroboration.",
         "fields": {
-          "scopeNote": "Sieghardt’s opus list and the Walter Jurmann catalogue credit the music to Jurmann, Kaper and André Roubier; no document of the time names the composers.",
+          "scopeNote": "Sieghardt’s opus list and the Walter Jurmann catalogue credit the music to Jurmann, Kaper and André Roubier. No document of the time names the composers.",
           "evidenceLocator": "Sieghardt, opus list, p. 196, entry 099"
         }
       },
       "CON-S097-C-P079": {
         "reason": "Replace reliance on the derivative website alone with the published Buxbaum/Sieghardt catalogue entry that explicitly names André Roubier as a co-composer.",
         "fields": {
-          "scopeNote": "Sieghardt’s opus list and the Walter Jurmann catalogue credit the music to Jurmann, Kaper and André Roubier; no document of the time names the composers.",
+          "scopeNote": "Sieghardt’s opus list and the Walter Jurmann catalogue credit the music to Jurmann, Kaper and André Roubier. No document of the time names the composers.",
           "evidenceLocator": "Sieghardt, opus list, p. 196, entry 099"
         }
       },
@@ -9927,7 +9927,7 @@
       "CON-F021-A-P153": {
         "reason": "State Albers's documented acting role and the limits of the available performance evidence without referring to internal archive holdings.",
         "fields": {
-          "scopeNote": "Plays the dance-band leader Hans Eckmann, the leading role. Sieghardt’s filmography (p. 229) attributes three of the film’s songs to him; the performances are given on the records of the songs."
+          "scopeNote": "Plays the dance-band leader Hans Eckmann, the leading role. Sieghardt’s filmography (p. 229) says that he sings three of the film’s songs. The performances are listed on the pages of the songs."
         }
       },
       "CON-F021-C-P151": {
@@ -9957,7 +9957,7 @@
       "CON-S119-L-P028": {
         "reason": "Identify the source disagreement directly rather than describing what the archive names.",
         "fields": {
-          "scopeNote": "The AFI Catalog credits the words to Gus Kahn and Harold Adamson; the printed song names Kahn alone."
+          "scopeNote": "The AFI Catalog credits the words to Gus Kahn and Harold Adamson. The printed song names Kahn alone."
         }
       },
       "CON-S200-L-P108": {
@@ -11972,7 +11972,7 @@
           "id": "CON-F010-C-P077",
           "role": "composer",
           "evidenceContext": "film_songs",
-          "scopeNote": "With Bronisław Kaper, of the songs “Du gefällst mir so” and “Ganz ohne Liebe wär’ das Leben so bescheiden”.",
+          "scopeNote": "Wrote the songs “Du gefällst mir so” and “Ganz ohne Liebe wär’ das Leben so bescheiden” with Bronisław Kaper.",
           "sortOrder": 41,
           "certainty": "confirmed",
           "workIds": [
@@ -12755,7 +12755,7 @@
           "evidenceContext": "film_credits",
           "sortOrder": 41,
           "certainty": "probable",
-          "scopeNote": "Background cues; the score is credited to Franz Waxman.",
+          "scopeNote": "Background cues. The score is credited to Franz Waxman.",
           "workIds": [
             "W-F040"
           ],
@@ -12861,7 +12861,7 @@
           "evidenceContext": "film_credits",
           "sortOrder": 41,
           "certainty": "confirmed",
-          "scopeNote": "Background cues; the score is credited to Franz Waxman.",
+          "scopeNote": "Background cues. The score is credited to Franz Waxman.",
           "workIds": [
             "W-F045"
           ],
