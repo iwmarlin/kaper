@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 189,
+  "count": 192,
   "records": [
     {
       "id": "P001",
@@ -963,7 +963,9 @@
         "CON-S241-C-P009",
         "CON-S242-C-P009",
         "CON-S243-C-P009",
-        "CON-S244-C-P009"
+        "CON-S244-C-P009",
+        "CON-S245-C-P009",
+        "CON-S246-C-P009"
       ],
       "nameVariantIds": [
         "PNV0001",
@@ -1297,7 +1299,9 @@
         "W-S241",
         "W-S242",
         "W-S243",
-        "W-S244"
+        "W-S244",
+        "W-S245",
+        "W-S246"
       ],
       "birthYear": 1902,
       "deathYear": 1983,
@@ -4644,7 +4648,9 @@
         "CON-S238-C-P077",
         "CON-S239-C-P077",
         "CON-S243-C-P077",
-        "CON-S244-C-P077"
+        "CON-S244-C-P077",
+        "CON-S245-C-P077",
+        "CON-S246-C-P077"
       ],
       "nameVariantIds": [
         "PNV0005",
@@ -4866,7 +4872,9 @@
         "W-S238",
         "W-S239",
         "W-S243",
-        "W-S244"
+        "W-S244",
+        "W-S245",
+        "W-S246"
       ],
       "birthYear": 1903,
       "deathYear": 1971,
@@ -9937,6 +9945,126 @@
       ],
       "sourceIds": [
         "SRC1117"
+      ]
+    },
+    {
+      "id": "P220",
+      "displayName": "Sven-Olof Sandberg",
+      "sortName": "Sandberg, Sven-Olof",
+      "authorizedName": "Sandberg, Sven-Olof",
+      "authorizedNameSource": "LCNAF",
+      "slug": "sven-olof-sandberg",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist"
+      ],
+      "birthYear": 1905,
+      "deathYear": 1974,
+      "lifeDatesCertainty": "confirmed",
+      "authorities": [
+        {
+          "scheme": "lcnaf",
+          "url": "https://id.loc.gov/authorities/names/n84130077"
+        },
+        {
+          "scheme": "isni",
+          "url": "https://isni.org/isni/0000000080193148"
+        },
+        {
+          "scheme": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3377488"
+        }
+      ],
+      "contributionIds": [
+        "CON-S245-L-P220"
+      ],
+      "workIds": [
+        "W-S245"
+      ],
+      "sourceIds": [
+        "SRC1120"
+      ]
+    },
+    {
+      "id": "P221",
+      "displayName": "Nils Perne",
+      "sortName": "Perne, Nils",
+      "authorizedName": "Perne, Nils",
+      "authorizedNameSource": "LCNAF",
+      "slug": "nils-perne",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist"
+      ],
+      "birthYear": 1905,
+      "deathYear": 1965,
+      "lifeDatesCertainty": "confirmed",
+      "authorities": [
+        {
+          "scheme": "lcnaf",
+          "url": "https://id.loc.gov/authorities/names/nr2005021970"
+        },
+        {
+          "scheme": "isni",
+          "url": "https://isni.org/isni/0000000366817227"
+        },
+        {
+          "scheme": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6041909"
+        }
+      ],
+      "contributionIds": [
+        "CON-S246-L-P221"
+      ],
+      "workIds": [
+        "W-S246"
+      ],
+      "sourceIds": [
+        "SRC1122"
+      ],
+      "nameVariantIds": [
+        "PNV0089"
+      ]
+    },
+    {
+      "id": "P222",
+      "displayName": "Georg Eliasson",
+      "sortName": "Eliasson, Georg",
+      "authorizedName": "Eliasson, Georg",
+      "authorizedNameSource": "LCNAF",
+      "slug": "georg-eliasson",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist"
+      ],
+      "birthYear": 1905,
+      "deathYear": 1973,
+      "lifeDatesCertainty": "confirmed",
+      "authorities": [
+        {
+          "scheme": "lcnaf",
+          "url": "https://id.loc.gov/authorities/names/n2009022017"
+        },
+        {
+          "scheme": "isni",
+          "url": "https://isni.org/isni/0000000099202139"
+        },
+        {
+          "scheme": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5708747"
+        }
+      ],
+      "contributionIds": [
+        "CON-S246-L-P222"
+      ],
+      "workIds": [
+        "W-S246"
+      ],
+      "sourceIds": [
+        "SRC1121"
+      ],
+      "nameVariantIds": [
+        "PNV0089"
       ]
     }
   ],

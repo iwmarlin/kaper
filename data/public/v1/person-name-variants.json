@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 81,
+  "count": 82,
   "records": [
     {
       "id": "PNV0001",
@@ -1941,6 +1941,28 @@
       "sourceIds": [
         "SRC1116",
         "SRC1114"
+      ]
+    },
+    {
+      "id": "PNV0089",
+      "variantName": "Nils-Georg",
+      "variantType": "joint_pseudonym",
+      "identityScope": "joint_identity",
+      "evidenceContext": "other",
+      "attestedWording": "Nils-Georg",
+      "certainty": "confirmed",
+      "publicNote": "A pseudonym shared by Nils Perne and Georg Eliasson. According to LIBRIS they used it together until 1935, and Eliasson alone after that.",
+      "personIds": [
+        "P221",
+        "P222"
+      ],
+      "workIds": [
+        "W-S246"
+      ],
+      "sourceIds": [
+        "SRC1121",
+        "SRC1122",
+        "SRC1119"
       ]
     }
   ]

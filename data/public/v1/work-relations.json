@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 215,
+  "count": 217,
   "records": [
     {
       "id": "REL0001",
@@ -3865,6 +3865,40 @@
       "sourceIds": [
         "SRC1114",
         "SRC1115"
+      ]
+    },
+    {
+      "id": "REL0229",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "Un baiser de femme sous un ciel de feu",
+      "direction": "source_to_target",
+      "publicNote": "“I kärlekens rike” is the Swedish version of “Un baiser de femme sous un ciel de feu”; the record gives the French title as “Un baisse de femme”.",
+      "certainty": "confirmed",
+      "sourceWorkIds": [
+        "W-S245"
+      ],
+      "targetWorkIds": [
+        "W-S115"
+      ],
+      "sourceIds": [
+        "SRC1118"
+      ]
+    },
+    {
+      "id": "REL0230",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "Heut’ bin ich gut aufgelegt",
+      "direction": "source_to_target",
+      "publicNote": "“Nu är vi på gott humör” is the Swedish version of “Heut’ bin ich gut aufgelegt”; the record gives the German title.",
+      "certainty": "confirmed",
+      "sourceWorkIds": [
+        "W-S246"
+      ],
+      "targetWorkIds": [
+        "W-S053"
+      ],
+      "sourceIds": [
+        "SRC1119"
       ]
     }
   ]
