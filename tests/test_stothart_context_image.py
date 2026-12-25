@@ -29,7 +29,8 @@ class StothartContextImageTests(unittest.TestCase):
     def test_page_is_not_used_as_stotharts_portrait(self):
         people, sources, media = records("people.json"), records("sources.json"), records("media.json")
         self.assertFalse(portrait_belongs_to(media["M297"], people["P136"], sources["SRC0649"]))
-        self.assertIsNone(portrait_for(people["P136"], sources, media, ROOT))
+        # His portrait is the 1940 Academy Award photograph, not this page.
+        self.assertEqual(portrait_for(people["P136"], sources, media, ROOT)["mediaId"], "M490")
 
     def test_obsolete_crop_is_removed(self):
         self.assertFalse((ROOT / "assets/images/portraits/herbert-stothart.jpg").exists())
