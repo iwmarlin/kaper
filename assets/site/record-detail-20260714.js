@@ -35,8 +35,8 @@ import {
   sourceTypePluralLabel,
   typeBadge,
   updateMeta,
-} from "./core.js?v=f5b9081130";
-import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=f5b9081130";
+} from "./core.js?v=b2e088b643";
+import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=b2e088b643";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -1041,8 +1041,12 @@ function mediaRelatedWorks(media, indexes) {
 }
 
 function documentGallery(media, allMedia, sourceIndex) {
-  const paths = [...new Set(media.assetPaths || [])].filter(Boolean);
-  if (media.mediaType !== "document_gallery" || paths.length < 2) return "";
+  const allPaths = [...new Set(media.assetPaths || [])].filter(Boolean);
+  if (allPaths.length < 2) return "";
+  // A single print can carry more than one picture, a cover and a page of
+  // music. The page leads with the first, and the others follow here.
+  const isContainer = media.mediaType === "document_gallery";
+  const paths = isContainer ? allPaths : allPaths.filter((path) => path !== media.assetPath);
   const explicitMembers = (media.galleryMemberIds || [])
     .map((id) => allMedia.find((item) => item.id === id))
     .filter(Boolean);
@@ -1056,22 +1060,25 @@ function documentGallery(media, allMedia, sourceIndex) {
   const dialogs = [];
   const items = paths.map((path, index) => {
     const fileName = String(path).split("/").pop();
-    const member = explicitMembers.find((item) => pathMatches(item, path, fileName))
+    const member = !isContainer ? null : explicitMembers.find((item) => pathMatches(item, path, fileName))
       || allMedia.find((item) => (
         item.id !== media.id
         && item.mediaType !== "document_gallery"
         && pathMatches(item, path, fileName)
       ));
-    const title = member?.title || `Gallery image ${index + 1}`;
-    const caption = member?.publicCaption || member?.description || `Image ${index + 1} of ${paths.length} in this gallery.`;
+    const position = allPaths.indexOf(path) + 1;
+    const title = member?.title || (isContainer ? `Gallery image ${position}` : media.title);
+    const caption = member?.publicCaption || member?.description
+      || `Image ${position} of ${allPaths.length}${isContainer ? " in this gallery." : ""}`;
     const disclosure = member
       ? renderMediaDisclosure(member, related(member.sourceIds, sourceIndex), {
         compact: true,
         fairUseResolutionLabel: "Low-resolution copy",
         includeFullRightsNote: false,
       })
-      : `<strong>${escapeHtml(title)}</strong><p>${escapeHtml(caption)}</p>`;
-    const picture = responsiveImage(path, member?.altText || title, {
+      : `${isContainer ? `<strong>${escapeHtml(title)}</strong>` : ""}<p>${escapeHtml(caption)}</p>`;
+    const alt = member?.altText || (isContainer ? title : `${title}, image ${position} of ${allPaths.length}`);
+    const picture = responsiveImage(path, alt, {
       sizes: "(max-width: 680px) calc(100vw - 4rem), (max-width: 900px) 80vw, 34rem",
     });
     // These tiles used to link the source asset itself, which is the one thing
@@ -1095,7 +1102,7 @@ function documentGallery(media, allMedia, sourceIndex) {
             <span data-media-view-status aria-live="polite">Fit to window</span>
           </div>
           <div class="media-lightbox__image" tabindex="0" role="region" aria-label="Enlarged image, scrollable at actual size">
-            <img data-media-lightbox-src="${escapeHtml(enlargement.path)}" alt="${escapeHtml(member?.altText || title)}" data-media-lightbox-image decoding="async">
+            <img data-media-lightbox-src="${escapeHtml(enlargement.path)}" alt="${escapeHtml(alt)}" data-media-lightbox-image decoding="async">
           </div>
           <p class="media-lightbox__caption">${escapeHtml(caption)}</p>
         </div>
@@ -1213,7 +1220,7 @@ function renderMedia(media, data, indexes) {
     facts: `${fact("Category", humanize(media.category))}${fact("Period", periodValues(media).map(periodLabel).join(", "))}${fact("Items", gallery ? media.assetPaths.length : "")}`,
     main: [
       section("About this item", publicText(context)),
-      gallery ? section(`Gallery · ${media.assetPaths.length} images`, gallery, "record-section--gallery") : "",
+      gallery ? section("Other pages", gallery, "record-section--gallery") : "",
       section("Rights and provenance", `${renderMediaDisclosure(media, sources, {
         compact: mediaIsFairUse(media),
         includeCaption: false,
@@ -2088,7 +2095,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=f5b9081130"),
+      import("./image-derivatives.js?v=b2e088b643"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);
