@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 78,
+  "count": 80,
   "records": [
     {
       "id": "PNV0001",
@@ -1881,6 +1881,46 @@
       ],
       "sourceIds": [
         "SRC0684"
+      ]
+    },
+    {
+      "id": "PNV0086",
+      "variantName": "Arne Olovson",
+      "variantType": "pseudonym",
+      "identityScope": "single_person",
+      "evidenceContext": "sheet_music_or_printed_credit",
+      "attestedWording": "Arne Olovson",
+      "certainty": "confirmed",
+      "publicNote": "A pseudonym of Einar Rosenborg. The Svenskt biografiskt lexikon lists “Å, denna tango” and “Ninon” among the texts he published under it.",
+      "personIds": [
+        "P212"
+      ],
+      "workIds": [
+        "W-S232",
+        "W-S233"
+      ],
+      "sourceIds": [
+        "SRC1110"
+      ]
+    },
+    {
+      "id": "PNV0087",
+      "variantName": "Per Silja",
+      "variantType": "pseudonym",
+      "identityScope": "single_person",
+      "evidenceContext": "sheet_music_or_printed_credit",
+      "attestedWording": "Per Silja",
+      "certainty": "confirmed",
+      "publicNote": "A pseudonym of Einar Rosenborg. The Svenskt biografiskt lexikon lists Kaper and Jurmann’s “Signorina” (1933) among the texts he published under it, and LIBRIS explains the name in its record of another film song.",
+      "personIds": [
+        "P212"
+      ],
+      "workIds": [
+        "W-S239"
+      ],
+      "sourceIds": [
+        "SRC1110",
+        "SRC1112"
       ]
     }
   ]

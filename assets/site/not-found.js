@@ -1,4 +1,4 @@
-import { mountSiteChrome } from "./core.js?v=1e6f22371a";
+import { mountSiteChrome } from "./core.js?v=ab8c059e02";
 
 mountSiteChrome("");
 
