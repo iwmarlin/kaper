@@ -31,7 +31,7 @@ class ListeningDiscIdentificationScopeTests(unittest.TestCase):
     def test_spotify_release_is_not_asserted_to_come_from_catalogued_gloria_disc(self):
         media = self.media["M413"]
         self.assertIn("Pfau lists", media["publicCaption"])
-        self.assertIn("does not identify its source disc", media["publicCaption"])
+        self.assertIn("does not name its source disc", media["publicCaption"])
         self.assertNotIn("original issue", media["publicCreditLine"])
         self.assertNotIn("ORG138", media.get("organizationIds", []))
         for field in ("publicCaption", "publicCreditLine"):
@@ -40,8 +40,8 @@ class ListeningDiscIdentificationScopeTests(unittest.TestCase):
 
     def test_rossi_date_is_attributed_to_upload_not_bnf(self):
         caption = self.media["M419"]["publicCaption"]
-        self.assertIn("uploader speaks of a Columbia recording of 1934", caption)
-        self.assertIn("the BnF lists the song by the same performers", caption)
+        self.assertIn("According to the uploader it was recorded for Columbia in 1934", caption)
+        self.assertIn("The BnF lists the song by the same performers", caption)
         self.assertEqual(self.overrides["M419"]["fields"]["publicCaption"], caption)
 
     def test_comparison_source_does_not_assign_its_label_to_spotify_release(self):
