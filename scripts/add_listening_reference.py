@@ -86,7 +86,7 @@ RADIOMUSEUM_REPOSITORY = "Radiomuseum Hardthausen / Schallarchiv"
 USER_AGENT = "Mozilla/5.0 (compatible; kaper-archive/1.0)"
 
 RIGHTS_STATUS = "external_content_not_rehosted"
-RIGHTS_NOTE = "Hosted by the provider, whose terms apply; no copy is kept on this site."
+RIGHTS_NOTE = "Hosted by the provider, whose terms apply. No copy is kept on this site."
 
 BUILD_STEPS = [
     ["scripts/build_site_assets.py", "--root", "."],

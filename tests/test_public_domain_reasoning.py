@@ -142,7 +142,7 @@ class ProviderTermsTests(unittest.TestCase):
     is an answer about the scan; the note has to answer about the work too."""
 
     #: Either the note reaches United States law, or it says no work arises.
-    REACHES_THE_WORK = re.compile(r"United States|URAA|no protected work|rather than a work",
+    REACHES_THE_WORK = re.compile(r"United States|URAA|not a protected work|rather than a work",
                                   re.I)
 
     def test_provider_terms_also_answer_for_the_underlying_work(self) -> None:
