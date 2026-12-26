@@ -1152,7 +1152,9 @@
         "SRC1063",
         "SRC1076",
         "SRC1085",
-        "SRC1092"
+        "SRC1092",
+        "SRC1130",
+        "SRC1131"
       ],
       "contributionIds": [
         "CON-S033-PUB-ORG031",
@@ -1165,7 +1167,8 @@
         "CON-S084-PUB-ORG031",
         "CON-S182-PUB-ORG031",
         "CON-S207-PUB-ORG031",
-        "CON-S211-PUB-ORG031"
+        "CON-S211-PUB-ORG031",
+        "CON-S247-PUB-ORG031"
       ],
       "workIds": [
         "W-S033",
@@ -1178,7 +1181,8 @@
         "W-S084",
         "W-S182",
         "W-S207",
-        "W-S211"
+        "W-S211",
+        "W-S247"
       ],
       "publicNote": "Berlin music publisher, printed as Edition Brüll in the registers of 1931–1932. According to the GND, Karl Brüll owned it from 1 January 1922, and it succeeded the Berliner Bohème-Verlag. It is not known whether he was the lyricist of the same name.",
       "authorizedNameSource": "GND",
@@ -2339,7 +2343,7 @@
         "SRC0312",
         "SRC0987"
       ],
-      "publicNote": "London music publisher named as copyright claimant in the 1934 registration of “The Sweetest Song in All the World”.",
+      "publicNote": "London music publisher of the English “Ninon” (1933) and of “The Sweetest Song in All the World” (1934).",
       "authorizedNameSource": "local heading"
     },
     {
@@ -3009,7 +3013,9 @@
         "SRC1113",
         "SRC1126",
         "SRC1127",
-        "SRC1128"
+        "SRC1128",
+        "SRC1130",
+        "SRC1131"
       ],
       "authorizedNameSource": "LCNAF",
       "authorities": [
@@ -5422,7 +5428,7 @@
       "country": "France",
       "slug": "pathe",
       "nameVariants": "Pathé; Pathé disques",
-      "publicNote": "Record label, printed on a French disc of 1934.",
+      "publicNote": "Record label of two French discs, of 1934 and 1937.",
       "authorizedNameSource": "local heading",
       "sourceIds": [
         "SRC0705",
@@ -5961,7 +5967,7 @@
       "slug": "columbia-record-label",
       "nameVariants": "Columbia",
       "authorizedNameSource": "local heading",
-      "publicNote": "Record label, here of the French DF series: DF 1606, DF 1610 and DF 1622.",
+      "publicNote": "Record label. The discs cited here were issued in France (DF series) and in Poland (DM series).",
       "sourceIds": [
         "SRC0801",
         "SRC0802",
@@ -6004,13 +6010,16 @@
       "authorizedNameSource": "local heading",
       "publicNote": "Record label of N.V. Küchenmeister’s Internationale Ultraphoon Maatschappij, Amsterdam and Berlin. It is not the later Prague firm Ultraphon, established in 1933.",
       "sourceIds": [
-        "SRC0829"
+        "SRC0829",
+        "SRC1132"
       ],
       "workIds": [
-        "W-S016"
+        "W-S016",
+        "W-S247"
       ],
       "contributionIds": [
-        "CON-S016-LAB-ORG152"
+        "CON-S016-LAB-ORG152",
+        "CON-S247-LAB-ORG152"
       ]
     },
     {

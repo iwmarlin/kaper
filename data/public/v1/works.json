@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 315,
+  "count": 316,
   "records": [
     {
       "id": "W-F001",
@@ -7540,7 +7540,7 @@
       "workType": "Song",
       "year": 1933,
       "period": "european",
-      "certainty": "confirmed",
+      "certainty": "probable",
       "publicScope": "standalone_page",
       "sourceIds": [
         "SRC0219",
@@ -7585,7 +7585,7 @@
       "workType": "Song",
       "year": 1933,
       "period": "european",
-      "certainty": "confirmed",
+      "certainty": "probable",
       "publicScope": "standalone_page",
       "sourceIds": [
         "SRC0219",
@@ -7630,7 +7630,7 @@
       "workType": "Song",
       "year": 1933,
       "period": "european",
-      "certainty": "confirmed",
+      "certainty": "probable",
       "publicScope": "standalone_page",
       "sourceIds": [
         "SRC0219",
@@ -7675,7 +7675,7 @@
       "workType": "Song",
       "year": 1933,
       "period": "european",
-      "certainty": "confirmed",
+      "certainty": "probable",
       "publicScope": "standalone_page",
       "sourceIds": [
         "SRC0219",
@@ -7954,7 +7954,7 @@
       "workType": "Song",
       "year": 1933,
       "period": "european",
-      "certainty": "confirmed",
+      "certainty": "probable",
       "publicScope": "standalone_page",
       "sourceIds": [
         "SRC0300",
@@ -11436,7 +11436,9 @@
       "sourceIds": [
         "SRC0287",
         "SRC0288",
-        "SRC0728"
+        "SRC0728",
+        "SRC1130",
+        "SRC0927"
       ],
       "contributionIds": [
         "CON-S182-C-P009",
@@ -12589,7 +12591,7 @@
       "workType": "Song",
       "year": 1937,
       "period": "hollywood",
-      "certainty": "confirmed",
+      "certainty": "probable",
       "publicScope": "standalone_page",
       "contributionIds": [
         "CON-S218-C-P009",
@@ -14060,6 +14062,46 @@
       ],
       "nameVariantIds": [
         "PNV0089"
+      ]
+    },
+    {
+      "id": "W-S247",
+      "title": "Die ganze Welt tanzt Rumba",
+      "slug": "die-ganze-welt-tanzt-rumba",
+      "sortTitle": "ganze Welt tanzt Rumba",
+      "workType": "Song",
+      "year": 1931,
+      "period": "european",
+      "certainty": "probable",
+      "publicScope": "standalone_page",
+      "publicNote": "A rumba with words by Fritz Rotter. Hofmeister registered it in December 1931 under the composer name John Davis. The Lexikon der Juden in der Musik of 1940 lists John Davis among Kaper’s pseudonyms. No document of the time that names Kaper for this song has been found, so his authorship is probable. Oskar Joost’s orchestra recorded it in Berlin on 19 February 1932 for Ultraphon.",
+      "sourceIds": [
+        "SRC0927",
+        "SRC1131",
+        "SRC1132"
+      ],
+      "contributionIds": [
+        "CON-S247-C-P009",
+        "CON-S247-L-P020",
+        "CON-S247-LAB-ORG152",
+        "CON-S247-PUB-ORG031"
+      ],
+      "nameVariantIds": [
+        "PNV0090"
+      ],
+      "personIds": [
+        "P009",
+        "P020"
+      ],
+      "organizationIds": [
+        "ORG031",
+        "ORG152"
+      ],
+      "songIds": [
+        "S247"
+      ],
+      "periods": [
+        "european"
       ]
     }
   ],

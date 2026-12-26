@@ -327,7 +327,7 @@ RECORDING_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "issue",
         "dateQualifier": "unknown",
         "slug": "src0002-polydor-21768-miss-annabelle-lee",
-        "researchNote": "The label names the two pianists. The uploader gives 1927 without saying what the year refers to. The date of recording and the date of issue are not known.",
+        "researchNote": "The label names the two pianists. Grammophon-Platten.de dates their recordings for Grammophon/Polydor to 1928. The uploader gives 1927 without saying what the year refers to. The date of issue is not known.",
         "researchNoteType": "discographic_note",
         "accessDate": "2026-10-26"
     },
