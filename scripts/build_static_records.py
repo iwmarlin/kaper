@@ -55,6 +55,10 @@ LEGACY_WITHDRAWN_REDIRECTS[("organization", "ORG007")] = ("work", "W-F004")
 # Per Silja (P217) and Arne Olovson (P212) proved in December 2026 to be two
 # pseudonyms of the publisher Einar Rosenborg, who keeps the address P212.
 LEGACY_WITHDRAWN_REDIRECTS[("person", "P217")] = ("person", "P212")
+# "Mio Celito" (W-S242) was withdrawn in December 2026: it is probably the
+# tango "Mi cielito" by the Paris composer Henri Chwast, not a work by Kaper.
+# Its address leads to the record of the disc.
+LEGACY_WITHDRAWN_REDIRECTS[("work", "W-S242")] = ("source", "SRC1036")
 # Each old (kind, id) maps to the (kind, id) whose page replaces it.
 LEGACY_REDIRECTS = (
     {("source", old): ("source", new) for old, new in LEGACY_SOURCE_REDIRECTS.items()}

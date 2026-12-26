@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1423,
+  "count": 1420,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -6055,7 +6055,7 @@
       "evidenceContext": [
         "sheet_music"
       ],
-      "scopeNote": "Printed on the 1926 sheet music as Br. Asper. Stare Melodie names the composer as Henryk Chwast, another name under which Kaper was registered."
+      "scopeNote": "Printed on the 1926 sheet music as Br. Asper. Stare Melodie names the composer as Henryk Chwast, the name that ZAiKS gives for Asper."
     },
     {
       "id": "CON-S001-L-P003",
@@ -26521,7 +26521,7 @@
       "personIds": [
         "P009"
       ],
-      "scopeNote": "Credited to Henryk Chwast, a name used by Kaper in Warsaw. No document of the time names Kaper for this song.",
+      "scopeNote": "Credited to Henryk Chwast, the name that ZAiKS gives for the composer Asper. No document of the time names Kaper for this song.",
       "sortOrder": 10,
       "nameVariantIds": [
         "PNV0011"
@@ -26585,7 +26585,7 @@
       "personIds": [
         "P009"
       ],
-      "scopeNote": "Credited to Henryk Chwast, a name used by Kaper in Warsaw. No document of the time names Kaper for this song.",
+      "scopeNote": "Credited to Henryk Chwast, the name that ZAiKS gives for the composer Asper. No document of the time names Kaper for this song.",
       "sortOrder": 10,
       "nameVariantIds": [
         "PNV0011"
@@ -26675,70 +26675,6 @@
         "online_catalogue"
       ],
       "scopeNote": "Issued the Adam Aston recording as Columbia DM 1606."
-    },
-    {
-      "id": "CON-S242-C-P009",
-      "role": "composer",
-      "certainty": "probable",
-      "workIds": [
-        "W-S242"
-      ],
-      "sourceIds": [
-        "SRC1036"
-      ],
-      "nameAsPrinted": "Henryk Chwast",
-      "personIds": [
-        "P009"
-      ],
-      "scopeNote": "Credited to Henryk Chwast, a name used by Kaper in Warsaw. The catalogue also says that the piece comes from the film Rio Rita, so Chwast may be named here as something other than the composer.",
-      "sortOrder": 10,
-      "nameVariantIds": [
-        "PNV0011"
-      ],
-      "evidenceContext": [
-        "online_catalogue"
-      ]
-    },
-    {
-      "id": "CON-S242-CON-P119",
-      "role": "conductor",
-      "certainty": "confirmed",
-      "workIds": [
-        "W-S242"
-      ],
-      "sourceIds": [
-        "SRC1036"
-      ],
-      "nameAsPrinted": "Henryk Gold",
-      "personIds": [
-        "P119"
-      ],
-      "sortOrder": 40,
-      "evidenceContext": [
-        "online_catalogue"
-      ],
-      "scopeNote": "Conducted the Syrena-Rekord dance orchestra on Syrena-Electro 6521."
-    },
-    {
-      "id": "CON-S242-LAB-ORG132",
-      "role": "record_label",
-      "certainty": "confirmed",
-      "workIds": [
-        "W-S242"
-      ],
-      "sourceIds": [
-        "SRC1036"
-      ],
-      "nameAsPrinted": "Syrena-Electro",
-      "organizationIds": [
-        "ORG132"
-      ],
-      "displayCredit": "Issuing label",
-      "sortOrder": 60,
-      "evidenceContext": [
-        "online_catalogue"
-      ],
-      "scopeNote": "Issued the recording as Syrena-Electro 6521."
     },
     {
       "id": "CON-S243-C-P009",

@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1031,
+  "count": 1033,
   "records": [
     {
       "id": "SRC0001",
@@ -36589,22 +36589,11 @@
         "ORG098",
         "ORG132"
       ],
-      "workIds": [
-        "W-S242"
-      ],
-      "songIds": [
-        "S242"
-      ],
       "date": "1930",
       "dateRole": "issue",
       "dateQualifier": "reported",
-      "researchNote": "The catalogue’s entry for the piece itself (KPPG song no. 61316) names Henryk Chwast as its only author and adds the remark “z filmu Rio Rita” (from the film Rio Rita).",
+      "researchNote": "The catalogue’s entry for the piece itself (KPPG song no. 61316) names Henryk Chwast as its only author and adds the remark “z filmu Rio Rita” (from the film Rio Rita). The piece is probably “Mi cielito”, a tango by Henri Chwast published in Paris in 1929.",
       "researchNoteType": "discographic_note",
-      "contributionIds": [
-        "CON-S242-C-P009",
-        "CON-S242-CON-P119",
-        "CON-S242-LAB-ORG132"
-      ],
       "nameVariantIds": [
         "PNV0011"
       ]
@@ -40054,6 +40043,73 @@
       "nameVariantIds": [
         "PNV0090"
       ]
+    },
+    {
+      "id": "SRC1133",
+      "shortCitation": "CCE 1929, no. 20118, “Gaby”",
+      "fullCitation": "U.S. Copyright Office, Catalog of Copyright Entries, New Series. Part 3: Musical Compositions, 1929, vol. 24. Washington, DC: U.S. Government Printing Office, p. 1074, entry no. 20118: “Gaby”: valse, de Les nouveaux messieurs, paroles de Jacques-Charles et Léo Lelièvre, fils, musique de Henri Chwast, of France; piano and ukulele accompaniment. © July 2, 1929; 1 c. Aug. 9; E for. 6274; Francis Salabert, Paris. Digitized via Internet Archive.",
+      "sourceType": "copyright_catalogue",
+      "title": "Catalog of Copyright Entries: “Gaby”",
+      "creator": "U.S. Copyright Office",
+      "repository": "Internet Archive",
+      "publication": "Catalog of Copyright Entries / U.S. Government Printing Office",
+      "date": "1929",
+      "dateRole": "catalogue_volume",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-26",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1133-cce-1929-20118-gaby-chwast",
+      "primaryUrl": "https://archive.org/details/catalogofcopyrig243libr/page/n1135/mode/2up",
+      "identifiers": [
+        {
+          "scheme": "usco_registration",
+          "value": "E for. 6274"
+        }
+      ],
+      "organizationIds": [
+        "ORG067",
+        "ORG068",
+        "ORG039"
+      ],
+      "nameVariantIds": [
+        "PNV0011"
+      ],
+      "researchNote": "The entry describes the composer as “of France”.",
+      "researchNoteType": "evidence_note"
+    },
+    {
+      "id": "SRC1134",
+      "shortCitation": "CCE 1930, no. 13490, “Mi cielito”",
+      "fullCitation": "U.S. Copyright Office, Catalog of Copyright Entries, New Series. Part 3: Musical Compositions, 1930, vol. 25. Washington, DC: U.S. Government Printing Office, p. 698, entry no. 13490: “Mi cielito”: tango, paroles françaises de Pierre Bayle, paroles espagnoles de M. Morcillo, musique de Henri Chwast, of France. © Dec. 15, 1929; 1 c. Apr. 14, 1930; E for. 11263; Publications Francis-Day, s. a., Paris. Digitized via Internet Archive.",
+      "sourceType": "copyright_catalogue",
+      "title": "Catalog of Copyright Entries: “Mi cielito”",
+      "creator": "U.S. Copyright Office",
+      "repository": "Internet Archive",
+      "publication": "Catalog of Copyright Entries / U.S. Government Printing Office",
+      "date": "1930",
+      "dateRole": "catalogue_volume",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-26",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1134-cce-1930-13490-mi-cielito-chwast",
+      "primaryUrl": "https://archive.org/details/catalogofcopyrig253libr/page/n733/mode/2up",
+      "identifiers": [
+        {
+          "scheme": "usco_registration",
+          "value": "E for. 11263"
+        }
+      ],
+      "organizationIds": [
+        "ORG067",
+        "ORG068"
+      ],
+      "nameVariantIds": [
+        "PNV0011"
+      ],
+      "researchNote": "The entry describes the composer as “of France”.",
+      "researchNoteType": "evidence_note"
     }
   ],
   "recordCount": null
