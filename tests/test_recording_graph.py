@@ -208,7 +208,7 @@ class RecordingGraphTests(unittest.TestCase):
         self.assertEqual(source["organizationIds"], ["ORG034", "ORG093"])
         self.assertEqual(media["mediaType"], "audio")
         self.assertEqual(media["rightsStatus"], "external_content_not_rehosted")
-        self.assertIn("no copy is kept on this site", media["rightsNote"])
+        self.assertIn("No copy is kept on this site", media["rightsNote"])
 
     def test_discographic_assessment_is_separate_from_citation(self) -> None:
         works = json.loads(
