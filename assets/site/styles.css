@@ -17,7 +17,7 @@
    the swashed display forms can never appear by accident. */
 @font-face {
   font-family: "Fraunces";
-  src: url("../fonts/kaper-serif.woff2?v=cb4c7cadf4") format("woff2");
+  src: url("../fonts/kaper-serif.woff2?v=52f3704a30") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Fraunces";
-  src: url("../fonts/kaper-serif-italic.woff2?v=cb4c7cadf4") format("woff2");
+  src: url("../fonts/kaper-serif-italic.woff2?v=52f3704a30") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Archivo";
-  src: url("../fonts/kaper-sans.woff2?v=cb4c7cadf4") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=52f3704a30") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@
 
 @font-face {
   font-family: "Archivo";
-  src: url("../fonts/kaper-sans-italic.woff2?v=cb4c7cadf4") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=52f3704a30") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -83,6 +83,7 @@
    sizes are clustered apart from text sizes: collapsing them into the text
    steps would be a design decision, not hygiene. */
 :root {
+  --fs-label: var(--fs-1);   /* badges and small capitals; a larger step on phones */
   --fs-1: 0.66rem;   /* 10.6px */
   --fs-2: 0.72rem;   /* 11.5px */
   --fs-3: 0.76rem;   /* 12.2px */
@@ -909,7 +910,7 @@ main {
   border-radius: 999px;
   background: var(--paper);
   color: var(--ink-soft);
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
   font-weight: 740;
   letter-spacing: 0.055em;
   line-height: 1.25;
@@ -1220,7 +1221,7 @@ main {
 
 .field label {
   color: var(--ink-soft);
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
   font-weight: 740;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1452,7 +1453,7 @@ main {
 
 .work-row__identity .badge {
   padding: 0.2rem 0.48rem;
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
   font-weight: 620;
   letter-spacing: 0.045em;
 }
@@ -1585,7 +1586,7 @@ main {
   border-color: rgba(40, 95, 114, 0.22);
   background: rgba(40, 95, 114, 0.045);
   color: var(--ink-soft);
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
   font-weight: 620;
   letter-spacing: 0.045em;
 }
@@ -1620,7 +1621,7 @@ main {
 
 .person-row__period .badge {
   padding: 0.18rem 0.3rem;
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
   font-weight: 680;
   letter-spacing: 0.035em;
   white-space: nowrap;
@@ -1751,7 +1752,7 @@ main {
 
 .source-index-row__context .badge {
   padding: 0.2rem 0.48rem;
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
   font-weight: 650;
   letter-spacing: 0.04em;
 }
@@ -1896,7 +1897,7 @@ main {
 .timeline-chapter__number {
   color: var(--accent-dark);
   font-family: var(--sans);
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
   font-weight: 720;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -2043,7 +2044,7 @@ main {
   margin: 0 0 0.35rem;
   color: var(--accent-dark);
   font-family: var(--sans);
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
   font-weight: 740;
   letter-spacing: 0.13em;
   text-transform: uppercase;
@@ -2437,7 +2438,7 @@ main {
 
 .map-selection__facts dt {
   color: var(--ink-soft);
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
   font-weight: 740;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -2629,7 +2630,7 @@ main {
 .map-legend__title {
   flex-basis: 100%;
   color: var(--ink);
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
   font-weight: 780;
   letter-spacing: 0.07em;
   line-height: 1.2;
@@ -2641,7 +2642,7 @@ main {
   flex-basis: 100%;
   margin-top: 0.1rem;
   color: var(--ink-soft);
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
   line-height: 1.35;
   text-align: right;
 }
@@ -2788,7 +2789,7 @@ main {
 .leaflet-tooltip__meta {
   margin-top: 0.12rem;
   color: var(--ink-soft);
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
 }
 
 .map-fallback {
@@ -3310,7 +3311,7 @@ main {
 
 .record-facts dt {
   color: var(--ink-soft);
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
   font-weight: 740;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -3515,7 +3516,7 @@ main {
 }
 
 .credit-evidence__qualification .badge {
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
 }
 
 .credit-evidence__badges {
@@ -3594,7 +3595,7 @@ main {
   display: inline-block;
   margin-top: 0.2rem;
   padding-inline: 0.4rem;
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
   letter-spacing: 0.02em;
 }
 
@@ -4609,7 +4610,7 @@ button.record-gallery__image {
   }
 
   .person-row__period .badge {
-    font-size: var(--fs-1);
+    font-size: var(--fs-label);
   }
 
   .map-toolbar {
@@ -5680,7 +5681,7 @@ button.record-gallery__image {
 .record-contents__title {
   margin-bottom: 0.5rem;
   color: var(--ink-soft);
-  font-size: var(--fs-1);
+  font-size: var(--fs-label);
   font-weight: 780;
   letter-spacing: 0.09em;
   text-transform: uppercase;
@@ -6117,5 +6118,49 @@ button.record-gallery__image {
   .guide__list > div {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.25rem;
+  }
+}
+
+/* On a phone the small capitals of the badges were set at 10.6px, titles in a
+   list of related works began beside their badge and ended under it, and the
+   credits in the works index were cut off at the edge of the card. */
+@media (max-width: 680px) {
+  :root {
+    --fs-label: var(--fs-3);
+  }
+
+  .badge {
+    letter-spacing: 0.035em;
+  }
+
+  .entity-list li > span > .badge + a {
+    display: block;
+    margin-top: 0.35rem;
+  }
+
+  .work-row__credits {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    text-overflow: clip;
+    white-space: normal;
+  }
+}
+
+/* Links that stand on their own line get a box a finger can hit. The text
+   alone was 16 to 20px high, under the 24px WCAG 2.2 asks for. */
+@media (pointer: coarse) {
+  .record-breadcrumbs a,
+  .record-back-link,
+  .source-row__id,
+  .source-row__links a,
+  .source-index-row__context > a,
+  .media-disclosure__title,
+  .media-disclosure__meta a,
+  .media-disclosure__details summary,
+  .timeline-entry__record-link {
+    display: inline-block;
+    min-height: 1.75rem;
+    padding-block: 0.3rem;
   }
 }

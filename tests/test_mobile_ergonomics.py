@@ -73,7 +73,7 @@ class HomeTypeFloorTests(unittest.TestCase):
                     self.assertGreaterEqual(declared_rem(body, "font-size"), 0.72)
 
     def test_no_rule_on_the_page_goes_below_the_label_size(self) -> None:
-        # The eyebrows are set at 0.64rem, in family with the badges the rest
+        # The eyebrows were once set at 0.64rem, in family with the badges the rest
         # of the site sets at --fs-1. That is the floor for a tracked uppercase
         # label, and nothing on the page has any business below it.
         offenders = [
@@ -82,6 +82,38 @@ class HomeTypeFloorTests(unittest.TestCase):
             if float(match.group(1)) < 0.64
         ]
         self.assertEqual(offenders, [])
+
+
+
+class PhoneReadingTests(unittest.TestCase):
+    """Found on a 360px screen in December 2026: badges at 10.6px, link boxes
+    of 16px, credits cut off, and the ends of the route outside the map."""
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.css = STYLES.read_text(encoding="utf-8")
+
+    def test_the_smallest_label_is_larger_on_a_phone(self) -> None:
+        phone = self.css[self.css.rindex("small capitals of the badges"):]
+        self.assertIn("--fs-label: var(--fs-3)", rule_body(phone, ":root"))
+
+    def test_links_on_their_own_line_have_a_box_under_a_finger(self) -> None:
+        coarse = self.css[self.css.rindex("@media (pointer: coarse)"):]
+        self.assertGreaterEqual(declared_rem(coarse, "min-height"), 1.5)
+        for selector in (".source-row__id", ".record-back-link", ".media-disclosure__title"):
+            self.assertIn(selector, coarse)
+
+    def test_the_opening_map_can_zoom_out_to_the_whole_route(self) -> None:
+        code = (ROOT / "assets/site/map-explorer-20260714.js").read_text(encoding="utf-8")
+        self.assertIn("minZoom: narrow ? 1 : 2", code)
+        self.assertIn("zoomSnap: narrow ? 0.25 : 1", code)
+
+    def test_every_paged_index_remembers_how_far_it_was_opened(self) -> None:
+        for name in ("works", "people", "sources", "gallery"):
+            code = (ROOT / f"assets/site/{name}.js").read_text(encoding="utf-8")
+            with self.subTest(index=name):
+                self.assertIn("listDepth.watch(", code)
+                self.assertIn("listDepth.restorePlace();", code)
 
 
 if __name__ == "__main__":

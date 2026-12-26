@@ -909,7 +909,7 @@ export function mountSiteChrome(activePage) {
   if (header) {
     header.innerHTML = `
       <div class="site-header__inner shell">
-        <a class="brand" href="index.html" aria-label="Bronisław Kaper research archive home">
+        <a class="brand" href="index.html">
           <span class="brand__monogram" aria-hidden="true">BK</span>
           <span class="brand__text">
             <strong>Bronisław Kaper</strong>

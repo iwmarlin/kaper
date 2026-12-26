@@ -11,9 +11,9 @@ import {
   periodValues,
   recordUrl,
   renderError,
-} from "./core.js?v=cb4c7cadf4";
-import { createQueryState } from "./catalogue-filters.js?v=cb4c7cadf4";
-import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=cb4c7cadf4";
+} from "./core.js?v=52f3704a30";
+import { createQueryState } from "./catalogue-filters.js?v=52f3704a30";
+import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=52f3704a30";
 import {
   eventCount,
   evidenceSummary,
@@ -21,7 +21,7 @@ import {
   placeListContent,
   precisionMeta,
   sortPlaces,
-} from "./map-places.js?v=cb4c7cadf4";
+} from "./map-places.js?v=52f3704a30";
 
 mountSiteChrome("map");
 
@@ -65,6 +65,9 @@ const COLLAPSED_PLACE_LIMIT = 8;
 let placeListExpanded = false;
 
 const HISTORICAL_FULL_ZOOM = 3;
+// Below this width of the map frame the whole route needs a zoom under 2.
+const ROUTE_FITS_WIDTH = 450;
+let routePadding = [48, 48];
 const REFERENCE_FULL_ZOOM = 5;
 const HISTORICAL_ATTRIBUTION = '<a href="https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~363901~90131510%3AThe-world-on-Mercator-s-projection-" target="_blank" rel="noopener">Edward Stanford Ltd., 1926</a> · David Rumsey Map Collection';
 const REFERENCE_ATTRIBUTION = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
@@ -303,12 +306,18 @@ try {
     // be attached. While the reference tiles were added at startup, Leaflet
     // took the ceiling from them; deferring that layer left the map with no
     // maximum, and the clustering plugin refuses to work without one.
+    // Whole zoom steps cannot fit Hollywood and Warsaw on a phone: at step 2 the
+    // two ends of the route lie outside the frame, and step 1 shrinks it to a
+    // strip. Quarter steps let the opening view hold the whole route there.
+    const narrow = document.querySelector("#research-map").clientWidth < ROUTE_FITS_WIDTH;
+    if (narrow) routePadding = [30, 30];
     map = window.L.map("research-map", {
       scrollWheelZoom: false,
       zoomControl: true,
       preferCanvas: true,
-      minZoom: 2,
+      minZoom: narrow ? 1 : 2,
       maxZoom: 18,
+      zoomSnap: narrow ? 0.25 : 1,
     });
     // The reference tiles are invisible until the historical sheet starts to
     // fade, so they are not asked for until then: at world zoom the page used
@@ -485,7 +494,7 @@ try {
   // control returns there in one step without clearing the selection.
   function showWholeRoute() {
     map.fitBounds(journeyPoints, {
-      padding: [48, 48],
+      padding: routePadding,
       maxZoom: HISTORICAL_FULL_ZOOM,
       animate: !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches,
     });
@@ -666,7 +675,7 @@ try {
         // before the cluster tree has a map and abort the rest of the render.
         map.setView([selectedPlace.latitude, selectedPlace.longitude], zoom, { animate: false });
       } else if (firstView && !query && journeyPoints.length > 1) {
-        map.fitBounds(journeyPoints, { padding: [48, 48], maxZoom: HISTORICAL_FULL_ZOOM });
+        map.fitBounds(journeyPoints, { padding: routePadding, maxZoom: HISTORICAL_FULL_ZOOM });
       } else if (!query) {
         map.fitBounds(bounds, { padding: [42, 42], maxZoom: filtered.length > 8 ? 5 : 10 });
       } else if (bounds.length === 1) {

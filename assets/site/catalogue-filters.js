@@ -1,4 +1,4 @@
-import { escapeHtml } from "./core.js?v=cb4c7cadf4";
+import { escapeHtml } from "./core.js?v=52f3704a30";
 
 const INDEX_RETURN_PREFIX = "kaper:index-return:";
 
@@ -10,7 +10,7 @@ export const RECORD_INDEXES = Object.freeze({
   work: {
     file: "works.html",
     label: "Works",
-    filterKeys: ["search", "type", "period", "certainty"],
+    filterKeys: ["search", "type", "period", "year", "certainty"],
     backLabel: "Back to Works",
     filteredBackLabel: "Back to filtered Works",
   },
@@ -104,6 +104,93 @@ export function recordIndexReturn(recordType) {
     href,
     isFiltered,
     resolvedBackLabel: isFiltered ? config.filteredBackLabel : config.backLabel,
+  };
+}
+
+/* A list grown with "Load more" or "Show all" went back to its first page when
+   the reader opened a record and returned, and the place in it was lost. How
+   far the list had been opened, and which record was chosen, is kept for the
+   browser tab. It is used only on the way back, by the browser's own button or
+   from a record page, and only for the same search and filters. */
+const LIST_DEPTH_PREFIX = "kaper:list-depth:";
+
+function returningToList() {
+  const navigation = window.performance?.getEntriesByType?.("navigation")?.[0]?.type;
+  if (navigation === "back_forward" || navigation === "reload") return true;
+  try {
+    const referrer = new URL(document.referrer);
+    return referrer.origin === window.location.origin && referrer.pathname.includes("/records/");
+  } catch {
+    return false;
+  }
+}
+
+export function createListDepth(recordType, target) {
+  const key = `${LIST_DEPTH_PREFIX}${recordType}`;
+  const address = () => `${window.location.pathname}${window.location.search}`;
+  let saved = null;
+  try {
+    const candidate = JSON.parse(window.sessionStorage.getItem(key) || "null");
+    if (candidate && candidate.address === address() && returningToList()) saved = candidate;
+  } catch {
+    saved = null;
+  }
+  // The browser remembers a height on the page, which means nothing until the
+  // list has its full length again. restorePlace() goes by the record instead.
+  if (saved?.href) window.history.scrollRestoration = "manual";
+
+  return {
+    visible: (minimum) => (
+      Number.isInteger(saved?.visible) && saved.visible > minimum ? saved.visible : minimum
+    ),
+    showingAll: () => saved?.showingAll === true,
+    /** Keep the state of the list whenever a record is opened from it. */
+    watch(state) {
+      target.addEventListener("click", (event) => {
+        const link = event.target.closest?.("a[href]");
+        if (!link) return;
+        try {
+          window.sessionStorage.setItem(key, JSON.stringify({
+            ...state(),
+            address: address(),
+            href: link.getAttribute("href"),
+            top: Math.round(link.getBoundingClientRect().top),
+          }));
+        } catch {
+          // Without storage the list opens at its first page, as before.
+        }
+      }, true);
+    },
+    /** Put the record the reader opened back where it stood on the screen. */
+    restorePlace() {
+      if (!saved?.href) return;
+      const link = [...target.querySelectorAll("a[href]")]
+        .find((item) => item.getAttribute("href") === saved.href);
+      const top = Number(saved.top);
+      saved = null;
+      if (!link || !Number.isFinite(top)) {
+        window.history.scrollRestoration = "auto";
+        return;
+      }
+      const place = () => window.scrollBy({
+        top: link.getBoundingClientRect().top - top,
+        behavior: "instant",
+      });
+      place();
+      // Images above the record can still change its position while loading,
+      // so it is set once more at the end, unless the reader has moved on.
+      let moved = false;
+      const stop = () => { moved = true; };
+      for (const type of ["wheel", "touchstart", "keydown", "pointerdown"]) {
+        window.addEventListener(type, stop, { once: true, passive: true });
+      }
+      const settle = () => setTimeout(() => {
+        if (!moved) place();
+        window.history.scrollRestoration = "auto";
+      }, 150);
+      if (document.readyState === "complete") settle();
+      else window.addEventListener("load", settle, { once: true });
+    },
   };
 }
 
