@@ -69,7 +69,7 @@ class Great78LabelEvidenceTests(unittest.TestCase):
                 self.assertEqual((source["date"], source["dateRole"], source["dateQualifier"]),
                                  ("1938", "issue", "confirmed"))
                 self.assertIn("7 May 1938", source["researchNote"])
-                self.assertIn("read in its indexed text only", source["researchNote"])
+                self.assertIn("Only the searchable text of the magazine was read", source["researchNote"])
                 self.assertIn("which dates the issue to 1938", source["researchNote"])
         self.assertIn("A Night at the Opera", self.sources["SRC0784"]["researchNote"])
 

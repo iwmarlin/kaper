@@ -23,7 +23,7 @@ class FilmedLabelChronologyTests(unittest.TestCase):
         source = self.sources["SRC0710"]
         self.assertEqual((source["date"], source["dateRole"], source["dateQualifier"]),
                          ("1931", "issue", "reported"))
-        self.assertIn("1930 photograph depicts Brioni and does not date the disc", source["researchNote"])
+        self.assertIn("photograph of 1930 in the video shows Brioni and does not date the disc", source["researchNote"])
         self.assertIn("does not date the disc", source["researchNote"])
 
     def test_novaphon_year_follows_the_correct_recording_group(self):

@@ -50,8 +50,8 @@ class ElectrolaVictorReviewTests(unittest.TestCase):
         source = self.sources["SRC0708"]
         self.assertIn("Tanz-Orchester mit Refraingesang", source["researchNote"])
         self.assertIn("Instr.", source["researchNote"])
-        self.assertIn("elsewhere alongside an explicitly credited vocal refrain", source["researchNote"])
-        self.assertIn("No refrain singer is identified", source["researchNote"])
+        self.assertIn("elsewhere for sides with a credited singer", source["researchNote"])
+        self.assertIn("The refrain singer is not named", source["researchNote"])
         scope = self.contributions["CON-S038-P-ORG119"]["scopeNote"]
         self.assertIn("Tanz-Orchester mit Refraingesang", scope)
         self.assertNotIn("discrepancy remains unresolved", scope)

@@ -46,9 +46,9 @@ class SourceCitationEditorialLanguageTests(unittest.TestCase):
     def test_stanicek_entries_keep_details_in_notes_not_citations(self) -> None:
         sources = {record["id"]: record for record in json.loads((PUBLIC / "sources.json").read_text())["records"]}
         details = {
-            "SRC0288": ("Orchester Bernard Etté / Heinz Egon", "W 202", "Hermann Scheibenhofer", "Edition Karl Brüll"),
-            "SRC0289": ("Roehr release E 12", "14 November 1930", "8 April 1930", "30 January 1930", "20 February 1931", "1689504-001", "T-800.619.517-2", "D-B 217.735"),
-            "SRC0290": ("manuscript source", "20 February 1931", "no GEMA work number"),
+            "SRC0288": ("Bernard Etté’s orchestra with Heinz Egon", "W 202", "Hermann Scheibenhofer", "Edition Karl Brüll"),
+            "SRC0289": ("Roehr released it as E 12", "14 November 1930", "8 April 1930", "30 January 1930", "20 February 1931", "1689504-001", "T-800.619.517-2", "D-B 217.735"),
+            "SRC0290": ("known from a manuscript", "20 February 1931", "no GEMA work number"),
         }
         for source_id, markers in details.items():
             with self.subTest(source=source_id):
@@ -96,7 +96,7 @@ class SourceCitationEditorialLanguageTests(unittest.TestCase):
             for record in json.loads((PUBLIC / "sources.json").read_text())["records"]
         }
         expectations = {
-            "SRC0014": "labels the archival item public domain",
+            "SRC0014": "marks the photograph as public domain",
             "SRC0561": "Autorskie prawa majątkowe archiwum do utworu: domena publiczna",
             "SRC0654": "The issue appeared in Paris under German occupation.",
         }

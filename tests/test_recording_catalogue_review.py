@@ -49,7 +49,7 @@ class RecordingCatalogueReviewTests(unittest.TestCase):
         self.assertEqual((source["date"], source["dateRole"]), ("1937-06-23", "recording"))
         self.assertIn("[DL 1940]", source["fullCitation"])
         self.assertIn("legal deposit", source["researchNote"])
-        self.assertIn("language code tah", source["researchNote"])
+        self.assertIn("gives the language as Tahitian", source["researchNote"])
         # The disc is sung in Tahitian, so it carries the Tahitian version,
         # W-S229, not the English song or the French version.
         self.assertEqual(source["workIds"], ["W-S229"])

@@ -60,7 +60,7 @@ class RecordingEvidenceFollowupTests(unittest.TestCase):
         source = self.sources["SRC0713"]
         self.assertIn("The label names Jurmann and Kaper", source["researchNote"])
         self.assertIn("named only in the title of the upload", source["researchNote"])
-        self.assertIn("the difference has not been explained", source["researchNote"])
+        self.assertIn("the reason is not known", source["researchNote"])
         self.assertEqual(self.credits["CON-S070-CON-P165"]["certainty"], "probable")
 
     def test_independent_catalogue_credits_keep_their_certainty(self):

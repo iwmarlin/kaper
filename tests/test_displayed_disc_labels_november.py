@@ -51,7 +51,7 @@ class DisplayedDiscLabelTests(unittest.TestCase):
     def test_label_does_not_prove_unnamed_conductor_or_ninon_take(self):
         self.assertEqual(self.credits["CON-S030-CON-P167"]["certainty"], "probable")
         self.assertIn("does not name the singer or conductor", self.sources["SRC0727"]["researchNote"])
-        self.assertIn("does not establish which take", self.sources["SRC0730"]["researchNote"])
+        self.assertIn("does not show which take", self.sources["SRC0730"]["researchNote"])
 
 
 if __name__ == "__main__":

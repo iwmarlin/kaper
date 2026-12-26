@@ -38,7 +38,7 @@ class ArchivalSourceWitnessReviewTests(unittest.TestCase):
         self.assertIn("Namensverzeichnis", s["fullCitation"])
         self.assertIn("273", s["fullCitation"])
         self.assertNotIn("foreign registry office", s["fullCitation"])
-        self.assertIn("not the full marriage act", s["researchNote"])
+        self.assertIn("not the marriage record itself", s["researchNote"])
         self.assertIn("former Berlin I district registry", s["researchNote"])
         self.assertEqual((s["date"], s["dateRole"]), ("1927-06-30", "described_item"))
         self.assertTrue(s["primaryUrl"].endswith("#page=15"))
@@ -81,7 +81,7 @@ class ArchivalSourceWitnessReviewTests(unittest.TestCase):
         self.assertEqual((s["date"], s["dateEnd"], s["dateRole"]),
                          ("1941-05-01", "1942-04-30", "described_item"))
         self.assertIn("donation period", s["dateDisplay"])
-        self.assertIn("the date on which the list was drawn up is not known", s["researchNote"])
+        self.assertIn("The date on which it was drawn up is not known", s["researchNote"])
         self.assertIn("$120", s["researchNote"])
         self.assertIn("$213", s["researchNote"])
         self.assertIn("__blob=zoom", s["additionalLinks"][0]["url"])
@@ -97,7 +97,7 @@ class ArchivalSourceWitnessReviewTests(unittest.TestCase):
         self.assertEqual(self.sources["SRC0009"]["publication"], "Bronislaw Kaper Papers, Collection 03193")
         self.assertEqual(self.sources["SRC0880"]["repository"], "UCLA Library, Performing Arts Special Collections")
         self.assertEqual(self.sources["SRC0880"]["publication"], "Online Archive of California")
-        self.assertIn("displays one scan", self.sources["SRC0014"]["researchNote"])
+        self.assertIn("shows one scan", self.sources["SRC0014"]["researchNote"])
 
     def test_normalization_and_export_preserve_all_reviewed_fields(self):
         for sid, fields in REVIEWED_ARCHIVAL_FIELDS.items():

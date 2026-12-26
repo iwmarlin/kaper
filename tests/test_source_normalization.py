@@ -59,7 +59,7 @@ class SourceNormalizationTests(unittest.TestCase):
             "SRC0548": ("Deutsche Nationalbibliothek (GND)", "VIAF 61733693"),
             "SRC0549": (
                 "Bibliothèque nationale de France (BnF)",
-                "pseudonym of Didier Bloch",
+                "real name was Didier Bloch",
             ),
         }
         for source_id, (repository, evidence) in expected.items():

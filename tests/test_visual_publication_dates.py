@@ -121,7 +121,7 @@ class VisualPublicationDatesTests(unittest.TestCase):
         source = next(record for record in records if record["id"] == "SRC0593")
         self.assertEqual(source["dateRole"], "described_item")
         self.assertEqual(source["dateDisplay"], "1937 (revue documentation)")
-        self.assertIn("the date of the portrait is not known", source["researchNote"])
+        self.assertIn("The date of the portrait is not known", source["researchNote"])
         self.assertEqual(normalized_source(dict(source, dateRole="creation")), source)
 
     def test_bluethner_notice_reported_date_stays_qualified(self):

@@ -84,7 +84,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
             }
         ],
         "accessDate": "2026-10-25",
-        "researchNote": "USC gives 1935 as the year of the edition. Only the cover and a page of publisher’s advertising are online, not the musical notation. The advertisement lists “San Francisco”, a song registered in 1936, so this copy may be a later printing. Neither page names the film.",
+        "researchNote": "USC gives 1935 as the year of the edition. Only the cover and a page of publisher’s advertising are online, not the music. The advertisement lists “San Francisco”, a song registered in 1936, so this copy may be a later printing. Neither page names the film.",
         "researchNoteType": "verification_note"
     },
     "SRC0574": {
@@ -100,7 +100,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
     },
     "SRC0576": {
         "accessDate": "2026-10-25",
-        "researchNote": "A photograph dated December 1935, Staatsarchiv Freiburg, W 134 Nr. 009917. The Deutsche Digitale Bibliothek is the aggregating access service.",
+        "researchNote": "The photograph is dated December 1935. The Staatsarchiv Freiburg holds it as W 134 Nr. 009917, and the Deutsche Digitale Bibliothek gives access to the record.",
         "researchNoteType": "verification_note",
         "additionalLinks": [
             {
@@ -132,7 +132,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "publication",
         "dateDisplay": "[1920]",
         "accessDate": "2026-10-25",
-        "researchNote": "The full title, the printer and the shelfmark follow the Polona catalogue, which gives the year as [1920]. “Bolszewik” is the short title used here.",
+        "researchNote": "The full title, the printer, the shelfmark and the year [1920] are taken from the Polona catalogue. “Bolszewik” is a short title used here.",
         "researchNoteType": "verification_note"
     },
     "SRC0443": {
@@ -144,7 +144,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "accessDate": "2026-10-25",
         "primaryUrl": "https://doi.org/10.25549/pmc_09-03-2026_11-05-25_PM-oUC17193693",
         "accessUrl": "https://digitallibrary.usc.edu/CS.aspx?VP3=DamView&DocRID=2A3BF1X8GAHTY",
-        "researchNote": "USC gives 1935 as the year of the edition. Only pages 1–2 and 6 are online: the cover and two pages advertising other music. Page 2 has an excerpt of “Ninon” with English words by Harold Adamson. None of the available pages contains the notation of “You’re All I Need”.",
+        "researchNote": "USC gives 1935 as the year of the edition. Only the cover and two pages advertising other music are online (pages 1–2 and 6). Page 2 has an excerpt of “Ninon” with English words by Harold Adamson. The music of “You’re All I Need” is not on any of them.",
         "researchNoteType": "verification_note"
     },
     "SRC0538": {
@@ -153,7 +153,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "fullCitation": "“Ein Lied für Dich.” Sheet-music cover for the 1933 film, with Jan Kiepura; texts by Ernst Marischka and Fritz Rotter, music by Walter Jurmann and B. Kaper. Wiener Bohème Verlag, Berlin–Vienna; cover design signed “Herzig”. Digital reproduction: Verein der Freunde und Förderer des Werks von Walter Jurmann, official cover gallery.",
         "dateRole": "described_item",
         "dateDisplay": "1933 (film)",
-        "researchNote": "The credits and publisher are transcribed from the cover. The year is that of the film; the date of printing is not known. Reproduction from the website of the Walter Jurmann society.",
+        "researchNote": "The credits and publisher are transcribed from the cover. The year is that of the film. The date of printing is not known. The reproduction is from the website of the Walter Jurmann society.",
         "researchNoteType": "verification_note"
     },
     "SRC0539": {
@@ -162,7 +162,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "fullCitation": "“Heut kommt’s drauf an!” Sheet-music cover for the 1933 film starring Hans Albers, described on the cover as “Ein Boston-Film im Verleih der Siegel-Monopol-Film / Vertrieb Cinema”. Wiener Bohème Verlag, Berlin–Vienna; cover design signed “Herzig”. Digital reproduction: Verein der Freunde und Förderer des Werks von Walter Jurmann, official cover gallery.",
         "dateRole": "described_item",
         "dateDisplay": "1933 (film)",
-        "researchNote": "The credits and publisher are transcribed from the cover. The year is that of the film; the date of printing is not known. Reproduction from the website of the Walter Jurmann society.",
+        "researchNote": "The credits and publisher are transcribed from the cover. The year is that of the film. The date of printing is not known. The reproduction is from the website of the Walter Jurmann society.",
         "researchNoteType": "verification_note"
     },
     "SRC0540": {
@@ -171,7 +171,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "fullCitation": "“On a volé un homme.” Sheet-music collection cover for the 1934 film, advertising “Ni mal, ni bien” (java) and “Un regard de femme” (slow-fox), sung by Henry Garat; words by René Pujol, music by W. Jurmann and B. Kaper. Paris: Éditions Salabert. Digital reproduction: Verein der Freunde und Förderer des Werks von Walter Jurmann, official cover gallery.",
         "dateRole": "described_item",
         "dateDisplay": "1934 (film)",
-        "researchNote": "The credits and publisher are transcribed from the cover. The year is that of the film; the date of printing is not known. Reproduction from the website of the Walter Jurmann society.",
+        "researchNote": "The credits and publisher are transcribed from the cover. The year is that of the film. The date of printing is not known. The reproduction is from the website of the Walter Jurmann society.",
         "researchNoteType": "verification_note"
     },
     "SRC0541": {
@@ -180,7 +180,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "fullCitation": "“Kind, ich freu’ mich auf Dein Kommen.” Sheet-music cover for the 1933 film, described as “ein Ufaton-Film, Herstellung: Günther Stapenhorst”; texts by Fritz Rotter, music by Walter Jurmann and B. Kaper. Berlin: Ufaton-Verlag; drawing signed “Herzig”. Digital reproduction: Verein der Freunde und Förderer des Werks von Walter Jurmann, official cover gallery.",
         "dateRole": "described_item",
         "dateDisplay": "1933 (film)",
-        "researchNote": "The credits and publisher are transcribed from the cover. The year is that of the film; the date of printing is not known. Reproduction from the website of the Walter Jurmann society.",
+        "researchNote": "The credits and publisher are transcribed from the cover. The year is that of the film. The date of printing is not known. The reproduction is from the website of the Walter Jurmann society.",
         "researchNoteType": "verification_note"
     },
     "SRC0579": {
@@ -201,7 +201,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
     },
     "SRC0477": {
         "publication": "Warszawa: publisher unidentified, [1927] (J. Burian, printer)",
-        "researchNote": "The list gives each member’s name, pseudonym and qualification, “A.” for author and “C.” for composer. The first page reads “Chwast Henryk «Asper» C.”; page 3 reads “Tuwim Juljan «J. Wim» A.” and “Wiehler Zygmunt C.”. Polona marks the digitized item as public domain. The printed heading gives the membership list as current on 1 April 1927. Polona supplies the publication year in square brackets as [1927].",
+        "researchNote": "The list gives each member’s name, pseudonym and qualification, “A.” for author and “C.” for composer. The first page has “Chwast Henryk «Asper» C.” and page 3 “Tuwim Juljan «J. Wim» A.” and “Wiehler Zygmunt C.”. The heading says that the list was current on 1 April 1927. Polona gives the year of publication as [1927] and marks the item as public domain.",
         "accessDate": "2026-10-25"
     },
     "SRC0863": {
@@ -213,7 +213,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "publication": "Robbins Music Corporation",
         "dateRole": "issue",
         "accessDate": "2026-10-25",
-        "researchNote": "USC gives 1937 as the year of the edition. Its description field incorrectly names “All God’s Chillun Got Rhythm”; the title, the call number PMC 5/10, the publisher’s number SH 1572-4 and the cover itself are those of “Blue Venetian Waters”. The pages available are the cover and an advertisement; they do not provide the musical notation.",
+        "researchNote": "USC gives 1937 as the year of the edition. Its description names “All God’s Chillun Got Rhythm” by mistake. The title, the call number PMC 5/10, the publisher’s number SH 1572-4 and the cover itself are those of “Blue Venetian Waters”. Only the cover and an advertisement are online, not the music.",
         "researchNoteType": "verification_note"
     },
     "SRC0023": {"publication": "Berliner Adreßbuch 1932"},
@@ -287,13 +287,13 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "publication": "Recueil. “Féerie de Paris” de Henri Varna",
         "dateRole": "described_item",
         "dateDisplay": "1937 (revue documentation)",
-        "researchNote": "The year 1937 is that of the collection of cuttings and programmes, which concerns the performance of 20 December 1937. The plate credits the photographer as “Ph. R. Sobol”; the date of the portrait is not known.",
+        "researchNote": "The year 1937 is that of the collection of cuttings and programmes, which concerns the performance of 20 December 1937. The photographer is credited as “Ph. R. Sobol”. The date of the portrait is not known.",
         "researchNoteType": "date_assessment"
     },
     "SRC0573": {
         "dateRole": "publication",
         "dateDisplay": "1912 (reported)",
-        "researchNote": "The forum’s caption reads “Gebäude Lützowstraße 76 im Jahr 1912”. The trade notice printed with the picture is undated, and neither the original publication nor the photographer is named. The year is reported by the forum and has not been verified.",
+        "researchNote": "The forum’s caption reads “Gebäude Lützowstraße 76 im Jahr 1912”. The year has not been verified. The trade notice printed with the picture is undated, and neither the original publication nor the photographer is named.",
         "researchNoteType": "date_assessment"
     },
     "SRC0752": {"creator": "Photographer unidentified"},
@@ -312,7 +312,7 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "described_item",
         "dateDisplay": "4 October 1941 (performance)",
         "accessDate": "2026-10-25",
-        "researchNote": "A collection of press cuttings and a programme, dated 1941, for the performance at the Gaîté-Lyrique on 4 October 1941 (BnF 8-RSUPP-879, FRBNF42642204). It was put online on 29 September 2014. The photographer is not named.",
+        "researchNote": "The portrait is from a collection of press cuttings with a programme for the performance at the Gaîté-Lyrique on 4 October 1941 (BnF 8-RSUPP-879, FRBNF42642204). The collection was put online on 29 September 2014. The photographer is not named.",
         "researchNoteType": "date_assessment",
         "additionalLinks": [
             {

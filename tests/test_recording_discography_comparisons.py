@@ -34,7 +34,7 @@ class RecordingDiscographyComparisonTests(unittest.TestCase):
     def test_discography_evidence_is_explicitly_qualified(self):
         geczy = self.sources["SRC0728"]["researchNote"]
         self.assertIn("133049", geczy)
-        self.assertIn("this may be the recording heard", geczy)
+        self.assertIn("This may be the recording heard", geczy)
         bird = self.sources["SRC0732"]["researchNote"]
         self.assertIn("HO 4382", bird)
         self.assertIn("without naming the singers", bird)

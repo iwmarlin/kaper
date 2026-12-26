@@ -32,7 +32,7 @@ class ListeningSourceMetadataReviewTests(unittest.TestCase):
         self.assertEqual(source["date"], "2019-03-29")
         self.assertIn("Christoph Wagner-Trenkwitz", source["fullCitation"])
         self.assertIn("2014", source["researchNote"])
-        self.assertIn("not a historical film excerpt", source["researchNote"])
+        self.assertIn("not an excerpt from the film Kind Lady", source["researchNote"])
         self.assertNotIn("does not identify the performers", medium["description"])
 
     def test_modern_performance_has_reciprocal_work_and_song_links(self):

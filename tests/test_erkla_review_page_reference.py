@@ -56,7 +56,7 @@ class ErklaReviewPageReferenceTest(unittest.TestCase):
         self.assertIn("comes from the GHT matrix discography", source["researchNote"])
         self.assertIn("without a take", source["researchNote"])
         self.assertIn("not known whether this take was made there", credit["scopeNote"])
-        self.assertIn("does not establish which take", transfer["researchNote"])
+        self.assertIn("does not show which take", transfer["researchNote"])
         self.assertEqual(overrides["Sources"]["SRC0583"]["fields"]["researchNote"], source["researchNote"])
         self.assertEqual(overrides["Contributions"][credit["id"]]["fields"]["scopeNote"], credit["scopeNote"])
 
