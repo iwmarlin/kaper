@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 82,
+  "count": 83,
   "records": [
     {
       "id": "PNV0001",
@@ -100,7 +100,7 @@
       "evidenceContext": "sheet_music_or_printed_credit",
       "attestedWording": "Harry Morell",
       "certainty": "confirmed",
-      "publicNote": "Kaper’s pseudonym on “Wer weiß, ob du mich auch liebst”.",
+      "publicNote": "Kaper’s pseudonym on “Wer weiß, ob du mich auch liebst”. Hofmeister registered the song under this name in April 1931. The Lexikon der Juden in der Musik of 1940 lists the name among Kaper’s pseudonyms.",
       "personIds": [
         "P009"
       ],
@@ -110,7 +110,8 @@
       "sourceIds": [
         "SRC0287",
         "SRC0288",
-        "SRC0927"
+        "SRC0927",
+        "SRC1130"
       ]
     },
     {
@@ -1782,7 +1783,7 @@
       "evidenceContext": "sheet_music_or_printed_credit",
       "attestedWording": "Schmidt, Erich Walter / E. W. Schmidt / Erich Schmidt",
       "certainty": "confirmed",
-      "publicNote": "Hofmeister registered “Trink dich gesund” in June 1933 under the composer name “Erich Walter Schmidt”, and Telefunken A 1450 credits the music to “Erich Schmidt”. GEMA registers the same song, with the same publisher, Edition Meisel, under Walter Jurmann and Bronisław Kaper. Sieghardt’s catalogue says that Schmidt was Jurmann, who wrote the song with Kaper.",
+      "publicNote": "Hofmeister registered “Trink dich gesund” in June 1933 under the composer name “Erich Walter Schmidt”, and Telefunken A 1450 credits the music to “Erich Schmidt”. GEMA registers the same song, with the same publisher, Edition Meisel, under Walter Jurmann and Bronisław Kaper. In Sieghardt’s catalogue the name stands for Jurmann with Kaper.",
       "personIds": [
         "P009",
         "P077"
@@ -1963,6 +1964,27 @@
         "SRC1121",
         "SRC1122",
         "SRC1119"
+      ]
+    },
+    {
+      "id": "PNV0090",
+      "variantName": "John Davis",
+      "variantType": "pseudonym",
+      "identityScope": "single_person",
+      "evidenceContext": "sheet_music_or_printed_credit",
+      "attestedWording": "Davis, John",
+      "certainty": "confirmed",
+      "publicNote": "Listed among Kaper’s pseudonyms in the Lexikon der Juden in der Musik of 1940. Hofmeister registered “Die ganze Welt tanzt Rumba” under this name in December 1931.",
+      "personIds": [
+        "P009"
+      ],
+      "workIds": [
+        "W-S247"
+      ],
+      "sourceIds": [
+        "SRC0927",
+        "SRC1131",
+        "SRC1132"
       ]
     }
   ]

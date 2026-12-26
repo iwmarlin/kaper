@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1028,
+  "count": 1031,
   "records": [
     {
       "id": "SRC0001",
@@ -91,7 +91,7 @@
       "workIds": [
         "W-O019"
       ],
-      "researchNote": "The label names the two pianists. The uploader gives 1927 without saying what the year refers to. The date of recording and the date of issue are not known.",
+      "researchNote": "The label names the two pianists. Grammophon-Platten.de dates their recordings for Grammophon/Polydor to 1928. The uploader gives 1927 without saying what the year refers to. The date of issue is not known.",
       "researchNoteType": "discographic_note"
     },
     {
@@ -3550,9 +3550,6 @@
           "url": "https://anno.onb.ac.at/cgi-content/anno-plus?aid=hof&datum=19290062",
           "role": "alternate_access"
         }
-      ],
-      "timelineEventIds": [
-        "TE0021"
       ]
     },
     {
@@ -13908,7 +13905,8 @@
         "P130"
       ],
       "mediaIds": [
-        "M069"
+        "M069",
+        "M002"
       ],
       "nameVariantIds": [
         "PNV0039",
@@ -13917,6 +13915,9 @@
       "primaryUrl": "https://grammophon-platten.de/page.php?152",
       "organizationIds": [
         "ORG174"
+      ],
+      "timelineEventIds": [
+        "TE0019"
       ]
     },
     {
@@ -32790,7 +32791,7 @@
       "accessDate": "2026-09-29",
       "reliability": "medium",
       "sourceStatus": "verified_with_attribution_note",
-      "researchNote": "The lexicon was compiled for the leadership of the NSDAP to identify Jews and exclude them from German musical life. It is cited here as a document of persecution and for the wording of its entries, not as an authority on lives or works. The entries used are those for Dajos Béla (p. 52) and Bronisław Kaper (p. 130).",
+      "researchNote": "The lexicon was compiled for the leadership of the NSDAP to identify Jews and exclude them from German musical life. It is cited here as a document of persecution and for the wording of its entries, not as an authority on lives or works. The entries used are those for Dajos Béla (col. 52) and Bronisław Kaper (col. 130). Kaper’s entry gives his pseudonyms as John Davis and Harry Morell.",
       "researchNoteType": "evidence_note",
       "slug": "src0927-stengel-gerigk-lexikon-juden-musik-1940",
       "personIds": [
@@ -32802,9 +32803,22 @@
       ],
       "nameVariantIds": [
         "PNV0004",
-        "PNV0077"
+        "PNV0077",
+        "PNV0090"
       ],
-      "primaryUrl": "https://archive.org/details/LexikonDerJudenInDerMusik"
+      "primaryUrl": "https://archive.org/details/LexikonDerJudenInDerMusik",
+      "workIds": [
+        "W-S182",
+        "W-S247"
+      ],
+      "songIds": [
+        "S182",
+        "S247"
+      ],
+      "contributionIds": [
+        "CON-S182-C-P009",
+        "CON-S247-C-P009"
+      ]
     },
     {
       "id": "SRC0928",
@@ -36108,7 +36122,10 @@
       ],
       "primaryUrl": "https://archive.org/details/Musikalisch-literarischerMonatsbericht1929/page/n64/mode/1up",
       "researchNote": "The entry is listed under Kaper alone and names the Berlin publisher Alrobi for the salon-orchestra and voice-and-piano editions. A separate entry of December 1929 (p. 287) records an arrangement for band published by Seifert of Eppendorf, not by Alrobi.",
-      "researchNoteType": "evidence_note"
+      "researchNoteType": "evidence_note",
+      "timelineEventIds": [
+        "TE0021"
+      ]
     },
     {
       "id": "SRC1024",
@@ -39918,6 +39935,125 @@
       ],
       "researchNote": "The article calls Gilbert the son of the composer Jean Gilbert and names him as the author of the words of Die Drei von der Tankstelle and Der Kongreß tanzt, which identifies him as the lyricist. The photographer’s name “Völkel” on the same page belongs to the theatre pictures in the next column.",
       "researchNoteType": "evidence_note"
+    },
+    {
+      "id": "SRC1130",
+      "shortCitation": "Hofmeister, April 1931, p. 86 — “Wer weiß, wer weiß, ob du mich auch liebst (I’m sure, I’m sure)”",
+      "fullCitation": "Harry Morell, “Wer weiß, wer weiß, ob du mich auch liebst (I’m sure, I’m sure).” Slow fox; text by F. Rotter; edition for voice and piano, and for salon orchestra with jazz parts arranged by N. Dostal. Berlin: Edition Brüll, 1931. Registered in Hofmeisters Musikalisch-literarischer Monatsbericht (April 1931): 86. Internet Archive scan, leaf n85.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "Hofmeisters Musikalisch-literarischer Monatsbericht: “Wer weiß, wer weiß, ob du mich auch liebst (I’m sure, I’m sure)”",
+      "creator": "Harry Morell",
+      "repository": "Internet Archive",
+      "publication": "Edition Brüll, Berlin",
+      "date": "1931-04",
+      "dateRole": "catalogue_volume",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-26",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1130-hofmeister-1931-04-wer-weiss-ob-du-mich-auch-liebst",
+      "primaryUrl": "https://archive.org/details/Musikalisch-literarischerMonatsbericht1931/page/n85/mode/1up",
+      "organizationIds": [
+        "ORG031",
+        "ORG067"
+      ],
+      "personIds": [
+        "P009",
+        "P020"
+      ],
+      "workIds": [
+        "W-S182"
+      ],
+      "songIds": [
+        "S182"
+      ],
+      "contributionIds": [
+        "CON-S182-C-P009",
+        "CON-S182-L-P020",
+        "CON-S182-PUB-ORG031"
+      ],
+      "nameVariantIds": [
+        "PNV0004"
+      ]
+    },
+    {
+      "id": "SRC1131",
+      "shortCitation": "Hofmeister, December 1931, p. 256 — “Die ganze Welt tanzt Rumba”",
+      "fullCitation": "John Davis, “Die ganze Welt tanzt Rumba.” Rumba; text by F. Rotter; edition for voice and piano, and for salon orchestra with jazz parts arranged by H. Kirchstein. Berlin: Edition Brüll, 1931. Registered in Hofmeisters Musikalisch-literarischer Monatsbericht (December 1931): 256. Internet Archive scan, leaf n255.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "Hofmeisters Musikalisch-literarischer Monatsbericht: “Die ganze Welt tanzt Rumba”",
+      "creator": "John Davis",
+      "repository": "Internet Archive",
+      "publication": "Edition Brüll, Berlin",
+      "date": "1931-12",
+      "dateRole": "catalogue_volume",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-26",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1131-hofmeister-1931-12-die-ganze-welt-tanzt-rumba",
+      "primaryUrl": "https://archive.org/details/Musikalisch-literarischerMonatsbericht1931/page/n255/mode/1up",
+      "organizationIds": [
+        "ORG031",
+        "ORG067"
+      ],
+      "personIds": [
+        "P009",
+        "P020"
+      ],
+      "workIds": [
+        "W-S247"
+      ],
+      "songIds": [
+        "S247"
+      ],
+      "contributionIds": [
+        "CON-S247-C-P009",
+        "CON-S247-L-P020",
+        "CON-S247-PUB-ORG031"
+      ],
+      "nameVariantIds": [
+        "PNV0090"
+      ]
+    },
+    {
+      "id": "SRC1132",
+      "shortCitation": "Zwarg, Telefunken matrix numbers, master 18254 — “Die ganze Welt tanzt Rumba!!”",
+      "fullCitation": "Christian Zwarg, Telefunken Matrix Numbers — 18204 to 18999: German. Discography compiled for GHT Wien, p. 11, master 18254: “Die ganze Welt tanzt Rumba!! (Tout le monde danse la Rumba)”, rumba (John Davis / Fritz Rotter). Oskar Joost and his orchestra, with Eric Helgar, tenor, and a vocal trio. Berlin, 19 February 1932. Ultraphon A 1074.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Die ganze Welt tanzt Rumba!! — Ultraphon A 1074",
+      "creator": "Christian Zwarg",
+      "repository": "Gesellschaft für Historische Tonträger, Vienna",
+      "publication": "Ultraphon",
+      "date": "1932-02-19",
+      "dateRole": "recording",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-26",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1132-zwarg-telefunken-18254-die-ganze-welt-tanzt-rumba",
+      "primaryUrl": "http://discography.phonomuseum.at/telef/telef18000.pdf",
+      "personIds": [
+        "P009",
+        "P020"
+      ],
+      "organizationIds": [
+        "ORG152"
+      ],
+      "workIds": [
+        "W-S247"
+      ],
+      "songIds": [
+        "S247"
+      ],
+      "contributionIds": [
+        "CON-S247-C-P009",
+        "CON-S247-L-P020",
+        "CON-S247-LAB-ORG152"
+      ],
+      "nameVariantIds": [
+        "PNV0090"
+      ]
     }
   ],
   "recordCount": null

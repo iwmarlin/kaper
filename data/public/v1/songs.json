@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 229,
+  "count": 230,
   "records": [
     {
       "id": "S001",
@@ -2397,7 +2397,7 @@
       "lyricistAsPrinted": "Ninon Steinhoff, Henri-André Legrand",
       "filmTitleAsSource": "Le chant du destin",
       "jurmannCollaboration": true,
-      "certainty": "confirmed",
+      "certainty": "probable",
       "lyricistStatus": "lyricist known",
       "composerStatus": "composer known",
       "workIds": [
@@ -2422,7 +2422,7 @@
       "lyricistAsPrinted": "Ninon Steinhoff, Henri-André Legrand",
       "filmTitleAsSource": "Le chant du destin",
       "jurmannCollaboration": true,
-      "certainty": "confirmed",
+      "certainty": "probable",
       "lyricistStatus": "lyricist known",
       "composerStatus": "composer known",
       "workIds": [
@@ -2447,7 +2447,7 @@
       "lyricistAsPrinted": "Ninon Steinhoff, Henri-André Legrand",
       "filmTitleAsSource": "Le chant du destin",
       "jurmannCollaboration": true,
-      "certainty": "confirmed",
+      "certainty": "probable",
       "lyricistStatus": "lyricist known",
       "composerStatus": "composer known",
       "workIds": [
@@ -2472,7 +2472,7 @@
       "lyricistAsPrinted": "Ninon Steinhoff, Henri-André Legrand",
       "filmTitleAsSource": "Le chant du destin",
       "jurmannCollaboration": true,
-      "certainty": "confirmed",
+      "certainty": "probable",
       "lyricistStatus": "lyricist known",
       "composerStatus": "composer known",
       "workIds": [
@@ -2644,7 +2644,7 @@
       "genre": "foxtrot",
       "lyricistAsPrinted": "Louis Poterat",
       "filmTitleAsSource": "Une femme au volant",
-      "certainty": "confirmed",
+      "certainty": "probable",
       "lyricistStatus": "lyricist known",
       "composerStatus": "composer known",
       "workIds": [
@@ -4815,7 +4815,9 @@
       "sourceIds": [
         "SRC0287",
         "SRC0288",
-        "SRC0728"
+        "SRC0728",
+        "SRC1130",
+        "SRC0927"
       ],
       "periods": [
         "european"
@@ -5551,7 +5553,7 @@
       "lyricistAsPrinted": "Emanuel Schlechter",
       "filmTitleAsSource": "San Francisco",
       "jurmannCollaboration": true,
-      "certainty": "confirmed",
+      "certainty": "probable",
       "lyricistStatus": "lyricist known",
       "composerStatus": "composer known",
       "workIds": [
@@ -6142,7 +6144,8 @@
       "periods": [
         "european"
       ],
-      "lyricistAsPrinted": "Andrzej Włast"
+      "lyricistAsPrinted": "Andrzej Włast",
+      "jurmannCollaboration": true
     },
     {
       "id": "S244",
@@ -6214,6 +6217,31 @@
       ],
       "sourceIds": [
         "SRC1119"
+      ]
+    },
+    {
+      "id": "S247",
+      "title": "Die ganze Welt tanzt Rumba",
+      "slug": "die-ganze-welt-tanzt-rumba",
+      "year": 1931,
+      "period": "european",
+      "genre": "rumba",
+      "publisherAsPrinted": "Edition Brüll",
+      "lyricistAsPrinted": "Fritz Rotter",
+      "certainty": "probable",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "publicNote": "A rumba with words by Fritz Rotter. Hofmeister registered it in December 1931 under the composer name John Davis. The Lexikon der Juden in der Musik of 1940 lists John Davis among Kaper’s pseudonyms. No document of the time that names Kaper for this song has been found, so his authorship is probable. Oskar Joost’s orchestra recorded it in Berlin on 19 February 1932 for Ultraphon.",
+      "workIds": [
+        "W-S247"
+      ],
+      "sourceIds": [
+        "SRC0927",
+        "SRC1131",
+        "SRC1132"
+      ],
+      "periods": [
+        "european"
       ]
     }
   ],

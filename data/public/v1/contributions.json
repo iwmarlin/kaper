@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1419,
+  "count": 1423,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -17934,7 +17934,9 @@
       ],
       "sourceIds": [
         "SRC0287",
-        "SRC0288"
+        "SRC0288",
+        "SRC1130",
+        "SRC0927"
       ],
       "nameVariantIds": [
         "PNV0004"
@@ -17974,7 +17976,8 @@
       ],
       "sourceIds": [
         "SRC0287",
-        "SRC0288"
+        "SRC0288",
+        "SRC1130"
       ]
     },
     {
@@ -17993,7 +17996,8 @@
       ],
       "sourceIds": [
         "SRC0287",
-        "SRC0288"
+        "SRC0288",
+        "SRC1130"
       ]
     },
     {
@@ -27061,6 +27065,83 @@
       "nameVariantIds": [
         "PNV0089"
       ]
+    },
+    {
+      "id": "CON-S247-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "John Davis",
+      "sortOrder": 10,
+      "certainty": "probable",
+      "workIds": [
+        "W-S247"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC0927",
+        "SRC1131",
+        "SRC1132"
+      ],
+      "nameVariantIds": [
+        "PNV0090"
+      ]
+    },
+    {
+      "id": "CON-S247-L-P020",
+      "role": "lyricist",
+      "nameAsPrinted": "Fritz Rotter",
+      "sortOrder": 20,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S247"
+      ],
+      "personIds": [
+        "P020"
+      ],
+      "sourceIds": [
+        "SRC1131",
+        "SRC1132"
+      ]
+    },
+    {
+      "id": "CON-S247-PUB-ORG031",
+      "role": "publisher",
+      "nameAsPrinted": "Edition Brüll",
+      "evidenceContext": [
+        "sheet_music"
+      ],
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S247"
+      ],
+      "organizationIds": [
+        "ORG031"
+      ],
+      "sourceIds": [
+        "SRC1131"
+      ]
+    },
+    {
+      "id": "CON-S247-LAB-ORG152",
+      "role": "record_label",
+      "nameAsPrinted": "Ultraphon",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "discography"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S247"
+      ],
+      "organizationIds": [
+        "ORG152"
+      ],
+      "sourceIds": [
+        "SRC1132"
+      ],
+      "scopeNote": "Issued Oskar Joost’s recording as Ultraphon A 1074."
     }
   ]
 }
