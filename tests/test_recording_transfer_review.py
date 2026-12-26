@@ -60,7 +60,7 @@ class RecordingTransferReviewTests(unittest.TestCase):
         self.assertIn("Best.-Nr. 3098", source["researchNote"])
         self.assertIn("Kristall 3098", self.media["M392"]["publicCaption"])
         self.assertNotIn("78N", source["title"])
-        self.assertIn("is the uploader’s statement", source["researchNote"])
+        self.assertIn("The uploader writes “Aufnahme 1930”", source["researchNote"])
         self.assertIn("matrix 4735 BD VII", self.sources["SRC0719"]["researchNote"])
 
     def test_normalization_restores_reviewed_dates_and_is_idempotent(self):

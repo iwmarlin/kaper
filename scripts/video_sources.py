@@ -19,7 +19,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "A modern stage performance, not a historical film excerpt from Kind Lady (1935). The uploader names Christoph Wagner-Trenkwitz and Ensemble Albero Verde and dates the production to 2014. The date given is that of the YouTube upload.",
+        "researchNote": "This is a modern stage performance, not an excerpt from the film Kind Lady (1935). The uploader names Christoph Wagner-Trenkwitz and Ensemble Albero Verde and dates the production to 2014. The date given is that of the YouTube upload.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
@@ -45,7 +45,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "Film footage from Ein toller Einfall (1932) with Willy Fritsch and Rosy Barsony; the uploader credits the music to Kaper and Jurmann. The date given is that of the YouTube upload.",
+        "researchNote": "Film footage from Ein toller Einfall (1932) with Willy Fritsch and Rosy Barsony. The uploader credits the music to Kaper and Jurmann. The date given is that of the YouTube upload.",
         "researchNoteType": "evidence_note",
         "sourceType": "online_video_source"
     },
@@ -58,7 +58,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The French film in full, with its opening titles and closing FIN frame and with English subtitles; running time 1:33:39. The upload gives the English title, but this is not the British film Moscow Nights (1935). The copy has not been compared with an archive print. The date given is that of the YouTube upload.",
+        "researchNote": "The complete French film with English subtitles, from the opening titles to the closing FIN frame. It runs for 1:33:39. The upload gives the English title, but this is not the British film Moscow Nights (1935). The copy has not been compared with an archive print. The date given is that of the YouTube upload.",
         "researchNoteType": "evidence_note",
         "title": "Les nuits moscovites (1934) — complete film, YouTube",
         "shortCitation": "YouTube, Les nuits moscovites (1934), complete film",
@@ -138,7 +138,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digital_publication",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "An edited video with scenes from Abenteuer am Lido (1933) and introductory graphics; Rádio Educativa Mensagem names the singer as Alfred Piccaver. The date given is that of the YouTube upload.",
+        "researchNote": "The video combines scenes from Abenteuer am Lido (1933) with introductory graphics. Rádio Educativa Mensagem names the singer as Alfred Piccaver. The date given is that of the YouTube upload.",
         "researchNoteType": "evidence_note",
         "title": "Adieu, es ist zu schön, um wahr zu sein — Alfred Piccaver, edited video",
         "sourceType": "online_video_source"
@@ -171,7 +171,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
     },
     "SRC0010": {
         "accessDate": "2026-10-26",
-        "researchNote": "The page is dated 1 December 2008. The video concerns Ufa’s dismissal of its Jewish employees; it does not mention Kaper.",
+        "researchNote": "The page is dated 1 December 2008. The video concerns Ufa’s dismissal of its Jewish employees and does not mention Kaper.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
@@ -182,7 +182,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digitization",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The opening of the film, digitized in 2021 and published on 17 February 2023; running time 06:58. The date given is that of digitization.",
+        "researchNote": "The opening of the film, digitized in 2021 and published on 17 February 2023. It runs for 6:58. The date given is that of digitization.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
@@ -193,7 +193,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digitization",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The opening of the film, digitized in 2023 and published on 16 October 2025; running time 08:49. The date given is that of digitization.",
+        "researchNote": "The opening of the film, digitized in 2023 and published on 16 October 2025. It runs for 8:49. The date given is that of digitization.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
@@ -204,7 +204,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digitization",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The opening of the film, digitized in 2024 and published on 12 December 2025; running time 08:31. The date given is that of digitization.",
+        "researchNote": "The opening of the film, digitized in 2024 and published on 12 December 2025. It runs for 8:31. The date given is that of digitization.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
@@ -215,7 +215,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateRole": "digitization",
         "dateQualifier": "confirmed",
         "accessDate": "2026-10-26",
-        "researchNote": "The opening of the film, digitized in 2022 and published on 10 May 2024; running time 07:02. The date given is that of digitization.",
+        "researchNote": "The opening of the film, digitized in 2022 and published on 10 May 2024. It runs for 7:02. The date given is that of digitization.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
@@ -228,13 +228,13 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
     },
     "SRC0681": {
         "accessDate": "2026-10-26",
-        "researchNote": "The Bundesarchiv gives 1932 as the year of production, which is followed here, and a censorship decision of 9 January 1933. Viewing copy, signature 26405, running time 01:16:00.",
+        "researchNote": "The Bundesarchiv gives 1932 as the year of production, which is used here, and 9 January 1933 as the date of a censorship decision. The viewing copy has the signature 26405 and runs for 1:16:00.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
     "SRC0682": {
         "accessDate": "2026-10-26",
-        "researchNote": "The Bundesarchiv gives 1932 as the year of production and names Jurmann, Kaper and Jung for the music. Viewing copy, signature 60809, running time 01:15:51.",
+        "researchNote": "The Bundesarchiv gives 1932 as the year of production and names Jurmann, Kaper and Jung for the music. The viewing copy has the signature 60809 and runs for 1:15:51.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },

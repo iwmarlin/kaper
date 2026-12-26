@@ -24,7 +24,7 @@ class DigitalAuthorshipRoleScopeTests(unittest.TestCase):
 
     def test_exact_writer_roles_retain_copyright_evidence(self):
         source = self.sources["SRC0815"]
-        self.assertIn("both Author and Composer", source["researchNote"])
+        self.assertIn("each both author and composer", source["researchNote"])
         self.assertEqual(source["contributionIds"], ["CON-S162-P-P173"])
         self.assertEqual(normalized_source(source), source)
         self.assertEqual(reviewed_digital_authorship_errors(source, self.credits), [])

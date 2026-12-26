@@ -17,12 +17,12 @@ REVIEWED_ARCHIVAL_FIELDS = {
             }
         ],
         "accessDate": "2026-10-26",
-        "researchNote": "Entry no. 482; “479–482” is the number of the scan that contains it. The entry records Kaper’s baptism as an adult in 1920 and also his birth.",
+        "researchNote": "The entry records both Kaper’s birth and his baptism as an adult in 1920. Its number in the register is 482. The numbers “479–482” refer to the scan.",
         "researchNoteType": "evidence_note"
     },
     "SRC0110": {
         "fullCitation": "Archiwum Uniwersytetu Warszawskiego. Bronisław Kaper student file, RP 6854. Archival file; consulted in the archive.",
-        "researchNote": "The file holds portraits, matriculation and study records, and a police certificate of 21 April 1920 that gives Kaper’s religion as Mosaic. The student record book is on fols. 38–39. The year 1920 is that of these papers, not of the whole file. The matura certificate in the file states that he was admitted to the fifth class on 1 September 1915, on a certificate from Skrynnikow’s former school.",
+        "researchNote": "The file holds portraits, matriculation and study records, and a police certificate of 21 April 1920 that gives Kaper’s religion as Mosaic. The student record book is on fols. 38–39. The year 1920 is that of these papers, not of the whole file. According to the matura certificate in the file, he entered the fifth class on 1 September 1915 with a certificate from Skrynnikow’s former school.",
         "researchNoteType": "evidence_note"
     },
     "SRC0313": {
@@ -33,7 +33,7 @@ REVIEWED_ARCHIVAL_FIELDS = {
         "dateRole": "described_item",
         "dateDisplay": "30 June 1927 (marriage indexed)",
         "accessDate": "2026-10-26",
-        "researchNote": "A name index to the marriage register, not the full marriage act. The cover reads Standesamt Berlin I, P Rep. 800, Nr. 284, 1927. Kaper is on PDF p. 15 and Sirot on p. 28, both under 30 June and register no. 273. P Rep. 800 is the former Berlin I district registry for Mitte, not the registry for marriages abroad that later bore the same name.",
+        "researchNote": "This is a name index to the marriage register, not the marriage record itself. The cover reads Standesamt Berlin I, P Rep. 800, Nr. 284, 1927. Kaper is on PDF p. 15 and Sirot on p. 28, both under 30 June and register no. 273. P Rep. 800 is the former Berlin I district registry for Mitte, not the registry for marriages abroad that later bore the same name.",
         "researchNoteType": "verification_note",
         "additionalLinks": [
             {
@@ -62,7 +62,7 @@ REVIEWED_ARCHIVAL_FIELDS = {
                 "role": "contextual_reference"
             }
         ],
-        "researchNote": "The heading gives donations from members for 1 May 1941 to 30 April 1942; the date on which the list was drawn up is not known. The first sheet includes Kaper with $120 and Kohner with $213. The institution describes the whole as an alphabetical list of 69 people.",
+        "researchNote": "The list covers donations from members between 1 May 1941 and 30 April 1942. The date on which it was drawn up is not known. On the first sheet are Kaper with $120 and Kohner with $213. The institution describes the whole as an alphabetical list of 69 people.",
         "researchNoteType": "date_assessment"
     }
 }

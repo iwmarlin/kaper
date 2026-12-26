@@ -86,8 +86,8 @@ class RecordingCatalogueDateBoundaryTests(unittest.TestCase):
                 self.assertEqual(source["dateQualifier"], "unknown")
                 self.assertEqual(source["dateRole"], "issue")
         self.assertEqual(self.sources["SRC0829"]["sourceType"], "sound_recording_catalogue")
-        self.assertIn("field 264", self.sources["SRC0829"]["researchNote"])
-        self.assertIn("field 008", self.sources["SRC0829"]["researchNote"])
+        self.assertIn("The record gives no year", self.sources["SRC0829"]["researchNote"])
+        self.assertIn("no year", self.sources["SRC0829"]["researchNote"])
 
     def test_danish_pressing_is_not_dated_from_the_german_release(self):
         source = self.sources["SRC0785"]

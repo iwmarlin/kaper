@@ -88,7 +88,7 @@ AUTHORITY_FIELDS: dict[str, dict[str, Any]] = {
             "Normdatei, GND 128793481. Record modified 14 April 2026."
         ),
         "researchNote": (
-            "The record gives the preferred name Robert Gilbert, birth on 29 September 1899 and death on 20 March 1978, and links VIAF 61733693, ISNI 0000 0001 0907 8267 and Library of Congress n83134785."
+            "The record gives the name as Robert Gilbert, with the dates 29 September 1899 – 20 March 1978. It links to VIAF 61733693, ISNI 0000 0001 0907 8267 and Library of Congress n83134785."
         ),
         "researchNoteType": "authority_note",
     },
@@ -103,9 +103,8 @@ AUTHORITY_FIELDS: dict[str, dict[str, Any]] = {
             "ark:/12148/cb165157811."
         ),
         "researchNote": (
-            "The notice identifies Didier Mauprey as an author-composer, "
-            "records the name as a pseudonym of Didier Bloch, and gives his "
-            "death date as 23 December 1944."
+            "The record describes Didier Mauprey as an author and composer whose real"
+            " name was Didier Bloch. It gives his date of death as 23 December 1944."
         ),
         "researchNoteType": "authority_note",
     },
@@ -116,7 +115,7 @@ AUTHORITY_FIELDS: dict[str, dict[str, Any]] = {
             "data.bnf.fr, ark:/12148/cb11914372q."
         ),
         "researchNote": (
-            "Marc-Cab was a pseudonym. The BnF’s records for La belle de Cadix and La belle Arabelle credit the lyrics to Marcel Cabridens."
+            "Marc-Cab was a pseudonym. The BnF records for La belle de Cadix and La belle Arabelle credit the lyrics to Marcel Cabridens."
         ),
         "researchNoteType": "authority_note",
     },
@@ -127,7 +126,7 @@ AUTHORITY_FIELDS: dict[str, dict[str, Any]] = {
             "ISNI 0000 0000 7143 777X."
         ),
         "researchNote": (
-            "The record gives the forms Włast; Włast, A.; and Włast, Andrzej, and links them with Gustaw Baumritter and Willy as names of the same person. ISNI, VIAF and the Library of Congress give 1895 as the year of birth, which is followed here; the GND (1203212704) and Wikidata give 17 March 1885."
+            "The record gives the forms “Włast”, “Włast, A.” and “Włast, Andrzej”, with Gustaw Baumritter and Willy as other names of the same person. ISNI, VIAF and the Library of Congress give 1895 as the year of birth, which is used here. The GND (1203212704) and Wikidata give 17 March 1885."
         ),
         "researchNoteType": "date_assessment",
     },
@@ -138,11 +137,11 @@ AUTHORITY_FIELDS: dict[str, dict[str, Any]] = {
             "(1908–2011)”, FRBNF16974300, ark:/12148/cb16974300s."
         ),
         "researchNote": (
-            "The notice gives 27 May 1908 in Papeete, Tahiti, and 6 January 2011 in "
-            "Bazas, Gironde. It describes Rey as a Tahitian composer, singer and "
-            "musician and records Tihoti-Ré and Tihoti-Re as pseudonymous forms. "
-            "Its cited sources include the Pathé disc of “O chant d’amour de "
-            "Tahiti !” and Claude Lestrade’s 1992 article in the Journal de la "
+            "According to the record, Rey was born in Papeete, Tahiti, on 27 May 1908"
+            " and died in Bazas, Gironde, on 6 January 2011. It describes him as a "
+            "Tahitian composer, singer and musician and gives Tihoti-Ré and Tihoti-Re"
+            " as pseudonyms. Its sources include the Pathé disc of “O chant d’amour "
+            "de Tahiti !” and Claude Lestrade’s 1992 article in the Journal de la "
             "Société des océanistes."
         ),
         "researchNoteType": "authority_note",
@@ -154,7 +153,7 @@ AUTHORITY_FIELDS: dict[str, dict[str, Any]] = {
             "GND 133442284."
         ),
         "researchNote": (
-            "The GND gives his birth in Vienna on 3 October 1910 and his death in New York on 27 May 1983; LexM gives 3 September 1910 for the birth and the same date of death. The Library of Congress heading reads “Mann, Paul, 1910–1983”. The GND records the variants Wechselmann, Paul; Mawersky, Paul Stephan; Bachinger, Alois; Marois, Jean; and Walden, Peter."
+            "According to the GND, Mann was born in Vienna on 3 October 1910 and died in New York on 27 May 1983. LexM gives 3 September 1910 for the birth and the same date of death. The Library of Congress heading reads “Mann, Paul, 1910–1983”. The GND lists the names Paul Wechselmann, Paul Stephan Mawersky, Alois Bachinger, Jean Marois and Peter Walden as variants."
         ),
         "researchNoteType": "date_assessment",
     },
@@ -166,7 +165,7 @@ AUTHORITY_FIELDS: dict[str, dict[str, Any]] = {
             "LCNAF no2009019373."
         ),
         "researchNote": (
-            "The GND gives 14 December 1883 – 21 July 1968, with the variants Péguy, Marcel Robert and Robert, Marcel; the Library of Congress agrees on the years. French Wikipedia gives his birth name as Marcel Robert Péguy and places his birth and death in the 17th arrondissement of Paris. The spelling Pégy, printed in the credits of Son altesse l’amour, is not in either authority file."
+            "The GND gives 14 December 1883 – 21 July 1968, with Marcel Robert Péguy and Marcel Robert as variants. The Library of Congress gives the same years. French Wikipedia gives his birth name as Marcel Robert Péguy and places his birth and death in the 17th arrondissement of Paris. The spelling Pégy, printed in the credits of Son altesse l’amour, is not in either authority file."
         ),
         "researchNoteType": "identity_assessment",
     },
@@ -230,7 +229,7 @@ AUTHORITY_FIELDS: dict[str, dict[str, Any]] = {
             "GND 117446882."
         ),
         "researchNote": (
-            "The GND gives his birth in Hanover on 22 April 1901 and his death in Cleveland, Ohio, on 4 September 1971, calls him a conductor and composer and names the United States as his place of exile. Variant forms are Wolfes, Helmut Ernst and Wolfes, Helmuth. The form Helmut, used before his emigration, follows the GND; the Library of Congress spells the name Helmuth."
+            "According to the GND, Wolfes was born in Hanover on 22 April 1901 and died in Cleveland, Ohio, on 4 September 1971. It describes him as a conductor and composer in exile in the United States and lists Helmut Ernst Wolfes and Helmuth Wolfes as variants. Helmut, the form he used before he emigrated, is that of the GND. The Library of Congress spells the name Helmuth."
         ),
         "researchNoteType": "authority_note",
     },

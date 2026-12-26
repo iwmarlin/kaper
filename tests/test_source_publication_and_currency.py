@@ -52,7 +52,7 @@ class SourcePublicationAndCurrencyTests(unittest.TestCase):
         self.assertEqual(source["dateRole"], "data_currency")
         self.assertEqual(source["dateQualifier"], "confirmed")
         self.assertIn("[1927]", source["publication"])
-        self.assertIn("The printed heading gives the membership list as current", source["researchNote"])
+        self.assertIn("The heading says that the list was current", source["researchNote"])
         self.assertEqual(normalized_source(dict(source, date="1927", dateRole="creation")), source)
 
     def test_1931_list_keeps_both_printed_dates_without_selecting_one_as_publication_day(self):

@@ -20,7 +20,7 @@ class DigitalCollectionFinalReviewTests(unittest.TestCase):
         self.assertEqual(s["dateRole"], "issue")
         self.assertEqual(s["dateQualifier"], "uncertain")
         self.assertIn("San Francisco", s["researchNote"])
-        self.assertIn("not the musical notation", s["researchNote"])
+        self.assertIn("not the music", s["researchNote"])
         self.assertEqual(s["publication"], "Robbins Music Corporation, New York")
         for text in ["Ned Washington", "PMC 5/13", "UC17191660", "SH 1364-4", "pp. 1 and 6 only"]:
             self.assertIn(text, s["fullCitation"])
@@ -31,14 +31,14 @@ class DigitalCollectionFinalReviewTests(unittest.TestCase):
         s = self.sources["SRC0542"]
         self.assertEqual(s["dateRole"], "issue")
         self.assertEqual(s["date"], "1937")
-        self.assertIn("incorrectly names", s["researchNote"])
+        self.assertIn("by mistake", s["researchNote"])
         self.assertIn("All God’s Chillun Got Rhythm", s["researchNote"])
         self.assertNotIn("All God’s Chillun Got Rhythm", s["fullCitation"])
-        self.assertIn("do not provide the musical notation", s["researchNote"])
+        self.assertIn("not the music", s["researchNote"])
 
     def test_youre_all_i_need_scan_identifies_ninon_excerpt(self):
         s = self.sources["SRC0443"]
-        self.assertIn("None of the available pages contains the notation", s["researchNote"])
+        self.assertIn("is not on any of them", s["researchNote"])
         self.assertIn("W-S185", s["workIds"])
         self.assertIn("S185", s["songIds"])
         for credit in ("CON-S185-C-P009", "CON-S185-C-P077", "CON-S185-L-P028"):
@@ -63,7 +63,7 @@ class DigitalCollectionFinalReviewTests(unittest.TestCase):
         self.assertEqual(s["creator"], "Willy Pragher")
         self.assertEqual(s["date"], "1935-12")
         self.assertIn("Staatsarchiv Freiburg", s["repository"])
-        self.assertIn("aggregating access service", s["researchNote"])
+        self.assertIn("gives access to the record", s["researchNote"])
         self.assertEqual(s["additionalLinks"][0]["url"], "https://www.landesarchiv-bw.de/plink/?f=5-91724")
 
     def test_editor_and_architects_are_not_image_authors(self):

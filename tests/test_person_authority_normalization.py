@@ -131,7 +131,7 @@ class PersonAuthorityNormalizationTests(unittest.TestCase):
     def test_paul_mann_date_note_compares_the_two_documented_authorities(self):
         note = self.sources_by_id["SRC0627"]["researchNote"]
         self.assertIn("LexM gives 3 September 1910", note)
-        self.assertIn("The GND gives his birth in Vienna on 3 October 1910", note)
+        self.assertIn("According to the GND, Mann was born in Vienna on 3 October 1910", note)
         self.assertNotIn("Wikipedia", note)
 
     def test_confirmed_life_date_sources_use_the_life_date_section(self):

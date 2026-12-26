@@ -156,7 +156,7 @@ class RecordingEvidenceBatchTests(unittest.TestCase):
         self.assertEqual(source["researchNoteType"], "discographic_note")
         self.assertIn("60-1903", source["researchNote"])
         self.assertIn("named only in the title of the upload", source["researchNote"])
-        self.assertIn("the difference has not been explained", source["researchNote"])
+        self.assertIn("the reason is not known", source["researchNote"])
         self.assertIn("E.G. 2508", source["title"])
         self.assertIn("EMI_EG02.html", source["additionalLinks"][0]["url"])
         self.assertIn("shows the label of Electrola E.G. 2508", self.media["M352"]["publicCaption"])

@@ -28,7 +28,7 @@ class RecordingChronologyVerificationTests(unittest.TestCase):
         self.assertIn("Répertoire phonographique", source["researchNote"])
         # The encoded UNIMARC year conflicts with the explicit publication
         # statement; the note must disclose it, not infer a date from the film.
-        self.assertIn("coded year 1932", source["researchNote"])
+        self.assertIn("year 1932 in a coded field", source["researchNote"])
         self.assertIn("1932", source["researchNote"])
         self.assertNotIn("cannot predate", source["researchNote"])
         self.assertEqual(source["researchNoteType"], "discographic_note")

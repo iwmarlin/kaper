@@ -16,7 +16,7 @@ class MaupreyVocalSourceTests(unittest.TestCase):
         self.assertEqual(source['primaryUrl'], 'https://catalogue.bnf.fr/ark:/12148/cb43069600z')
         self.assertIn('French words by André Mauprey', source['fullCitation'])
         self.assertIn('original words by Fritz Rotter', source['fullCitation'])
-        self.assertIn('score itself was not examined', source['researchNote'])
+        self.assertIn('score itself has not been seen', source['researchNote'])
         for ident in source['contributionIds']:
             with self.subTest(credit=ident):
                 self.assertIn('SRC0950', records('contributions')[ident]['sourceIds'])

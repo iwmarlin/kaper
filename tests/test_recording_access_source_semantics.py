@@ -69,7 +69,7 @@ class RecordingAccessSourceTests(unittest.TestCase):
         self.assertEqual(self.media["M368"]["sourceIds"], ["SRC0730"])
         self.assertEqual(self.sources["SRC0583"]["sourceType"], "sound_recording_catalogue")
         self.assertIn("Odeon O-4661", self.sources["SRC0730"]["researchNote"])
-        self.assertIn("does not establish which take", self.sources["SRC0730"]["researchNote"])
+        self.assertIn("does not show which take", self.sources["SRC0730"]["researchNote"])
         self.assertIn("Odeon O-4707 b", self.sources["SRC0730"]["fullCitation"])
 
     def test_listening_copies_and_external_rights_are_preserved(self):

@@ -11,44 +11,44 @@ from typing import Any
 REVIEWED_DATABASE_FIELDS: dict[str, dict[str, Any]] = {
     "SRC0816": {
         "fullCitation": "Józef Kański. “Śmidowicz, Józef.” Encyklopedia, Polska Biblioteka Muzyczna. Polskie Wydawnictwo Muzyczne, 2023.",
-        "researchNote": "Entry for the pianist and teacher (Zhytomyr, 2 September 1888 – Warsaw, 10 June 1962): pupil of Aleksander Michałowski at the Warsaw Music Institute, 1905–13; professor of piano at the school of the Warsaw Music Society from 1918, from 1919 the Fryderyk Chopin Higher School of Music, a post he held until 1950; professor at the State Higher School of Music in Warsaw from 1951 and dean of its piano faculty 1953–59; juror of the first three International Chopin Competitions. The entry names Kaper among Śmidowicz’s pupils, beside Władysław Szpilman, Witold Lutosławski, Leon Boruński and Wacław Grzybowski."
+        "researchNote": "The entry names Kaper among the pupils of the pianist and teacher Józef Śmidowicz, beside Władysław Szpilman, Witold Lutosławski, Leon Boruński and Wacław Grzybowski. Śmidowicz was born in Zhytomyr on 2 September 1888 and died in Warsaw on 10 June 1962. He studied with Aleksander Michałowski at the Warsaw Music Institute from 1905 to 1913. He was professor of piano at the school of the Warsaw Music Society from 1918 and at the Fryderyk Chopin Higher School of Music from 1919 until 1950. From 1951 he taught at the State Higher School of Music in Warsaw and was dean of its piano faculty from 1953 to 1959. He sat on the jury of the first three International Chopin Competitions."
     },
     "SRC0818": {
         "fullCitation": "Société des auteurs, compositeurs et éditeurs de musique. “Léo Lelièvre (fils).” Musée SACEM, Les créateurs, creator record 3449.",
-        "researchNote": "Born in Paris on 9 June 1899, died in Prague on 21 June 1966; admitted to SACEM as author on 13 November 1919 and as composer on 21 April 1927, full member in 1927; Prix Ferny, 1939. The society distinguishes the son by the word “fils”."
+        "researchNote": "Lelièvre was born in Paris on 9 June 1899 and died in Prague on 21 June 1966. SACEM admitted him as author on 13 November 1919 and as composer on 21 April 1927, and he became a full member in 1927. He received the Prix Ferny in 1939. The society adds the word “fils” to tell him apart from his father."
     },
     "SRC0819": {
         "fullCitation": "Société des auteurs, compositeurs et éditeurs de musique. “Jean Féline.” Musée SACEM, Les créateurs, creator record 3854.",
-        "researchNote": "Lyricist, screenwriter and dialogue writer, born in Saumur on 30 October 1908, died in Paris on 17 January 1945; admitted to SACEM as author on 1 May 1935. The Paris death certificate agrees on the date of birth; the BnF heading gives 1912. The date of admission is not the beginning of his professional songwriting career.",
+        "researchNote": "Féline, a lyricist, screenwriter and dialogue writer, was born in Saumur on 30 October 1908 and died in Paris on 17 January 1945. SACEM admitted him as author on 1 May 1935, but he was writing songs professionally before that. The Paris death certificate gives the same date of birth. The BnF heading gives 1912.",
         "accessDate": "2026-10-25"
     },
     "SRC0822": {
         "fullCitation": "Société des auteurs, compositeurs et éditeurs de musique. “Jacques Monteux.” Musée SACEM, Les créateurs, creator record 3868.",
-        "researchNote": "Dialogue writer and lyricist, born in Paris on 5 November 1899, died on 7 April 1979; admitted to SACEM on 2 March 1926, full member on 8 April 1933. The text of the record spells the surname “Monteaux”; its heading, the photograph and the authority files read Monteux."
+        "researchNote": "Monteux, a dialogue writer and lyricist, was born in Paris on 5 November 1899 and died on 7 April 1979. SACEM admitted him on 2 March 1926, and he became a full member on 8 April 1933. The text of the record spells the surname “Monteaux”. Its heading, the photograph and the authority files have Monteux."
     },
     "SRC0823": {
         "fullCitation": "Société des auteurs, compositeurs et éditeurs de musique. “Henri Varna.” Musée SACEM, Les créateurs, creator record 2689.",
-        "researchNote": "Author, born in Marseille on 31 October 1887, died in Paris on 10 April 1969. The register dates his election as a full member to 30 August 1918, nine years before he took over the Casino de Paris."
+        "researchNote": "Varna was born in Marseille on 31 October 1887 and died in Paris on 10 April 1969. He became a full member of SACEM on 30 August 1918, nine years before he took over the Casino de Paris."
     },
     "SRC0824": {
         "fullCitation": "Société des auteurs, compositeurs et éditeurs de musique. “André de Badet.” Musée SACEM, Les créateurs, creator record 2993.",
-        "researchNote": "Author, born at Escos on 30 June 1891, died at Clamart on 7 April 1977; full member of SACEM as author on 29 April 1933; Prix Célestin Joubert, 1964."
+        "researchNote": "Badet was born at Escos on 30 June 1891 and died at Clamart on 7 April 1977. He became a full member of SACEM as author on 29 April 1933 and received the Prix Célestin Joubert in 1964."
     },
     "SRC0825": {
         "fullCitation": "Société des auteurs, compositeurs et éditeurs de musique. “Louis Poterat.” Musée SACEM, Les créateurs, creator record 3842.",
-        "researchNote": "Author, born at Troyes on 2 June 1901, died at Geneva on 6 January 1982; full member of SACEM on 27 April 1928, later its administrator, and vice-president and secretary general of the SDRM; Prix Albert Willemetz, 1946."
+        "researchNote": "Poterat was born at Troyes on 2 June 1901 and died at Geneva on 6 January 1982. He became a full member of SACEM on 27 April 1928 and was later its administrator. He was also vice-president and secretary general of the SDRM and received the Prix Albert Willemetz in 1946."
     },
     "SRC0826": {
         "fullCitation": "Société des auteurs, compositeurs et éditeurs de musique. “Marc Cab.” Musée SACEM, Les créateurs, creator record 3141.",
-        "researchNote": "Author, born at Nice on 11 December 1901, died at Bandol on 18 October 1978; admitted to SACEM as author on 21 November 1923; Prix Albert Willemetz, 1949. The society spells the name without a hyphen."
+        "researchNote": "Marc-Cab was born at Nice on 11 December 1901 and died at Bandol on 18 October 1978. SACEM admitted him as author on 21 November 1923. He received the Prix Albert Willemetz in 1949. The society spells the name without a hyphen."
     },
     "SRC0827": {
         "fullCitation": "Société des auteurs, compositeurs et éditeurs de musique. “René Nazelles.” Musée SACEM, Les créateurs, creator record 4243.",
-        "researchNote": "Author and composer, born in Paris on 8 October 1888, died on 11 September 1975; full member of SACEM on 13 September 1911; Prix Salabert, 1958. The BnF heading leaves his dates open."
+        "researchNote": "Nazelles, an author and composer, was born in Paris on 8 October 1888 and died on 11 September 1975. He became a full member of SACEM on 13 September 1911 and received the Prix Salabert in 1958. The BnF heading gives no exact dates."
     },
     "SRC0828": {
         "fullCitation": "Société des auteurs, compositeurs et éditeurs de musique. “Charles-Louis Pothier.” Musée SACEM, Les créateurs, creator record 3084.",
-        "researchNote": "Author, born at Bordeaux on 18 April 1881, died at Clichy on 3 November 1962; full member of SACEM on 17 February 1912; Prix Trebitsch, 1943; Prix Albert Willemetz, 1947; Prix Centenaire, 1950; Prix Célestin Joubert, 1956; Grand Prix de la Chanson, 1958."
+        "researchNote": "Pothier was born at Bordeaux on 18 April 1881 and died at Clichy on 3 November 1962. He became a full member of SACEM on 17 February 1912. He received the Prix Trebitsch (1943), the Prix Albert Willemetz (1947), the Prix Centenaire (1950), the Prix Célestin Joubert (1956) and the Grand Prix de la Chanson (1958)."
     },
     "SRC0684": {
         "fullCitation": "Uwe Harten. “Gmeindl, Walter.” Oesterreichisches Musiklexikon online. Vienna: Verlag der Österreichischen Akademie der Wissenschaften. Last content update 25 April 2003. doi:10.1553/0x0001cf41.",
@@ -57,7 +57,7 @@ REVIEWED_DATABASE_FIELDS: dict[str, dict[str, Any]] = {
         "dateQualifier": "confirmed",
         "dateDisplay": "25 April 2003 (content update)",
         "accessDate": "2026-10-25",
-        "researchNote": "The article gives Gmeindl’s dates as 31 December 1890 – 1 September 1958, both at Hainburg an der Donau. He was at the Munich Hofoper from 1915. Schreker brought him to Berlin as a lecturer in 1922; in 1929 he became professor of composition and head of the orchestra school at the Musikhochschule, and later took the conducting class. Sergiu Celibidache and Ernst Pepping were among his pupils. The lexicon spells his forename Walter, without the h. The date given is that of the last content update (“Letzte inhaltliche Änderung”), 25 April 2003."
+        "researchNote": "The article gives Gmeindl’s dates as 31 December 1890 – 1 September 1958, both at Hainburg an der Donau. He was at the Munich Hofoper from 1915. Schreker brought him to Berlin as a lecturer in 1922. In 1929 he became professor of composition and head of the orchestra school at the Musikhochschule, and later took the conducting class. Sergiu Celibidache and Ernst Pepping were among his pupils. The lexicon spells his forename Walter, without the h. The date given is that of the last content update (“Letzte inhaltliche Änderung”), 25 April 2003."
     }
 }
 
