@@ -1,4 +1,4 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=cb4c7cadf4";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=52f3704a30";
 import {
   debounce,
   humanize,
@@ -12,15 +12,15 @@ import {
   periodValues,
   renderError,
   rightsLabel,
-} from "./core.js?v=cb4c7cadf4";
-import { createCatalogueFilters } from "./catalogue-filters.js?v=cb4c7cadf4";
+} from "./core.js?v=52f3704a30";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=52f3704a30";
 import {
   curatedMediaOrder,
   registerCatalogueImageDerivatives,
   renderMediaIndexCard,
   renderMediaResultsCount,
   sortMediaIndex,
-} from "./catalogue-results.js?v=cb4c7cadf4";
+} from "./catalogue-results.js?v=52f3704a30";
 
 registerCatalogueImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("media");
@@ -232,6 +232,10 @@ try {
     window.history.replaceState(window.history.state, "", initialUrl);
   }
   filterController.read();
+  const listDepth = createListDepth("media", target);
+  visible = listDepth.visible(PAGE_SIZE);
+  showingAll = listDepth.showingAll();
+  listDepth.watch(() => ({ visible, showingAll }));
   controls.search.addEventListener("input", debounce(startDiscovery));
   for (const control of [controls.category, controls.period, controls.rights]) control.addEventListener("change", startDiscovery);
   controls.scope.addEventListener("change", resetAndRender);
@@ -268,6 +272,7 @@ try {
     revealFrom(firstNewIndex);
   });
   render();
+  listDepth.restorePlace();
 } catch (error) {
   if (!hasPrerenderedResults) {
     countTarget.textContent = "Media unavailable";

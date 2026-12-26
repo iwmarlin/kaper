@@ -12,9 +12,9 @@ import {
   periodValues,
   renderError,
   sortKey,
-} from "./core.js?v=cb4c7cadf4";
-import { createCatalogueFilters } from "./catalogue-filters.js?v=cb4c7cadf4";
-import { renderWorkIndexRow } from "./catalogue-results.js?v=cb4c7cadf4";
+} from "./core.js?v=52f3704a30";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=52f3704a30";
+import { renderWorkIndexRow } from "./catalogue-results.js?v=52f3704a30";
 
 mountSiteChrome("works");
 
@@ -148,6 +148,10 @@ try {
     indexType: "work",
   });
   filterController.read();
+  const listDepth = createListDepth("work", target);
+  visibleCount = listDepth.visible(PAGE_SIZE);
+  showingAll = listDepth.showingAll();
+  listDepth.watch(() => ({ visible: visibleCount, showingAll }));
   controls.search.addEventListener("input", debounce(resetAndRender));
   for (const control of [controls.type, controls.period, controls.year, controls.certainty, controls.sort]) {
     control.addEventListener("change", resetAndRender);
@@ -186,6 +190,7 @@ try {
     resetAndRender();
   });
   render();
+  listDepth.restorePlace();
 } catch (error) {
   if (!hasPrerenderedResults) {
     countTarget.textContent = "Catalogue unavailable";

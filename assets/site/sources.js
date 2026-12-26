@@ -7,15 +7,15 @@ import {
   normalizeSearch,
   renderError,
   safeExternalUrl,
-} from "./core.js?v=cb4c7cadf4";
-import { createCatalogueFilters } from "./catalogue-filters.js?v=cb4c7cadf4";
+} from "./core.js?v=52f3704a30";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=52f3704a30";
 import {
   dateRoleLabel,
   renderSourceIndexRow,
   sourceTitle,
   sourceTypeLabel,
   sourceYear,
-} from "./catalogue-results.js?v=cb4c7cadf4";
+} from "./catalogue-results.js?v=52f3704a30";
 
 // This page is intentionally not part of NAV_ITEMS yet. It can be reviewed as
 // a direct route without changing the site's established primary pathways.
@@ -160,6 +160,10 @@ try {
     indexType: "source",
   });
   filterController.read();
+  const listDepth = createListDepth("source", target);
+  visibleCount = listDepth.visible(PAGE_SIZE);
+  showingAll = listDepth.showingAll();
+  listDepth.watch(() => ({ visible: visibleCount, showingAll }));
   controls.search.addEventListener("input", debounce(resetAndRender));
   for (const control of [controls.type, controls.dateRole, controls.access, controls.sort]) {
     control.addEventListener("change", resetAndRender);
@@ -198,6 +202,7 @@ try {
   });
 
   render();
+  listDepth.restorePlace();
 } catch (error) {
   if (!hasPrerenderedResults) {
     countTarget.textContent = "Source index unavailable";
