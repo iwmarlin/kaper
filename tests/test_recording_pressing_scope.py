@@ -42,7 +42,7 @@ class RecordingPressingScopeTests(unittest.TestCase):
             media, sources_by_id=self.tables["sources"],
             organizations_by_id=self.tables["organizations"],
             contributions=self.tables["contributions"].values()), ["ORG148"])
-        self.assertIn("not assigned to D 4431", media["publicCaption"])
+        self.assertIn("but does not name the label", media["publicCaption"])
 
     def test_recording_level_evidence_remains_on_the_work_not_the_transfer(self):
         source = self.tables["sources"]["SRC0939"]

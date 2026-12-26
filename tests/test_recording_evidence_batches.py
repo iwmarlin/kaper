@@ -159,7 +159,7 @@ class RecordingEvidenceBatchTests(unittest.TestCase):
         self.assertIn("the difference has not been explained", source["researchNote"])
         self.assertIn("E.G. 2508", source["title"])
         self.assertIn("EMI_EG02.html", source["additionalLinks"][0]["url"])
-        self.assertIn("shows the Electrola E.G. 2508 label", self.media["M352"]["publicCaption"])
+        self.assertIn("shows the label of Electrola E.G. 2508", self.media["M352"]["publicCaption"])
         self.assertEqual(normalized_source(dict(source, sourceType="online_audio_source", dateRole="issue")), source)
 
     def test_media_credit_lines_qualify_upload_identifications(self):

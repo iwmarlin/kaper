@@ -55,7 +55,7 @@ class ElectrolaVictorReviewTests(unittest.TestCase):
         scope = self.contributions["CON-S038-P-ORG119"]["scopeNote"]
         self.assertIn("Tanz-Orchester mit Refraingesang", scope)
         self.assertNotIn("discrepancy remains unresolved", scope)
-        self.assertIn("visible label", self.media["M348"]["publicCaption"])
+        self.assertIn("label in the video promises a sung refrain", self.media["M348"]["publicCaption"])
         self.assertNotIn("with refrain vocal, linked", self.media["M348"]["description"])
 
     def test_american_jones_label_remains_independent_and_undated(self):
