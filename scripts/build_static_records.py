@@ -385,14 +385,70 @@ def related_film_titles(record: dict, tables: dict) -> list[str]:
     return list(dict.fromkeys(titles))
 
 
+_VERSION_OF_THE_WORDS = re.compile(
+    r"^(?:Lyrics for the |Author of the (?:original )?)?"
+    r"(concert version|film version|German|English|French|Dutch)(?: original)?(?: text| words|\b)"
+)
+
+
+def named_with_versions(items: list[dict], people: dict) -> list[str]:
+    """Names of the lyricists, each set of words marked where a song has two."""
+    found: list[tuple[str, str]] = []
+    for item in items:
+        match = _VERSION_OF_THE_WORDS.match(item.get("scopeNote") or "")
+        for name in _names(item.get("personIds"), people):
+            found.append((name, match.group(1) if match else ""))
+    return [
+        f"{name} ({version})" if version and (index + 1 == len(found) or found[index + 1][1] != version) else name
+        for index, (name, version) in enumerate(found)
+    ]
+
+
+def credit_phrase(tables: dict, work_id: str, role: str, opening: str = "by") -> str:
+    """“by A and B”, “probably by A”, “by A and probably B”, or nothing."""
+    names: dict[str, list[str]] = {"confirmed": [], "probable": []}
+    items: dict[str, list[dict]] = {"confirmed": [], "probable": []}
+    people, orgs = _people_index(tables), _org_index(tables)
+    for item in sorted(tables.get("contributions", []), key=lambda c: c.get("sortOrder") or 999):
+        if item.get("role") != role or work_id not in (item.get("workIds") or []):
+            continue
+        level = "confirmed" if item.get("certainty", "confirmed") == "confirmed" else "probable"
+        items[level].append(item)
+        names[level].extend(_names(item.get("organizationIds"), orgs))
+    for level, credits in items.items():
+        names[level] = named_with_versions(credits, people) + names[level]
+    confirmed = list(dict.fromkeys(names["confirmed"]))
+    probable = [name for name in dict.fromkeys(names["probable"]) if name not in confirmed]
+    if confirmed and probable:
+        return f"{opening} {join_names(confirmed)} and probably {join_names(probable)}"
+    if confirmed:
+        return f"{opening} {join_names(confirmed)}"
+    return f"probably {opening} {join_names(probable)}" if probable else ""
+
+
+def fitted(sentences: list[str], limit: int) -> str:
+    """The sentences that fit the limit whole, so that no excerpt breaks off."""
+    out = ""
+    for sentence in filter(None, sentences):
+        candidate = f"{out} {sentence}".strip()
+        if out and len(candidate) > limit:
+            continue
+        out = candidate
+    return out
+
+
+def sentence(text: str) -> str:
+    return text if text.endswith((".", "...")) else f"{text}."
+
+
 def work_summary(record: dict, tables: dict, subtype: dict) -> str:
-    """Factual, record-specific summary used when no curated note exists."""
+    """What the work is, who wrote it, and the film and publisher it belongs to."""
     title = record.get("title") or record["id"]
     work_type = str(record.get("workType") or "Work")
     work_kind = "work" if work_type.lower() == "other" else work_type.lower()
     year = record.get("year")
-    composers = join_names(credited(tables, record["id"], "composer"))
-    lyricists = join_names(credited(tables, record["id"], "lyricist"))
+    composers = credit_phrase(tables, record["id"], "composer")
+    lyricists = credit_phrase(tables, record["id"], "lyricist")
     directors = join_names(credited(tables, record["id"], "film_director"))
     companies = join_names(credited(tables, record["id"], "production_company"), limit=2)
     publisher = subtype.get("publisherAsPrinted") or join_names(
@@ -404,23 +460,33 @@ def work_summary(record: dict, tables: dict, subtype: dict) -> str:
     if work_type.lower() == "film":
         if directors:
             opening += f" directed by {directors}"
+        # Most of the films hold a song or a few cues, not a score by Kaper.
+        music = "Music" if subtype.get("creditType") in {"composer", "music_score"} else "Includes music"
+        parts.append(sentence(opening))
+        if composers:
+            parts.append(sentence(f"{music} {composers}"))
         if companies:
-            opening += f", produced by {companies}"
-        parts.append(opening + ".")
-        if composers:
-            parts.append(f"Music by {composers}.")
+            parts.append(sentence(f"Produced by {companies}"))
     else:
-        if composers:
-            opening += f" by {composers}"
+        arrangers = credit_phrase(tables, record["id"], "arranger") if work_type.lower() == "other" else ""
+        if arrangers and composers:
+            # The year is that of the transcription, not of the music in it.
+            opening = f"{title} — a {year} transcription {arrangers}, music {composers}"
+        elif arrangers:
+            opening = f"{title} — a {year} series of transcriptions {arrangers}"
+        elif composers:
+            opening += f" {composers}"
         if lyricists:
-            opening += f", with words by {lyricists}"
-        parts.append(opening + ".")
+            opening += f", with words {lyricists}"
+        parts.append(sentence(opening))
         films = related_film_titles(record, tables)
         if films:
-            parts.append(f"Associated with the film {join_names(films, limit=2)}.")
+            parts.append(sentence(f"Associated with the film {join_names(films, limit=2)}"))
         if publisher:
-            parts.append(f"Published by {publisher}.")
-    return " ".join(parts)
+            parts.append(sentence(f"Published by {publisher}"))
+    note = subtype.get("publicNote") or record.get("publicNote") or ""
+    parts.extend(re.split(r"(?<=\w{3}[.!?])\s+(?=[A-Z“])", note)[:1] if len(parts) < 3 else [])
+    return fitted(parts, META_DESCRIPTION_LIMIT)
 
 
 def title_prefixed_work_summary(record: dict, summary: str) -> str:
@@ -432,6 +498,18 @@ def title_prefixed_work_summary(record: dict, summary: str) -> str:
     if summary.casefold().startswith(title.casefold()):
         return summary
     return f"{title} — {summary}"
+
+
+def person_summary(record: dict, roles: list[str]) -> str:
+    """“Fritz Rotter (1900–1984), lyricist and composer. 81 works in …”"""
+    opening = str(record.get("displayName"))
+    if record.get("birthYear") and record.get("deathYear") and record.get("lifeDatesCertainty") == "confirmed":
+        opening += f" ({record['birthYear']}–{record['deathYear']})"
+    if roles:
+        opening += f", {join_names([role.lower() for role in roles], limit=9)}"
+    count = len(record.get("workIds") or [])
+    works = f"{count} {'work' if count == 1 else 'works'}" if count else "Documented"
+    return f"{opening}. {works} in the Bronisław Kaper research archive."
 
 
 def summary_for(
@@ -453,9 +531,7 @@ def summary_for(
         return compact_text(
             title_prefixed_work_summary(
                 record,
-                subtype.get("publicNote")
-                or record.get("publicNote")
-                or work_summary(record, tables, subtype),
+                work_summary(record, tables, subtype),
             )
         )
     if record_type == "event":
@@ -473,11 +549,7 @@ def summary_for(
             return compact_text(record["publicNote"])
         roles = [record.get("primaryRole"), *record.get("roles", [])]
         roles = list(dict.fromkeys(filter(None, roles)))
-        return compact_text(
-            f"{record.get('displayName')}, documented as {', '.join(roles).lower()} in the Bronisław Kaper research archive."
-            if roles
-            else f"{record.get('displayName')} in the Bronisław Kaper research archive."
-        )
+        return compact_text(person_summary(record, roles))
     if record_type == "organization":
         context = ", ".join(
             filter(None, [display_value(record.get("city")), display_value(record.get("country"))])
@@ -525,7 +597,7 @@ MEDIA_SCHEMA_TYPE = {
     "document_gallery": "CollectionPage",
 }
 
-NEUTRAL_OG_IMAGE_PATH = "apple-touch-icon.png"
+NEUTRAL_OG_IMAGE_PATH = "assets/site/share-card.png"
 
 # Rights statuses under which a locally held image may be featured: shown on
 # the home page, in the chronology, or as a link-preview image. Restricted,
@@ -715,8 +787,8 @@ def og_image_for(record_type: str, record: dict, tables: dict, image_mapping: di
         "alt": "Bronisław Kaper research archive",
         "neutral": True,
         "portrait": False,
-        "width": 180,
-        "height": 180,
+        "width": 1200,
+        "height": 630,
         "mime": "image/png",
     }
 
@@ -934,7 +1006,7 @@ def static_page(
             f'\n  <meta property="og:image:width" content="{int(og_image["width"])}">'
             f'\n  <meta property="og:image:height" content="{int(og_image["height"])}">'
         )
-    twitter_card = "summary" if og_image["neutral"] or og_image["portrait"] else "summary_large_image"
+    twitter_card = "summary" if og_image["portrait"] else "summary_large_image"
     ld_json = structured_data(record_type, record, canonical, title, meta_summary, tables)
     return f"""<!doctype html>
 <html lang="en">

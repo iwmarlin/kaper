@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import html
+import json
 import re
 import sys
 import unittest
@@ -102,7 +103,7 @@ class SocialImageTests(unittest.TestCase):
             if not image.is_file():
                 offenders.append(f"{page.relative_to(ROOT)}: missing {relative}")
                 continue
-            if relative != "apple-touch-icon.png":
+            if relative != "assets/site/share-card.png":
                 if not relative.startswith("assets/generated/responsive/"):
                     offenders.append(f"{page.relative_to(ROOT)}: original asset used for social image")
                 if image.stat().st_size > MAX_SOCIAL_BYTES:
@@ -146,6 +147,24 @@ class SocialImageTests(unittest.TestCase):
             if match and source in match.group(1):
                 offenders.append(page.relative_to(ROOT).as_posix())
         self.assertEqual(offenders, [])
+
+    def test_descriptions_keep_the_certainty_of_the_credit(self) -> None:
+        """A search result must not turn a probable attribution into a fact."""
+        data = ROOT / "data/public/v1"
+        works = json.loads((data / "works.json").read_text(encoding="utf-8"))["records"]
+        credits = json.loads((data / "contributions.json").read_text(encoding="utf-8"))["records"]
+        doubtful = {
+            work_id for item in credits for work_id in item.get("workIds", [])
+            if item["role"] == "composer" and "P009" in item.get("personIds", [])
+            and item.get("certainty") != "confirmed"
+        }
+        self.assertGreater(len(doubtful), 20)
+        for work in works:
+            if work["id"] in doubtful:
+                page = (ROOT / f"records/work/{work['id']}/index.html").read_text(encoding="utf-8")
+                description = re.search(r'<meta name="description" content="([^"]*)"', page)[1]
+                with self.subTest(work=work["id"]):
+                    self.assertIn("probably", description)
 
 
 if __name__ == "__main__":

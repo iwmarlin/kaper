@@ -262,7 +262,7 @@ def open_graph_image_errors(root: Path, label: str, text: str) -> list[str]:
     path = root / relative
     if not path.is_file():
         errors.append(f"{label}: Open Graph image file is missing")
-    elif relative != "apple-touch-icon.png":
+    elif relative != "assets/site/share-card.png":
         if not relative.startswith("assets/generated/responsive/"):
             errors.append(f"{label}: Open Graph image bypasses responsive derivatives")
         if path.stat().st_size > SOCIAL_IMAGE_MAX_BYTES:
