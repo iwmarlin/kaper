@@ -2,46 +2,46 @@
    Content-Security-Policy is default-src 'self', so a font from a third-party
    CDN would be refused.
 
-   Fraunces sets the headings, the lead paragraphs and the display numerals;
-   Archivo sets everything that is read closely — every citation, every credit
-   line, every field. The apparatus is the larger job, which is why the sans
-   was chosen on measurement rather than on character: against Inter it is
-   5.8% narrower and carries the highest ratio of x-height to cap height of
-   the faces tried, so the small labels hold up better.
+   Jost sets the headings, the lead paragraphs and the display numerals. It
+   follows the German geometric sans-serifs of the 1920s, the kind of letter
+   drawn on the covers of Kaper's Berlin songs ("Ein toller Einfall", 1932;
+   "Kind, ich freu' mich auf Dein Kommen", 1933). Libre Franklin sets
+   everything that is read closely: every citation, every credit line, every
+   field. It is an open version of Franklin Gothic, and its high x-height keeps
+   the small labels legible. It also supplies the hyphen and the en dash for
+   Jost, whose own are too short and too long for years and double names.
 
    Both files are variable in weight, which the stylesheet needs: it asks for
    eleven distinct weights, among them 640, 720, 740 and 750. Against static
    faces those all collapse to the nearest of 400 and 700; against a
-   continuous axis they are real. Fraunces arrives with two further axes —
-   SOFT and WONK — and both are pinned at zero before the file is built, so
-   the swashed display forms can never appear by accident. */
+   continuous axis they are real. */
 @font-face {
-  font-family: "Fraunces";
-  src: url("../fonts/kaper-serif.woff2?v=06b6424498") format("woff2");
+  font-family: "Jost";
+  src: url("../fonts/kaper-display.woff2?v=81a2cb0fd7") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Fraunces";
-  src: url("../fonts/kaper-serif-italic.woff2?v=06b6424498") format("woff2");
+  font-family: "Jost";
+  src: url("../fonts/kaper-display-italic.woff2?v=81a2cb0fd7") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Archivo";
-  src: url("../fonts/kaper-sans.woff2?v=06b6424498") format("woff2");
+  font-family: "Libre Franklin";
+  src: url("../fonts/kaper-sans.woff2?v=81a2cb0fd7") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Archivo";
-  src: url("../fonts/kaper-sans-italic.woff2?v=06b6424498") format("woff2");
+  font-family: "Libre Franklin";
+  src: url("../fonts/kaper-sans-italic.woff2?v=81a2cb0fd7") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -82,8 +82,8 @@
   --radius-md: 0.9rem;
   --radius-lg: 1.4rem;
   --shell: min(1120px, calc(100% - 2.5rem));
-  --serif: Fraunces, Georgia, "Times New Roman", serif;
-  --sans: Archivo, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: Jost, "Libre Franklin", Futura, "Century Gothic", ui-sans-serif, system-ui, sans-serif;
+  --sans: "Libre Franklin", "Franklin Gothic Medium", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 /* Type scale. Before this, 153 font-size declarations used fifty different
@@ -188,9 +188,9 @@ h1,
 h2,
 h3,
 h4 {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-weight: 500;
-  letter-spacing: -0.025em;
+  letter-spacing: 0;
   line-height: 1.12;
 }
 
@@ -253,7 +253,7 @@ h3 {
 .lead {
   max-width: 48rem;
   color: var(--ink-soft);
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: clamp(1.08rem, 1.8vw, 1.32rem);
   line-height: 1.55;
 }
@@ -297,7 +297,7 @@ h3 {
   border: 1px solid var(--line-dark);
   border-radius: 50%;
   color: var(--accent);
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-7);
   letter-spacing: 0.05em;
 }
@@ -308,7 +308,7 @@ h3 {
 }
 
 .brand__text strong {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-9);
   font-weight: 600;
 }
@@ -475,7 +475,7 @@ main {
   margin-top: 0.18em;
   color: var(--ink-soft);
   font-size: 0.68em;
-  letter-spacing: -0.018em;
+  letter-spacing: 0;
   line-height: 1.12;
   white-space: nowrap;
 }
@@ -667,7 +667,7 @@ main {
   display: block;
   margin-bottom: 0.35rem;
   color: var(--accent);
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: clamp(1.9rem, 3.7vw, 3rem);
   font-weight: 500;
   line-height: 1;
@@ -1437,7 +1437,7 @@ main {
 
 .work-row__year {
   color: var(--period, var(--ink-soft));
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-11);
 }
 
@@ -1453,7 +1453,7 @@ main {
   margin: 0;
   font-size: var(--fs-10);
   font-weight: 650;
-  letter-spacing: -0.018em;
+  letter-spacing: 0;
   line-height: 1.18;
   text-wrap: balance;
 }
@@ -1566,7 +1566,7 @@ main {
 }
 
 .person-row__monogram {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-8);
   letter-spacing: 0.03em;
   color: var(--ink-soft);
@@ -1584,7 +1584,7 @@ main {
   margin: 0;
   font-size: var(--fs-10);
   font-weight: 650;
-  letter-spacing: -0.018em;
+  letter-spacing: 0;
   line-height: 1.18;
   text-wrap: balance;
 }
@@ -1742,7 +1742,7 @@ main {
   margin: 0;
   font-size: var(--fs-9);
   font-weight: 650;
-  letter-spacing: -0.014em;
+  letter-spacing: 0;
   line-height: 1.25;
 }
 
@@ -1941,7 +1941,7 @@ main {
 .timeline-chapter__eyebrow h2 {
   margin: 0;
   color: var(--ink);
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-9);
   font-weight: 640;
 }
@@ -1983,7 +1983,7 @@ main {
   max-width: 12rem;
   padding: 0.12rem 1rem 0 0;
   color: var(--period, var(--ink-soft));
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-8);
   font-weight: 650;
   line-height: 1.22;
@@ -2034,7 +2034,7 @@ main {
   display: block;
   margin: 0 0 0.35rem;
   color: var(--period, var(--ink-soft));
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-8);
   font-weight: 650;
   line-height: 1.2;
@@ -2051,7 +2051,7 @@ main {
 
 .timeline-entry__fulldate {
   color: var(--period, var(--ink-soft));
-  font-family: var(--serif);
+  font-family: var(--display);
   font-weight: 620;
 }
 
@@ -2262,7 +2262,7 @@ main {
 }
 
 .map-hero__summary strong {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-15);
   font-weight: 500;
   line-height: 1;
@@ -3108,7 +3108,7 @@ main {
   place-items: center;
   border: 1px solid rgba(255, 255, 255, 0.45);
   border-radius: 50%;
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-14);
 }
 
@@ -3127,7 +3127,7 @@ main {
 
 .media-preview--external span:first-child {
   display: block;
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-15);
 }
 
@@ -3408,7 +3408,7 @@ main {
 
 .record-section__count {
   color: var(--accent);
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-7);
   font-variant-numeric: tabular-nums;
   font-weight: 600;
@@ -3463,7 +3463,7 @@ main {
 
 .series-contents li::marker {
   color: var(--accent);
-  font-family: var(--serif);
+  font-family: var(--display);
   font-variant-numeric: tabular-nums;
   font-weight: 600;
 }
@@ -3706,7 +3706,7 @@ main {
   padding: 0.9rem 1rem;
   border-bottom: 1px solid var(--line);
   color: var(--ink);
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-10);
   font-weight: 600;
 }
@@ -3996,7 +3996,7 @@ html:not(.js) .source-group__head {
 .media-lightbox__header h2 {
   margin: 0;
   color: inherit;
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-9);
   line-height: 1.25;
 }
@@ -4099,7 +4099,7 @@ html:not(.js) .source-group__head {
 .media-disclosure__title {
   display: inline-block;
   color: var(--ink);
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-8);
   font-weight: 650;
   line-height: 1.25;
@@ -4358,7 +4358,7 @@ button.record-gallery__image {
 .site-footer__title {
   margin-bottom: 0.75rem;
   color: white;
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-13);
 }
 
@@ -5583,7 +5583,7 @@ button.record-gallery__image {
 }
 
 .route-stage__path {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--fs-9);
   line-height: 1.45;
 }
@@ -5837,7 +5837,7 @@ button.record-gallery__image {
 
 .record-contents a span {
   color: var(--accent);
-  font-family: var(--serif);
+  font-family: var(--display);
   font-variant-numeric: tabular-nums;
 }
 
@@ -6246,7 +6246,7 @@ button.record-gallery__image {
   padding: 0.9rem 1.1rem;
   border-left: 3px solid var(--line-dark);
   background: var(--surface);
-  font-family: var(--serif);
+  font-family: var(--display);
   overflow-wrap: anywhere;
 }
 

@@ -91,9 +91,14 @@ class ItalicFaceCostTests(unittest.TestCase):
         # Removing them would mean a browser synthesising a slope from the
         # upright, which is worse than the file it saves.
         css = stylesheet()
-        self.assertIn("kaper-serif-italic.woff2", css)
+        self.assertIn("kaper-display-italic.woff2", css)
         self.assertIn("kaper-sans-italic.woff2", css)
 
+
+    def test_the_display_face_borrows_its_dashes(self):
+        # The display file has no hyphen or en dash of its own, so the text face
+        # has to stand next in the stack or a system font would supply them.
+        self.assertRegex(stylesheet(), r'--display: Jost, "Libre Franklin",')
 
 
 if __name__ == "__main__":

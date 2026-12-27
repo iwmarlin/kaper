@@ -6,37 +6,35 @@ from a third-party CDN is refused before it is fetched.
 
 | File | Family | Axes | Size |
 |---|---|---|---|
-| `kaper-serif.woff2` | Fraunces | `wght` 100–900, `opsz` 9–144 | 78 KB |
-| `kaper-serif-italic.woff2` | Fraunces Italic | `wght` 100–900, `opsz` 9–144 | 93 KB |
-| `kaper-sans.woff2` | Archivo | `wght` 100–900 | 38 KB |
-| `kaper-sans-italic.woff2` | Archivo Italic | `wght` 100–900 | 42 KB |
+| `kaper-display.woff2` | Jost | `wght` 100–900 | 33 KB |
+| `kaper-display-italic.woff2` | Jost Italic | `wght` 100–900 | 38 KB |
+| `kaper-sans.woff2` | Libre Franklin | `wght` 100–900 | 30 KB |
+| `kaper-sans-italic.woff2` | Libre Franklin Italic | `wght` 100–900 | 34 KB |
 
-Fraunces sets the headings, the lead paragraphs and the display numerals.
-Archivo sets everything that is read closely — every citation, every credit
-line, every field label. That is the larger job, and the sans was chosen on
-measurement rather than on character: against Inter it is 5.8% narrower and
-has the highest ratio of x-height to cap height of the faces tried, so the
-small labels hold up better.
+Jost sets the headings, the lead paragraphs and the display numerals. It
+follows the German geometric sans-serifs of the 1920s. The covers of Kaper’s
+Berlin songs “Heut bin ich gut aufgelegt!” from “Ein toller Einfall” (1932)
+and “Kind, ich freu’ mich auf Dein Kommen” (1933) are drawn in letters of the
+same kind.
+
+Libre Franklin sets everything that is read closely: every citation, every
+credit line, every field label. It is an open version of Franklin Gothic, and
+its high x-height keeps the small labels legible. It also supplies the hyphen
+and the en dash for Jost, whose own are too short and too long for years and
+double names.
 
 Both are subsets of the variable sources in `src/`, cut to Latin and Latin
 Extended-A plus the punctuation the citations use. Latin Extended-B is left
-out on purpose: nothing in the archive reaches it and it is a third of the
-file. Regenerate with `python3 scripts/build_fonts.py`.
-
-Fraunces ships two axes beyond weight and optical size — `SOFT` and `WONK` —
-and arrives with `WONK` switched on and weight at 900. Both are pinned at
-zero before subsetting, so the swashed display forms cannot appear by
-accident and the file is smaller for their absence. Archivo's `wdth` axis is
-pinned at 100 for the same reason.
+out on purpose: nothing in the archive reaches it. Regenerate with
+`python3 scripts/build_fonts.py`.
 
 The italics are built although the archive barely uses them: the generated
 pages contain no `<em>` at all, because citations distinguish titles with
 quotation marks rather than with slope. They are here so that a later move to
-italic journal titles — which is what CMOS asks for — does not fall back on a
-browser's synthetic slant.
+italic journal titles does not fall back on a browser’s synthetic slant.
 
 Variable rather than static because the stylesheet asks for eleven distinct
-weights — 400, 500, 600, 640, 650, 680, 700, 720, 740, 750, 760. Against
+weights: 400, 500, 600, 640, 650, 680, 700, 720, 740, 750, 760. Against
 static faces those collapse to the nearest of 400 and 700.
 
 ## Licence
@@ -45,10 +43,10 @@ Both families are released under the SIL Open Font License 1.1, which permits
 redistribution, embedding and modification, including subsetting, provided the
 licence travels with the files.
 
-- Fraunces — Copyright 2020 The Fraunces Project Authors.
-  https://github.com/undercasetype/Fraunces
-- Archivo — Copyright 2020 The Archivo Project Authors.
-  https://github.com/Omnibus-Type/Archivo
+- Jost: Copyright 2020 The Jost Project Authors.
+  https://github.com/indestructible-type/Jost
+- Libre Franklin: Copyright 2020 The Libre Franklin Project Authors.
+  https://github.com/googlefonts/Libre-Franklin
 
-The full licence text as distributed with each family is in `OFL-fraunces.txt`
-and `OFL-archivo.txt`.
+The full licence text as distributed with each family is in `OFL-jost.txt`
+and `OFL-libre-franklin.txt`.

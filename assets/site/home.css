@@ -35,7 +35,7 @@
 }
 
 .home-page .hero-title__primary {
-  letter-spacing: -0.045em;
+  letter-spacing: -0.01em;
 }
 
 .home-page .hero-title__route {
@@ -64,7 +64,7 @@
    case, which is the whole of the gesture — the slope it also used to have
    cost a 94KB italic face for two words, on every visit to the front page. */
 .home-page .hero-title__arrival {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: 1.08em;
   font-weight: 400;
   letter-spacing: 0;
@@ -211,10 +211,10 @@
 }
 
 .home-page .pathway-row__title {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: 1.24rem;
   font-weight: 540;
-  letter-spacing: -0.018em;
+  letter-spacing: 0;
   line-height: 1.08;
 }
 
@@ -226,7 +226,7 @@
 
 .home-page .pathway-row__arrow {
   color: var(--accent);
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: 1.05rem;
   line-height: 1;
   transform: translateX(0);
@@ -303,7 +303,7 @@
   }
 
   .home-page .hero-title__primary {
-    letter-spacing: -0.05em;
+    letter-spacing: -0.01em;
   }
 
   .home-page .hero-title__route {
@@ -487,7 +487,7 @@
 /* The count belongs to the link that leads to it. */
 .home-page .pathway-row__count {
   color: var(--accent);
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: 1.15rem;
   font-variant-numeric: tabular-nums;
   line-height: 1;
