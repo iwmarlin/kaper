@@ -17,7 +17,7 @@
    continuous axis they are real. */
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display.woff2?v=ef71b7a74f") format("woff2");
+  src: url("../fonts/kaper-display.woff2?v=9c7eda0c15") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display-italic.woff2?v=ef71b7a74f") format("woff2");
+  src: url("../fonts/kaper-display-italic.woff2?v=9c7eda0c15") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans.woff2?v=ef71b7a74f") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=9c7eda0c15") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans-italic.woff2?v=ef71b7a74f") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=9c7eda0c15") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -283,26 +283,12 @@ h3 {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.85rem;
   color: var(--ink);
   text-decoration: none;
 }
 
 .brand:hover {
   color: var(--ink);
-}
-
-.brand__monogram {
-  display: grid;
-  width: 2.45rem;
-  aspect-ratio: 1;
-  place-items: center;
-  border: 1px solid var(--line-dark);
-  border-radius: 50%;
-  color: var(--accent);
-  font-family: var(--display);
-  font-size: var(--fs-7);
-  letter-spacing: 0.05em;
 }
 
 .brand__text {
@@ -389,56 +375,6 @@ main {
 
 .home-page .hero {
   padding: clamp(2.35rem, 4.4vw, 3.45rem) 0 clamp(2rem, 3.8vw, 3rem);
-}
-
-/* The hero's one ornament is an arc, as it always was — but drawn rather
-   than cut. The old one was a full circle that the section's own overflow
-   happened to slice, so the page decided where it ended: at 700px sixty-nine
-   per cent of what was drawn lay behind the portrait, and between a 1280px
-   window and a 1920px one the visible share grew from forty per cent of the
-   circle to sixty-three, because past 1404px its offset pulled it back
-   inside. This one is a path with two ends of its own, struck from the centre
-   of the photograph at a radius wider than the frame's half-diagonal, so it
-   cannot meet the picture at any width: the collision became the relation.
-   Three of them, a hair over nine hundredths of the frame apart, because one
-   curve beside a photograph is a stray line and three are the grooves of a
-   shellac disc, with the picture sitting where the label goes.
-   It is struck inside the frame and measured in the frame's own width — the
-   margins are percentages, which resolve against that width on both axes —
-   so it stays concentric while the column narrows. Fixed lengths did not:
-   below about 1150px the frame stops reaching 18.5rem, and a rem-sized arc
-   drifted off centre and crossed the lead at 1024. */
-.hero__arc {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  width: 196%;
-  /* The base rule caps every svg at the width of its container, which quietly
-     halved this one: 294px where 533 was asked for, and an arc 166px off the
-     centre it is struck from. */
-  max-width: none;
-  margin-top: -48%;
-  margin-left: -98%;
-  aspect-ratio: 1;
-  pointer-events: none;
-}
-
-/* The rule colour is a stroke, never a text colour: on paper it reaches 2.5:1,
-   which is right for a hairline and wrong for type, and the palette guard in
-   the tests says so. */
-.hero__arc path {
-  stroke: var(--line-dark);
-}
-
-/* The gutter the arc stands in is what is left when the frame has reached its
-   full 18.5rem; below about 1150px the copy column goes on widening into it
-   and the stroke meets the lead — 54px of clearance at 1150, none at 1100.
-   Narrower still, the portrait is a thumbnail beside the title. An ornament
-   goes where there is room for it, or it does not go. */
-@media (max-width: 1149px) {
-  .hero__arc {
-    display: none;
-  }
 }
 
 .hero__grid {

@@ -83,6 +83,10 @@ function homePathways(pathways) {
 // and a link to its own record. The picture leads there too, because that is
 // what a reader clicks; it stays out of the tab order and out of the
 // accessibility tree, so the caption's link is announced once, not twice.
+// Kaper signed his student record book under the photograph pasted into it.
+// The ink was lifted from the scan of that page, which this record shows whole.
+const SIGNATURE_RECORD_ID = "M227";
+
 function homePortrait(portrait) {
   if (!portrait?.assetPath) return "";
   return `
@@ -90,8 +94,9 @@ function homePortrait(portrait) {
       eager: true,
       sizes: "(max-width: 680px) 9rem, 20rem",
     })}</a>
+    <a class="hero__signature" href="${core.recordUrl("media", SIGNATURE_RECORD_ID)}"><img src="assets/site/kaper-signature.png" width="777" height="276" alt="Signature of Bronisław Kaper, from his student record book" decoding="async"></a>
     <figcaption>
-      <span class="hero__portrait-caption">${core.escapeHtml(portrait.publicCaption || portrait.title || "")}</span>
+      <span class="hero__portrait-caption">Photograph and signature from his student file at the University of Warsaw.</span>
       <a href="${core.recordUrl("media", portrait.id)}">See the record</a>
     </figcaption>`;
 }
