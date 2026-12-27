@@ -159,7 +159,24 @@ const placeList = mapPlaces.sortPlaces(placeRecords).map((place) => `
               </a>
             </li>`).join("");
 
+// Which entry of the menu each top-level page belongs to.
+const MENU_ENTRY = {
+  "index.html": "home",
+  "works.html": "works",
+  "people.html": "people",
+  "life.html": "timeline",
+  "map.html": "map",
+  "media.html": "media",
+};
+
 process.stdout.write(JSON.stringify({
+  chrome: {
+    headers: Object.fromEntries(
+      Object.entries(MENU_ENTRY).map(([file, key]) => [file, core.siteHeaderMarkup(key)]),
+    ),
+    header: core.siteHeaderMarkup(),
+    footer: core.siteFooterMarkup({ address: "{address}" }),
+  },
   works: page(works, 36, views.renderWorkIndexRow, ["record", "records"]),
   people: page(people, 48, views.renderPersonIndexRow, ["person", "people"]),
   media: mediaPage,

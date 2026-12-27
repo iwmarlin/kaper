@@ -48,12 +48,13 @@ class SourcesIndexContractTests(unittest.TestCase):
             self.core.index("const NAV_ITEMS") : self.core.index("const FOOTER_EXPLORE_ITEMS")
         ]
         self.assertNotIn("sources.html", primary_navigation)
-        self.assertNotIn('href="sources.html"', self.home)
+        # The footer is printed into the page, so only the rest of it is asked.
+        self.assertNotIn('href="sources.html"', self.home.split('<footer class="site-footer"', 1)[0])
+        self.assertIn('href="sources.html"', self.home.split('<footer class="site-footer"', 1)[1])
 
     def test_the_index_is_crawlable_without_the_scripted_chrome(self) -> None:
-        """The header and footer are built in the browser, so neither carries a
-        link a crawler can follow. The sitemap entry and the breadcrumb printed
-        into every source record are what make the index reachable."""
+        """The sitemap entry and the breadcrumb printed into every source record
+        lead to the index, besides the footer."""
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
         self.assertIn("https://iwmarlin.github.io/kaper/sources.html", sitemap)
         record = (ROOT / "records/source/SRC0116/index.html").read_text(encoding="utf-8")
