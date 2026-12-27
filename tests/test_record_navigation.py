@@ -46,7 +46,7 @@ class RecordNavigationMarkupTests(unittest.TestCase):
         self.assertTrue(pages, "no generated organization records")
         text = pages[0].read_text(encoding="utf-8")
         self.assertIn('class="record-breadcrumbs" aria-label="Breadcrumb"', text)
-        self.assertIn("<li><span>Organization</span></li>", text)
+        self.assertIn("<li><span>Organizations</span></li>", text)
         self.assertNotIn("data-record-index-link", text)
         self.assertNotIn("data-record-back-link", text)
 

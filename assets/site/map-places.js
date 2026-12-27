@@ -1,4 +1,4 @@
-import { escapeHtml, humanize, PERIOD_ORDER, periodValues } from "./core.js?v=9c7eda0c15";
+import { escapeHtml, humanize, PERIOD_ORDER, periodValues } from "./core.js?v=73ae944872";
 
 // The map page and the build both list the documented places from this module,
 // so the list printed for a reader without JavaScript matches the interactive one.
@@ -73,11 +73,16 @@ export function evidenceSummary(place) {
 export function placeListContent(place) {
   const linkedEvents = eventCount(place);
   const location = [place.city, place.country].filter(Boolean).join(", ");
+  // A city marked at city level, or a venue at its address, is what a reader
+  // expects. The row speaks up only where the marker is less exact than that.
+  const { markerClass, shortLabel } = precisionMeta(place);
+  const expected = markerClass === "point" || (markerClass === "area" && ["city", "district"].includes(place.placeType));
+  const precision = expected ? "" : `
+                  <span class="place-list__precision">${escapeHtml(shortLabel)}</span>`;
   return `
                 <span class="place-list__main">
                   <strong>${escapeHtml(place.displayName)}</strong>
-                  <small>${escapeHtml([location, humanize(place.placeType)].filter(Boolean).join(" · "))}</small>
-                  <span class="place-list__precision">${escapeHtml(precisionMeta(place).shortLabel)}</span>
+                  <small>${escapeHtml([location, humanize(place.placeType)].filter(Boolean).join(" · "))}</small>${precision}
                 </span>
                 <span class="place-list__count"><span aria-hidden="true">${linkedEvents || "·"}</span><span class="sr-only">${escapeHtml(evidenceSummary(place))}</span></span>`;
 }

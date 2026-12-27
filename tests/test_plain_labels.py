@@ -44,6 +44,21 @@ class PlainLabelTests(unittest.TestCase):
         self.assertIn('<span class="badge badge--type">Gallery</span>', cards[0])
         self.assertIn(">View 11 images</a>", cards[0])
 
+    def test_an_event_record_carries_a_heading_of_the_timeline(self) -> None:
+        labels = {"Life &amp; Family", "Education", "Music &amp; Performance", "Film &amp; Career", "Migration"}
+        for path in sorted((ROOT / "records/event").glob("*/index.html")):
+            html = path.read_text(encoding="utf-8")
+            if "<main" not in html or "badge--type" not in html:
+                continue
+            with self.subTest(event=path.parent.name):
+                self.assertIn(re.search(r'badge--type">([^<]*)<', html).group(1), labels)
+                self.assertNotIn("<dt>Category</dt>", html)
+
+    def test_the_fact_box_does_not_repeat_the_badges(self) -> None:
+        for kind, record, label in (("person", "P077", "Roles"), ("place", "PL013", "Place type")):
+            html = (ROOT / f"records/{kind}/{record}/index.html").read_text(encoding="utf-8")
+            self.assertNotIn(f"<dt>{label}</dt>", html)
+
 
 if __name__ == "__main__":
     unittest.main()
