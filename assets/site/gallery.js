@@ -1,8 +1,7 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=ebe98151f0";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=e6e36894f9";
 import {
   debounce,
   humanize,
-  indexText,
   loadSiteIndex,
   matchesPeriod,
   mountSiteChrome,
@@ -12,15 +11,21 @@ import {
   periodValues,
   renderError,
   rightsLabel,
-} from "./core.js?v=ebe98151f0";
-import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=ebe98151f0";
+} from "./core.js?v=e6e36894f9";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=e6e36894f9";
+import {
+  LIST_SEARCH_TEXT,
+  readQuery,
+  showCorrection,
+  suggestOtherLists,
+} from "./search.js?v=e6e36894f9";
 import {
   curatedMediaOrder,
   registerCatalogueImageDerivatives,
   renderMediaIndexCard,
   renderMediaResultsCount,
   sortMediaIndex,
-} from "./catalogue-results.js?v=ebe98151f0";
+} from "./catalogue-results.js?v=e6e36894f9";
 
 registerCatalogueImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("media");
@@ -131,7 +136,7 @@ try {
   );
   const indexed = media.map((item) => ({
     ...item,
-    _search: indexText([item.id, item.title, item.category, item.publicCaption, item.description, item.publicCreditLine, ...periodValues(item), item.category].filter(Boolean).join(" ")),
+    _search: LIST_SEARCH_TEXT.media(item),
   }));
   const scopeCounts = new Map([
     ["selected", indexed.filter((item) => item.galleryStatus === "selected").length],
@@ -147,11 +152,13 @@ try {
     if (!scopeLabels.has(option.value)) continue;
     option.textContent = `${scopeLabels.get(option.value)} (${scopeCounts.get(option.value) || 0})`;
   }
+  const searchTexts = indexed.map((item) => item._search);
   let filterController;
 
   function render() {
     filterController.update();
     const query = normalizeSearch(controls.search.value.trim());
+    const reading = readQuery(searchTexts, controls.search.value);
     const filtered = Boolean(
       query
       || controls.category.value
@@ -160,7 +167,7 @@ try {
     );
     current = indexed
       .filter((item) => (
-        (!query || item._search.includes(query))
+        reading.matches(item._search)
         && (!controls.category.value || item.category === controls.category.value)
         && matchesPeriod(item, controls.period.value)
         && (!controls.rights.value || item.rightsStatus === controls.rights.value)
@@ -190,8 +197,10 @@ try {
       showAll.textContent = `Show all ${current.length}`;
       showAll.setAttribute("aria-label", `Show all ${current.length} media items`);
     }
+    showCorrection(target, controls.search.value, shown.length ? reading.corrected : "");
     if (!shown.length) {
       target.innerHTML = `<div class="empty-state"><h2>No matching media</h2><p>Try a broader search, another kind, or show all public media.</p></div>`;
+      suggestOtherLists(target, "media", controls.search.value);
       filterController.write();
       return;
     }

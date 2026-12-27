@@ -1,24 +1,28 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=ebe98151f0";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=e6e36894f9";
 import {
   compareText,
   debounce,
   functionLabel,
   humanize,
-  indexText,
   loadSiteIndex,
   mountSiteChrome,
   nameKey,
-  normalizeSearch,
   periodLabel,
   PERIOD_ORDER,
   PERSON_FUNCTION_ORDER,
   renderError,
-} from "./core.js?v=ebe98151f0";
-import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=ebe98151f0";
+} from "./core.js?v=e6e36894f9";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=e6e36894f9";
+import {
+  LIST_SEARCH_TEXT,
+  readQuery,
+  showCorrection,
+  suggestOtherLists,
+} from "./search.js?v=e6e36894f9";
 import {
   registerCatalogueImageDerivatives,
   renderPersonIndexRow,
-} from "./catalogue-results.js?v=ebe98151f0";
+} from "./catalogue-results.js?v=e6e36894f9";
 
 registerCatalogueImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("people");
@@ -64,7 +68,7 @@ try {
   const { records: people } = await loadSiteIndex("people");
   const indexed = people.map((person) => ({
     ...person,
-    _search: indexText([person.id, person.displayName, person.searchSupplement].filter(Boolean).join(" ")),
+    _search: LIST_SEARCH_TEXT.people(person),
   }));
 
   const availableFunctions = new Set(indexed.flatMap((person) => person.functions));
@@ -76,13 +80,14 @@ try {
   );
   const availablePeriods = new Set(indexed.flatMap((person) => person.periods));
   addOptions(controls.period, PERIOD_ORDER.filter((value) => availablePeriods.has(value)), periodLabel, true);
+  const searchTexts = indexed.map((person) => person._search);
   let filterController;
 
   function render() {
     filterController.update();
-    const query = normalizeSearch(controls.search.value.trim());
+    const query = readQuery(searchTexts, controls.search.value);
     filtered = indexed.filter((person) => (
-      (!query || person._search.includes(query))
+      query.matches(person._search)
       && (!controls.role.value || person.functions.includes(controls.role.value))
       && (!controls.period.value || person.periods.includes(controls.period.value))
     ));
@@ -112,8 +117,10 @@ try {
       showAll.textContent = `Show all ${filtered.length}`;
       showAll.setAttribute("aria-label", `Show all ${filtered.length} people`);
     }
+    showCorrection(target, controls.search.value, shown.length ? query.corrected : "");
     if (!shown.length) {
       target.innerHTML = `<div class="empty-state"><h2>No matching people</h2><p>Try removing a filter or using a broader search term.</p></div>`;
+      suggestOtherLists(target, "people", controls.search.value);
       filterController.write();
       return;
     }

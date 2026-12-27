@@ -2,19 +2,23 @@ import {
   compareText,
   debounce,
   humanize,
-  indexText,
   loadSiteIndex,
   matchesPeriod,
   mountSiteChrome,
-  normalizeSearch,
   PERIOD_ORDER,
   periodLabel,
   periodValues,
   renderError,
   sortKey,
-} from "./core.js?v=ebe98151f0";
-import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=ebe98151f0";
-import { renderWorkIndexRow } from "./catalogue-results.js?v=ebe98151f0";
+} from "./core.js?v=e6e36894f9";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=e6e36894f9";
+import {
+  LIST_SEARCH_TEXT,
+  readQuery,
+  showCorrection,
+  suggestOtherLists,
+} from "./search.js?v=e6e36894f9";
+import { renderWorkIndexRow } from "./catalogue-results.js?v=e6e36894f9";
 
 mountSiteChrome("works");
 
@@ -76,25 +80,17 @@ try {
   addOptions(controls.certainty, works.map((work) => work.certainty));
   const indexedWorks = works.map((work) => ({
     ...work,
-    _search: indexText([
-      work.id,
-      work.title,
-      work.sortTitle,
-      work.searchVariants,
-      work.year,
-      work.workType,
-      ...periodValues(work),
-      work.searchSupplement,
-    ].filter(Boolean).join(" ")),
+    _search: LIST_SEARCH_TEXT.works(work),
   }));
 
+  const searchTexts = indexedWorks.map((work) => work._search);
   let filterController;
 
   function render() {
     filterController.update();
-    const query = normalizeSearch(controls.search.value.trim());
+    const query = readQuery(searchTexts, controls.search.value);
     filtered = indexedWorks.filter((work) => (
-      (!query || work._search.includes(query))
+      query.matches(work._search)
       && (!controls.type.value || work.workType === controls.type.value)
       && matchesPeriod(work, controls.period.value)
       && (!controls.year.value || String(work.year) === controls.year.value)
@@ -120,8 +116,10 @@ try {
       showAll.textContent = `Show all ${filtered.length}`;
       showAll.setAttribute("aria-label", `Show all ${filtered.length} records`);
     }
+    showCorrection(target, controls.search.value, shown.length ? query.corrected : "");
     if (!shown.length) {
       target.innerHTML = `<div class="empty-state"><h2>No matching works</h2><p>Try removing a filter or using a broader search term.</p></div>`;
+      suggestOtherLists(target, "works", controls.search.value);
       filterController.write();
       return;
     }

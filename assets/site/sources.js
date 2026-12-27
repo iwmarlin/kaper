@@ -1,21 +1,25 @@
 import {
   compareText,
   debounce,
-  indexText,
   loadSiteIndex,
   mountSiteChrome,
-  normalizeSearch,
   renderError,
   safeExternalUrl,
-} from "./core.js?v=ebe98151f0";
-import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=ebe98151f0";
+} from "./core.js?v=e6e36894f9";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=e6e36894f9";
+import {
+  LIST_SEARCH_TEXT,
+  readQuery,
+  showCorrection,
+  suggestOtherLists,
+} from "./search.js?v=e6e36894f9";
 import {
   dateRoleLabel,
   renderSourceIndexRow,
   sourceTitle,
   sourceTypeLabel,
   sourceYear,
-} from "./catalogue-results.js?v=ebe98151f0";
+} from "./catalogue-results.js?v=e6e36894f9";
 
 // This page is intentionally not part of NAV_ITEMS yet. It can be reviewed as
 // a direct route without changing the site's established primary pathways.
@@ -72,28 +76,18 @@ try {
       ...source,
       _external: external,
       _year: sourceYear(source),
-      _search: indexText([
-        source.id,
-        source.title,
-        source.fullCitation,
-        source.repository,
-        source.sourceType,
-        sourceTypeLabel(source.sourceType),
-        source.date,
-        source.dateDisplay,
-        dateRoleLabel(source.dateRole),
-        source.searchSupplement,
-      ].filter(Boolean).join(" ")),
+      _search: LIST_SEARCH_TEXT.sources(source),
     };
   });
 
+  const searchTexts = indexed.map((source) => source._search);
   let filterController;
 
   function render() {
     filterController.update();
-    const query = normalizeSearch(controls.search.value.trim());
+    const query = readQuery(searchTexts, controls.search.value);
     filtered = indexed.filter((source) => (
-      (!query || source._search.includes(query))
+      query.matches(source._search)
       && (!controls.type.value || source.sourceType === controls.type.value)
       && (!controls.dateRole.value || source.dateRole === controls.dateRole.value)
       && (!controls.access.value
@@ -131,8 +125,10 @@ try {
       showAll.setAttribute("aria-label", `Show all ${filtered.length} sources`);
     }
 
+    showCorrection(target, controls.search.value, shown.length ? query.corrected : "");
     if (!shown.length) {
       target.innerHTML = `<div class="empty-state"><h2>No matching sources</h2><p>Try removing a filter or using a broader search term.</p></div>`;
+      suggestOtherLists(target, "sources", controls.search.value);
       filterController.write();
       return;
     }

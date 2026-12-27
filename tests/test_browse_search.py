@@ -25,6 +25,36 @@ def run_module(script: str) -> dict:
     return json.loads(result.stdout)
 
 
+class QueryReadingTests(unittest.TestCase):
+    def read(self, query: str) -> dict:
+        return run_module(f"""
+          import {{ readQuery }} from {json.dumps((ROOT / "assets/site/search.js").as_uri())};
+          const texts = ["a night at the opera 1935", "san francisco 1936", "du bist mein", "opera ball", "bist du es", "francis"];
+          const reading = readQuery(texts, {json.dumps(query)});
+          process.stdout.write(JSON.stringify({{
+            found: texts.filter(reading.matches), corrected: reading.corrected,
+          }}));
+        """)
+
+    def test_the_words_as_typed_come_first(self) -> None:
+        self.assertEqual(self.read("du bist"), {"found": ["du bist mein"], "corrected": ""})
+
+    def test_separate_words_are_found_when_the_phrase_is_not(self) -> None:
+        self.assertEqual(self.read("night opera")["found"], ["a night at the opera 1935"])
+
+    def test_one_wrong_letter_is_forgiven_and_named(self) -> None:
+        for typed in ("san franciso", "San Francicso", "san franzisco"):
+            with self.subTest(typed=typed):
+                self.assertEqual(
+                    self.read(typed), {"found": ["san francisco 1936"], "corrected": "san francisco"}
+                )
+
+    def test_years_and_unknown_words_are_not_guessed(self) -> None:
+        for typed in ("19355", "chopin", "night chopin"):
+            with self.subTest(typed=typed):
+                self.assertEqual(self.read(typed), {"found": [], "corrected": ""})
+
+
 class SearchNormalizationTests(unittest.TestCase):
     def test_punctuation_and_diacritics_do_not_hide_a_record(self) -> None:
         payload = run_module(f"""
@@ -56,26 +86,27 @@ class SearchNormalizationTests(unittest.TestCase):
         self.assertEqual(payload["french"], "le valet de coeur")
 
     def test_every_listing_indexes_both_german_spellings(self) -> None:
-        for name in ("works.js", "people.js", "sources.js", "gallery.js", "timeline-20260714.js"):
+        fields = (ROOT / "assets/site/search.js").read_text(encoding="utf-8")
+        for name, listing in (
+            ("works.js", "works"),
+            ("people.js", "people"),
+            ("sources.js", "sources"),
+            ("gallery.js", "media"),
+            ("timeline-20260714.js", "timeline"),
+        ):
             text = (ROOT / "assets/site" / name).read_text(encoding="utf-8")
             with self.subTest(script=name):
-                self.assertIn("_search: indexText([", text)
-                self.assertNotIn("_search: normalizeSearch([", text)
+                self.assertIn(f"_search: LIST_SEARCH_TEXT.{listing}(", text)
+                self.assertRegex(fields, rf"\n  {listing}: \(\w+\) => indexText\(\[")
 
     def test_every_listing_answers_to_a_record_identifier(self) -> None:
         """The citation page tells readers that every record has one."""
-        for name, field in (
-            ("works.js", "work.id"),
-            ("people.js", "person.id"),
-            ("sources.js", "source.id"),
-            ("gallery.js", "item.id"),
-            ("timeline-20260714.js", "event.id"),
-            ("map-explorer-20260714.js", "place.id"),
-        ):
-            text = (ROOT / "assets/site" / name).read_text(encoding="utf-8")
-            index = text.split("indexText([", 1)[1].split("]", 1)[0]
-            with self.subTest(script=name):
-                self.assertIn(field, index)
+        fields = (ROOT / "assets/site/search.js").read_text(encoding="utf-8")
+        for field in ("work.id", "person.id", "source.id", "item.id", "event.id"):
+            with self.subTest(field=field):
+                self.assertRegex(fields, rf"indexText\(\[\s*{field},")
+        places = (ROOT / "assets/site/map-explorer-20260714.js").read_text(encoding="utf-8")
+        self.assertIn("place.id", places.split("indexText([", 1)[1].split("]", 1)[0])
 
     def test_the_map_knows_a_city_by_its_other_names(self) -> None:
         text = (ROOT / "assets/site/map-explorer-20260714.js").read_text(encoding="utf-8")
