@@ -10,10 +10,10 @@ import {
   periodValues,
   recordUrl,
   renderError,
-} from "./core.js?v=8288a706ad";
-import { readQuery } from "./search.js?v=8288a706ad";
-import { createQueryState } from "./catalogue-filters.js?v=8288a706ad";
-import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=8288a706ad";
+} from "./core.js?v=ab44fa0717";
+import { readQuery } from "./search.js?v=ab44fa0717";
+import { createQueryState } from "./catalogue-filters.js?v=ab44fa0717";
+import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=ab44fa0717";
 import {
   eventCount,
   evidenceSummary,
@@ -21,7 +21,7 @@ import {
   placeListContent,
   precisionMeta,
   sortPlaces,
-} from "./map-places.js?v=8288a706ad";
+} from "./map-places.js?v=ab44fa0717";
 
 mountSiteChrome("map");
 
@@ -607,6 +607,7 @@ try {
 
   function render() {
     const query = readQuery([...placeTexts.values()], search.value);
+    const searching = Boolean(search.value.trim());
     const filtered = sortPlaces(publicPlaces.filter((place) => query.matches(placeTexts.get(place.id))));
 
     countTarget.textContent = String(filtered.length);
@@ -677,9 +678,9 @@ try {
         // zoomToShowLayer during Leaflet's first layout can otherwise run
         // before the cluster tree has a map and abort the rest of the render.
         map.setView([selectedPlace.latitude, selectedPlace.longitude], zoom, { animate: false });
-      } else if (firstView && !query && journeyPoints.length > 1) {
+      } else if (firstView && !searching && journeyPoints.length > 1) {
         map.fitBounds(journeyPoints, { padding: routePadding, maxZoom: HISTORICAL_FULL_ZOOM });
-      } else if (!query) {
+      } else if (!searching) {
         map.fitBounds(bounds, { padding: [42, 42], maxZoom: filtered.length > 8 ? 5 : 10 });
       } else if (bounds.length === 1) {
         map.setView(bounds[0], 11);
