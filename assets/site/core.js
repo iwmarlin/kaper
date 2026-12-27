@@ -182,7 +182,7 @@ export function periodValues(value) {
 export function periodLabel(period) {
   const key = periodValues(period)[0];
   const meta = PERIOD_META[key];
-  return meta ? `${meta.label} · ${meta.range}` : humanize(period);
+  return meta ? `${meta.label}, ${meta.range}` : humanize(period);
 }
 
 export function matchesPeriod(record, selectedPeriod) {
@@ -242,6 +242,20 @@ export function languageBadge(code) {
 export function typeBadge(type) {
   if (!type) return "";
   return `<span class="badge badge--type">${escapeHtml(humanize(type))}</span>`;
+}
+
+// The badge names the kind of item: a portrait, a press clipping, a poster.
+// Two categories say less than the medium does, so there the medium stands.
+const MEDIA_KIND_LABELS = Object.freeze({
+  "document gallery": "Gallery",
+  "film still / publicity card": "Film still or card",
+  "place / context image": "",
+  "audio/video reference": "",
+});
+
+export function mediaKindBadge(item) {
+  const category = item?.category || "";
+  return typeBadge(MEDIA_KIND_LABELS[category] ?? category) || typeBadge(item?.mediaType);
 }
 
 export function scopeBadge(scope) {
@@ -449,7 +463,7 @@ const RIGHTS_LABELS = Object.freeze({
   permission_granted: "Permission granted",
   own_work: "Own work",
   permission_needed_or_fair_use_claimed: "Rights not cleared",
-  external_content_not_rehosted: "External content · not hosted",
+  external_content_not_rehosted: "External content, not hosted",
   copyright_undetermined: "Copyright undetermined",
   restricted: "Restricted use",
   mixed_rights: "Mixed rights",
@@ -921,7 +935,7 @@ export function siteHeaderMarkup(activePage = "") {
         <span class="brand__monogram" aria-hidden="true">BK</span>
         <span class="brand__text">
           <strong>Bronisław Kaper</strong>
-          <small>A source-based archive · 1902–1939</small>
+          <small>A source-based archive, 1902–1939</small>
         </span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
@@ -962,7 +976,7 @@ export function siteFooterMarkup({ address = "", year = "" } = {}) {
       <span>© ${year ? `${year} ` : ""}Bronisław Kaper Research Archive</span>
       <span>Every record names its sources</span>
     </div>
-    <p class="print-citation">Bronisław Kaper research archive · ${escapeHtml(address)}</p>`;
+    <p class="print-citation">Bronisław Kaper research archive, ${escapeHtml(address)}</p>`;
 }
 
 export function mountSiteChrome(activePage) {

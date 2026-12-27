@@ -7040,6 +7040,9 @@
       "M031": {
         "reason": "Replace two excluded duplicate records for the Mein Film review with the single canonical source SRC0086, and represent the gallery honestly as a mixed-rights container while directing users to the item-level statements.",
         "fields": {
+          "title": "Documents from Berlin",
+          "description": "The Berlin address book, concert and radio notices, and a film announcement.",
+          "publicCaption": "The Berlin address book, concert and radio notices, and a film announcement.",
           "sourceIds": [
             "SRC0086"
           ],
@@ -7230,9 +7233,9 @@
       "M030": {
         "reason": "Keep gallery-container audit notes out of the public export, avoid presenting Warsaw as an exclusively pre-1927 location, and include the documented Andrzej Włast portrait and Warsaw Conservatory photograph as relevant historical context.",
         "fields": {
-          "title": "Warsaw — documents and pictures",
-          "description": "Documents and pictures from Kaper’s Warsaw years: his schooling, his first compositions and songs, and later echoes of his work in the Warsaw press.",
-          "publicCaption": "Documents and pictures from Kaper’s Warsaw years: his schooling, his first compositions and songs, and later echoes of his work in the Warsaw press.",
+          "title": "Documents from Warsaw",
+          "description": "Kaper’s schooling, his first compositions and songs, and later echoes of his work in the Warsaw press.",
+          "publicCaption": "Kaper’s schooling, his first compositions and songs, and later echoes of his work in the Warsaw press.",
           "assetPaths": [
             "assets/images/timeline/metryka-kapera-150-u-920.png",
             "assets/images/timeline/biblioteka-UW-1925.jpg",
@@ -7269,6 +7272,9 @@
       "M032": {
         "reason": "Keep gallery-container audit notes and composite-card workflow text out of the public export; remove the duplicate M216 asset while retaining the canonical M195 photograph.",
         "fields": {
+          "title": "Documents from Paris",
+          "description": "A reception for Jan Kiepura in November 1933, with Kaper and Eleonora among the guests, and a trade notice for Une femme au volant.",
+          "publicCaption": "A reception for Jan Kiepura in November 1933, with Kaper and Eleonora among the guests, and a trade notice for Une femme au volant.",
           "assetPaths": [
             "assets/images/historical-context/abenteuer-mfi-19331409.jpg",
             "assets/images/historical-context/kaper-linformateur-de-seine-1934-03-30.jpg",
@@ -7287,6 +7293,7 @@
       "M033": {
         "reason": "Represent the gallery honestly as a mixed-rights container, direct users to item-level statements, and remove the misleading container URL that identified only member M113.",
         "fields": {
+          "title": "Journey to America",
           "rightsStatus": "mixed_rights",
           "rightsNote": "Rights are stated on each item in this gallery, not on the gallery as a whole. Every item in it is public domain, openly licensed or served under the reuse terms of its holding institution.",
           "publicCreditLine": "Credits are given with each item."
@@ -7297,7 +7304,11 @@
       },
       "M034": {
         "reason": "Keep gallery-container audit notes and composite-card workflow text out of the public export; each member medium carries its own public credit, source and rights statement.",
-        "fields": {},
+        "fields": {
+          "title": "Documents from the MGM years",
+          "description": "Papers, press items and pictures from Kaper’s first years at the studio, in the mid-1930s.",
+          "publicCaption": "Papers, press items and pictures from Kaper’s first years at the studio, in the mid-1930s."
+        },
         "removeFields": [
           "rightsNote",
           "publicCreditLine"
@@ -7336,6 +7347,7 @@
       "M035": {
         "reason": "Use filename extensions matching the PNG image data and remove the invalid multi-line externalUrl; the three individual Polona locations remain represented by SRC0053, SRC0054 and SRC0055.",
         "fields": {
+          "title": "Early Polish sheet-music covers",
           "assetPath": "assets/images/historical-context/to-musza.png",
           "assetPaths": [
             "assets/images/historical-context/to-musza.png",

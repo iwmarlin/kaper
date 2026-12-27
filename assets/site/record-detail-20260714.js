@@ -33,10 +33,11 @@ import {
   sourceStatusLabel,
   sourceTypeBadge,
   sourceTypePluralLabel,
+  mediaKindBadge,
   typeBadge,
   updateMeta,
-} from "./core.js?v=f00d1cd2b3";
-import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=f00d1cd2b3";
+} from "./core.js?v=fb55d09fe1";
+import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=fb55d09fe1";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -1149,11 +1150,11 @@ function renderMedia(media, data, indexes) {
       label: "Media gallery",
       heroClass: "record-hero--media",
       compactFactsLabel: "Media details",
-      badges: `${typeBadge(media.mediaType)}${periodBadge(media.periods || media.period)}`,
+      badges: `${mediaKindBadge(media)}${periodBadge(media.periods || media.period)}`,
       facts: `${fact("Images", galleryCount)}${fact("Period", periodValues(media).map(periodLabel).join(", "))}`,
       main: [
         section("About this gallery", publicText(media.publicCaption, media.description)),
-        section(`Gallery · ${galleryCount} images`, gallery, "record-section--gallery"),
+        section(`Gallery (${galleryCount} images)`, gallery, "record-section--gallery"),
         section("Rights and attribution", '<div class="scope-note">Credit, source and rights are given with each image.</div>'),
         section("Related works", entityList(works, "work", (item) => [item.year, item.workType].filter(Boolean).join(" · ")), "", works.length),
         section("Timeline", entityList(events, "event", (item) => item.displayDate || item.dateStart), "", events.length),
@@ -1233,8 +1234,8 @@ function renderMedia(media, data, indexes) {
     label: "Media record",
     heroClass: "record-hero--media",
     compactFactsLabel: "Media details",
-    badges: `${typeBadge(media.mediaType)}${periodBadge(media.periods || media.period)}${mediaRightsBadge(media)}`,
-    facts: `${fact("Category", humanize(media.category))}${fact("Period", periodValues(media).map(periodLabel).join(", "))}${fact("Items", gallery ? media.assetPaths.length : "")}`,
+    badges: `${mediaKindBadge(media)}${periodBadge(media.periods || media.period)}${mediaRightsBadge(media)}`,
+    facts: `${fact("Period", periodValues(media).map(periodLabel).join(", "))}${fact("Items", gallery ? media.assetPaths.length : "")}`,
     main: [
       section("About this item", publicText(context)),
       gallery ? section("Other pages", gallery, "record-section--gallery") : "",
@@ -1944,7 +1945,7 @@ function recordContextMarkup(view, requestedId, requestedType) {
     : `<span>${escapeHtml(sectionLabel)}</span>`;
   const backLink = index
     ? `<a class="record-back-link" href="${escapeHtml(index.file)}" data-record-back-link>
-        <span aria-hidden="true">←</span> <span data-record-back-label>${escapeHtml(index.backLabel)}</span>
+        <span data-record-back-label>${escapeHtml(index.backLabel)}</span>
       </a>`
     : "";
   return `<div class="shell record-context">
@@ -1986,7 +1987,7 @@ export function renderRecordMarkup(view, requestedId, requestedType) {
       ${recordContextMarkup(view, requestedId, requestedType)}
       <div class="shell record-hero__grid">
         <div>
-          <p class="eyebrow">${escapeHtml(view.label)} · <span class="record-id">${escapeHtml(requestedId)}</span></p>
+          <p class="eyebrow">${escapeHtml(view.label)} <span class="record-id">${escapeHtml(requestedId)}</span></p>
           <h1>${view.titleMarkup || escapeHtml(view.title)}</h1>
           <div class="meta-row">${view.badges}</div>
           ${view.heroSupplement || ""}
@@ -2112,7 +2113,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=f00d1cd2b3"),
+      import("./image-derivatives.js?v=fb55d09fe1"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);

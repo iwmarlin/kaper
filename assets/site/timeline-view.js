@@ -1,11 +1,11 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=f00d1cd2b3";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=fb55d09fe1";
 import {
   escapeHtml,
   periodBadge,
   recordUrl,
   renderMediaDisclosure,
   responsiveImage,
-} from "./core.js?v=f00d1cd2b3";
+} from "./core.js?v=fb55d09fe1";
 
 // The timeline page and the build both render the chronology from this module,
 // so the printed first view and the interactive one cannot describe the same
@@ -36,21 +36,21 @@ export function eventGroup(event) {
 const TIMELINE_CHAPTERS = {
   warsaw: {
     number: "01",
-    title: "Warsaw · early years",
+    title: "Warsaw, early years",
     range: "1902–1926",
-    summary: "Schooling · law studies · first compositions and songs",
+    summary: "Schooling, law studies, first compositions and songs",
   },
   european: {
     number: "02",
     title: "European career",
     range: "1926–1934",
-    summary: "Berlin and Paris · recordings · cinema · the route to MGM",
+    summary: "Berlin and Paris, recordings, cinema, the route to MGM",
   },
   hollywood: {
     number: "03",
     title: "Hollywood",
     range: "1935–1939",
-    summary: "MGM · American film and song · echoes in Europe",
+    summary: "MGM, American film and song, screenings in Europe",
   },
 };
 
@@ -118,7 +118,7 @@ function eventCopyMarkup(event, presentation, dates, description, { includeDate 
     ${dates.fullDate ? `<p class="timeline-entry__fulldate">${escapeHtml(dates.fullDate)}</p>` : ""}
     ${event.placeDisplay ? `<p class="timeline-entry__place">${escapeHtml(event.placeDisplay)}</p>` : ""}
     ${description ? `<p class="timeline-entry__summary">${escapeHtml(description)}</p>` : ""}
-    ${presentation === "milestone" ? `<a class="timeline-entry__record-link" href="${recordUrl("event", event.id)}">Open event record <span aria-hidden="true">→</span></a>` : ""}`;
+    ${presentation === "milestone" ? `<a class="timeline-entry__record-link" href="${recordUrl("event", event.id)}">Open event record</a>` : ""}`;
 }
 
 function heroMarkup(hero, heroSources, variant = "compact") {
