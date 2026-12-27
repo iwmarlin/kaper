@@ -108,6 +108,18 @@ class PhoneReadingTests(unittest.TestCase):
         self.assertIn("minZoom: narrow ? 1 : 2", code)
         self.assertIn("zoomSnap: narrow ? 0.25 : 1", code)
 
+    def test_a_milestone_keeps_its_text_out_of_the_picture_column(self) -> None:
+        # Between 441 and 680px the text used to be 104px wide beside an empty field.
+        self.assertNotRegex(
+            self.css,
+            r"\.timeline-entry--milestone \.timeline-entry__(?:copy|media--feature) \{\s*grid-column: 2",
+        )
+        self.assertRegex(
+            self.css,
+            r"\.timeline-entry--milestone\.timeline-entry--has-media \.timeline-entry__body \{\s*"
+            r"grid-template-columns: minmax\(0, 1fr\);",
+        )
+
     def test_every_paged_index_remembers_how_far_it_was_opened(self) -> None:
         for name in ("works", "people", "sources", "gallery"):
             code = (ROOT / f"assets/site/{name}.js").read_text(encoding="utf-8")
