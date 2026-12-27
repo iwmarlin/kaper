@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1057,
+  "count": 1059,
   "records": [
     {
       "id": "SRC0001",
@@ -36387,7 +36387,8 @@
       "contributionIds": [
         "CON-S240-C-P009",
         "CON-S240-L-P003",
-        "CON-S240-LAB-ORG132"
+        "CON-S240-LAB-ORG132",
+        "CON-S240-P-P228"
       ],
       "nameVariantIds": [
         "PNV0011"
@@ -36424,7 +36425,8 @@
         "CON-S241-C-P009",
         "CON-S241-CON-P119",
         "CON-S241-L-P003",
-        "CON-S241-LAB-ORG151"
+        "CON-S241-LAB-ORG151",
+        "CON-S241-P-P228"
       ],
       "nameVariantIds": [
         "PNV0011"
@@ -40181,10 +40183,12 @@
         "CON-S248-C-P077",
         "CON-S248-CON-P119",
         "CON-S248-L-P224",
-        "CON-S248-LAB-ORG151"
+        "CON-S248-LAB-ORG151",
+        "CON-S248-P-P228"
       ],
       "nameVariantIds": [
-        "PNV0091"
+        "PNV0091",
+        "PNV0094"
       ]
     },
     {
@@ -40274,7 +40278,8 @@
         "CON-S253-C-P009",
         "CON-S253-C-P077",
         "CON-S253-L-P226",
-        "CON-S253-LAB-ORG132"
+        "CON-S253-LAB-ORG132",
+        "CON-S253-P-P228"
       ],
       "nameVariantIds": [
         "PNV0092"
@@ -40347,7 +40352,8 @@
         "CON-S254-C-P009",
         "CON-S254-C-P077",
         "CON-S254-L-P226",
-        "CON-S254-LAB-ORG132"
+        "CON-S254-LAB-ORG132",
+        "CON-S254-P-P228"
       ]
     },
     {
@@ -40712,6 +40718,9 @@
       "researchNoteType": "discographic_note",
       "workRelationIds": [
         "REL0243"
+      ],
+      "contributionIds": [
+        "CON-S253-P-P228"
       ]
     },
     {
@@ -40837,7 +40846,10 @@
         "M506"
       ],
       "researchNote": "Stare Melodie links to this transfer and identifies the disc as Columbia DM. 1564.",
-      "researchNoteType": "discographic_note"
+      "researchNoteType": "discographic_note",
+      "contributionIds": [
+        "CON-S248-P-P228"
+      ]
     },
     {
       "id": "SRC1158",
@@ -40990,6 +41002,85 @@
       ],
       "mediaIds": [
         "M511"
+      ]
+    },
+    {
+      "id": "SRC1163",
+      "shortCitation": "Biblioteka Narodowa, Adam Aston (1902–1993)",
+      "fullCitation": "Biblioteka Narodowa. “Aston, Adam (1902–1993).” Authority record a0000002386733.",
+      "researchNote": "The record gives Adolf Loewinsohn as the real name of the baritone and revue singer, and lists Adam Wiński, Jerzy Kierski and Ben-Levi among his other names. The Library of Congress heading “Aston, Adam” (no99080893) belongs to another author.",
+      "researchNoteType": "identity_assessment",
+      "sourceType": "authority_record",
+      "title": "Aston, Adam (1902–1993) — Biblioteka Narodowa authority record",
+      "creator": "Biblioteka Narodowa",
+      "repository": "Biblioteka Narodowa (Deskryptory BN)",
+      "dateRole": "described_item",
+      "dateQualifier": "unknown",
+      "accessDate": "2026-12-27",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1163-biblioteka-narodowa-adam-aston",
+      "personIds": [
+        "P228"
+      ],
+      "nameVariantIds": [
+        "PNV0093",
+        "PNV0094"
+      ],
+      "primaryUrl": "https://dbn.bn.org.pl/descriptor-details/9810584385305606",
+      "authoritySubject": "person",
+      "identityRelation": "same",
+      "organizationIds": [
+        "ORG063"
+      ],
+      "publication": "Deskryptory Biblioteki Narodowej"
+    },
+    {
+      "id": "SRC1164",
+      "shortCitation": "Moskiewskie noce, film programme (Warsaw, c. 1935)",
+      "fullCitation": "Moskiewskie noce. Film programme. Warsaw: Biuro Filmowe “Parlofilm”, [c. 1935]. Illustrated, 23 cm. Biblioteka Publiczna m.st. Warszawy — Biblioteka Główna Województwa Mazowieckiego, call no. Szt. DŻS 29; oai:mbc.cyfrowemazowsze.pl:273. Mazowiecka Biblioteka Cyfrowa.",
+      "sourceType": "visual_document",
+      "title": "Moskiewskie noce — film programme",
+      "creator": "Biuro Filmowe “Parlofilm”",
+      "repository": "Mazowiecka Biblioteka Cyfrowa; Biblioteka Publiczna m.st. Warszawy — Biblioteka Główna Województwa Mazowieckiego",
+      "publication": "Biuro Filmowe “Parlofilm”",
+      "date": "1935",
+      "dateRole": "publication",
+      "dateQualifier": "approximate",
+      "dateDisplay": "[c. 1935]",
+      "accessDate": "2026-12-27",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1164-moskiewskie-noce-film-programme",
+      "organizationIds": [
+        "ORG111",
+        "ORG188"
+      ],
+      "mediaIds": [
+        "M513"
+      ],
+      "workIds": [
+        "W-F031"
+      ],
+      "personIds": [
+        "P001",
+        "P009",
+        "P077"
+      ],
+      "titleVariantIds": [
+        "TV0328"
+      ],
+      "primaryUrl": "https://mbc.cyfrowemazowsze.pl/dlibra/publication/edition/273",
+      "researchNote": "The programme credits the music to “Kaper-Jurmanne”. It also names Alfred Rode’s orchestra and the choirs of Dmitrievitch. It is undated. A pencil note on the cover reads “1935/36”, and Polish records of songs from the film came out in 1935.",
+      "researchNoteType": "evidence_note",
+      "filmIds": [
+        "F031"
+      ],
+      "contributionIds": [
+        "CON-F031-C-P009",
+        "CON-F031-C-P077",
+        "CON-F031-D-P001",
+        "CON-F031-PC-ORG023"
       ]
     }
   ],
