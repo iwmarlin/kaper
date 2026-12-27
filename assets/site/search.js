@@ -1,4 +1,4 @@
-import { dateRoleLabel } from "./catalogue-results.js?v=dd8d8c85a1";
+import { dateRoleLabel } from "./catalogue-results.js?v=6a1d3d675f";
 import {
   escapeHtml,
   indexText,
@@ -6,7 +6,7 @@ import {
   normalizeSearch,
   periodValues,
   sourceTypeLabel,
-} from "./core.js?v=dd8d8c85a1";
+} from "./core.js?v=6a1d3d675f";
 
 /* What a list can be searched by. The fields are declared in one place because
    an empty list also looks in the other four, and must count there exactly what

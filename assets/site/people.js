@@ -1,4 +1,4 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=dd8d8c85a1";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=6a1d3d675f";
 import {
   compareText,
   debounce,
@@ -11,18 +11,18 @@ import {
   PERIOD_ORDER,
   PERSON_FUNCTION_ORDER,
   renderError,
-} from "./core.js?v=dd8d8c85a1";
-import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=dd8d8c85a1";
+} from "./core.js?v=6a1d3d675f";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=6a1d3d675f";
 import {
   LIST_SEARCH_TEXT,
   readQuery,
   showCorrection,
   suggestOtherLists,
-} from "./search.js?v=dd8d8c85a1";
+} from "./search.js?v=6a1d3d675f";
 import {
   registerCatalogueImageDerivatives,
   renderPersonIndexRow,
-} from "./catalogue-results.js?v=dd8d8c85a1";
+} from "./catalogue-results.js?v=6a1d3d675f";
 
 registerCatalogueImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("people");
@@ -43,7 +43,7 @@ const advancedFilters = document.querySelector("#person-filter-options");
 const activeFilters = document.querySelector("#person-active-filters");
 const filterCount = document.querySelector("#person-filter-count");
 const filterOptions = [
-  { key: "role", label: "Function", defaultValue: "" },
+  { key: "role", label: "Documented as", defaultValue: "" },
   { key: "period", label: "Period", defaultValue: "" },
   { key: "sort", label: "Sort", defaultValue: "name" },
 ];
