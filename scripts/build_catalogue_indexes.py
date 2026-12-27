@@ -213,6 +213,7 @@ def person_functions(person: dict, contributions: dict[str, dict]) -> list[str]:
 # photographs that spot shows somebody else, or cuts the sitter's face.
 PORTRAIT_POSITIONS = {
     "M253": "center 0%",  # Georg Jacoby, full length
+    "M315": "50% 0%",  # Lucien Jean Boyer, full length, head at the top edge
     "M444": "0% 22%",  # Sidney Clare, on the left
     "M447": "100% 22%",  # Pete Wendling, on the right
     "M448": "0% 22%",  # Harry Richman, on the left

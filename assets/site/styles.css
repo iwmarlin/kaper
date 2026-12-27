@@ -17,7 +17,7 @@
    continuous axis they are real. */
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display.woff2?v=81a2cb0fd7") format("woff2");
+  src: url("../fonts/kaper-display.woff2?v=f00d1cd2b3") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display-italic.woff2?v=81a2cb0fd7") format("woff2");
+  src: url("../fonts/kaper-display-italic.woff2?v=f00d1cd2b3") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans.woff2?v=81a2cb0fd7") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=f00d1cd2b3") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans-italic.woff2?v=81a2cb0fd7") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=f00d1cd2b3") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -1423,7 +1423,7 @@ main {
   grid-template-columns: 5.5rem minmax(0, 1fr) 8rem;
   align-items: center;
   gap: 1rem;
-  padding: 0.85rem 1rem;
+  padding: 0 1rem 0 0;
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
   background: rgba(255, 255, 255, 0.72);
@@ -1435,14 +1435,25 @@ main {
   background: var(--surface);
 }
 
+/* The year stands in a field of its own, tinted with the period, so that a
+   change of period shows while the list is being scrolled. The inner radius is
+   the card's less its border. */
 .work-row__year {
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+  border-right: 1px solid var(--period-line, var(--line));
+  border-radius: calc(var(--radius-sm) - 1px) 0 0 calc(var(--radius-sm) - 1px);
+  background: var(--period-tint, var(--paper-deep));
   color: var(--period, var(--ink-soft));
   font-family: var(--display);
   font-size: var(--fs-11);
+  text-align: center;
 }
 
 .work-row__identity {
   min-width: 0;
+  padding: 0.85rem 0;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -1469,9 +1480,12 @@ main {
   content: "";
 }
 
+/* Set against the right-hand edge, as in the list of people. */
 .work-row__period {
+  justify-self: end;
   color: var(--ink-soft);
   font-size: var(--fs-5);
+  text-align: end;
 }
 
 .work-row .meta-row {
@@ -1511,7 +1525,7 @@ main {
      wider rail keeps the complete three-period sequence on one line at normal
      desktop widths; wrapping below is the safety net for zoom and long future
      labels. */
-  grid-template-columns: 3rem minmax(0, 1fr) 15rem;
+  grid-template-columns: 3rem minmax(0, 1fr) 17.5rem;
   align-items: center;
   gap: 1rem;
   padding: 0.8rem 1rem;
@@ -1647,11 +1661,13 @@ main {
   gap: 0.22rem;
 }
 
+/* One period badge for both lists, the same size as the badges beside it. */
+.work-row__period .badge,
 .person-row__period .badge {
-  padding: 0.18rem 0.3rem;
+  padding: 0.2rem 0.48rem;
   font-size: var(--fs-label);
-  font-weight: 680;
-  letter-spacing: 0.035em;
+  font-weight: 620;
+  letter-spacing: 0.045em;
   white-space: nowrap;
 }
 
@@ -5013,12 +5029,13 @@ button.record-gallery__image {
   /* The year is set in the colour of its period, so the period has to be named
      here too. It takes the free end of the line that already holds the type. */
   .work-row {
-    grid-template-columns: 3.7rem minmax(0, auto) minmax(0, 1fr);
+    grid-template-columns: 4.9rem minmax(0, auto) minmax(0, 1fr);
     gap: 0.34rem 0;
   }
 
   .work-row__year {
     grid-row: 1 / span 3;
+    margin-right: 0.8rem;
   }
 
   .work-row__identity {
@@ -5028,6 +5045,7 @@ button.record-gallery__image {
   .work-row h2 {
     grid-column: 2 / -1;
     grid-row: 1;
+    padding-top: 0.85rem;
   }
 
   .work-row__credits {
@@ -5038,19 +5056,16 @@ button.record-gallery__image {
   .work-row .meta-row {
     grid-column: 2;
     grid-row: 3;
+    padding-bottom: 0.85rem;
   }
 
   .work-row__period {
     grid-column: 3;
     grid-row: 3;
+    justify-self: start;
     margin-left: 0.28rem;
-  }
-
-  .work-row__period .badge {
-    padding: 0.2rem 0.48rem;
-    font-size: var(--fs-label);
-    font-weight: 620;
-    letter-spacing: 0.045em;
+    padding-bottom: 0.85rem;
+    text-align: start;
   }
 
   .person-row {
@@ -5235,6 +5250,10 @@ button.record-gallery__image {
   .work-row .meta-row,
   .work-row__period {
     grid-column: 2 / -1;
+  }
+
+  .work-row .meta-row {
+    padding-bottom: 0;
   }
 
   .work-row__period {
