@@ -217,7 +217,7 @@ class CompactCatalogueIndexTests(unittest.TestCase):
         self.assertIsNotNone(context)
         self.assertIsNotNone(periods)
         self.assertIn(
-            "grid-template-columns: 3rem minmax(0, 1fr) 15rem",
+            "grid-template-columns: 3rem minmax(0, 1fr) 17.5rem",
             person_row.group(1),
         )
         self.assertIn("width: 100%", context.group(1))

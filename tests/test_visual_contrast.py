@@ -116,6 +116,10 @@ class PeriodColourTests(unittest.TestCase):
             if selector.split("{")[-1].strip() == ".work-row__period":
                 self.assertNotIn("display: none", body)
 
+    def test_works_and_people_share_one_period_badge(self):
+        css = STYLES.read_text(encoding="utf-8")
+        self.assertRegex(css, r"\.work-row__period \.badge,\n\.person-row__period \.badge \{")
+
     def test_nothing_else_is_set_in_a_period_colour(self):
         css = STYLES.read_text(encoding="utf-8") + (ROOT / "assets/site/home.css").read_text(encoding="utf-8")
         for selector, body in rules(css):
