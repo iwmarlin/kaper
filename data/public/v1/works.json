@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 315,
+  "count": 314,
   "records": [
     {
       "id": "W-F001",
@@ -762,9 +762,7 @@
       "sourceIds": [
         "SRC0166",
         "SRC0516",
-        "SRC0528",
-        "SRC0532",
-        "SRC0624"
+        "SRC0528"
       ],
       "mediaIds": [
         "M151"
@@ -780,9 +778,6 @@
       ],
       "organizationIds": [
         "ORG011"
-      ],
-      "relationIds": [
-        "REL0196"
       ],
       "filmIds": [
         "F015"
@@ -2734,43 +2729,6 @@
         "hollywood"
       ],
       "sortTitle": "Balalaika"
-    },
-    {
-      "id": "W-F056",
-      "title": "Coup de feu à l’aube",
-      "slug": "coup-de-feu-a-laube",
-      "sortTitle": "Coup de feu à l’aube",
-      "workType": "Film",
-      "year": 1932,
-      "period": "european",
-      "certainty": "confirmed",
-      "publicNote": "French-language version of Schuß im Morgengrauen, directed by Serge de Poligny and released in France in 1932.",
-      "publicScope": "standalone_page",
-      "sourceIds": [
-        "SRC0532",
-        "SRC0624"
-      ],
-      "contributionIds": [
-        "CON-F056-D-P124",
-        "CON-F056-PC-ORG011",
-        "CON-F056-PC-ORG109"
-      ],
-      "personIds": [
-        "P124"
-      ],
-      "organizationIds": [
-        "ORG011",
-        "ORG109"
-      ],
-      "relationIds": [
-        "REL0196"
-      ],
-      "filmIds": [
-        "F056"
-      ],
-      "periods": [
-        "european"
-      ]
     },
     {
       "id": "W-O001",
@@ -12610,18 +12568,21 @@
       "workType": "Song",
       "year": 1937,
       "period": "hollywood",
-      "certainty": "probable",
+      "certainty": "confirmed",
       "publicScope": "standalone_page",
       "contributionIds": [
         "CON-S218-C-P009",
         "CON-S218-C-P077",
         "CON-S218-L-P175",
-        "CON-S218-LAB-ORG132"
+        "CON-S218-LAB-ORG132",
+        "CON-S218-L-P223",
+        "CON-S218-LAB-ORG150"
       ],
       "personIds": [
         "P009",
         "P077",
-        "P175"
+        "P175",
+        "P223"
       ],
       "songIds": [
         "S218"
@@ -12633,10 +12594,12 @@
         "M393"
       ],
       "sourceIds": [
+        "SRC1135",
         "SRC0759"
       ],
       "organizationIds": [
-        "ORG132"
+        "ORG132",
+        "ORG150"
       ],
       "relationIds": [
         "REL0202"

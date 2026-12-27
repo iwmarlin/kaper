@@ -39,12 +39,11 @@ AUTHORITY_EXTRA_ORGANIZATIONS = {
 }
 
 # Authority records do not all make the same assertion.  Most describe the
-# accepted identity of a Person, but one describes a Work, one records only a
-# candidate identification and one controls a pseudonym separately.  Keeping
+# accepted identity of a Person, but some record only a candidate
+# identification and one controls a pseudonym separately.  Keeping
 # this distinction in the Source record lets the exporter, validator and UI
 # follow the evidence instead of relying on hidden ID exceptions.
 AUTHORITY_SOURCE_SEMANTICS = {
-    "SRC0532": ("work", None),
     "SRC0632": ("person", "candidate"),
     "SRC0686": ("person", "alternate"),
     # The heading is for the printed name, and the Library of Congress does not
@@ -67,20 +66,6 @@ AUTHORITY_SUBJECTS = set(AUTHORITY_SUBJECT_LINK_FIELDS)
 IDENTITY_RELATIONS = {"same", "alternate", "candidate"}
 
 AUTHORITY_FIELDS: dict[str, dict[str, Any]] = {
-    "SRC0532": {
-        "shortCitation": "BnF, “Coup de feu à l’aube (film),” FRBNF14664260",
-        "fullCitation": (
-            "Bibliothèque nationale de France. “Coup de feu à l’aube (film).” "
-            "Notice de titre conventionnel, FRBNF14664260, "
-            "ark:/12148/cb14664260c."
-        ),
-        "researchNote": (
-            "The record identifies the film as a French-German production directed "
-            "by Serge de Poligny, filmed in 1932 and released in France on 17 "
-            "August 1932."
-        ),
-        "researchNoteType": "evidence_note",
-    },
     "SRC0548": {
         "shortCitation": "GND, “Gilbert, Robert,” 128793481",
         "fullCitation": (

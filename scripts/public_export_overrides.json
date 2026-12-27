@@ -9558,27 +9558,29 @@
           "evidenceContext": [
             "online_recording"
           ],
-          "scopeNote": "Named by the uploader. The label is not shown. The Biblioteka Narodowa lists a Polish “San Francisco” only on Odeon, with words by Zenon Friedwald, and has no Syrena issue. There may have been two Polish texts."
+          "scopeNote": "Named by the uploader. The label is not shown. The Biblioteka Narodowa has no Syrena issue and gives Zenon Friedwald as the author of the words on Odeon. There may have been two Polish texts."
         }
       },
       "CON-S218-C-P077": {
         "reason": "Separate consulted score imprints and uploader-supplied recording claims from verified label evidence.",
         "fields": {
-          "certainty": "probable",
+          "certainty": "confirmed",
           "evidenceContext": [
+            "online_catalogue",
             "online_recording"
           ],
-          "scopeNote": "Named by the uploader. The label is not shown."
+          "scopeNote": "Named on the Odeon disc, as catalogued by the Biblioteka Narodowa. The uploader of the Syrena Record disc gives the same names."
         }
       },
       "CON-S218-C-P009": {
         "reason": "Separate consulted score imprints and uploader-supplied recording claims from verified label evidence.",
         "fields": {
-          "certainty": "probable",
+          "certainty": "confirmed",
           "evidenceContext": [
+            "online_catalogue",
             "online_recording"
           ],
-          "scopeNote": "Named by the uploader. The label is not shown."
+          "scopeNote": "Named on the Odeon disc, as catalogued by the Biblioteka Narodowa. The uploader of the Syrena Record disc gives the same names."
         }
       },
       "CON-S009-LAB-ORG126": {

@@ -56,13 +56,21 @@ class DigitalAuthorshipRoleScopeTests(unittest.TestCase):
             self.assertEqual(self.overrides["records"]["Contributions"][cid]["fields"]["scopeNote"], c["scopeNote"])
 
     def test_polish_upload_attributions_remain_probable(self):
-        for cid in ("CON-S218-C-P009", "CON-S218-C-P077", "CON-S218-L-P175"):
+        for cid in ("CON-S218-L-P175",):
             c = self.credits[cid]
             self.assertEqual(c["evidenceContext"], ["online_recording"])
             self.assertEqual(c["certainty"], "probable")
             self.assertEqual(c["sourceIds"], ["SRC0759"])
             self.assertIn(cid, self.sources["SRC0759"]["contributionIds"])
             self.assertEqual(self.overrides["records"]["Contributions"][cid]["fields"]["evidenceContext"], c["evidenceContext"])
+
+    def test_polish_san_francisco_rests_on_the_national_library(self):
+        # The Odeon disc catalogued by the Biblioteka Narodowa names Kaper, Jurmann and Friedwald.
+        for cid in ("CON-S218-C-P009", "CON-S218-C-P077", "CON-S218-L-P223"):
+            c = self.credits[cid]
+            self.assertEqual(c["certainty"], "confirmed")
+            self.assertIn("SRC1135", c["sourceIds"])
+            self.assertIn(cid, self.sources["SRC1135"]["contributionIds"])
 
 
 if __name__ == "__main__":

@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 217,
+  "count": 216,
   "records": [
     {
       "id": "REL0001",
@@ -3263,25 +3263,6 @@
       ]
     },
     {
-      "id": "REL0196",
-      "relationType": "language_version_of",
-      "targetWorkTitle": "Schuß im Morgengrauen",
-      "targetTitleAsSource": "Schuß im Morgengrauen",
-      "direction": "source_to_target",
-      "publicNote": "“Coup de feu à l’aube” is the French version of “Schuß im Morgengrauen”.",
-      "certainty": "confirmed",
-      "sourceWorkIds": [
-        "W-F056"
-      ],
-      "targetWorkIds": [
-        "W-F015"
-      ],
-      "sourceIds": [
-        "SRC0532",
-        "SRC0624"
-      ]
-    },
-    {
       "id": "REL0197",
       "relationType": "language_version_of",
       "targetWorkTitle": "Ninon, lach mir einmal zu",
@@ -3390,8 +3371,8 @@
       "relationType": "language_version_of",
       "targetWorkTitle": "San Francisco",
       "direction": "source_to_target",
-      "publicNote": "This Polish version, with words by Emanuel Schlechter, is known from a YouTube transfer of a Syrena Record disc said to be from 1937. The Biblioteka Narodowa lists only a Polish version on Odeon, with words by Zenon Friedwald. The attribution is therefore probable until the Syrena disc is seen.",
-      "certainty": "probable",
+      "publicNote": "Albert Harris recorded this Polish version for Odeon in Warsaw between 1936 and 1938, with words by Zenon Friedwald. A Syrena Record disc, said to be from 1937, is known only from a YouTube transfer. The uploader credits its words to Emanuel Schlechter.",
+      "certainty": "confirmed",
       "sourceWorkIds": [
         "W-S218"
       ],
@@ -3399,6 +3380,7 @@
         "W-S130"
       ],
       "sourceIds": [
+        "SRC1135",
         "SRC0759"
       ]
     },

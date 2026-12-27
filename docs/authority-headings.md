@@ -11,7 +11,7 @@ qualifier. `Kiepura, Jan, 1902-1966` is recorded as `Kiepura, Jan`; life dates
 live in `birthYear` and `deathYear`, where they can be queried.
 
 Keep the inverted form, the punctuation and the diacritics of the register.
-Particles follow the register: BnF gives `Poligny, Serge de`, and that is what
+Particles follow the register: LCNAF gives `Badet, André de`, and that is what
 the field holds.
 
 Only the dates are stripped, because only the dates are held elsewhere. Every

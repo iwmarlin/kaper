@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 243,
+  "count": 241,
   "records": [
     {
       "id": "ORG001",
@@ -448,7 +448,6 @@
         "SRC0124",
         "SRC0134",
         "SRC0528",
-        "SRC0532",
         "SRC0703",
         "SRC0945"
       ],
@@ -463,16 +462,14 @@
         "CON-F012-PC-ORG011",
         "CON-F015-PC-ORG011",
         "CON-F023-CB-ORG011",
-        "CON-F024-PC-ORG011",
-        "CON-F056-PC-ORG011"
+        "CON-F024-PC-ORG011"
       ],
       "workIds": [
         "W-F009",
         "W-F012",
         "W-F015",
         "W-F023",
-        "W-F024",
-        "W-F056"
+        "W-F024"
       ],
       "authorities": [
         {
@@ -2434,7 +2431,6 @@
         "SRC0500",
         "SRC0504",
         "SRC0525",
-        "SRC0532",
         "SRC0536",
         "SRC0549",
         "SRC0588",
@@ -2457,7 +2453,6 @@
         "SRC0830",
         "SRC0831",
         "SRC0832",
-        "SRC0833",
         "SRC0856",
         "SRC0857",
         "SRC0879",
@@ -2522,7 +2517,8 @@
         "SRC0964",
         "SRC0971",
         "SRC0972",
-        "SRC1006"
+        "SRC1006",
+        "SRC1135"
       ],
       "authorizedNameSource": "LCNAF",
       "authorities": [
@@ -4570,33 +4566,6 @@
       ]
     },
     {
-      "id": "ORG109",
-      "displayName": "Alliance Cinématographique Européenne (A.C.E.)",
-      "authorizedName": "Alliance cinématographique européenne",
-      "types": [
-        "film_studio"
-      ],
-      "country": "France",
-      "slug": "alliance-cinematographique-europeenne-ace",
-      "nameVariants": "A.C.E.; ACE; L’Alliance Cinématographique Européenne",
-      "authorizedNameSource": "LCNAF",
-      "sourceIds": [
-        "SRC0532"
-      ],
-      "contributionIds": [
-        "CON-F056-PC-ORG109"
-      ],
-      "workIds": [
-        "W-F056"
-      ],
-      "authorities": [
-        {
-          "scheme": "lcnaf",
-          "url": "https://id.loc.gov/authorities/names/no2013104836"
-        }
-      ]
-    },
-    {
       "id": "ORG110",
       "displayName": "European Film Fund",
       "authorizedName": "European Film Fund",
@@ -4737,7 +4706,8 @@
       "country": "Poland",
       "publicNote": "Warsaw record company named by the Biblioteka Narodowa for Odeon O.236842. It was a separate company from Carl Lindström AG, which owned the Odeon label in Germany.",
       "sourceIds": [
-        "SRC0633"
+        "SRC0633",
+        "SRC1135"
       ],
       "workIds": [
         "W-S214",
@@ -5936,7 +5906,8 @@
         "SRC0761",
         "SRC0790",
         "SRC0881",
-        "SRC0735"
+        "SRC0735",
+        "SRC1135"
       ],
       "workIds": [
         "W-S009",
@@ -5951,7 +5922,8 @@
         "W-S214",
         "W-S215",
         "W-S074",
-        "W-S246"
+        "W-S246",
+        "W-S218"
       ],
       "contributionIds": [
         "CON-S009-LAB-ORG150",
@@ -5966,7 +5938,8 @@
         "CON-S082-LAB-ORG128",
         "CON-S214-LAB-ORG128",
         "CON-S215-LAB-ORG128",
-        "CON-S246-LAB-ORG150"
+        "CON-S246-LAB-ORG150",
+        "CON-S218-LAB-ORG150"
       ],
       "parentOrganizationIds": [
         "ORG128"
@@ -7313,29 +7286,6 @@
       ],
       "sourceIds": [
         "SRC0895"
-      ]
-    },
-    {
-      "id": "ORG199",
-      "displayName": "Thomas Sessler Verlag",
-      "authorizedName": "Thomas-Sessler-Verlag (Wien)",
-      "types": [
-        "publisher"
-      ],
-      "city": [
-        "Vienna"
-      ],
-      "country": "Austria",
-      "slug": "thomas-sessler-verlag",
-      "authorizedNameSource": "GND",
-      "authorities": [
-        {
-          "scheme": "gnd",
-          "url": "https://d-nb.info/gnd/16049876-4"
-        }
-      ],
-      "sourceIds": [
-        "SRC0624"
       ]
     },
     {

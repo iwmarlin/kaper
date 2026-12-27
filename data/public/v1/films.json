@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 56,
+  "count": 55,
   "records": [
     {
       "id": "F001",
@@ -372,7 +372,7 @@
       "year": 1932,
       "period": "european",
       "creditType": "composer",
-      "attributionNote": "Only IMDb names Kaper as composer. No other source for the film or its French version confirms it, so the credit is marked as probable.",
+      "attributionNote": "Only IMDb names Kaper as composer. No other source for the film confirms it, so the credit is marked as probable.",
       "certainty": "probable",
       "workIds": [
         "W-F015"
@@ -380,9 +380,7 @@
       "sourceIds": [
         "SRC0166",
         "SRC0516",
-        "SRC0528",
-        "SRC0532",
-        "SRC0624"
+        "SRC0528"
       ],
       "periods": [
         "european"
@@ -1322,27 +1320,6 @@
       ],
       "periods": [
         "hollywood"
-      ]
-    },
-    {
-      "id": "F056",
-      "title": "Coup de feu à l’aube",
-      "slug": "coup-de-feu-a-laube",
-      "sortTitle": "Coup de feu à l’aube",
-      "year": 1932,
-      "period": "european",
-      "attributionNote": "No source names Kaper as composer of this French version or says that his music was used again in it.",
-      "publicNote": "French-language version of Schuß im Morgengrauen, directed by Serge de Poligny and released in France in 1932.",
-      "certainty": "confirmed",
-      "workIds": [
-        "W-F056"
-      ],
-      "sourceIds": [
-        "SRC0532",
-        "SRC0624"
-      ],
-      "periods": [
-        "european"
       ]
     },
     {

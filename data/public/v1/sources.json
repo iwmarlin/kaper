@@ -19633,54 +19633,6 @@
       ]
     },
     {
-      "id": "SRC0532",
-      "shortCitation": "BnF, “Coup de feu à l’aube (film),” FRBNF14664260",
-      "fullCitation": "Bibliothèque nationale de France. “Coup de feu à l’aube (film).” Notice de titre conventionnel, FRBNF14664260, ark:/12148/cb14664260c.",
-      "sourceType": "authority_record",
-      "title": "Coup de feu à l’aube",
-      "creator": "Bibliothèque nationale de France",
-      "repository": "Bibliothèque nationale de France (BnF)",
-      "publication": "Catalogue général de la BnF",
-      "date": "1932",
-      "dateRole": "described_item",
-      "dateQualifier": "confirmed",
-      "accessDate": "2026-08-01",
-      "reliability": "high",
-      "sourceStatus": "verified",
-      "slug": "src0532-bnf-coup-de-feu-a-laube-film-1932",
-      "organizationIds": [
-        "ORG011",
-        "ORG062",
-        "ORG109"
-      ],
-      "workIds": [
-        "W-F015",
-        "W-F056"
-      ],
-      "filmIds": [
-        "F015",
-        "F056"
-      ],
-      "workRelationIds": [
-        "REL0196"
-      ],
-      "contributionIds": [
-        "CON-F056-D-P124",
-        "CON-F056-PC-ORG011",
-        "CON-F056-PC-ORG109"
-      ],
-      "primaryUrl": "https://catalogue.bnf.fr/ark:/12148/cb14664260c",
-      "identifiers": [
-        {
-          "scheme": "ark",
-          "value": "ark:/12148/cb14664260c"
-        }
-      ],
-      "researchNote": "The record identifies the film as a French-German production directed by Serge de Poligny, filmed in 1932 and released in France on 17 August 1932.",
-      "researchNoteType": "evidence_note",
-      "authoritySubject": "work"
-    },
-    {
       "id": "SRC0533",
       "shortCitation": "Wikipedia (DE), “Kind, ich freu’ mich auf Dein Kommen”",
       "fullCitation": "“Kind, ich freu’ mich auf Dein Kommen.” Wikipedia, die freie Enzyklopädie.",
@@ -22436,39 +22388,6 @@
       "organizationIds": [],
       "authoritySubject": "person",
       "identityRelation": "same"
-    },
-    {
-      "id": "SRC0624",
-      "shortCitation": "Thomas Sessler Verlag, remake-rights title list: Schuß im Morgengrauen = Coup de feu à l’aube",
-      "fullCitation": "Thomas Sessler Verlag. “Filmtitelliste Remakerechte.” Remake-rights film-title catalogue.",
-      "researchNote": "The alphabetical rights catalogue identifies “Schuß im Morgengrauen” and “Coup de feu à l’aube” as corresponding titles.",
-      "researchNoteType": "evidence_note",
-      "sourceType": "copyright_catalogue",
-      "title": "Filmtitelliste Remakerechte",
-      "creator": "Thomas Sessler Verlag",
-      "repository": "Thomas Sessler Verlag",
-      "publication": "Remake-rights film-title catalogue",
-      "dateRole": "described_item",
-      "dateQualifier": "unknown",
-      "accessDate": "2026-08-01",
-      "reliability": "high",
-      "sourceStatus": "verified",
-      "slug": "src0624-sessler-remake-rights-schuss-coup-de-feu",
-      "workIds": [
-        "W-F015",
-        "W-F056"
-      ],
-      "filmIds": [
-        "F015",
-        "F056"
-      ],
-      "workRelationIds": [
-        "REL0196"
-      ],
-      "primaryUrl": "https://sesslerverlag.at/fileadmin/user_upload/news/Filmkataloge/Remakerechte_Filmliste_nach_Titel.pdf",
-      "organizationIds": [
-        "ORG199"
-      ]
     },
     {
       "id": "SRC0625",
@@ -29878,35 +29797,6 @@
         }
       ],
       "researchNote": "Péguy welcomes the French film decree. For him the cinema is an art but above all a force, and France should regain the rank it has lost. He mentions his film Paris-New-York-Paris. No photographer is credited.",
-      "researchNoteType": "object_context"
-    },
-    {
-      "id": "SRC0833",
-      "shortCitation": "“Retour des Baléares” — Pour vous",
-      "fullCitation": "“Retour des Baléares. A bord du navire: Bourdelle, le metteur en scène Serge de Poligny et Jean Gabin.” Photograph. Pour vous: l’hebdomadaire du cinéma (Paris), 9 March 1933, p. 7. Bibliothèque nationale de France / RetroNews.",
-      "sourceType": "press_item",
-      "title": "Retour des Baléares",
-      "creator": "Photographer unidentified",
-      "repository": "Bibliothèque nationale de France / RetroNews",
-      "publication": "Pour vous",
-      "date": "1933-03-09",
-      "dateRole": "publication",
-      "dateQualifier": "confirmed",
-      "accessDate": "2026-08-25",
-      "reliability": "high",
-      "sourceStatus": "verified",
-      "slug": "src0833-pour-vous-serge-de-poligny-1933",
-      "personIds": [
-        "P124"
-      ],
-      "mediaIds": [
-        "M436"
-      ],
-      "organizationIds": [
-        "ORG062"
-      ],
-      "primaryUrl": "https://www.retronews.fr/journal/pour-vous/09-mars-1933/7/394cee7f-0c67-4ab0-9307-25ee1c3304dd",
-      "researchNote": "The caption names the three men but no film. In 1933 de Poligny directed L’Étoile de Valencia for Ufa, with Thomy Bourdelle and Jean Gabin, a story that begins in a cabaret in Palma. The photograph probably shows the unit returning from its locations. No photographer is credited.",
       "researchNoteType": "object_context"
     },
     {
@@ -39490,9 +39380,9 @@
       "creator": "Scala Jazzorkester; Olle Thalén",
       "repository": "Kungliga biblioteket / Svensk mediedatabas",
       "publication": "Scala",
-      "date": "1937-04-23",
       "dateRole": "recording",
       "dateQualifier": "confirmed",
+      "date": "1937-04-23",
       "slug": "src1115-smdb-scala-62-nar-1937",
       "organizationIds": [
         "ORG248"
@@ -39528,9 +39418,9 @@
       "creator": "Kungliga biblioteket",
       "repository": "Kungliga biblioteket / LIBRIS",
       "publication": "LIBRIS",
-      "date": "2007-02-26",
       "dateRole": "record_creation",
       "dateQualifier": "confirmed",
+      "date": "2007-02-26",
       "slug": "src1116-libris-authority-lennart-reuterskiold",
       "organizationIds": [
         "ORG248"
@@ -39590,14 +39480,14 @@
       "title": "I kärlekens rike — Scala 53",
       "creator": "Sven-Olof Sandberg",
       "publication": "Scala",
+      "dateRole": "recording",
+      "dateQualifier": "confirmed",
       "date": "1937-02-05",
       "slug": "src1118-smdb-scala-53-i-karlekens-rike-1937",
       "primaryUrl": "https://smdb.kb.se/catalog/id/000087892",
       "researchNote": "The catalogue transcribes the credit as “Jurman Kaper -- S. O. Sandberg”. It names the orchestra as that of Einar Groth and the arranger as Hanns Bingang, and lists reissues on Scala 1001 and on the Danish labels Corona, Helofon and Tono.",
       "sourceType": "sound_recording_catalogue",
       "repository": "Kungliga biblioteket / Svensk mediedatabas",
-      "dateRole": "recording",
-      "dateQualifier": "confirmed",
       "researchNoteType": "discographic_note",
       "accessDate": "2026-12-25",
       "sourceStatus": "verified",
@@ -39628,6 +39518,8 @@
       "title": "Nu är vi på gott humör — Odeon D 2438",
       "creator": "Odeonorkestern; Fyrväpplingen",
       "publication": "Odeon",
+      "dateRole": "recording",
+      "dateQualifier": "confirmed",
       "date": "1932-09-08",
       "slug": "src1119-smdb-odeon-d-2438-nu-ar-vi-pa-gott-humor-1932",
       "primaryUrl": "https://smdb.kb.se/catalog/id/000100434",
@@ -39637,8 +39529,6 @@
       ],
       "sourceType": "sound_recording_catalogue",
       "repository": "Kungliga biblioteket / Svensk mediedatabas",
-      "dateRole": "recording",
-      "dateQualifier": "confirmed",
       "researchNoteType": "discographic_note",
       "accessDate": "2026-12-25",
       "sourceStatus": "verified",
@@ -39672,9 +39562,9 @@
       "creator": "Kungliga biblioteket",
       "repository": "Kungliga biblioteket / LIBRIS",
       "publication": "LIBRIS",
-      "date": "2002-12-18",
       "dateRole": "record_creation",
       "dateQualifier": "confirmed",
+      "date": "2002-12-18",
       "slug": "src1120-libris-authority-sven-olof-sandberg",
       "personIds": [
         "P220"
@@ -39700,9 +39590,9 @@
       "creator": "Kungliga biblioteket",
       "repository": "Kungliga biblioteket / LIBRIS",
       "publication": "LIBRIS",
-      "date": "2010-08-26",
       "dateRole": "record_creation",
       "dateQualifier": "confirmed",
+      "date": "2010-08-26",
       "slug": "src1121-libris-authority-georg-eliasson",
       "personIds": [
         "P222"
@@ -39731,9 +39621,9 @@
       "creator": "Kungliga biblioteket",
       "repository": "Kungliga biblioteket / LIBRIS",
       "publication": "LIBRIS",
-      "date": "2001-12-12",
       "dateRole": "record_creation",
       "dateQualifier": "confirmed",
+      "date": "2001-12-12",
       "slug": "src1122-libris-authority-nils-perne",
       "personIds": [
         "P221"
@@ -39794,6 +39684,7 @@
       "date": "1945",
       "dateRole": "creation",
       "dateQualifier": "approximate",
+      "dateDisplay": "about 1945",
       "accessDate": "2026-12-25",
       "reliability": "medium",
       "sourceStatus": "verified",
@@ -39808,7 +39699,6 @@
       "organizationIds": [
         "ORG090"
       ],
-      "dateDisplay": "about 1945",
       "researchNote": "The file page gives as its source record 001470175 of Svensk mediedatabas, the 1974 record Operaminnen.",
       "researchNoteType": "evidence_note"
     },
@@ -39843,6 +39733,7 @@
       "id": "SRC1126",
       "sourceType": "press_item",
       "repository": "Internet Archive",
+      "date": "1938-02",
       "dateRole": "publication",
       "dateQualifier": "confirmed",
       "accessDate": "2026-12-25",
@@ -39863,7 +39754,6 @@
       "title": "London (Screenland, February 1938)",
       "creator": "Hettie Grimstead",
       "publication": "Screenland",
-      "date": "1938-02",
       "slug": "src1126-screenland-whelan-1938",
       "researchNote": "Whelan is recognized from the caption and by elimination, since the other three are well-known actors. The same face appears in Motion Picture Herald, 1 February 1936, p. 11, where the caption also names Whelan.",
       "researchNoteType": "evidence_note"
@@ -39872,6 +39762,7 @@
       "id": "SRC1127",
       "sourceType": "press_item",
       "repository": "Internet Archive",
+      "date": "1944-07",
       "dateRole": "publication",
       "dateQualifier": "confirmed",
       "accessDate": "2026-12-25",
@@ -39892,7 +39783,6 @@
       "title": "Mid-Year in Music Land",
       "creator": "Musical Courier",
       "publication": "Musical Courier",
-      "date": "1944-07",
       "slug": "src1127-musical-courier-gunther-1944",
       "researchNote": "The caption calls Guenther editor of the Standard and Educational Department of the Edward B. Marks Corporation. The August 1944 issue, p. 23, shows the same man on the radio station WNEW, again named in the caption.",
       "researchNoteType": "evidence_note"
@@ -39901,6 +39791,7 @@
       "id": "SRC1128",
       "sourceType": "press_item",
       "repository": "Internet Archive",
+      "date": "1939-12-20",
       "dateRole": "publication",
       "dateQualifier": "confirmed",
       "accessDate": "2026-12-25",
@@ -39921,7 +39812,6 @@
       "title": "Monogram’s “Gentleman from Arizona” Bows at Phoenix",
       "creator": "The Exhibitor",
       "publication": "The Exhibitor",
-      "date": "1939-12-20",
       "slug": "src1128-exhibitor-haley-1939",
       "researchNote": "The caption names Haley, W. Ray Johnston and Charles Goetz at the table, with two other men standing. Johnston and Goetz can be recognized from the next photograph on the page, which leaves the man on the far left as Haley.",
       "researchNoteType": "evidence_note"
@@ -40139,6 +40029,103 @@
         "PNV0011"
       ],
       "researchNote": "The entry describes the composer as “of France”.",
+      "researchNoteType": "evidence_note"
+    },
+    {
+      "id": "SRC1135",
+      "shortCitation": "BN, Odeon O 271394 — “San-Francisko” (Albert Harris)",
+      "fullCitation": "“San-Francisko : foxtrot z f-mu «San-Francisko» / Kaper, Jurmann ; [sł.] Friedwald. Przychodzi, nie wiesz jak... : walc z f-mu «San Francisko» / N. H. Brown ; [sł.] Friedwald.” Albert Harris, vocal; Orkiestra taneczna “Odeon”, conducted by J. Gert. Warsaw: Odeon, [between 1936 and 1938]. One 78 rpm disc, 25 cm, publisher’s number O 271394, matrix numbers Wo 2189 and Wo 2190. Biblioteka Narodowa, MMS ID 991045618259705066, OCLC 947214297.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "San-Francisko — Odeon O 271394",
+      "creator": "Albert Harris, vocal; Orkiestra taneczna “Odeon”",
+      "repository": "Biblioteka Narodowa",
+      "publication": "Odeon",
+      "date": "1936",
+      "dateRole": "issue",
+      "dateQualifier": "approximate",
+      "dateDisplay": "[between 1936 and 1938]",
+      "accessDate": "2026-12-27",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1135-bn-odeon-271394-san-francisko-harris",
+      "personIds": [
+        "P009",
+        "P077",
+        "P223"
+      ],
+      "primaryUrl": "https://katalogi.bn.org.pl/discovery/fulldisplay?docid=alma991045618259705066&vid=48OMNIS_NLOP:48OMNIS_NLOP",
+      "workIds": [
+        "W-S218"
+      ],
+      "songIds": [
+        "S218"
+      ],
+      "contributionIds": [
+        "CON-S218-C-P009",
+        "CON-S218-C-P077",
+        "CON-S218-L-P223",
+        "CON-S218-LAB-ORG150"
+      ],
+      "workRelationIds": [
+        "REL0202"
+      ],
+      "titleVariantIds": [
+        "TV0309"
+      ],
+      "organizationIds": [
+        "ORG063",
+        "ORG115",
+        "ORG150"
+      ],
+      "researchNote": "The library also has a later Odeon disc of the song, N 45004, with the same singer and the words by Friedwald, which it dates after 1945 (MMS ID 991050980099705066).",
+      "researchNoteType": "evidence_note"
+    },
+    {
+      "id": "SRC1136",
+      "shortCitation": "Wills’s Cigarettes, Radio Celebrities, second series, no. 22 — Harry S. Pepper",
+      "fullCitation": "“Harry S. Pepper.” Cigarette card. Radio Celebrities, second series, no. 22. W. D. & H. O. Wills, issued by the Imperial Tobacco Company (of Great Britain and Ireland), [1934 or 1935]. Reproduced by Falmouth Stamp & Coin.",
+      "sourceType": "image_or_photograph",
+      "title": "Harry S. Pepper",
+      "creator": "W. D. & H. O. Wills",
+      "repository": "Falmouth Stamp & Coin",
+      "publication": "Radio Celebrities, second series",
+      "date": "1935",
+      "dateRole": "publication",
+      "dateQualifier": "approximate",
+      "dateDisplay": "[1934 or 1935]",
+      "accessDate": "2026-12-27",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1136-wills-radio-celebrities-pepper",
+      "personIds": [
+        "P211"
+      ],
+      "mediaIds": [
+        "M501"
+      ],
+      "primaryUrl": "https://coinsandstamps.com/Other_Collectibles/Cigarette_Cards/IMG_Wills/IMG_Radio_Celebs/PG_Radio_Celebs.html",
+      "researchNote": "The text on the back calls Pepper a composer, pianist and B.B.C. producer, born at Putney, and mentions his lyrics for Lehár’s Frederica. The back is worn on this copy and the year of birth cannot be read. Dealers date the series to 1934 or 1935.",
+      "researchNoteType": "evidence_note"
+    },
+    {
+      "id": "SRC1137",
+      "shortCitation": "Big Red Book — This Is Your Life: Harry S. Pepper",
+      "fullCitation": "“Harry S Pepper (1891–1970).” Big Red Book: Celebrating Television’s This Is Your Life. Page on the BBC programme of 26 November 1956.",
+      "sourceType": "web_page",
+      "title": "This Is Your Life: Harry S Pepper",
+      "creator": "Big Red Book",
+      "repository": "Big Red Book",
+      "dateRole": "publication",
+      "dateQualifier": "unknown",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1137-big-red-book-harry-s-pepper",
+      "personIds": [
+        "P211"
+      ],
+      "primaryUrl": "https://www.bigredbook.info/harry_s_pepper.html",
+      "researchNote": "The page gives the years 1891–1970. It describes Pepper as a songwriter, composer, actor and BBC producer who wrote almost 200 songs.",
       "researchNoteType": "evidence_note"
     }
   ],
