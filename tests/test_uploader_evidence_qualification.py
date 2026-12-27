@@ -55,7 +55,7 @@ class UploaderEvidenceQualificationTests(unittest.TestCase):
 
     def test_sole_upload_credits_are_qualified_in_data_and_export(self):
         ids = ["CON-S009-P-P086", "CON-S009-CON-P165", "CON-S009-P-ORG119",
-               "CON-S009-LAB-ORG126", "CON-S218-L-P175", "CON-S218-LAB-ORG132"]
+               "CON-S009-LAB-ORG126"]
         for credit_id in ids:
             with self.subTest(credit=credit_id):
                 credit = self.contributions[credit_id]

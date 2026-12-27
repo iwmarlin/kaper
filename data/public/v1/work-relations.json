@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 216,
+  "count": 228,
   "records": [
     {
       "id": "REL0001",
@@ -3371,7 +3371,7 @@
       "relationType": "language_version_of",
       "targetWorkTitle": "San Francisco",
       "direction": "source_to_target",
-      "publicNote": "Albert Harris recorded this Polish version for Odeon in Warsaw between 1936 and 1938, with words by Zenon Friedwald. A Syrena Record disc, said to be from 1937, is known only from a YouTube transfer. The uploader credits its words to Emanuel Schlechter.",
+      "publicNote": "The Polish words are by Zenon Friedwald. Albert Harris recorded them for Odeon in Warsaw between 1936 and 1938, and Syrena-Electro issued the song in 1937. The uploader of a Syrena transfer on YouTube credits Emanuel Schlechter, but the words sung there are Friedwald’s.",
       "certainty": "confirmed",
       "sourceWorkIds": [
         "W-S218"
@@ -3381,7 +3381,8 @@
       ],
       "sourceIds": [
         "SRC1135",
-        "SRC0759"
+        "SRC0759",
+        "SRC1146"
       ]
     },
     {
@@ -3815,8 +3816,8 @@
       "relationType": "language_version_of",
       "targetWorkTitle": "Wer weint heut’ aus Liebe Tränen?",
       "direction": "source_to_target",
-      "publicNote": "Iwona Lindstedt identifies “Ja mam dobre serce!” as the Polish version of “Wer weint heut’ aus Liebe Tränen?”. The record catalogue credits the music to Kaper and Jurmann but names no German original.",
-      "certainty": "probable",
+      "publicNote": "Iwona Lindstedt and Stare Melodie both name “Wer weint heut’ aus Liebe Tränen?” as the original of this song.",
+      "certainty": "confirmed",
       "sourceWorkIds": [
         "W-S243"
       ],
@@ -3828,7 +3829,8 @@
       ],
       "sourceIds": [
         "SRC0490",
-        "SRC1037"
+        "SRC1037",
+        "SRC1152"
       ]
     },
     {
@@ -3881,6 +3883,215 @@
       ],
       "sourceIds": [
         "SRC1119"
+      ]
+    },
+    {
+      "id": "REL0231",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "Es wird schon wieder besser",
+      "direction": "source_to_target",
+      "publicNote": "“Jutro będzie lepiej” is the Polish version of “Es wird schon wieder besser”. The disc says that it was sung at the theatre Qui Pro Quo in Warsaw.",
+      "certainty": "confirmed",
+      "sourceWorkIds": [
+        "W-S248"
+      ],
+      "targetWorkIds": [
+        "W-S054"
+      ],
+      "sourceIds": [
+        "SRC1139"
+      ]
+    },
+    {
+      "id": "REL0232",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "Adieu, es ist zu schön, um wahr zu sein",
+      "direction": "source_to_target",
+      "publicNote": "Polish version of “Adieu, es ist zu schön, um wahr zu sein”, recorded in Warsaw for Odeon.",
+      "certainty": "confirmed",
+      "sourceWorkIds": [
+        "W-S249"
+      ],
+      "targetWorkIds": [
+        "W-S074"
+      ],
+      "sourceIds": [
+        "SRC1148",
+        "SRC1138"
+      ]
+    },
+    {
+      "id": "REL0233",
+      "relationType": "associated_with_film",
+      "targetWorkTitle": "Abenteuer am Lido",
+      "targetTitleAsSource": "Przygoda na Lido",
+      "direction": "source_to_target",
+      "certainty": "confirmed",
+      "sourceWorkIds": [
+        "W-S249"
+      ],
+      "targetWorkIds": [
+        "W-F026"
+      ],
+      "sourceIds": [
+        "SRC1138"
+      ]
+    },
+    {
+      "id": "REL0234",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "Natacha",
+      "direction": "source_to_target",
+      "publicNote": "Polish song from the same film, translated from French according to the Biblioteka Narodowa. The catalogue does not name the original. The title points to “Natacha”.",
+      "certainty": "probable",
+      "sourceWorkIds": [
+        "W-S250"
+      ],
+      "targetWorkIds": [
+        "W-S104"
+      ],
+      "sourceIds": [
+        "SRC1140"
+      ]
+    },
+    {
+      "id": "REL0235",
+      "relationType": "associated_with_film",
+      "targetWorkTitle": "Les nuits moscovites",
+      "targetTitleAsSource": "Moskiewskie noce",
+      "direction": "source_to_target",
+      "certainty": "confirmed",
+      "sourceWorkIds": [
+        "W-S250"
+      ],
+      "targetWorkIds": [
+        "W-F031"
+      ],
+      "sourceIds": [
+        "SRC1140"
+      ]
+    },
+    {
+      "id": "REL0236",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "En avant",
+      "direction": "source_to_target",
+      "publicNote": "“Naprzód marsz” is the Polish version of “En avant”.",
+      "certainty": "confirmed",
+      "sourceWorkIds": [
+        "W-S251"
+      ],
+      "targetWorkIds": [
+        "W-S107"
+      ],
+      "sourceIds": [
+        "SRC1149",
+        "SRC1140"
+      ]
+    },
+    {
+      "id": "REL0237",
+      "relationType": "associated_with_film",
+      "targetWorkTitle": "Les nuits moscovites",
+      "targetTitleAsSource": "Moskiewskie noce",
+      "direction": "source_to_target",
+      "certainty": "confirmed",
+      "sourceWorkIds": [
+        "W-S251"
+      ],
+      "targetWorkIds": [
+        "W-F031"
+      ],
+      "sourceIds": [
+        "SRC1140"
+      ]
+    },
+    {
+      "id": "REL0238",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "On n’aime qu’une fois",
+      "direction": "source_to_target",
+      "publicNote": "Stare Melodie gives “On n’aime qu’une fois” as the original of this song.",
+      "certainty": "probable",
+      "sourceWorkIds": [
+        "W-S252"
+      ],
+      "targetWorkIds": [
+        "W-S106"
+      ],
+      "sourceIds": [
+        "SRC1150"
+      ]
+    },
+    {
+      "id": "REL0239",
+      "relationType": "associated_with_film",
+      "targetWorkTitle": "Les nuits moscovites",
+      "targetTitleAsSource": "Moskiewskie noce",
+      "direction": "source_to_target",
+      "certainty": "probable",
+      "sourceWorkIds": [
+        "W-S252"
+      ],
+      "targetWorkIds": [
+        "W-F031"
+      ],
+      "sourceIds": [
+        "SRC1150"
+      ],
+      "publicNote": "Stare Melodie gives the film."
+    },
+    {
+      "id": "REL0240",
+      "relationType": "associated_with_film",
+      "targetWorkTitle": "Les nuits moscovites",
+      "targetTitleAsSource": "Noce moskiewskie",
+      "direction": "source_to_target",
+      "certainty": "confirmed",
+      "sourceWorkIds": [
+        "W-S253"
+      ],
+      "targetWorkIds": [
+        "W-F031"
+      ],
+      "sourceIds": [
+        "SRC1141"
+      ]
+    },
+    {
+      "id": "REL0241",
+      "relationType": "associated_with_film",
+      "targetWorkTitle": "Les nuits moscovites",
+      "targetTitleAsSource": "Moskiewskie noce",
+      "direction": "source_to_target",
+      "certainty": "probable",
+      "sourceWorkIds": [
+        "W-S254"
+      ],
+      "targetWorkIds": [
+        "W-F031"
+      ],
+      "sourceIds": [
+        "SRC1143"
+      ],
+      "publicNote": "The Katalog Polskich Płyt Gramofonowych gives the film."
+    },
+    {
+      "id": "REL0242",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "Spiel’ mir auf der Balalaika einen russischen Tango",
+      "direction": "source_to_target",
+      "publicNote": "Stare Melodie and the Katalog Polskich Płyt Gramofonowych both give “Spiel’ mir auf der Balalaika” as the original of this song.",
+      "certainty": "probable",
+      "sourceWorkIds": [
+        "W-S255"
+      ],
+      "targetWorkIds": [
+        "W-S045"
+      ],
+      "sourceIds": [
+        "SRC1151",
+        "SRC1145"
       ]
     }
   ]

@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 192,
+  "count": 195,
   "records": [
     {
       "id": "P001",
@@ -969,7 +969,15 @@
         "CON-S244-C-P009",
         "CON-S245-C-P009",
         "CON-S246-C-P009",
-        "CON-S247-C-P009"
+        "CON-S247-C-P009",
+        "CON-S248-C-P009",
+        "CON-S249-C-P009",
+        "CON-S250-C-P009",
+        "CON-S251-C-P009",
+        "CON-S252-C-P009",
+        "CON-S253-C-P009",
+        "CON-S254-C-P009",
+        "CON-S255-C-P009"
       ],
       "nameVariantIds": [
         "PNV0001",
@@ -1306,7 +1314,15 @@
         "W-S244",
         "W-S245",
         "W-S246",
-        "W-S247"
+        "W-S247",
+        "W-S248",
+        "W-S249",
+        "W-S250",
+        "W-S251",
+        "W-S252",
+        "W-S253",
+        "W-S254",
+        "W-S255"
       ],
       "birthYear": 1902,
       "deathYear": 1983,
@@ -4663,7 +4679,14 @@
         "CON-S243-C-P077",
         "CON-S244-C-P077",
         "CON-S245-C-P077",
-        "CON-S246-C-P077"
+        "CON-S246-C-P077",
+        "CON-S248-C-P077",
+        "CON-S249-C-P077",
+        "CON-S250-C-P077",
+        "CON-S251-C-P077",
+        "CON-S252-C-P077",
+        "CON-S253-C-P077",
+        "CON-S254-C-P077"
       ],
       "nameVariantIds": [
         "PNV0005",
@@ -4887,7 +4910,14 @@
         "W-S243",
         "W-S244",
         "W-S245",
-        "W-S246"
+        "W-S246",
+        "W-S248",
+        "W-S249",
+        "W-S250",
+        "W-S251",
+        "W-S252",
+        "W-S253",
+        "W-S254"
       ],
       "birthYear": 1903,
       "deathYear": 1971,
@@ -6039,12 +6069,14 @@
       "contributionIds": [
         "CON-S003-CON-P119",
         "CON-S241-CON-P119",
-        "CON-S243-CON-P119"
+        "CON-S243-CON-P119",
+        "CON-S248-CON-P119"
       ],
       "workIds": [
         "W-S003",
         "W-S241",
-        "W-S243"
+        "W-S243",
+        "W-S248"
       ],
       "authorities": [
         {
@@ -8464,47 +8496,6 @@
       ]
     },
     {
-      "id": "P175",
-      "displayName": "Emanuel Schlechter",
-      "authorizedName": "Schlechter, Emanuel",
-      "authorizedNameSource": "BN",
-      "sortName": "Schlechter, Emanuel",
-      "slug": "emanuel-schlechter",
-      "birthYear": 1904,
-      "deathYear": 1943,
-      "lifeDatesCertainty": "confirmed",
-      "primaryRole": "lyricist",
-      "roles": [
-        "lyricist",
-        "screenwriter",
-        "satirist"
-      ],
-      "workIds": [
-        "W-S218"
-      ],
-      "contributionIds": [
-        "CON-S218-L-P175"
-      ],
-      "sourceIds": [
-        "SRC0759",
-        "SRC1002"
-      ],
-      "authorities": [
-        {
-          "scheme": "gnd",
-          "url": "https://d-nb.info/gnd/111679516"
-        },
-        {
-          "scheme": "bn",
-          "url": "https://dbn.bn.org.pl/descriptor-details/a0000002795762"
-        },
-        {
-          "scheme": "viaf",
-          "url": "https://viaf.org/viaf/88381066"
-        }
-      ]
-    },
-    {
       "id": "P177",
       "displayName": "Walter G. Samuels",
       "authorizedName": "Samuels, Walter G. (Walter Gerald)",
@@ -10109,6 +10100,136 @@
           "url": "https://viaf.org/viaf/162718006"
         }
       ]
+    },
+    {
+      "id": "P224",
+      "displayName": "Aleksander Sienkiewicz",
+      "sortName": "Sienkiewicz, Aleksander",
+      "authorizedName": "Sienkiewicz, Aleksander",
+      "authorizedNameSource": "BN",
+      "slug": "aleksander-sienkiewicz",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist"
+      ],
+      "birthYear": 1903,
+      "deathYear": 1982,
+      "lifeDatesCertainty": "confirmed",
+      "authorities": [
+        {
+          "scheme": "bn",
+          "url": "https://dbn.bn.org.pl/descriptor-details/9810532664005606"
+        },
+        {
+          "scheme": "viaf",
+          "url": "https://viaf.org/viaf/303675679"
+        }
+      ],
+      "contributionIds": [
+        "CON-S248-L-P224"
+      ],
+      "workIds": [
+        "W-S248"
+      ],
+      "nameVariantIds": [
+        "PNV0091"
+      ]
+    },
+    {
+      "id": "P225",
+      "displayName": "Wincenty Rapacki (son)",
+      "sortName": "Rapacki, Wincenty",
+      "authorizedName": "Rapacki, Wincenty",
+      "authorizedNameSource": "BN",
+      "slug": "wincenty-rapacki-son",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist"
+      ],
+      "birthYear": 1865,
+      "deathYear": 1943,
+      "lifeDatesCertainty": "confirmed",
+      "authorities": [
+        {
+          "scheme": "bn",
+          "url": "https://dbn.bn.org.pl/descriptor-details/9810582230105606"
+        },
+        {
+          "scheme": "viaf",
+          "url": "https://viaf.org/viaf/58661595"
+        }
+      ],
+      "contributionIds": [
+        "CON-S249-L-P225"
+      ],
+      "workIds": [
+        "W-S249"
+      ],
+      "sourceIds": [
+        "SRC1154"
+      ]
+    },
+    {
+      "id": "P226",
+      "displayName": "Jerzy Ryba",
+      "sortName": "Ryba, Jerzy",
+      "authorizedName": "Ryba, Jerzy",
+      "authorizedNameSource": "BN",
+      "slug": "jerzy-ryba",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist"
+      ],
+      "birthYear": 1909,
+      "lifeDatesCertainty": "probable",
+      "authorities": [
+        {
+          "scheme": "bn",
+          "url": "https://dbn.bn.org.pl/descriptor-details/9810542330805606"
+        },
+        {
+          "scheme": "viaf",
+          "url": "https://viaf.org/viaf/263728120"
+        }
+      ],
+      "contributionIds": [
+        "CON-S253-L-P226",
+        "CON-S254-L-P226",
+        "CON-S255-L-P226"
+      ],
+      "workIds": [
+        "W-S253",
+        "W-S254",
+        "W-S255"
+      ],
+      "sourceIds": [
+        "SRC1155"
+      ],
+      "nameVariantIds": [
+        "PNV0092"
+      ]
+    },
+    {
+      "id": "P227",
+      "displayName": "M. Machnicki",
+      "sortName": "Machnicki, M.",
+      "slug": "m-machnicki",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist"
+      ],
+      "contributionIds": [
+        "CON-S250-L-P227",
+        "CON-S251-L-P227",
+        "CON-S252-L-P227"
+      ],
+      "workIds": [
+        "W-S250",
+        "W-S251",
+        "W-S252"
+      ],
+      "authorizedName": "Machnicki, M.",
+      "authorizedNameSource": "local heading"
     }
   ],
   "recordCount": null

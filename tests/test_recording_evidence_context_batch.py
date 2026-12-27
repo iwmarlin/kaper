@@ -59,6 +59,12 @@ class RecordingEvidenceContextBatchTests(unittest.TestCase):
                     self.assertEqual(credit["evidenceContext"], ["recording_label"])
                     self.assertEqual(self.overrides["records"]["Contributions"][cid]["fields"]["scopeNote"], credit["scopeNote"])
                     continue
+                if cid == "CON-S218-LAB-ORG132":
+                    # The Katalog Polskich Płyt Gramofonowych lists the disc, Syrena-Electro 8892.
+                    self.assertEqual(credit["certainty"], "confirmed")
+                    self.assertEqual(credit["evidenceContext"], ["online_catalogue", "online_recording"])
+                    self.assertIn("SRC1146", credit["sourceIds"])
+                    continue
                 if cid == "CON-S030-CON-P167":
                     self.assertEqual(credit["certainty"], "probable")
                     self.assertIn("neither conductor nor singer", credit["scopeNote"])

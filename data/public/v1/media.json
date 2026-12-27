@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 440,
+  "count": 442,
   "records": [
     {
       "id": "M001",
@@ -13321,35 +13321,6 @@
       ]
     },
     {
-      "id": "M467",
-      "title": "Emanuel Schlechter — detail of a group photograph at a Warsaw ball, 1930s",
-      "mediaType": "image",
-      "storageType": "local",
-      "period": "hollywood",
-      "description": "The Narodowe Archiwum Cyfrowe caption names the guests from the left: the director Józef Lejtes, the painter Gena Galewska, Emanuel Schlechter (also spelled Szlechter) and the film producer Norbert Tarler. Schlechter, in round spectacles, stands between Galewska and Tarler.",
-      "assetPath": "assets/images/portraits/emanuel-schlechter-nac.jpg",
-      "assetPaths": [
-        "assets/images/portraits/emanuel-schlechter-nac.jpg"
-      ],
-      "assetCount": 1,
-      "altText": "Young man in round spectacles, evening dress with a white bow tie and a rosette on the lapel, smiling slightly.",
-      "rightsStatus": "public_domain",
-      "rightsNote": "Public domain. The frame is a Polish press photograph of the 1930s from the Koncern Ilustrowany Kurier Codzienny archive, with no photographer named and without the reservation of copyright that Polish law required before a photograph was protected. It was therefore already in the public domain in Poland on 1 January 1996, the United States restoration date, so the URAA restored nothing. Narodowe Archiwum Cyfrowe records the rights in the object as expired (“Wygasły”). The displayed 640 × 810 px detail is cropped from the 3500 × 2768 px scan of the group photograph.",
-      "sortOrder": 467,
-      "slug": "emanuel-schlechter-warsaw-ball-m467",
-      "publicCaption": "Emanuel Schlechter, named as the author of Polish words to Kaper’s “San Francisco”, at the young lawyers’ ball in Warsaw in the 1930s. Detail of a group photograph with Józef Lejtes, Gena Galewska and Norbert Tarler.",
-      "publicCreditLine": "Photographer unidentified; Narodowe Archiwum Cyfrowe, Koncern Ilustrowany Kurier Codzienny – Archiwum Ilustracji, ref. 3/1/0/6/2661/7 (former ref. 1-P-2661-7).",
-      "category": "portrait",
-      "galleryStatus": "eligible",
-      "sourceIds": [
-        "SRC1002"
-      ],
-      "periods": [
-        "hollywood"
-      ],
-      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/5942216/obiekty/414852#opis_obiektu"
-    },
-    {
       "id": "M468",
       "title": "Hätt’ ich einen Kammerdiener? — manuscript title page, Berlin, 1926",
       "slug": "hatt-ich-einen-kammerdiener-title-page-1926-m468",
@@ -14268,6 +14239,90 @@
       ],
       "periods": [
         "european"
+      ]
+    },
+    {
+      "id": "M502",
+      "title": "Towariszcz Sonia — Adam Aston, recording",
+      "slug": "towariszcz-sonia-m502",
+      "mediaType": "audio",
+      "storageType": "external",
+      "period": "hollywood",
+      "periods": [
+        "hollywood"
+      ],
+      "description": "Adam Aston sings “Towariszcz Sonia” with the Syrena-Rekord dance orchestra, on Syrena-Electro 8317 (matrix 25701), 1935.",
+      "externalUrl": "https://www.youtube.com/watch?v=QgnPllJ-MLQ",
+      "assetCount": 0,
+      "altText": "Recording of “Towariszcz Sonia” performed by Adam Aston.",
+      "rightsStatus": "external_content_not_rehosted",
+      "rightsNote": "Hosted by the provider, whose terms apply. No copy is kept on this site.",
+      "sortOrder": 502,
+      "publicCaption": "Adam Aston sings “Towariszcz Sonia” with the Syrena-Rekord dance orchestra, on Syrena-Electro 8317 (matrix 25701), 1935.",
+      "publicCreditLine": "Adam Aston and the Syrena-Rekord dance orchestra; Syrena-Electro. YouTube upload by syrenarecord.",
+      "category": "audio/video reference",
+      "galleryStatus": "external_link_only",
+      "sourceIds": [
+        "SRC1153"
+      ],
+      "workIds": [
+        "W-S253"
+      ],
+      "songIds": [
+        "S253"
+      ],
+      "organizationIds": [
+        "ORG132"
+      ]
+    },
+    {
+      "id": "M503",
+      "title": "Wincenty Rapacki (son) — Tygodnik Illustrowany, 1890",
+      "slug": "wincenty-rapacki-son-1890-m503",
+      "mediaType": "image",
+      "storageType": "local",
+      "assetPath": "assets/images/portraits/wincenty-rapacki-son-1890.jpg",
+      "externalUrl": "https://commons.wikimedia.org/wiki/File:Wincenty_Rapacki_(syn)_(59371).jpg",
+      "category": "portrait",
+      "galleryStatus": "detail_only",
+      "period": "european",
+      "sortOrder": 503,
+      "description": "Portrait printed in a Warsaw weekly when Rapacki was twenty-five.",
+      "altText": "Printed portrait of a clean-shaven young man with thick swept-back hair, in a dark jacket and light tie.",
+      "publicCaption": "Wincenty Rapacki (son), actor, singer and author of the Polish words of “Adieu” (1934). Portrait printed in Warsaw in 1890.",
+      "publicCreditLine": "Artist unidentified; Tygodnik Illustrowany (Warsaw), 1890, no. 49, p. 369. Mazowiecka Biblioteka Cyfrowa, from Wikimedia Commons.",
+      "rightsStatus": "public_domain",
+      "rightsNote": "Public domain. The portrait was published in Warsaw in 1890 without an artist’s name. Its term in Poland ended long ago, and in the United States everything published before 1931 is in the public domain.",
+      "sourceIds": [
+        "SRC1154"
+      ],
+      "periods": [
+        "european"
+      ]
+    },
+    {
+      "id": "M504",
+      "title": "Jerzy Ryba — detail of a press photograph, 1937",
+      "slug": "jerzy-ryba-1937-m504",
+      "mediaType": "image",
+      "storageType": "local",
+      "assetPath": "assets/images/portraits/jerzy-ryba-1937.jpg",
+      "externalUrl": "https://staremelodie.pl/teksciarze/42/Jerzy_Ryba",
+      "category": "portrait",
+      "galleryStatus": "detail_only",
+      "period": "hollywood",
+      "sortOrder": 504,
+      "description": "In the full photograph Ryba, on the right, works with the composer Nicholas Brodszky on songs for the Yiddish film Der Purimspiler. The caption gives his pen name, Jerry.",
+      "altText": "Detail of a printed photograph showing a smiling man with dark hair, in a light jacket and a polka-dot tie, leaning forward.",
+      "publicCaption": "Jerzy Ryba, who signed his lyrics Jerry, author of the Polish words of “Towariszcz Sonia” (1935). Detail of a press photograph of 1937.",
+      "publicCreditLine": "Photographer unidentified; unidentified Polish periodical, 1937 (detail). From Stare Melodie.",
+      "rightsStatus": "copyright_undetermined",
+      "rightsNote": "Rights undetermined. Polish law of the time protected a photograph only if it carried a reservation of copyright. The printed caption has none and names no photographer, but the periodical has not been identified and the page could not be checked. The detail is shown here at a reduced size, 340 × 410 px.",
+      "sourceIds": [
+        "SRC1155"
+      ],
+      "periods": [
+        "hollywood"
       ]
     }
   ],

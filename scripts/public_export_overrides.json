@@ -2557,7 +2557,7 @@
           "shortCitation": "YouTube, “San Francisco” — Polish-language recording",
           "date": "1937",
           "dateRole": "described_item",
-          "researchNote": "The upload names an unidentified dance orchestra, Syrena Record and the year 1937, and credits the Polish words to Emanuel Schlechter. It does not show the label or give a disc number.",
+          "researchNote": "The upload names an unidentified dance orchestra, Syrena Record and the year 1937, and credits the Polish words to Emanuel Schlechter. The words sung are those of Zenon Friedwald. The upload does not show the label or give a disc number.",
           "sourceType": "online_audio_source",
           "researchNoteType": "discographic_note"
         },
@@ -9544,21 +9544,12 @@
       "CON-S218-LAB-ORG132": {
         "reason": "Separate consulted score imprints and uploader-supplied recording claims from verified label evidence.",
         "fields": {
-          "certainty": "probable",
+          "certainty": "confirmed",
           "evidenceContext": [
+            "online_catalogue",
             "online_recording"
           ],
-          "scopeNote": "Named by the uploader. The label is not shown."
-        }
-      },
-      "CON-S218-L-P175": {
-        "reason": "Separate consulted score imprints and uploader-supplied recording claims from verified label evidence.",
-        "fields": {
-          "certainty": "probable",
-          "evidenceContext": [
-            "online_recording"
-          ],
-          "scopeNote": "Named by the uploader. The label is not shown. The Biblioteka Narodowa has no Syrena issue and gives Zenon Friedwald as the author of the words on Odeon. There may have been two Polish texts."
+          "scopeNote": "Issued the song in 1937 as Syrena-Electro 8892, matrix 28108."
         }
       },
       "CON-S218-C-P077": {

@@ -1502,7 +1502,7 @@ AUDITED_PRIVATE_UPLOAD_FIELDS = {
         "date": "1937",
         "dateRole": "described_item",
         "dateQualifier": "reported",
-        "researchNote": "The upload names an unidentified dance orchestra, Syrena Record and the year 1937, and credits the Polish words to Emanuel Schlechter. It does not show the label or give a disc number.",
+        "researchNote": "The upload names an unidentified dance orchestra, Syrena Record and the year 1937, and credits the Polish words to Emanuel Schlechter. The words sung are those of Zenon Friedwald. The upload does not show the label or give a disc number.",
         "sourceType": "online_audio_source",
         "researchNoteType": "discographic_note"
     },

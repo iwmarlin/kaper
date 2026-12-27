@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 314,
+  "count": 322,
   "records": [
     {
       "id": "W-F001",
@@ -1391,13 +1391,17 @@
       "relationIds": [
         "REL0039",
         "REL0040",
-        "REL0131"
+        "REL0131",
+        "REL0233"
       ],
       "filmIds": [
         "F026"
       ],
       "periods": [
         "european"
+      ],
+      "titleVariantIds": [
+        "TV0329"
       ]
     },
     {
@@ -1646,13 +1650,21 @@
         "REL0067",
         "REL0068",
         "REL0069",
-        "REL0134"
+        "REL0134",
+        "REL0235",
+        "REL0237",
+        "REL0239",
+        "REL0240",
+        "REL0241"
       ],
       "filmIds": [
         "F031"
       ],
       "periods": [
         "european"
+      ],
+      "titleVariantIds": [
+        "TV0328"
       ]
     },
     {
@@ -5518,6 +5530,9 @@
       ],
       "periods": [
         "european"
+      ],
+      "relationIds": [
+        "REL0242"
       ]
     },
     {
@@ -5936,7 +5951,8 @@
       ],
       "relationIds": [
         "REL0022",
-        "REL0144"
+        "REL0144",
+        "REL0231"
       ],
       "songIds": [
         "S054"
@@ -6820,7 +6836,8 @@
       "relationIds": [
         "REL0039",
         "REL0147",
-        "REL0158"
+        "REL0158",
+        "REL0232"
       ],
       "songIds": [
         "S074"
@@ -8263,7 +8280,8 @@
         "ORG030"
       ],
       "relationIds": [
-        "REL0065"
+        "REL0065",
+        "REL0234"
       ],
       "songIds": [
         "S104"
@@ -8365,7 +8383,8 @@
         "ORG151"
       ],
       "relationIds": [
-        "REL0067"
+        "REL0067",
+        "REL0238"
       ],
       "songIds": [
         "S106"
@@ -8412,7 +8431,8 @@
         "ORG030"
       ],
       "relationIds": [
-        "REL0068"
+        "REL0068",
+        "REL0236"
       ],
       "songIds": [
         "S107"
@@ -12573,7 +12593,6 @@
       "contributionIds": [
         "CON-S218-C-P009",
         "CON-S218-C-P077",
-        "CON-S218-L-P175",
         "CON-S218-LAB-ORG132",
         "CON-S218-L-P223",
         "CON-S218-LAB-ORG150"
@@ -12581,7 +12600,6 @@
       "personIds": [
         "P009",
         "P077",
-        "P175",
         "P223"
       ],
       "songIds": [
@@ -12595,7 +12613,8 @@
       ],
       "sourceIds": [
         "SRC1135",
-        "SRC0759"
+        "SRC0759",
+        "SRC1146"
       ],
       "organizationIds": [
         "ORG132",
@@ -13867,7 +13886,9 @@
       "publicScope": "standalone_page",
       "sourceIds": [
         "SRC1037",
-        "SRC0490"
+        "SRC0490",
+        "SRC1147",
+        "SRC1152"
       ],
       "contributionIds": [
         "CON-S243-C-P009",
@@ -13882,7 +13903,7 @@
       "periods": [
         "european"
       ],
-      "publicNote": "A Polish song with words by Andrzej Włast and music credited to Kaper and Jurmann. Tola Mankiewiczówna recorded it with the Columbia orchestra under Henryk Gold on Columbia DM 1619. The record catalogue gives no year and no German title. Iwona Lindstedt identifies the song as the Polish version of “Wer weint heut’ aus Liebe Tränen?”, sung as the slow foxtrot “Dobre serce” in the revue Przebój Warszawy, and dates the disc to 1932.",
+      "publicNote": "The Polish version of “Wer weint heut’ aus Liebe Tränen?”, with words by Andrzej Włast. Tola Mankiewiczówna recorded it with the Columbia orchestra under Henryk Gold on Columbia DM 1619. The Biblioteka Narodowa has the title as “Dobre serce” and names the revue Przebój Warszawy. Iwona Lindstedt dates the disc to 1932, as does Stare Melodie.",
       "relationIds": [
         "REL0227"
       ],
@@ -13894,6 +13915,9 @@
       ],
       "organizationIds": [
         "ORG151"
+      ],
+      "titleVariantIds": [
+        "TV0327"
       ]
     },
     {
@@ -14057,6 +14081,322 @@
       ],
       "periods": [
         "european"
+      ]
+    },
+    {
+      "id": "W-S248",
+      "title": "Jutro będzie lepiej",
+      "slug": "jutro-bedzie-lepiej",
+      "sortTitle": "Jutro będzie lepiej",
+      "workType": "Song",
+      "year": 1932,
+      "period": "european",
+      "certainty": "confirmed",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1139"
+      ],
+      "contributionIds": [
+        "CON-S248-C-P009",
+        "CON-S248-C-P077",
+        "CON-S248-L-P224",
+        "CON-S248-CON-P119",
+        "CON-S248-LAB-ORG151"
+      ],
+      "personIds": [
+        "P009",
+        "P077",
+        "P224",
+        "P119"
+      ],
+      "organizationIds": [
+        "ORG151"
+      ],
+      "relationIds": [
+        "REL0231"
+      ],
+      "songIds": [
+        "S248"
+      ],
+      "periods": [
+        "european"
+      ]
+    },
+    {
+      "id": "W-S249",
+      "title": "Adieu",
+      "slug": "adieu-pl",
+      "sortTitle": "Adieu",
+      "workType": "Song",
+      "year": 1934,
+      "period": "european",
+      "certainty": "confirmed",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1138",
+        "SRC1148"
+      ],
+      "contributionIds": [
+        "CON-S249-C-P009",
+        "CON-S249-C-P077",
+        "CON-S249-L-P225",
+        "CON-S249-LAB-ORG150"
+      ],
+      "personIds": [
+        "P009",
+        "P077",
+        "P225"
+      ],
+      "organizationIds": [
+        "ORG150"
+      ],
+      "relationIds": [
+        "REL0232",
+        "REL0233"
+      ],
+      "songIds": [
+        "S249"
+      ],
+      "periods": [
+        "european"
+      ]
+    },
+    {
+      "id": "W-S250",
+      "title": "Nataszka",
+      "slug": "nataszka",
+      "sortTitle": "Nataszka",
+      "workType": "Song",
+      "year": 1935,
+      "period": "hollywood",
+      "certainty": "confirmed",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1140"
+      ],
+      "contributionIds": [
+        "CON-S250-C-P009",
+        "CON-S250-C-P077",
+        "CON-S250-L-P227",
+        "CON-S250-LAB-ORG150"
+      ],
+      "personIds": [
+        "P009",
+        "P077",
+        "P227"
+      ],
+      "organizationIds": [
+        "ORG150"
+      ],
+      "relationIds": [
+        "REL0234",
+        "REL0235"
+      ],
+      "songIds": [
+        "S250"
+      ],
+      "periods": [
+        "hollywood"
+      ]
+    },
+    {
+      "id": "W-S251",
+      "title": "Naprzód marsz",
+      "slug": "naprzod-marsz",
+      "sortTitle": "Naprzód marsz",
+      "workType": "Song",
+      "year": 1935,
+      "period": "hollywood",
+      "certainty": "confirmed",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1140",
+        "SRC1149"
+      ],
+      "contributionIds": [
+        "CON-S251-C-P009",
+        "CON-S251-C-P077",
+        "CON-S251-L-P227",
+        "CON-S251-LAB-ORG150"
+      ],
+      "personIds": [
+        "P009",
+        "P077",
+        "P227"
+      ],
+      "organizationIds": [
+        "ORG150"
+      ],
+      "relationIds": [
+        "REL0236",
+        "REL0237"
+      ],
+      "songIds": [
+        "S251"
+      ],
+      "periods": [
+        "hollywood"
+      ]
+    },
+    {
+      "id": "W-S252",
+      "title": "Bo w życiu można tylko raz jeden kochać się",
+      "slug": "bo-w-zyciu-mozna-tylko-raz-jeden-kochac-sie",
+      "sortTitle": "Bo w życiu można tylko raz jeden kochać się",
+      "workType": "Song",
+      "year": 1935,
+      "period": "hollywood",
+      "certainty": "confirmed",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1142",
+        "SRC1150"
+      ],
+      "contributionIds": [
+        "CON-S252-C-P009",
+        "CON-S252-C-P077",
+        "CON-S252-L-P227",
+        "CON-S252-LAB-ORG150"
+      ],
+      "personIds": [
+        "P009",
+        "P077",
+        "P227"
+      ],
+      "organizationIds": [
+        "ORG150"
+      ],
+      "relationIds": [
+        "REL0238",
+        "REL0239"
+      ],
+      "songIds": [
+        "S252"
+      ],
+      "periods": [
+        "hollywood"
+      ]
+    },
+    {
+      "id": "W-S253",
+      "title": "Towariszcz Sonia",
+      "slug": "towariszcz-sonia",
+      "sortTitle": "Towariszcz Sonia",
+      "workType": "Song",
+      "year": 1935,
+      "period": "hollywood",
+      "certainty": "confirmed",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1141",
+        "SRC1153"
+      ],
+      "contributionIds": [
+        "CON-S253-C-P009",
+        "CON-S253-C-P077",
+        "CON-S253-L-P226",
+        "CON-S253-LAB-ORG132"
+      ],
+      "personIds": [
+        "P009",
+        "P077",
+        "P226"
+      ],
+      "organizationIds": [
+        "ORG132"
+      ],
+      "relationIds": [
+        "REL0240"
+      ],
+      "songIds": [
+        "S253"
+      ],
+      "periods": [
+        "hollywood"
+      ],
+      "publicNote": "A Polish song from Les nuits moscovites. The catalogue does not name the French original.",
+      "mediaIds": [
+        "M502"
+      ]
+    },
+    {
+      "id": "W-S254",
+      "title": "Z miłością tak już bywa",
+      "slug": "z-miloscia-tak-juz-bywa",
+      "sortTitle": "Z miłością tak już bywa",
+      "workType": "Song",
+      "year": 1935,
+      "period": "hollywood",
+      "certainty": "confirmed",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1143"
+      ],
+      "contributionIds": [
+        "CON-S254-C-P009",
+        "CON-S254-C-P077",
+        "CON-S254-L-P226",
+        "CON-S254-LAB-ORG132"
+      ],
+      "personIds": [
+        "P009",
+        "P077",
+        "P226"
+      ],
+      "organizationIds": [
+        "ORG132"
+      ],
+      "relationIds": [
+        "REL0241"
+      ],
+      "songIds": [
+        "S254"
+      ],
+      "periods": [
+        "hollywood"
+      ],
+      "publicNote": "A Polish song from Les nuits moscovites. The catalogue does not name the French original."
+    },
+    {
+      "id": "W-S255",
+      "title": "Czemu jeszcze raz powtarzasz",
+      "slug": "czemu-jeszcze-raz-powtarzasz",
+      "sortTitle": "Czemu jeszcze raz powtarzasz",
+      "workType": "Song",
+      "year": 1931,
+      "period": "european",
+      "certainty": "confirmed",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1145",
+        "SRC1144",
+        "SRC1151"
+      ],
+      "contributionIds": [
+        "CON-S255-C-P009",
+        "CON-S255-L-P226",
+        "CON-S255-LAB-ORG150",
+        "CON-S255-LAB-ORG132"
+      ],
+      "personIds": [
+        "P009",
+        "P226"
+      ],
+      "organizationIds": [
+        "ORG150",
+        "ORG132"
+      ],
+      "relationIds": [
+        "REL0242"
+      ],
+      "songIds": [
+        "S255"
+      ],
+      "periods": [
+        "european"
+      ],
+      "titleVariantIds": [
+        "TV0326"
       ]
     }
   ],

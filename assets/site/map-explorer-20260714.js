@@ -10,10 +10,10 @@ import {
   periodValues,
   recordUrl,
   renderError,
-} from "./core.js?v=b8a5f23995";
-import { readQuery } from "./search.js?v=b8a5f23995";
-import { createQueryState } from "./catalogue-filters.js?v=b8a5f23995";
-import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=b8a5f23995";
+} from "./core.js?v=3fdada2cde";
+import { readQuery } from "./search.js?v=3fdada2cde";
+import { createQueryState } from "./catalogue-filters.js?v=3fdada2cde";
+import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=3fdada2cde";
 import {
   eventCount,
   evidenceSummary,
@@ -21,7 +21,7 @@ import {
   placeListContent,
   precisionMeta,
   sortPlaces,
-} from "./map-places.js?v=b8a5f23995";
+} from "./map-places.js?v=3fdada2cde";
 
 mountSiteChrome("map");
 

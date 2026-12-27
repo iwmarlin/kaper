@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 229,
+  "count": 237,
   "records": [
     {
       "id": "S001",
@@ -5564,7 +5564,8 @@
       ],
       "sourceIds": [
         "SRC1135",
-        "SRC0759"
+        "SRC0759",
+        "SRC1146"
       ],
       "titleVariantIds": [
         "TV0309"
@@ -6121,7 +6122,9 @@
       ],
       "sourceIds": [
         "SRC1037",
-        "SRC0490"
+        "SRC0490",
+        "SRC1147",
+        "SRC1152"
       ],
       "periods": [
         "european"
@@ -6221,6 +6224,195 @@
         "SRC0927",
         "SRC1131",
         "SRC1132"
+      ],
+      "periods": [
+        "european"
+      ]
+    },
+    {
+      "id": "S248",
+      "title": "Jutro będzie lepiej",
+      "slug": "jutro-bedzie-lepiej",
+      "year": 1932,
+      "period": "european",
+      "genre": "foxtrot",
+      "lyricistAsPrinted": "Dorian",
+      "jurmannCollaboration": true,
+      "certainty": "confirmed",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S248"
+      ],
+      "sourceIds": [
+        "SRC1139"
+      ],
+      "periods": [
+        "european"
+      ]
+    },
+    {
+      "id": "S249",
+      "title": "Adieu",
+      "slug": "adieu-pl",
+      "year": 1934,
+      "period": "european",
+      "genre": "tango",
+      "lyricistAsPrinted": "W. Rapacki",
+      "filmTitleAsSource": "Przygoda na Lido",
+      "jurmannCollaboration": true,
+      "certainty": "confirmed",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S249"
+      ],
+      "sourceIds": [
+        "SRC1138",
+        "SRC1148"
+      ],
+      "periods": [
+        "european"
+      ]
+    },
+    {
+      "id": "S250",
+      "title": "Nataszka",
+      "slug": "nataszka",
+      "year": 1935,
+      "period": "hollywood",
+      "genre": "foxtrot",
+      "lyricistAsPrinted": "Machnicki",
+      "filmTitleAsSource": "Moskiewskie noce",
+      "jurmannCollaboration": true,
+      "certainty": "confirmed",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S250"
+      ],
+      "sourceIds": [
+        "SRC1140"
+      ],
+      "periods": [
+        "hollywood"
+      ]
+    },
+    {
+      "id": "S251",
+      "title": "Naprzód marsz",
+      "slug": "naprzod-marsz",
+      "year": 1935,
+      "period": "hollywood",
+      "genre": "fox_march",
+      "lyricistAsPrinted": "Machnicki",
+      "filmTitleAsSource": "Moskiewskie noce",
+      "jurmannCollaboration": true,
+      "certainty": "confirmed",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S251"
+      ],
+      "sourceIds": [
+        "SRC1140",
+        "SRC1149"
+      ],
+      "periods": [
+        "hollywood"
+      ]
+    },
+    {
+      "id": "S252",
+      "title": "Bo w życiu można tylko raz jeden kochać się",
+      "slug": "bo-w-zyciu-mozna-tylko-raz-jeden-kochac-sie",
+      "year": 1935,
+      "period": "hollywood",
+      "genre": "tango",
+      "lyricistAsPrinted": "M. Machnicki",
+      "filmTitleAsSource": "Moskiewskie noce",
+      "jurmannCollaboration": true,
+      "certainty": "confirmed",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S252"
+      ],
+      "sourceIds": [
+        "SRC1142",
+        "SRC1150"
+      ],
+      "periods": [
+        "hollywood"
+      ]
+    },
+    {
+      "id": "S253",
+      "title": "Towariszcz Sonia",
+      "slug": "towariszcz-sonia",
+      "year": 1935,
+      "period": "hollywood",
+      "genre": "foxtrot",
+      "lyricistAsPrinted": "Jerry",
+      "filmTitleAsSource": "Noce moskiewskie",
+      "jurmannCollaboration": true,
+      "certainty": "confirmed",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S253"
+      ],
+      "sourceIds": [
+        "SRC1141",
+        "SRC1153"
+      ],
+      "periods": [
+        "hollywood"
+      ],
+      "mediaIds": [
+        "M502"
+      ]
+    },
+    {
+      "id": "S254",
+      "title": "Z miłością tak już bywa",
+      "slug": "z-miloscia-tak-juz-bywa",
+      "year": 1935,
+      "period": "hollywood",
+      "lyricistAsPrinted": "Jerry",
+      "filmTitleAsSource": "Moskiewskie noce",
+      "jurmannCollaboration": true,
+      "certainty": "confirmed",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S254"
+      ],
+      "sourceIds": [
+        "SRC1143"
+      ],
+      "periods": [
+        "hollywood"
+      ]
+    },
+    {
+      "id": "S255",
+      "title": "Czemu jeszcze raz powtarzasz",
+      "slug": "czemu-jeszcze-raz-powtarzasz",
+      "year": 1931,
+      "period": "european",
+      "genre": "tango",
+      "lyricistAsPrinted": "Jerry",
+      "certainty": "confirmed",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S255"
+      ],
+      "sourceIds": [
+        "SRC1145",
+        "SRC1144",
+        "SRC1151"
       ],
       "periods": [
         "european"
