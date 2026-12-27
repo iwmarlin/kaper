@@ -35,7 +35,7 @@ class SecondarySourceTypeTests(unittest.TestCase):
 
         self.assertEqual(
             records["SRC0490"].get("publication"),
-            "Roczniki Humanistyczne, fascicle 12",
+            "Roczniki Humanistyczne 74, no. 12",
         )
         self.assertEqual(
             records["SRC0491"].get("publication"),
