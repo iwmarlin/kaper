@@ -182,11 +182,13 @@ class RecordPayloadBuilder:
             "workIds",
             "sourceIds",
         )
-        work_fields = ("id", "title", "year", "workType")
+        work_fields = ("id", "title", "sortTitle", "year", "workType")
         event_fields = (
             "id",
             "title",
             "dateStart",
+            "sortDate",
+            "sortOrder",
             "displayDate",
             "period",
             "periods",

@@ -2,6 +2,11 @@ import {
   authorityLinkList,
   referenceLinkList,
   certaintyBadge,
+  compareEvents,
+  compareOrganizations,
+  comparePeople,
+  compareText,
+  compareWorks,
   escapeHtml,
   eventGroup,
   GROUP_LABELS,
@@ -38,8 +43,8 @@ import {
   mediaKindBadge,
   typeBadge,
   updateMeta,
-} from "./core.js?v=73ae944872";
-import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=73ae944872";
+} from "./core.js?v=dd8d8c85a1";
+import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=dd8d8c85a1";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -195,8 +200,19 @@ function progressiveList(records, {
   </div>`;
 }
 
+// The data link records by identifier, which says nothing to a reader: works go
+// by year, events by date, people and organizations by name. Places keep the
+// order of the record, where a city stands before its addresses.
+const ENTITY_LIST_ORDER = {
+  work: compareWorks,
+  event: compareEvents,
+  person: comparePeople,
+  organization: compareOrganizations,
+};
+
 function entityList(records, type, meta = () => "", label = ENTITY_LIST_LABELS[type] || "records") {
-  return progressiveList(records, {
+  const order = ENTITY_LIST_ORDER[type];
+  return progressiveList(order ? [...records].sort(order) : records, {
     label,
     renderItem: (item) => `
     <li>
@@ -567,8 +583,7 @@ function personCreditEvidence(person, indexes) {
       sources: sortSourcesChronologically(related([...group.sourceIds], indexes.sources)),
     }))
     .filter((group) => group.sources.length)
-    .sort((a, b) => Number(a.work.year || 9999) - Number(b.work.year || 9999)
-      || String(a.work.title).localeCompare(String(b.work.title)));
+    .sort((a, b) => compareWorks(a.work, b.work));
   return items;
 }
 
@@ -586,10 +601,7 @@ function personWorkLedger(person, indexes) {
       byWorkId.set(work.id, { work, roles: new Set(), certainties: new Set(), sources: [] });
     }
   }
-  const items = [...byWorkId.values()].sort((a, b) => (
-    Number(a.work.year || 9999) - Number(b.work.year || 9999)
-      || String(a.work.title).localeCompare(String(b.work.title))
-  ));
+  const items = [...byWorkId.values()].sort((a, b) => compareWorks(a.work, b.work));
   const list = progressiveList(items, {
     className: "credit-evidence-list",
     label: "works",
@@ -1286,9 +1298,9 @@ function lifeDates(person) {
 
 function renderPerson(person, data, indexes) {
   const works = related(person.workIds, indexes.works)
-    .sort((a, b) => Number(a.year || 9999) - Number(b.year || 9999) || String(a.title).localeCompare(String(b.title)));
+    .sort(compareWorks);
   const events = related(person.timelineEventIds, indexes.timelineEvents)
-    .sort((a, b) => String(a.dateStart || "9999").localeCompare(String(b.dateStart || "9999")) || String(a.title).localeCompare(String(b.title)));
+    .sort(compareEvents);
   const ledger = personWorkLedger(person, indexes);
   const dateSources = related(person.lifeDatesSourceIds, indexes.sources);
   const dateEvidence = person.lifeDatesNote
@@ -1311,7 +1323,7 @@ function renderPerson(person, data, indexes) {
       && !dateSourceIds.has(source.id)
       && !portraitSourceIds.has(source.id)
     ))
-    .sort((a, b) => String(a.shortCitation || a.title).localeCompare(String(b.shortCitation || b.title)));
+    .sort((a, b) => compareText(a.shortCitation || a.title, b.shortCitation || b.title));
   const authoritySourceIds = new Set(authoritySources.map((source) => source.id));
   const sources = directSources
     .filter((source) => (
@@ -1320,7 +1332,7 @@ function renderPerson(person, data, indexes) {
       && !portraitSourceIds.has(source.id)
       && !authoritySourceIds.has(source.id)
     ))
-    .sort((a, b) => String(a.date || "9999").localeCompare(String(b.date || "9999")) || String(a.shortCitation || a.title).localeCompare(String(b.shortCitation || b.title)));
+    .sort((a, b) => String(a.date || "9999").localeCompare(String(b.date || "9999")) || compareText(a.shortCitation || a.title, b.shortCitation || b.title));
   const identities = related(person.nameVariantIds, indexes.personNameVariants)
     .filter((item) => ["pseudonym", "joint_pseudonym", "registration_identity"].includes(item.variantType));
   const displayedRoles = [person.primaryRole, ...(person.roles || [])].filter((role, index, roles) => (
@@ -1603,8 +1615,7 @@ function organizationWorkLedger(organization, indexes) {
       ...entry,
       sources: sortSourcesChronologically(related([...entry.sourceIds], indexes.sources)),
     }))
-    .sort((a, b) => Number(a.work.year || 9999) - Number(b.work.year || 9999)
-      || String(a.work.title).localeCompare(String(b.work.title)));
+    .sort((a, b) => compareWorks(a.work, b.work));
   const list = progressiveList(items, {
     className: "credit-evidence-list",
     label: "works",
@@ -1672,7 +1683,7 @@ function renderOrganization(organization, data, indexes) {
     .filter((source) => !creditEvidenceSourceIds.has(source.id));
   const parents = related(organization.parentOrganizationIds, indexes.organizations);
   const imprints = related(organization.imprintIds, indexes.organizations)
-    .sort((a, b) => String(a.displayName).localeCompare(String(b.displayName)));
+    .sort(compareOrganizations);
   return {
     title: organization.displayName,
     label: "Organization",
@@ -1845,12 +1856,9 @@ function sourceCreditLedger(source, indexes) {
   const items = [...entries.values()]
     .map((entry) => ({
       ...entry,
-      works: [...entry.works.values()].sort((a, b) => (
-        Number(a.work.year || 9999) - Number(b.work.year || 9999)
-        || String(a.work.title).localeCompare(String(b.work.title))
-      )),
+      works: [...entry.works.values()].sort((a, b) => compareWorks(a.work, b.work)),
     }))
-    .sort((a, b) => String(a.person.displayName).localeCompare(String(b.person.displayName)));
+    .sort((a, b) => comparePeople(a.person, b.person));
   const list = progressiveList(items, {
     className: "credit-evidence-list",
     label: "people",
@@ -2117,7 +2125,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=73ae944872"),
+      import("./image-derivatives.js?v=dd8d8c85a1"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);

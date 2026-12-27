@@ -692,6 +692,28 @@ export function nameKey(record) {
   return String(record?.sortName || record?.displayName || "");
 }
 
+/** Works by year, then by filing title, as the Works list prints them. */
+export function compareWorks(left, right) {
+  return Number(left?.year || 9999) - Number(right?.year || 9999)
+    || compareText(sortKey(left), sortKey(right));
+}
+
+/** Events in the order of the timeline. */
+export function compareEvents(left, right) {
+  return String(left?.sortDate || left?.dateStart || "9999")
+    .localeCompare(String(right?.sortDate || right?.dateStart || "9999"))
+    || Number(left?.sortOrder || 0) - Number(right?.sortOrder || 0);
+}
+
+/** People under their surnames, as the People list prints them. */
+export function comparePeople(left, right) {
+  return compareText(nameKey(left), nameKey(right));
+}
+
+export function compareOrganizations(left, right) {
+  return compareText(left?.displayName, right?.displayName);
+}
+
 /**
  * Free-text index for one Work.
  *

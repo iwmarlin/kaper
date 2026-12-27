@@ -1,5 +1,6 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=73ae944872";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=dd8d8c85a1";
 import {
+  compareEvents,
   escapeHtml,
   eventGroup,
   GROUP_LABELS,
@@ -8,7 +9,7 @@ import {
   recordUrl,
   renderMediaDisclosure,
   responsiveImage,
-} from "./core.js?v=73ae944872";
+} from "./core.js?v=dd8d8c85a1";
 
 // The timeline page and the build both render the chronology from this module,
 // so the printed first view and the interactive one cannot describe the same
@@ -125,10 +126,7 @@ function heroMarkup(hero, heroSources, variant = "compact") {
 }
 
 export function sortEvents(events) {
-  return [...events].sort((a, b) => (
-    String(a.sortDate || a.dateStart).localeCompare(String(b.sortDate || b.dateStart))
-    || Number(a.sortOrder || 0) - Number(b.sortOrder || 0)
-  ));
+  return [...events].sort(compareEvents);
 }
 
 // Takes the events that match the reader's search and category, already in

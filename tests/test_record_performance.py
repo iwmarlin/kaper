@@ -36,7 +36,7 @@ class PersonPayloadPerformanceTests(unittest.TestCase):
         self.assertNotIn("fullCitation", sources[credit_id])
         self.assertLessEqual(
             set(tables["works"][0]),
-            {"id", "title", "year", "workType"},
+            {"id", "title", "sortTitle", "year", "workType"},
         )
         self.assertTrue({"id", "title"}.issubset(tables["works"][0]))
         self.assertLess(
