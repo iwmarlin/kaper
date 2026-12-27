@@ -17,7 +17,7 @@
    continuous axis they are real. */
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display.woff2?v=fb55d09fe1") format("woff2");
+  src: url("../fonts/kaper-display.woff2?v=ef71b7a74f") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display-italic.woff2?v=fb55d09fe1") format("woff2");
+  src: url("../fonts/kaper-display-italic.woff2?v=ef71b7a74f") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans.woff2?v=fb55d09fe1") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=ef71b7a74f") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans-italic.woff2?v=fb55d09fe1") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=ef71b7a74f") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -2945,7 +2945,8 @@ main {
    edges show under it, and nothing covers the picture itself. */
 .media-card--gallery,
 .media-card--gallery:hover {
-  height: calc(100% - 14px);
+  height: auto;
+  margin-bottom: 14px;
   border-color: var(--line-dark);
   box-shadow:
     0 11px 0 -5px var(--surface),

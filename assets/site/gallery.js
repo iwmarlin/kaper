@@ -1,4 +1,4 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=fb55d09fe1";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=ef71b7a74f";
 import {
   debounce,
   humanize,
@@ -11,21 +11,21 @@ import {
   periodValues,
   renderError,
   rightsLabel,
-} from "./core.js?v=fb55d09fe1";
-import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=fb55d09fe1";
+} from "./core.js?v=ef71b7a74f";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=ef71b7a74f";
 import {
   LIST_SEARCH_TEXT,
   readQuery,
   showCorrection,
   suggestOtherLists,
-} from "./search.js?v=fb55d09fe1";
+} from "./search.js?v=ef71b7a74f";
 import {
   curatedMediaOrder,
   registerCatalogueImageDerivatives,
   renderMediaIndexCard,
   renderMediaResultsCount,
   sortMediaIndex,
-} from "./catalogue-results.js?v=fb55d09fe1";
+} from "./catalogue-results.js?v=ef71b7a74f";
 
 registerCatalogueImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("media");
@@ -54,7 +54,7 @@ const CATEGORY_LABELS = {
   "sheet music": "Sheet music",
   "archival document": "Archival documents",
   "trade advertisement": "Trade advertisements",
-  "document gallery": "Document galleries",
+  "document gallery": "Galleries",
   "film still / publicity card": "Film stills and cards",
   "event photograph": "Event photographs",
 };

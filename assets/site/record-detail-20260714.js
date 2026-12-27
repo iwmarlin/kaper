@@ -36,8 +36,8 @@ import {
   mediaKindBadge,
   typeBadge,
   updateMeta,
-} from "./core.js?v=fb55d09fe1";
-import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=fb55d09fe1";
+} from "./core.js?v=ef71b7a74f";
+import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=ef71b7a74f";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -998,7 +998,8 @@ function renderEvent(event, data, indexes) {
   return {
     title: event.title,
     label: "Timeline event",
-    badges: `${typeBadge(event.category || event.eventType)}${periodBadge(event.periods || event.period)}`,
+    // Where the category is itself a period, the period badge already says it.
+    badges: `${typeBadge(periodValues(event).includes(event.category) ? event.eventType : event.category || event.eventType)}${periodBadge(event.periods || event.period)}`,
     facts: `${fact("Date", event.displayDate || event.dateStart)}${fact("Period", periodValues(event).map(periodLabel).join(", "))}${fact("Precision", humanize(event.datePrecision))}${fact("Place", event.placeDisplay)}${fact("Category", humanize(event.category))}`,
     main: [
       section("Event", publicText(event.longDescription, event.shortDescription)),
@@ -2113,7 +2114,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=fb55d09fe1"),
+      import("./image-derivatives.js?v=ef71b7a74f"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);

@@ -7041,8 +7041,8 @@
         "reason": "Replace two excluded duplicate records for the Mein Film review with the single canonical source SRC0086, and represent the gallery honestly as a mixed-rights container while directing users to the item-level statements.",
         "fields": {
           "title": "Documents from Berlin",
-          "description": "The Berlin address book, concert and radio notices, and a film announcement.",
-          "publicCaption": "The Berlin address book, concert and radio notices, and a film announcement.",
+          "description": "Concert, radio and film notices, an advertisement for a song album, the Berlin address book and a drawing of the Ufa studio at Babelsberg.",
+          "publicCaption": "Concert, radio and film notices, an advertisement for a song album, the Berlin address book and a drawing of the Ufa studio at Babelsberg.",
           "sourceIds": [
             "SRC0086"
           ],
@@ -7234,8 +7234,8 @@
         "reason": "Keep gallery-container audit notes out of the public export, avoid presenting Warsaw as an exclusively pre-1927 location, and include the documented Andrzej Włast portrait and Warsaw Conservatory photograph as relevant historical context.",
         "fields": {
           "title": "Documents from Warsaw",
-          "description": "Kaper’s schooling, his first compositions and songs, and later echoes of his work in the Warsaw press.",
-          "publicCaption": "Kaper’s schooling, his first compositions and songs, and later echoes of his work in the Warsaw press.",
+          "description": "Kaper’s baptism entry, his studies, his first compositions and songs, and later notices of his work in the Warsaw press.",
+          "publicCaption": "Kaper’s baptism entry, his studies, his first compositions and songs, and later notices of his work in the Warsaw press.",
           "assetPaths": [
             "assets/images/timeline/metryka-kapera-150-u-920.png",
             "assets/images/timeline/biblioteka-UW-1925.jpg",
@@ -7294,6 +7294,8 @@
         "reason": "Represent the gallery honestly as a mixed-rights container, direct users to item-level statements, and remove the misleading container URL that identified only member M113.",
         "fields": {
           "title": "Journey to America",
+          "description": "Papers of Kaper’s journey to America: the certificate of arrival (no. 23-46078), the declaration of intention (no. 74224), the border-crossing manifest from Calexico and a photograph of the crossing from about 1927.",
+          "publicCaption": "Papers of Kaper’s journey to America: the certificate of arrival (no. 23-46078), the declaration of intention (no. 74224), the border-crossing manifest from Calexico and a photograph of the crossing from about 1927.",
           "rightsStatus": "mixed_rights",
           "rightsNote": "Rights are stated on each item in this gallery, not on the gallery as a whole. Every item in it is public domain, openly licensed or served under the reuse terms of its holding institution.",
           "publicCreditLine": "Credits are given with each item."
@@ -7306,8 +7308,8 @@
         "reason": "Keep gallery-container audit notes and composite-card workflow text out of the public export; each member medium carries its own public credit, source and rights statement.",
         "fields": {
           "title": "Documents from the MGM years",
-          "description": "Papers, press items and pictures from Kaper’s first years at the studio, in the mid-1930s.",
-          "publicCaption": "Papers, press items and pictures from Kaper’s first years at the studio, in the mid-1930s."
+          "description": "Newspaper and trade-press items on Kaper’s engagement by MGM and his first years there, 1934–1938.",
+          "publicCaption": "Newspaper and trade-press items on Kaper’s engagement by MGM and his first years there, 1934–1938."
         },
         "removeFields": [
           "rightsNote",
