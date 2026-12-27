@@ -4907,9 +4907,11 @@
         "W-S078",
         "W-S080",
         "W-S081",
-        "W-S082"
+        "W-S082",
+        "W-S031"
       ],
       "contributionIds": [
+        "CON-S031-P-ORG120",
         "CON-S076-P-ORG120",
         "CON-S078-P-ORG120",
         "CON-S080-P-ORG120",
@@ -4964,13 +4966,15 @@
         "W-S017",
         "W-S074",
         "W-S182",
-        "W-S018"
+        "W-S018",
+        "W-S075"
       ],
       "contributionIds": [
         "CON-S017-P-ORG121",
+        "CON-S018-P-ORG121",
         "CON-S074-P-ORG121",
-        "CON-S182-P-ORG121",
-        "CON-S018-P-ORG121"
+        "CON-S075-P-ORG121",
+        "CON-S182-P-ORG121"
       ],
       "authorities": [
         {
@@ -5431,7 +5435,7 @@
       "country": "France",
       "slug": "pathe",
       "nameVariants": "Pathé; Pathé disques",
-      "publicNote": "Record label of two French discs, of 1934 and 1937.",
+      "publicNote": "Record label of three French discs, of 1933, 1934 and 1937.",
       "authorizedNameSource": "local heading",
       "sourceIds": [
         "SRC0705",
@@ -5439,9 +5443,11 @@
       ],
       "workIds": [
         "W-S112",
-        "W-S229"
+        "W-S229",
+        "W-S073"
       ],
       "contributionIds": [
+        "CON-S073-LAB-ORG133",
         "CON-S112-LAB-ORG133",
         "CON-S229-LAB-ORG133"
       ]
@@ -5788,9 +5794,11 @@
         "W-S024",
         "W-S047",
         "W-S059",
-        "W-S133"
+        "W-S133",
+        "W-S008"
       ],
       "contributionIds": [
+        "CON-S008-LAB-ORG146",
         "CON-S024-LAB-ORG128",
         "CON-S047-LAB-ORG146",
         "CON-S059-LAB-ORG146",
@@ -5814,18 +5822,20 @@
       "slug": "his-masters-voice",
       "nameVariants": "HMV; The Gramophone Company",
       "authorizedNameSource": "LCNAF",
-      "publicNote": "Label of the Gramophone Company, on which the British issues of American Victor recordings appeared.",
+      "publicNote": "Label of the Gramophone Company. The British issues of American Victor recordings appeared on it, and so did the Danish disc cited here.",
       "sourceIds": [
         "SRC0783",
         "SRC0784"
       ],
       "workIds": [
         "W-S118",
-        "W-S158"
+        "W-S158",
+        "W-S237"
       ],
       "contributionIds": [
         "CON-S118-LAB-ORG147",
-        "CON-S158-LAB-ORG147"
+        "CON-S158-LAB-ORG147",
+        "CON-S237-LAB-ORG147"
       ],
       "authorities": [
         {
@@ -5940,13 +5950,15 @@
         "W-S082",
         "W-S214",
         "W-S215",
-        "W-S074"
+        "W-S074",
+        "W-S246"
       ],
       "contributionIds": [
         "CON-S009-LAB-ORG150",
         "CON-S048-LAB-ORG128",
         "CON-S057-LAB-ORG128",
         "CON-S071-LAB-ORG128",
+        "CON-S074-LAB-ORG138",
         "CON-S076-LAB-ORG128",
         "CON-S078-LAB-ORG128",
         "CON-S080-LAB-ORG128",
@@ -5954,7 +5966,7 @@
         "CON-S082-LAB-ORG128",
         "CON-S214-LAB-ORG128",
         "CON-S215-LAB-ORG128",
-        "CON-S074-LAB-ORG138"
+        "CON-S246-LAB-ORG150"
       ],
       "parentOrganizationIds": [
         "ORG128"
@@ -5970,7 +5982,7 @@
       "slug": "columbia-record-label",
       "nameVariants": "Columbia",
       "authorizedNameSource": "local heading",
-      "publicNote": "Record label. The discs cited here were issued in France (DF series) and in Poland (DM series).",
+      "publicNote": "Record label. The discs cited here were issued in France (DF series), Poland (DM series) and Italy (DQ series).",
       "sourceIds": [
         "SRC0801",
         "SRC0802",
@@ -5985,7 +5997,9 @@
         "W-S114",
         "W-S115",
         "W-S241",
-        "W-S243"
+        "W-S243",
+        "W-S216",
+        "W-S235"
       ],
       "contributionIds": [
         "CON-S105-LAB-ORG151",
@@ -5993,6 +6007,8 @@
         "CON-S112-LAB-ORG151",
         "CON-S114-LAB-ORG151",
         "CON-S115-LAB-ORG151",
+        "CON-S216-LAB-ORG151",
+        "CON-S235-LAB-ORG151",
         "CON-S241-LAB-ORG151",
         "CON-S243-LAB-ORG151"
       ]
@@ -6070,12 +6086,14 @@
       "workIds": [
         "W-S007",
         "W-S010",
-        "W-S011"
+        "W-S011",
+        "W-S072"
       ],
       "contributionIds": [
         "CON-S007-LAB-ORG154",
         "CON-S010-LAB-ORG154",
-        "CON-S011-LAB-ORG154"
+        "CON-S011-LAB-ORG154",
+        "CON-S072-LAB-ORG154"
       ],
       "parentOrganizationIds": [
         "ORG127"
