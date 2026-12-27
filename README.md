@@ -21,7 +21,7 @@ Source with a citation a reader can follow.
 | `records/`, `data/site/`, `assets/generated/` | Generated: one HTML page per record, compact per-record data bundles, responsive image derivatives. Never edited by hand. |
 | `scripts/` | The build, normalization and validation tools. |
 | `tests/` | The test suite, which also holds the editorial decisions that must not quietly come undone. |
-| `docs/` | Editorial rules, audits and reviews (below). |
+| `docs/` | Editorial rules and technical notes (listed below). |
 
 The site is static. It needs no database and no server-side code, and runs
 unchanged on GitHub Pages, on Netlify and from a local folder.
@@ -86,9 +86,7 @@ The data and the editorial texts are published under
 sheet music, sound files, quotations and the program code are not covered; see
 [`LICENSE.md`](LICENSE.md).
 
-## Editorial rules and audits
-
-**Rules the data follows**
+## Editorial rules
 
 - [`work-years.md`](docs/work-years.md) — a Work is dated by the earliest year
   it is documented; a film by its first release.
@@ -105,23 +103,5 @@ sheet music, sound files, quotations and the program code are not covered; see
 - [`site-architecture.md`](docs/site-architecture.md) and
   [`historical-basemap.md`](docs/historical-basemap.md) — how the site and its
   map are built.
-
-**Audits**, each with its findings, what was done about them and what was left
-open
-
-- [`sources-audit.md`](docs/sources-audit.md) — every Source: links, page-level
-  citations, records resting on Wikipedia alone.
-- [`records-audit.md`](docs/records-audit.md) — people, works, credits,
-  relations, events, places and media.
-- [`works-audit.md`](docs/works-audit.md) — every Work's title, identity,
-  credits and dates.
-- [`people-audit.md`](docs/people-audit.md) — headings, register
-  identifiers and life dates of people and organizations.
-- [`sieghardt-comparison.md`](docs/sieghardt-comparison.md) — the archive
-  against Sieghardt's catalogue of Jurmann's works, entry by entry.
-- [`public-data-audit.md`](docs/public-data-audit.md) — the dataset against
-  its own checks.
-
-**Reviews** of particular groups of records, dated, in `docs/`: the Kaper Papers
-manuscripts, recording catalogues and performers, video sources, archival
-witnesses, authority headings and life dates.
+- [`deployment.md`](docs/deployment.md) — how a change is checked and
+  published.

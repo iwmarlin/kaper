@@ -1,6 +1,6 @@
 """Where media with uncleared rights may appear, and at what size.
 
-docs/media-rights-audit.md, findings 5 to 7: restricted, undetermined and
+From the audit of media rights: restricted, undetermined and
 mixed-rights media stay on the records that document them, at no more than
 800 px on the long side, and are never featured on the home page, in the
 chronology, in a gallery or as a link-preview image.

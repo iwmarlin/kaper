@@ -1,4 +1,4 @@
-"""Corrections from docs/title-variants-audit.md, held in place."""
+"""Corrections from the audit of title variants, held in place."""
 
 import json
 import unittest

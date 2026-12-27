@@ -3,7 +3,7 @@
 
 Restricted and undetermined media state in their rights note the year a term
 ends ("to the end of 2027"). Run this each January: every record listed for a
-past year is due for reclassification (docs/media-rights-audit.md, finding 8).
+past year is due for reclassification.
 
     python3 scripts/rights_expiry.py            # all years
     python3 scripts/rights_expiry.py --due      # only terms already ended

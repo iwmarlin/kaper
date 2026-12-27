@@ -11,7 +11,7 @@ def table(name):
 
 
 class SieghardtComparisonTests(unittest.TestCase):
-    """Corrections from docs/sieghardt-comparison.md."""
+    """Corrections from the comparison with Sieghardt's catalogue."""
 
     @classmethod
     def setUpClass(cls):

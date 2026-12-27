@@ -12,7 +12,7 @@ def table(name):
 
 
 class PeopleAuditFixTests(unittest.TestCase):
-    """Fixes from docs/people-audit.md, findings 1 to 5."""
+    """Corrections from the audit of people, held in place."""
 
     @classmethod
     def setUpClass(cls):
