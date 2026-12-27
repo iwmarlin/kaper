@@ -50,7 +50,7 @@ FUNCTION_LABELS = {
     "creators": "Creators",
     "performers": "Performers",
     "film": "Film production",
-    "documented": "Documented without credits",
+    "documented": "Without credits",
 }
 MEDIA_FIELDS = (
     "id", "title", "mediaType", "category", "publicCaption", "description",

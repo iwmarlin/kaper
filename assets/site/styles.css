@@ -17,7 +17,7 @@
    continuous axis they are real. */
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display.woff2?v=dd8d8c85a1") format("woff2");
+  src: url("../fonts/kaper-display.woff2?v=6a1d3d675f") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display-italic.woff2?v=dd8d8c85a1") format("woff2");
+  src: url("../fonts/kaper-display-italic.woff2?v=6a1d3d675f") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans.woff2?v=dd8d8c85a1") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=6a1d3d675f") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans-italic.woff2?v=dd8d8c85a1") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=6a1d3d675f") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -1030,7 +1030,7 @@ main {
    search field beside them gives a little of its own width. */
 @media (min-width: 1101px) {
   .filters__shell--works {
-    grid-template-columns: minmax(15rem, 1.33fr) minmax(0, 3.67fr);
+    grid-template-columns: minmax(15rem, 1.15fr) minmax(0, 3.85fr);
   }
 }
 
@@ -1051,11 +1051,11 @@ main {
 
 /* The smallest widths are in rem, so for a reader who enlarges the text the
    controls move to a second row instead of closing up around their labels. */
-.filters__advanced--works > .field:nth-child(1) { flex: 1.08 1 6.8rem; }
-.filters__advanced--works > .field:nth-child(2) { flex: 2.15 1 12.8rem; }
-.filters__advanced--works > .field:nth-child(3) { flex: 1.08 1 6.9rem; }
-.filters__advanced--works > .field:nth-child(4) { flex: 1.22 1 7rem; }
-.filters__advanced--works > .field:nth-child(5) { flex: 1.66 1 10.5rem; }
+.filters__advanced--works > .field:nth-child(1) { flex: 1 1 6.95rem; }
+.filters__advanced--works > .field:nth-child(2) { flex: 1 1 13.6rem; }
+.filters__advanced--works > .field:nth-child(3) { flex: 1 1 6.9rem; }
+.filters__advanced--works > .field:nth-child(4) { flex: 1 1 7.9rem; }
+.filters__advanced--works > .field:nth-child(5) { flex: 1 1 10.9rem; }
 
 /* Two facets, and the category names are the longer of the two: "Music &
    performance" against "European · 1926–1934". */

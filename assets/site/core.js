@@ -835,7 +835,7 @@ export const PERSON_FUNCTIONS = Object.freeze({
     ]),
   }),
   documented: Object.freeze({
-    label: "Documented without credits",
+    label: "Without credits",
     roles: Object.freeze([]),
     described: Object.freeze([]),
   }),
