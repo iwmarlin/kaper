@@ -22,6 +22,9 @@ ARTICLES = (
     "Le", "La", "Les", "L’", "Un", "Une",
 )
 
+# Polish “a” is a conjunction, spelled like the English article.
+NO_ARTICLE = ("A zresztą ",)
+
 _LEADING_ARTICLE = re.compile(
     r"^(?:" + "|".join(re.escape(article) for article in ARTICLES) + r")(?:\s+|(?<=’))"
 )
@@ -30,4 +33,6 @@ _LEADING_ARTICLE = re.compile(
 def filing_title(title: str | None) -> str:
     """Return ``title`` without its leading article."""
 
+    if str(title or "").startswith(NO_ARTICLE):
+        return str(title).strip()
     return _LEADING_ARTICLE.sub("", str(title or ""), count=1).strip()

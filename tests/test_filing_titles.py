@@ -30,6 +30,10 @@ class FilingTitleTests(unittest.TestCase):
         # Not an article, and not a machine key: accents, apostrophes and
         # punctuation belong in the filing title exactly as the title has them.
         self.assertEqual(filing_title("À Paris tiguidiguidi"), "À Paris tiguidiguidi")
+        self.assertEqual(
+            filing_title("A zresztą niech pan do mnie zadzwoni"),
+            "A zresztą niech pan do mnie zadzwoni",
+        )
         self.assertEqual(filing_title("Singin’ in the Rain"), "Singin’ in the Rain")
         self.assertEqual(filing_title("How Am I to Know?"), "How Am I to Know?")
         self.assertEqual(

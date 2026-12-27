@@ -18,6 +18,9 @@ LEADING_ARTICLES = re.compile(
     re.IGNORECASE,
 )
 
+# Polish "a" is a conjunction, so this title files under A as it stands.
+FIRST_WORD_IS_NO_ARTICLE = {"W-S001"}
+
 
 def records(filename: str) -> list[dict]:
     return json.loads((DATA / filename).read_text(encoding="utf-8"))["records"]
@@ -36,9 +39,24 @@ class BrowseSortingTests(unittest.TestCase):
         offenders = [
             (record["id"], record["sortTitle"])
             for record in records("works.json")
-            if record.get("sortTitle") and LEADING_ARTICLES.match(record["sortTitle"])
+            if record.get("sortTitle")
+            and LEADING_ARTICLES.match(record["sortTitle"])
+            and record["id"] not in FIRST_WORD_IS_NO_ARTICLE
         ]
         self.assertEqual(offenders, [])
+
+    def test_a_title_that_begins_with_a_conjunction_keeps_it(self) -> None:
+        titles = {record["id"]: record for record in records("works.json")}
+        for work_id in FIRST_WORD_IS_NO_ARTICLE:
+            self.assertEqual(titles[work_id]["sortTitle"], titles[work_id]["title"])
+
+    def test_a_name_with_a_particle_files_where_the_library_heading_does(self) -> None:
+        """Badet, André de; Neusser, Erich von; but Van Dyke, W. S."""
+        particle = re.compile(r"\b(?:de|von|van|di|du)\b", re.IGNORECASE)
+        for person in records("people.json"):
+            if particle.search(person["displayName"]) and person.get("authorizedName"):
+                with self.subTest(person=person["id"]):
+                    self.assertEqual(person["sortName"], person["authorizedName"])
 
     def test_every_person_has_a_filing_name(self) -> None:
         missing = [
