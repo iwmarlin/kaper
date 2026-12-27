@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1033,
+  "count": 1057,
   "records": [
     {
       "id": "SRC0001",
@@ -27111,13 +27111,11 @@
       ],
       "personIds": [
         "P009",
-        "P077",
-        "P175"
+        "P077"
       ],
       "contributionIds": [
         "CON-S218-C-P009",
         "CON-S218-C-P077",
-        "CON-S218-L-P175",
         "CON-S218-LAB-ORG132"
       ],
       "workRelationIds": [
@@ -27126,7 +27124,7 @@
       "titleVariantIds": [
         "TV0309"
       ],
-      "researchNote": "The upload names an unidentified dance orchestra, Syrena Record and the year 1937, and credits the Polish words to Emanuel Schlechter. It does not show the label or give a disc number.",
+      "researchNote": "The upload names an unidentified dance orchestra, Syrena Record and the year 1937, and credits the Polish words to Emanuel Schlechter. The words sung are those of Zenon Friedwald. The upload does not show the label or give a disc number.",
       "researchNoteType": "discographic_note"
     },
     {
@@ -28710,7 +28708,10 @@
         "CON-S106-P-P198"
       ],
       "researchNote": "The uploader names Tino Rossi, the Orchestre de Tango Rafaelo and “Columbia 1934”, but does not show the label. The BnF lists the title with the same performers on Columbia DF 1622.",
-      "researchNoteType": "discographic_note"
+      "researchNoteType": "discographic_note",
+      "workRelationIds": [
+        "REL0238"
+      ]
     },
     {
       "id": "SRC0800",
@@ -28809,6 +28810,10 @@
           "url": "https://www.tinorossi.fr/discographie-78t-partie-1/",
           "role": "catalogue_entry"
         }
+      ],
+      "workRelationIds": [
+        "REL0238",
+        "REL0239"
       ]
     },
     {
@@ -35339,36 +35344,6 @@
       ]
     },
     {
-      "id": "SRC1002",
-      "shortCitation": "NAC 3/1/0/6/2661/7 — guests at the young lawyers’ ball in Warsaw, with Emanuel Schlechter",
-      "fullCitation": "Narodowe Archiwum Cyfrowe, Koncern Ilustrowany Kurier Codzienny – Archiwum Ilustracji, ref. 3/1/0/6/2661/7 (former ref. 1-P-2661-7): “Grupa uczestników balu. Widoczni od lewej: reżyser Józef Lejtes (2. z lewej), malarka Gena Galewska, autor tekstów piosenek Emanuel Schlechter (występuje również jako Szlechter) i producent filmowy Norbert Tarler.” Unit “Bal młodych prawników w Warszawie”, 1930–1939. Photographer unidentified. Also catalogued on Szukaj w Archiwach as unit 5942216, object 414852.",
-      "sourceType": "archival_photograph",
-      "title": "Bal młodych prawników w Warszawie — group of ball guests with Emanuel Schlechter",
-      "creator": "Photographer unidentified",
-      "repository": "Narodowe Archiwum Cyfrowe",
-      "publication": "Szukaj w Archiwach",
-      "date": "1930",
-      "dateEnd": "1939",
-      "dateRole": "creation",
-      "dateQualifier": "confirmed",
-      "accessDate": "2026-11-13",
-      "reliability": "high",
-      "sourceStatus": "verified",
-      "slug": "src1002-nac-warsaw-lawyers-ball-schlechter",
-      "personIds": [
-        "P175"
-      ],
-      "organizationIds": [
-        "ORG070"
-      ],
-      "mediaIds": [
-        "M467"
-      ],
-      "researchNote": "The catalogue gives the date range 1930–1939 and marks the rights as expired (“Wygasły”). No photographer is named. In the caption, which lists the people from the left, Schlechter is the fourth, between Gena Galewska and Norbert Tarler.",
-      "researchNoteType": "evidence_note",
-      "primaryUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/5942216/obiekty/414852#opis_obiektu"
-    },
-    {
       "id": "SRC1003",
       "shortCitation": "Bundesarchiv Bild 183-R99277, Berlin, Hotel “Kaiserhof”, 1932",
       "fullCitation": "“Berlin 1932: Das Hotel ‘Kaiserhof’ am Wilhelmplatz.” Photograph, 1932, Scherl Bilderdienst; photographer unidentified. Bundesarchiv, Bild 183-R99277 (ADN-Zentralbild archive); supplied to Wikimedia Commons through the German Federal Archive cooperation project.",
@@ -40127,6 +40102,895 @@
       "primaryUrl": "https://www.bigredbook.info/harry_s_pepper.html",
       "researchNote": "The page gives the years 1891–1970. It describes Pepper as a songwriter, composer, actor and BBC producer who wrote almost 200 songs.",
       "researchNoteType": "evidence_note"
+    },
+    {
+      "id": "SRC1138",
+      "shortCitation": "BN, Odeon O.236497 — “Adieu” (Stefan Nowita)",
+      "fullCitation": "“Całować umiem tak jak Tangolita (La bella Tangolita) : tango-pieśń z op. Bal w Savoyu / Abraham ; Włast. Adieu : Tango-pieśń z f-mu «Przygoda na Lido» / Kaper ; Jurman ; W. Rapacki.” Stefan Nowita, vocal, with the Odeon orchestra. [Warsaw]: Odeon, [ca 1934]. One 78 rpm disc, publisher’s number O.236497. Biblioteka Narodowa, MMS ID 991039402129705066, OCLC 947745085.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Adieu — Odeon O.236497",
+      "creator": "Stefan Nowita, vocal; Odeon orchestra",
+      "repository": "Biblioteka Narodowa",
+      "publication": "Odeon",
+      "date": "1934",
+      "dateRole": "issue",
+      "dateQualifier": "approximate",
+      "dateDisplay": "[ca 1934]",
+      "accessDate": "2026-12-27",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1138-bn-odeon-o-236497-adieu",
+      "primaryUrl": "https://katalogi.bn.org.pl/discovery/fulldisplay?docid=alma991039402129705066&vid=48OMNIS_NLOP:48OMNIS_NLOP",
+      "organizationIds": [
+        "ORG063"
+      ],
+      "workIds": [
+        "W-S249"
+      ],
+      "songIds": [
+        "S249"
+      ],
+      "workRelationIds": [
+        "REL0232",
+        "REL0233"
+      ],
+      "titleVariantIds": [
+        "TV0329"
+      ],
+      "contributionIds": [
+        "CON-S249-C-P009",
+        "CON-S249-C-P077",
+        "CON-S249-L-P225",
+        "CON-S249-LAB-ORG150"
+      ]
+    },
+    {
+      "id": "SRC1139",
+      "shortCitation": "BN, Columbia DM. 1564 — “Jutro będzie lepiej” (Adam Wiński)",
+      "fullCitation": "“Tango andrusowskie : z rewji «Złota defilada» Teatru «Morskie oko» / J. Petersburski ; Włast. Jutro będzie lepiej = Es wird schon wieder besser : foxtrot z teatru «Qui Pro Quo» / Jurman, Kaper ; sł. Doriana.” Orkiestra taneczna “Henry”, with refrain sung by Adam Wiński. [Warsaw]: Columbia, [ca 1932]. One 78 rpm disc, publisher’s number DM. 1564. Biblioteka Narodowa, MMS ID 991036574359705066, OCLC 903354747.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Jutro będzie lepiej — Columbia DM. 1564",
+      "creator": "Orkiestra taneczna “Henry”; Adam Wiński, vocal",
+      "repository": "Biblioteka Narodowa",
+      "publication": "Columbia",
+      "date": "1932",
+      "dateRole": "issue",
+      "dateQualifier": "approximate",
+      "dateDisplay": "[ca 1932]",
+      "accessDate": "2026-12-27",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1139-bn-columbia-dm-1564-jutro-bedzie-lepiej",
+      "primaryUrl": "https://katalogi.bn.org.pl/discovery/fulldisplay?docid=alma991036574359705066&vid=48OMNIS_NLOP:48OMNIS_NLOP",
+      "organizationIds": [
+        "ORG063"
+      ],
+      "researchNote": "The catalogue identifies Dorian as Aleksander Sienkiewicz, Adam Wiński as Adam Aston and the orchestra as that of Henryk Gold.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S248"
+      ],
+      "songIds": [
+        "S248"
+      ],
+      "workRelationIds": [
+        "REL0231"
+      ],
+      "contributionIds": [
+        "CON-S248-C-P009",
+        "CON-S248-C-P077",
+        "CON-S248-CON-P119",
+        "CON-S248-L-P224",
+        "CON-S248-LAB-ORG151"
+      ],
+      "nameVariantIds": [
+        "PNV0091"
+      ]
+    },
+    {
+      "id": "SRC1140",
+      "shortCitation": "BN, Odeon O. 271104 — “Nataszka” / “Naprzód marsz” (Andrzej Bogucki)",
+      "fullCitation": "“Nataszka : foxtrot z f-mu «Moskiewskie noce» ; Naprzód marsz : marsz-foxt z f-mu «Moskiewskie noce» / Jurmann, Kaper ; [sł. pol.] Machnicki.” Andrzej Bogucki, vocal; Orkiestra taneczna “Odeon”. [Warsaw]: Odeon, [ca 1936]. One 78 rpm disc, publisher’s number O. 271104. Biblioteka Narodowa, MMS ID 991045626209705066, OCLC 947214682. Language given as Polish, translated from French.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Nataszka / Naprzód marsz — Odeon O. 271104",
+      "creator": "Andrzej Bogucki, vocal; Orkiestra taneczna “Odeon”",
+      "repository": "Biblioteka Narodowa",
+      "publication": "Odeon",
+      "date": "1936",
+      "dateRole": "issue",
+      "dateQualifier": "approximate",
+      "dateDisplay": "[ca 1936]",
+      "accessDate": "2026-12-27",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1140-bn-odeon-o-271104-nataszka-naprzod-marsz",
+      "primaryUrl": "https://katalogi.bn.org.pl/discovery/fulldisplay?docid=alma991045626209705066&vid=48OMNIS_NLOP:48OMNIS_NLOP",
+      "organizationIds": [
+        "ORG063"
+      ],
+      "researchNote": "The Biblioteka Narodowa dates the disc [ca 1936]. Stare Melodie gives 1935.",
+      "researchNoteType": "date_assessment",
+      "workIds": [
+        "W-S250",
+        "W-S251"
+      ],
+      "songIds": [
+        "S250",
+        "S251"
+      ],
+      "workRelationIds": [
+        "REL0234",
+        "REL0235",
+        "REL0236",
+        "REL0237"
+      ],
+      "titleVariantIds": [
+        "TV0328"
+      ],
+      "contributionIds": [
+        "CON-S250-C-P009",
+        "CON-S250-C-P077",
+        "CON-S250-L-P227",
+        "CON-S250-LAB-ORG150",
+        "CON-S251-C-P009",
+        "CON-S251-C-P077",
+        "CON-S251-L-P227",
+        "CON-S251-LAB-ORG150"
+      ]
+    },
+    {
+      "id": "SRC1141",
+      "shortCitation": "BN, Syrena-Electro 8317 — “Towariszcz Sonia” (Aston)",
+      "fullCitation": "“Towariszcz Sonia : foxtrot z filmu «Noce moskiewskie» / Kaper, Jurman ; Jerry. Dzisiaj tak mi jakoś dobrze : foxtrot z filmu «Piotruś» / Brodszky ; Szmaragd.” Dance orchestra of Syrena-Rekord, with refrain sung by Aston. [Warsaw]: Syrena-Electro, [1935]. One 78 rpm disc, publisher’s number 8317. Biblioteka Narodowa, MMS ID 991039961319705066, OCLC 947751144.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Towariszcz Sonia — Syrena-Electro 8317",
+      "creator": "Syrena-Rekord dance orchestra; Adam Aston, vocal",
+      "repository": "Biblioteka Narodowa",
+      "publication": "Syrena-Electro",
+      "date": "1935",
+      "dateRole": "issue",
+      "dateQualifier": "approximate",
+      "dateDisplay": "[1935]",
+      "accessDate": "2026-12-27",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1141-bn-syrena-electro-8317-towariszcz-sonia",
+      "primaryUrl": "https://katalogi.bn.org.pl/discovery/fulldisplay?docid=alma991039961319705066&vid=48OMNIS_NLOP:48OMNIS_NLOP",
+      "organizationIds": [
+        "ORG063"
+      ],
+      "researchNote": "The catalogue identifies Jerry as Jerzy Ryba. It names the film but not the original song.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S253"
+      ],
+      "songIds": [
+        "S253"
+      ],
+      "workRelationIds": [
+        "REL0240"
+      ],
+      "contributionIds": [
+        "CON-S253-C-P009",
+        "CON-S253-C-P077",
+        "CON-S253-L-P226",
+        "CON-S253-LAB-ORG132"
+      ],
+      "nameVariantIds": [
+        "PNV0092"
+      ]
+    },
+    {
+      "id": "SRC1142",
+      "shortCitation": "KPPG, record no. 46002 — Odeon O271100",
+      "fullCitation": "Katalog Polskich Płyt Gramofonowych, record no. 46002. Odeon O271100, 78 rpm: side 1 (Wo. 1629), “Tak smutno mi bez ciebie” (Fred Scher – Aleksander Jellin); side 2, “Bo w życiu można tylko raz jeden kochać się” (Walter Jurmann, Bronisław Kaper – M. Machnicki). Orkiestra taneczna Odeon.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Odeon O271100 — KPPG record 46002",
+      "repository": "Katalog Polskich Płyt Gramofonowych",
+      "publication": "Odeon",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1142-kppg-46002-odeon-o271100-bo-w-zyciu",
+      "primaryUrl": "http://www.kppg.waw.pl/2022/record.php?plyta=46002",
+      "organizationIds": [
+        "ORG098",
+        "ORG150"
+      ],
+      "dateRole": "issue",
+      "dateQualifier": "unknown",
+      "workIds": [
+        "W-S252"
+      ],
+      "songIds": [
+        "S252"
+      ],
+      "contributionIds": [
+        "CON-S252-C-P009",
+        "CON-S252-C-P077",
+        "CON-S252-L-P227",
+        "CON-S252-LAB-ORG150"
+      ]
+    },
+    {
+      "id": "SRC1143",
+      "shortCitation": "KPPG, record no. 41453 — Syrena-Electro 8315 (1935)",
+      "fullCitation": "Katalog Polskich Płyt Gramofonowych, record no. 41453. Syrena-Electro (8)8315, 78 rpm, 1935: side 1, “Przy blasku księżyca” (Wiktor Krupiński – Jerzy Jurandot); side 2, “Z miłością tak już bywa” (Walter Jurmann, Bronisław Kaper – Jerry). Adam Aston, with the Syrena-Rekord dance orchestra.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Syrena-Electro 8315 — KPPG record 41453",
+      "repository": "Katalog Polskich Płyt Gramofonowych",
+      "publication": "Syrena-Electro",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1143-kppg-41453-syrena-8315-z-miloscia-tak-juz-bywa",
+      "primaryUrl": "http://www.kppg.waw.pl/2022/record.php?plyta=41453",
+      "organizationIds": [
+        "ORG098",
+        "ORG132"
+      ],
+      "date": "1935",
+      "dateRole": "issue",
+      "dateQualifier": "reported",
+      "researchNote": "The song entry in the same catalogue (no. 62152) adds that the song is from the film Moskiewskie noce. It does not name the original song.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S254"
+      ],
+      "songIds": [
+        "S254"
+      ],
+      "workRelationIds": [
+        "REL0241"
+      ],
+      "contributionIds": [
+        "CON-S254-C-P009",
+        "CON-S254-C-P077",
+        "CON-S254-L-P226",
+        "CON-S254-LAB-ORG132"
+      ]
+    },
+    {
+      "id": "SRC1144",
+      "shortCitation": "KPPG, record no. 37842 — Syrena-Electro 3915 (1932)",
+      "fullCitation": "Katalog Polskich Płyt Gramofonowych, record no. 37842. Syrena-Electro (3)3915, 78 rpm, 1932: side 1 (23025), “Trzeba ją znać” (Zbigniew Grzybowski – Tadeusz Stach); side 2 (23026), “Czemu ciągle mi powtarzasz?” (Fritz Rotter, Bronisław Kaper – Jerry). Syrena-Rekord orchestra conducted by Henryk Wars.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Syrena-Electro 3915 — KPPG record 37842",
+      "repository": "Katalog Polskich Płyt Gramofonowych",
+      "publication": "Syrena-Electro",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1144-kppg-37842-syrena-3915-czemu-ciagle-mi-powtarzasz",
+      "primaryUrl": "http://www.kppg.waw.pl/2022/record.php?plyta=37842",
+      "organizationIds": [
+        "ORG098",
+        "ORG132"
+      ],
+      "date": "1932",
+      "dateRole": "issue",
+      "dateQualifier": "reported",
+      "workIds": [
+        "W-S255"
+      ],
+      "songIds": [
+        "S255"
+      ],
+      "titleVariantIds": [
+        "TV0326"
+      ],
+      "contributionIds": [
+        "CON-S255-C-P009",
+        "CON-S255-L-P226",
+        "CON-S255-LAB-ORG132"
+      ]
+    },
+    {
+      "id": "SRC1145",
+      "shortCitation": "KPPG, record no. 45433 — Odeon O236282",
+      "fullCitation": "Katalog Polskich Płyt Gramofonowych, record no. 45433. Odeon O236282, 78 rpm: side 1 (Wo. 1072), “Ty, miłość i wiosna” (Jerzy Petersburski – Andrzej Włast); side 2 (Wo. 1073), “Czemu jeszcze raz powtarzasz” (Fritz Rotter, Bronisław Kaper – Jerry). Odeon orchestra conducted by Artur Gold and Jerzy Petersburski.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Odeon O236282 — KPPG record 45433",
+      "repository": "Katalog Polskich Płyt Gramofonowych",
+      "publication": "Odeon",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1145-kppg-45433-odeon-o236282-czemu-jeszcze-raz-powtarzasz",
+      "primaryUrl": "http://www.kppg.waw.pl/2022/record.php?plyta=45433",
+      "organizationIds": [
+        "ORG098",
+        "ORG150"
+      ],
+      "dateRole": "issue",
+      "dateQualifier": "unknown",
+      "researchNote": "The song entry in the same catalogue (no. 60300) names “Spiel’ mir auf der Balalaika” as the original.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S255"
+      ],
+      "songIds": [
+        "S255"
+      ],
+      "workRelationIds": [
+        "REL0242"
+      ],
+      "contributionIds": [
+        "CON-S255-C-P009",
+        "CON-S255-L-P226",
+        "CON-S255-LAB-ORG150"
+      ]
+    },
+    {
+      "id": "SRC1146",
+      "shortCitation": "KPPG, record no. 37353 — Syrena-Electro 8892 (1937)",
+      "fullCitation": "Katalog Polskich Płyt Gramofonowych, record no. 37353. Syrena-Electro (8)8892, 78 rpm, 1937: side 1 (28107), “Would You” (Nacio Herb Brown – Arthur Freed); side 2 (28108), “San Francisco” (Bronisław Kaper, Walter Jurmann – Zenon Friedwald). Syrena-Rekord dance orchestra.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Syrena-Electro 8892 — KPPG record 37353",
+      "repository": "Katalog Polskich Płyt Gramofonowych",
+      "publication": "Syrena-Electro",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1146-kppg-37353-syrena-8892-san-francisco",
+      "primaryUrl": "http://www.kppg.waw.pl/2022/record.php?plyta=37353",
+      "organizationIds": [
+        "ORG098",
+        "ORG132"
+      ],
+      "date": "1937",
+      "dateRole": "issue",
+      "dateQualifier": "reported",
+      "workIds": [
+        "W-S218"
+      ],
+      "songIds": [
+        "S218"
+      ],
+      "workRelationIds": [
+        "REL0202"
+      ],
+      "contributionIds": [
+        "CON-S218-C-P009",
+        "CON-S218-C-P077",
+        "CON-S218-L-P223",
+        "CON-S218-LAB-ORG132"
+      ]
+    },
+    {
+      "id": "SRC1147",
+      "shortCitation": "BN, Columbia DM. 1619 — “Dobre serce” (Mankiewiczówna)",
+      "fullCitation": "“Dobre serce : slowfox z rewji «Przebój Warszawy» / Kaper, Jurmann ; sł. Włast. Jesienne róże : tango z rewji «Przebój Warszawy» / A. Gold ; sł. Włast.” Tola Mankiewiczówna, vocal, with the Columbia orchestra conducted by Henryk Gold. [Warsaw]: Columbia, [ca 1930]. One 78 rpm disc, publisher’s number DM. 1619. Biblioteka Narodowa, MMS ID 991037669369705066, OCLC 947685038.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Dobre serce — Columbia DM. 1619",
+      "creator": "Tola Mankiewiczówna, vocal; Columbia orchestra",
+      "repository": "Biblioteka Narodowa",
+      "publication": "Columbia",
+      "date": "1930",
+      "dateRole": "issue",
+      "dateQualifier": "approximate",
+      "dateDisplay": "[ca 1930]",
+      "accessDate": "2026-12-27",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1147-bn-columbia-dm-1619-dobre-serce",
+      "primaryUrl": "https://katalogi.bn.org.pl/discovery/fulldisplay?docid=alma991037669369705066&vid=48OMNIS_NLOP:48OMNIS_NLOP",
+      "organizationIds": [
+        "ORG063"
+      ],
+      "researchNote": "The Biblioteka Narodowa dates the disc [ca 1930]. The German song is from 1931, and Iwona Lindstedt and Stare Melodie date the disc to 1932.",
+      "researchNoteType": "date_assessment",
+      "workIds": [
+        "W-S243"
+      ],
+      "songIds": [
+        "S243"
+      ],
+      "titleVariantIds": [
+        "TV0327"
+      ],
+      "contributionIds": [
+        "CON-S243-C-P009",
+        "CON-S243-C-P077",
+        "CON-S243-CON-P119",
+        "CON-S243-L-P003",
+        "CON-S243-LAB-ORG151"
+      ]
+    },
+    {
+      "id": "SRC1148",
+      "shortCitation": "Stare Melodie, “Adieu” (1934)",
+      "fullCitation": "Stare Melodie. “Adieu.” Song entry with music by Bronisław Kaper and Walter Jurmann and words by Wincenty Rapacki (son), from the film Przygoda na Lido. Gives “Adieu, es ist zu schön, um wahr zu sein” as the original and lists a recording by Stefan Witas, Odeon O. 236497 b, matrix Wo 1449, 1934.",
+      "sourceType": "recording_discographic_source",
+      "title": "Adieu",
+      "creator": "Stare Melodie",
+      "repository": "Stare Melodie",
+      "publication": "Stare Melodie",
+      "date": "1934",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1148-stare-melodie-adieu",
+      "primaryUrl": "https://staremelodie.pl/piosenka/1744/Adieu_Kaper_Jurmann__Rapacki_syn",
+      "organizationIds": [
+        "ORG175"
+      ],
+      "workIds": [
+        "W-S249"
+      ],
+      "songIds": [
+        "S249"
+      ],
+      "workRelationIds": [
+        "REL0232"
+      ],
+      "contributionIds": [
+        "CON-S249-C-P009",
+        "CON-S249-C-P077",
+        "CON-S249-L-P225",
+        "CON-S249-LAB-ORG150"
+      ]
+    },
+    {
+      "id": "SRC1149",
+      "shortCitation": "Stare Melodie, “Naprzód marsz” (1935)",
+      "fullCitation": "Stare Melodie. “Naprzód marsz.” Song entry with music by Bronisław Kaper and Walter Jurmann and words by Machnicki, from the film Moskiewskie noce. Gives “En avant” as the original and lists a recording by Andrzej Bogucki, Odeon O. 271104 b, matrix Wo. 1635, 1935.",
+      "sourceType": "recording_discographic_source",
+      "title": "Naprzód marsz",
+      "creator": "Stare Melodie",
+      "repository": "Stare Melodie",
+      "publication": "Stare Melodie",
+      "date": "1935",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1149-stare-melodie-naprzod-marsz",
+      "primaryUrl": "https://staremelodie.pl/piosenka/733/Naprzod_marsz",
+      "organizationIds": [
+        "ORG175"
+      ],
+      "workIds": [
+        "W-S251"
+      ],
+      "songIds": [
+        "S251"
+      ],
+      "workRelationIds": [
+        "REL0236"
+      ],
+      "contributionIds": [
+        "CON-S251-C-P009",
+        "CON-S251-C-P077",
+        "CON-S251-L-P227"
+      ]
+    },
+    {
+      "id": "SRC1150",
+      "shortCitation": "Stare Melodie, “Bo w życiu można tylko raz jeden kochać się” (1935)",
+      "fullCitation": "Stare Melodie. “Bo w życiu można tylko raz jeden kochać się.” Song entry with music by Bronisław Kaper and Walter Jurmann and words by Machnicki, from the film Moskiewskie noce. Gives “On n’aime qu’une fois” as the original and lists a recording by Stefan Witas, Odeon O. 271100 b, matrix Wo 1630, 1935.",
+      "sourceType": "recording_discographic_source",
+      "title": "Bo w życiu można tylko raz jeden kochać się",
+      "creator": "Stare Melodie",
+      "repository": "Stare Melodie",
+      "publication": "Stare Melodie",
+      "date": "1935",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1150-stare-melodie-bo-w-zyciu",
+      "primaryUrl": "https://staremelodie.pl/piosenka/2955/Bo_w_zyciu_mozna_tylko_raz_jeden_kochac_sie",
+      "organizationIds": [
+        "ORG150",
+        "ORG175"
+      ],
+      "workIds": [
+        "W-S252"
+      ],
+      "songIds": [
+        "S252"
+      ],
+      "workRelationIds": [
+        "REL0238",
+        "REL0239"
+      ],
+      "contributionIds": [
+        "CON-S252-C-P009",
+        "CON-S252-C-P077",
+        "CON-S252-L-P227",
+        "CON-S252-LAB-ORG150"
+      ],
+      "mediaIds": [
+        "M512"
+      ]
+    },
+    {
+      "id": "SRC1151",
+      "shortCitation": "Stare Melodie, “Czemu jeszcze raz powtarzasz” (1931)",
+      "fullCitation": "Stare Melodie. “Czemu jeszcze raz powtarzasz.” Song entry with music by Fritz Rotter and Bronisław Kaper and words by Jerzy Ryba. Gives “Spiel’mir auf der Balalaika” as the original and lists a recording by Mieczysław Fogg, Odeon O. 236282 b, matrix Wo. 1073, 1931.",
+      "sourceType": "recording_discographic_source",
+      "title": "Czemu jeszcze raz powtarzasz",
+      "creator": "Stare Melodie",
+      "repository": "Stare Melodie",
+      "publication": "Stare Melodie",
+      "date": "1931",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1151-stare-melodie-czemu-jeszcze-raz-powtarzasz",
+      "primaryUrl": "https://staremelodie.pl/piosenka/483/Czemu_jeszcze_raz_powtarzasz",
+      "organizationIds": [
+        "ORG175"
+      ],
+      "researchNote": "The page lists Rotter and Kaper together under music. The first edition and the German registrations give the music to Kaper and the words to Rotter.",
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-S255"
+      ],
+      "songIds": [
+        "S255"
+      ],
+      "workRelationIds": [
+        "REL0242"
+      ],
+      "contributionIds": [
+        "CON-S255-C-P009",
+        "CON-S255-L-P226",
+        "CON-S255-LAB-ORG150"
+      ]
+    },
+    {
+      "id": "SRC1152",
+      "shortCitation": "Stare Melodie, “Dobre serce” (1932)",
+      "fullCitation": "Stare Melodie. “Dobre serce.” Song entry with music by Bronisław Kaper and Walter Jurmann and words by Andrzej Włast, from the revue Przebój Warszawy (1932) at Morskie Oko. Gives “Wer weint heut’ aus Liebe Tränen” as the original and lists a recording by Tola Mankiewiczówna, Columbia DM 1619 a, matrix WJ 269, 1932.",
+      "sourceType": "recording_discographic_source",
+      "title": "Dobre serce",
+      "creator": "Stare Melodie",
+      "repository": "Stare Melodie",
+      "publication": "Stare Melodie",
+      "date": "1932",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1152-stare-melodie-dobre-serce",
+      "primaryUrl": "https://staremelodie.pl/piosenka/2124/Dobre_serce",
+      "organizationIds": [
+        "ORG175"
+      ],
+      "workIds": [
+        "W-S243"
+      ],
+      "songIds": [
+        "S243"
+      ],
+      "workRelationIds": [
+        "REL0227"
+      ],
+      "titleVariantIds": [
+        "TV0327"
+      ]
+    },
+    {
+      "id": "SRC1153",
+      "shortCitation": "YouTube, Adam Aston — “Towariszcz Sonia” (Syrena Record)",
+      "fullCitation": "“Adam Aston - Towariszcz Sonia (Syrena Record).” Digital transfer on YouTube, published by syrenarecord.",
+      "sourceType": "online_audio_source",
+      "title": "Towariszcz Sonia — Adam Aston, YouTube",
+      "creator": "Adam Aston, vocal; Syrena-Rekord dance orchestra",
+      "repository": "YouTube",
+      "date": "1935",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1153-youtube-aston-towariszcz-sonia",
+      "primaryUrl": "https://www.youtube.com/watch?v=QgnPllJ-MLQ",
+      "organizationIds": [
+        "ORG093",
+        "ORG132"
+      ],
+      "workIds": [
+        "W-S253"
+      ],
+      "songIds": [
+        "S253"
+      ],
+      "mediaIds": [
+        "M502"
+      ],
+      "researchNote": "The disc is Syrena-Electro 8317 of 1935, as catalogued by the Biblioteka Narodowa.",
+      "researchNoteType": "discographic_note",
+      "workRelationIds": [
+        "REL0243"
+      ]
+    },
+    {
+      "id": "SRC1154",
+      "shortCitation": "“Wincenty Rapacki (syn)” — Tygodnik Illustrowany, 1890",
+      "fullCitation": "“Wincenty Rapacki (syn).” Portrait. Tygodnik Illustrowany (Warsaw), 1890, series 5, vol. 2, no. 49, p. 369. Mazowiecka Biblioteka Cyfrowa, no. 59371; reproduced on Wikimedia Commons.",
+      "sourceType": "image_or_photograph",
+      "title": "Wincenty Rapacki (syn)",
+      "creator": "Artist unidentified",
+      "repository": "Mazowiecka Biblioteka Cyfrowa",
+      "publication": "Tygodnik Illustrowany",
+      "date": "1890",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1154-tygodnik-illustrowany-rapacki-1890",
+      "primaryUrl": "https://commons.wikimedia.org/wiki/File:Wincenty_Rapacki_(syn)_(59371).jpg",
+      "personIds": [
+        "P225"
+      ],
+      "mediaIds": [
+        "M503"
+      ],
+      "researchNote": "The printed caption calls the sitter “syn” (the son). His father, the actor Wincenty Rapacki, had the same name.",
+      "researchNoteType": "evidence_note",
+      "organizationIds": [
+        "ORG090"
+      ]
+    },
+    {
+      "id": "SRC1155",
+      "shortCitation": "Stare Melodie, photograph of Nicholas Brodszky and Jerzy Ryba (1937)",
+      "fullCitation": "“Słynny kompozytor wied. Brodszky oraz popularny autor Jerry (z grupy Song) przy opracowywaniu piosenek do nowego filmu żyd. ‘Błazen’ (‘Der Purymszpiler’).” Photograph from an unidentified Polish periodical, 1937. Reproduced by Stare Melodie on the page of Jerzy Ryba.",
+      "sourceType": "image_or_photograph",
+      "title": "Brodszky and Jerry at work on the songs for Der Purimspiler",
+      "creator": "Photographer unidentified",
+      "repository": "Stare Melodie",
+      "date": "1937",
+      "dateRole": "publication",
+      "dateQualifier": "approximate",
+      "dateDisplay": "[1937]",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1155-stare-melodie-brodszky-jerry-1937",
+      "primaryUrl": "https://staremelodie.pl/teksciarze/42/Jerzy_Ryba",
+      "personIds": [
+        "P226"
+      ],
+      "mediaIds": [
+        "M504"
+      ],
+      "organizationIds": [
+        "ORG175"
+      ],
+      "researchNote": "Stare Melodie does not name the periodical. The date is that of the film.",
+      "researchNoteType": "evidence_note"
+    },
+    {
+      "id": "SRC1156",
+      "shortCitation": "YouTube, Andrzej Bogucki — “Natasza” (Odeon)",
+      "fullCitation": "“Andrzej Bogucki - Natasza (z filmu Noce Moskiewskie) (Syrena Record).” Digital transfer on YouTube, published by syrenarecord.",
+      "sourceType": "online_audio_source",
+      "title": "Natasza — Andrzej Bogucki, YouTube",
+      "creator": "Andrzej Bogucki, vocal; Orkiestra taneczna “Odeon”",
+      "repository": "YouTube",
+      "date": "1935",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1156-youtube-bogucki-natasza",
+      "primaryUrl": "https://www.youtube.com/watch?v=3SG0YINXUuE",
+      "organizationIds": [
+        "ORG093",
+        "ORG150"
+      ],
+      "workIds": [
+        "W-S250"
+      ],
+      "songIds": [
+        "S250"
+      ],
+      "mediaIds": [
+        "M505"
+      ],
+      "researchNote": "The words “Syrena Record” in the title of the upload are the name of the channel. Stare Melodie identifies the disc as Odeon O. 271104.",
+      "researchNoteType": "discographic_note",
+      "workRelationIds": [
+        "REL0243"
+      ]
+    },
+    {
+      "id": "SRC1157",
+      "shortCitation": "YouTube, Adam Aston — “Jutro będzie lepiej”",
+      "fullCitation": "“Henryk Gold Orch. and Adam Aston - Jutro będzie lepiej, 1932.” Digital transfer on YouTube, published by 240252.",
+      "sourceType": "online_audio_source",
+      "title": "Jutro będzie lepiej — Adam Aston, YouTube",
+      "creator": "Adam Aston, vocal; dance orchestra of Henryk Gold",
+      "repository": "YouTube",
+      "date": "1932",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1157-youtube-jutro-bedzie-lepiej-aston",
+      "primaryUrl": "https://www.youtube.com/watch?v=OXq7iEGlEuA",
+      "organizationIds": [
+        "ORG093",
+        "ORG151"
+      ],
+      "workIds": [
+        "W-S248"
+      ],
+      "songIds": [
+        "S248"
+      ],
+      "mediaIds": [
+        "M506"
+      ],
+      "researchNote": "Stare Melodie links to this transfer and identifies the disc as Columbia DM. 1564.",
+      "researchNoteType": "discographic_note"
+    },
+    {
+      "id": "SRC1158",
+      "shortCitation": "YouTube, Stefan Witas — “Adieu”",
+      "fullCitation": "“‘ADIEU... !’ - to the Year 2009 (Stefan Witas, tenor, 1934).” Digital transfer on YouTube, published by jurek46pink.",
+      "sourceType": "online_audio_source",
+      "title": "Adieu — Stefan Witas, YouTube",
+      "creator": "Stefan Witas, vocal; Odeon orchestra",
+      "repository": "YouTube",
+      "date": "1934",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1158-youtube-adieu-pl-witas",
+      "primaryUrl": "https://www.youtube.com/watch?v=f2riJUY3YL4",
+      "organizationIds": [
+        "ORG093",
+        "ORG150"
+      ],
+      "workIds": [
+        "W-S249"
+      ],
+      "songIds": [
+        "S249"
+      ],
+      "mediaIds": [
+        "M507"
+      ],
+      "researchNote": "Stare Melodie links to this transfer and identifies the disc as Odeon O. 236497.",
+      "researchNoteType": "discographic_note"
+    },
+    {
+      "id": "SRC1159",
+      "shortCitation": "YouTube, Andrzej Bogucki — “Naprzód marsz”",
+      "fullCitation": "“Andrzej Bogucki - Naprzód marsz! (Syrena Record).” Digital transfer on YouTube, published by syrenarecord.",
+      "sourceType": "online_audio_source",
+      "title": "Naprzód marsz — Andrzej Bogucki, YouTube",
+      "creator": "Andrzej Bogucki, vocal; Orkiestra taneczna “Odeon”",
+      "repository": "YouTube",
+      "date": "1935",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1159-youtube-naprzod-marsz-bogucki",
+      "primaryUrl": "https://www.youtube.com/watch?v=X7WssBOrmgo",
+      "organizationIds": [
+        "ORG093",
+        "ORG150"
+      ],
+      "workIds": [
+        "W-S251"
+      ],
+      "songIds": [
+        "S251"
+      ],
+      "mediaIds": [
+        "M508"
+      ],
+      "researchNote": "The words “Syrena Record” in the title of the upload are the name of the channel. Stare Melodie identifies the disc as Odeon O. 271104.",
+      "researchNoteType": "discographic_note"
+    },
+    {
+      "id": "SRC1160",
+      "shortCitation": "YouTube, Mieczysław Fogg — “Czemu jeszcze raz powtarzasz”",
+      "fullCitation": "“Mieczysław Fogg-Czemu jeszcze raz powtarzasz-1932!.” Digital transfer on YouTube, published by Bartek D..",
+      "sourceType": "online_audio_source",
+      "title": "Czemu jeszcze raz powtarzasz — Mieczysław Fogg, YouTube",
+      "creator": "Mieczysław Fogg, vocal",
+      "repository": "YouTube",
+      "date": "1932",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1160-youtube-czemu-jeszcze-raz-powtarzasz-fogg",
+      "primaryUrl": "https://www.youtube.com/watch?v=64PdKILF8V8",
+      "organizationIds": [
+        "ORG093"
+      ],
+      "workIds": [
+        "W-S255"
+      ],
+      "songIds": [
+        "S255"
+      ],
+      "mediaIds": [
+        "M509"
+      ]
+    },
+    {
+      "id": "SRC1161",
+      "shortCitation": "YouTube, Leo Monosson — “Czemu jeszcze raz powtarzasz”",
+      "fullCitation": "“Spiel mir auf der Balalaika - Leo Monosson in Polish.” Digital transfer on YouTube, published by Jan Gramofonoman.",
+      "sourceType": "online_audio_source",
+      "title": "Czemu jeszcze raz powtarzasz — Leo Monosson, YouTube",
+      "creator": "Leo Monosson, vocal",
+      "repository": "YouTube",
+      "dateRole": "described_item",
+      "dateQualifier": "unknown",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1161-youtube-czemu-jeszcze-raz-powtarzasz-monosson",
+      "primaryUrl": "https://www.youtube.com/watch?v=-WsIiDQUCR4",
+      "organizationIds": [
+        "ORG093"
+      ],
+      "workIds": [
+        "W-S255"
+      ],
+      "songIds": [
+        "S255"
+      ],
+      "mediaIds": [
+        "M510"
+      ],
+      "contributionIds": [
+        "CON-S255-P-P166"
+      ]
+    },
+    {
+      "id": "SRC1162",
+      "shortCitation": "YouTube, Tola Mankiewiczówna — “Dobre serce”",
+      "fullCitation": "“Tola Mankiewiczówna - Dobre serce (1932).” Digital transfer on YouTube, published by Wspomnienie Dawnej Piosenki.",
+      "sourceType": "online_audio_source",
+      "title": "Dobre serce — Tola Mankiewiczówna, YouTube",
+      "creator": "Tola Mankiewiczówna, vocal",
+      "repository": "YouTube",
+      "date": "1932",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1162-youtube-ja-mam-dobre-serce-mankiewiczowna",
+      "primaryUrl": "https://www.youtube.com/watch?v=Z1WoNoN-3Gw",
+      "organizationIds": [
+        "ORG093"
+      ],
+      "workIds": [
+        "W-S243"
+      ],
+      "songIds": [
+        "S243"
+      ],
+      "mediaIds": [
+        "M511"
+      ]
     }
   ],
   "recordCount": null

@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1431,
+  "count": 1464,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -22379,7 +22379,8 @@
       ],
       "sourceIds": [
         "SRC1135",
-        "SRC0759"
+        "SRC0759",
+        "SRC1146"
       ],
       "scopeNote": "Named on the Odeon disc, as catalogued by the Biblioteka Narodowa. The uploader of the Syrena Record disc gives the same names."
     },
@@ -22402,30 +22403,10 @@
       ],
       "sourceIds": [
         "SRC1135",
-        "SRC0759"
+        "SRC0759",
+        "SRC1146"
       ],
       "scopeNote": "Named on the Odeon disc, as catalogued by the Biblioteka Narodowa. The uploader of the Syrena Record disc gives the same names."
-    },
-    {
-      "id": "CON-S218-L-P175",
-      "role": "lyricist",
-      "nameAsPrinted": "Emanuel Schlechter",
-      "displayCredit": "Polish words",
-      "evidenceContext": [
-        "online_recording"
-      ],
-      "sortOrder": 20,
-      "certainty": "probable",
-      "workIds": [
-        "W-S218"
-      ],
-      "personIds": [
-        "P175"
-      ],
-      "sourceIds": [
-        "SRC0759"
-      ],
-      "scopeNote": "Named by the uploader. The label is not shown. The Biblioteka Narodowa has no Syrena issue and gives Zenon Friedwald as the author of the words on Odeon. There may have been two Polish texts."
     },
     {
       "id": "CON-S218-LAB-ORG132",
@@ -22433,10 +22414,11 @@
       "nameAsPrinted": "Syrena Record",
       "displayCredit": "Issuing label",
       "evidenceContext": [
+        "online_catalogue",
         "online_recording"
       ],
       "sortOrder": 60,
-      "certainty": "probable",
+      "certainty": "confirmed",
       "workIds": [
         "W-S218"
       ],
@@ -22444,9 +22426,10 @@
         "ORG132"
       ],
       "sourceIds": [
+        "SRC1146",
         "SRC0759"
       ],
-      "scopeNote": "Named by the uploader. The label is not shown."
+      "scopeNote": "Issued the song in 1937 as Syrena-Electro 8892, matrix 28108."
     },
     {
       "id": "CON-S219-C-P009",
@@ -26646,7 +26629,8 @@
         "W-S243"
       ],
       "sourceIds": [
-        "SRC1037"
+        "SRC1037",
+        "SRC1147"
       ],
       "nameAsPrinted": "Bronisław Kaper",
       "personIds": [
@@ -26665,7 +26649,8 @@
         "W-S243"
       ],
       "sourceIds": [
-        "SRC1037"
+        "SRC1037",
+        "SRC1147"
       ],
       "nameAsPrinted": "Walter Jurmann",
       "personIds": [
@@ -26684,7 +26669,8 @@
         "W-S243"
       ],
       "sourceIds": [
-        "SRC1037"
+        "SRC1037",
+        "SRC1147"
       ],
       "nameAsPrinted": "Andrzej Włast",
       "personIds": [
@@ -26703,7 +26689,8 @@
         "W-S243"
       ],
       "sourceIds": [
-        "SRC1037"
+        "SRC1037",
+        "SRC1147"
       ],
       "nameAsPrinted": "Henryk Gold",
       "personIds": [
@@ -26723,7 +26710,8 @@
         "W-S243"
       ],
       "sourceIds": [
-        "SRC1037"
+        "SRC1037",
+        "SRC1147"
       ],
       "nameAsPrinted": "Columbia",
       "organizationIds": [
@@ -27290,9 +27278,10 @@
         "P223"
       ],
       "sourceIds": [
-        "SRC1135"
+        "SRC1135",
+        "SRC1146"
       ],
-      "scopeNote": "Words of the version recorded for Odeon."
+      "scopeNote": "Named on the Odeon disc and, for the Syrena disc, in the Katalog Polskich Płyt Gramofonowych."
     },
     {
       "id": "CON-S218-LAB-ORG150",
@@ -27313,6 +27302,697 @@
       "sourceIds": [
         "SRC1135"
       ]
+    },
+    {
+      "id": "CON-S248-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "Kaper",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 10,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S248"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC1139"
+      ]
+    },
+    {
+      "id": "CON-S248-C-P077",
+      "role": "composer",
+      "nameAsPrinted": "Jurman",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 11,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S248"
+      ],
+      "personIds": [
+        "P077"
+      ],
+      "sourceIds": [
+        "SRC1139"
+      ]
+    },
+    {
+      "id": "CON-S248-L-P224",
+      "role": "lyricist",
+      "nameAsPrinted": "Dorian",
+      "displayCredit": "Polish words",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 20,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S248"
+      ],
+      "personIds": [
+        "P224"
+      ],
+      "sourceIds": [
+        "SRC1139"
+      ]
+    },
+    {
+      "id": "CON-S248-CON-P119",
+      "role": "conductor",
+      "nameAsPrinted": "Henryk Gold",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 40,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S248"
+      ],
+      "personIds": [
+        "P119"
+      ],
+      "sourceIds": [
+        "SRC1139"
+      ],
+      "scopeNote": "Conducted the dance orchestra on Columbia DM. 1564."
+    },
+    {
+      "id": "CON-S248-LAB-ORG151",
+      "role": "record_label",
+      "nameAsPrinted": "Columbia",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S248"
+      ],
+      "organizationIds": [
+        "ORG151"
+      ],
+      "sourceIds": [
+        "SRC1139"
+      ],
+      "scopeNote": "Issued the Adam Aston recording as Columbia DM. 1564. The label calls him Adam Wiński."
+    },
+    {
+      "id": "CON-S249-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "Kaper",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 10,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S249"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC1138",
+        "SRC1148"
+      ]
+    },
+    {
+      "id": "CON-S249-C-P077",
+      "role": "composer",
+      "nameAsPrinted": "Jurman",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 11,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S249"
+      ],
+      "personIds": [
+        "P077"
+      ],
+      "sourceIds": [
+        "SRC1138",
+        "SRC1148"
+      ]
+    },
+    {
+      "id": "CON-S249-L-P225",
+      "role": "lyricist",
+      "nameAsPrinted": "W. Rapacki",
+      "displayCredit": "Polish words",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 20,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S249"
+      ],
+      "personIds": [
+        "P225"
+      ],
+      "sourceIds": [
+        "SRC1138",
+        "SRC1148"
+      ]
+    },
+    {
+      "id": "CON-S249-LAB-ORG150",
+      "role": "record_label",
+      "nameAsPrinted": "Odeon",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S249"
+      ],
+      "organizationIds": [
+        "ORG150"
+      ],
+      "sourceIds": [
+        "SRC1138",
+        "SRC1148"
+      ],
+      "scopeNote": "Issued the Stefan Witas recording as Odeon O.236497. The label calls him Stefan Nowita."
+    },
+    {
+      "id": "CON-S250-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "Kaper",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 10,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S250"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC1140"
+      ]
+    },
+    {
+      "id": "CON-S250-C-P077",
+      "role": "composer",
+      "nameAsPrinted": "Jurmann",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 11,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S250"
+      ],
+      "personIds": [
+        "P077"
+      ],
+      "sourceIds": [
+        "SRC1140"
+      ]
+    },
+    {
+      "id": "CON-S250-L-P227",
+      "role": "lyricist",
+      "nameAsPrinted": "Machnicki",
+      "displayCredit": "Polish words",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 20,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S250"
+      ],
+      "personIds": [
+        "P227"
+      ],
+      "sourceIds": [
+        "SRC1140"
+      ]
+    },
+    {
+      "id": "CON-S250-LAB-ORG150",
+      "role": "record_label",
+      "nameAsPrinted": "Odeon",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S250"
+      ],
+      "organizationIds": [
+        "ORG150"
+      ],
+      "sourceIds": [
+        "SRC1140"
+      ],
+      "scopeNote": "Issued the Andrzej Bogucki recording as Odeon O. 271104."
+    },
+    {
+      "id": "CON-S251-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "Kaper",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 10,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S251"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC1140",
+        "SRC1149"
+      ]
+    },
+    {
+      "id": "CON-S251-C-P077",
+      "role": "composer",
+      "nameAsPrinted": "Jurmann",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 11,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S251"
+      ],
+      "personIds": [
+        "P077"
+      ],
+      "sourceIds": [
+        "SRC1140",
+        "SRC1149"
+      ]
+    },
+    {
+      "id": "CON-S251-L-P227",
+      "role": "lyricist",
+      "nameAsPrinted": "Machnicki",
+      "displayCredit": "Polish words",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 20,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S251"
+      ],
+      "personIds": [
+        "P227"
+      ],
+      "sourceIds": [
+        "SRC1140",
+        "SRC1149"
+      ]
+    },
+    {
+      "id": "CON-S251-LAB-ORG150",
+      "role": "record_label",
+      "nameAsPrinted": "Odeon",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S251"
+      ],
+      "organizationIds": [
+        "ORG150"
+      ],
+      "sourceIds": [
+        "SRC1140"
+      ],
+      "scopeNote": "Issued the Andrzej Bogucki recording as Odeon O. 271104."
+    },
+    {
+      "id": "CON-S252-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "Kaper",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 10,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S252"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC1142",
+        "SRC1150"
+      ]
+    },
+    {
+      "id": "CON-S252-C-P077",
+      "role": "composer",
+      "nameAsPrinted": "Walter Jurmann",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 11,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S252"
+      ],
+      "personIds": [
+        "P077"
+      ],
+      "sourceIds": [
+        "SRC1142",
+        "SRC1150"
+      ]
+    },
+    {
+      "id": "CON-S252-L-P227",
+      "role": "lyricist",
+      "nameAsPrinted": "M. Machnicki",
+      "displayCredit": "Polish words",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 20,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S252"
+      ],
+      "personIds": [
+        "P227"
+      ],
+      "sourceIds": [
+        "SRC1142",
+        "SRC1150"
+      ]
+    },
+    {
+      "id": "CON-S252-LAB-ORG150",
+      "role": "record_label",
+      "nameAsPrinted": "Odeon",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S252"
+      ],
+      "organizationIds": [
+        "ORG150"
+      ],
+      "sourceIds": [
+        "SRC1142",
+        "SRC1150"
+      ],
+      "scopeNote": "Issued the Stefan Witas recording as Odeon O271100."
+    },
+    {
+      "id": "CON-S253-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "Kaper",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 10,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S253"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC1141"
+      ]
+    },
+    {
+      "id": "CON-S253-C-P077",
+      "role": "composer",
+      "nameAsPrinted": "Jurman",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 11,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S253"
+      ],
+      "personIds": [
+        "P077"
+      ],
+      "sourceIds": [
+        "SRC1141"
+      ]
+    },
+    {
+      "id": "CON-S253-L-P226",
+      "role": "lyricist",
+      "nameAsPrinted": "Jerry",
+      "displayCredit": "Polish words",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 20,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S253"
+      ],
+      "personIds": [
+        "P226"
+      ],
+      "sourceIds": [
+        "SRC1141"
+      ]
+    },
+    {
+      "id": "CON-S253-LAB-ORG132",
+      "role": "record_label",
+      "nameAsPrinted": "Syrena-Electro",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S253"
+      ],
+      "organizationIds": [
+        "ORG132"
+      ],
+      "sourceIds": [
+        "SRC1141"
+      ],
+      "scopeNote": "Issued the Adam Aston recording as Syrena-Electro 8317."
+    },
+    {
+      "id": "CON-S254-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "Kaper",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 10,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S254"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC1143"
+      ]
+    },
+    {
+      "id": "CON-S254-C-P077",
+      "role": "composer",
+      "nameAsPrinted": "Walter Jurmann",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 11,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S254"
+      ],
+      "personIds": [
+        "P077"
+      ],
+      "sourceIds": [
+        "SRC1143"
+      ]
+    },
+    {
+      "id": "CON-S254-L-P226",
+      "role": "lyricist",
+      "nameAsPrinted": "Jerry",
+      "displayCredit": "Polish words",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 20,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S254"
+      ],
+      "personIds": [
+        "P226"
+      ],
+      "sourceIds": [
+        "SRC1143"
+      ]
+    },
+    {
+      "id": "CON-S254-LAB-ORG132",
+      "role": "record_label",
+      "nameAsPrinted": "Syrena-Electro",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S254"
+      ],
+      "organizationIds": [
+        "ORG132"
+      ],
+      "sourceIds": [
+        "SRC1143"
+      ],
+      "scopeNote": "Issued the Adam Aston recording as Syrena-Electro 8315."
+    },
+    {
+      "id": "CON-S255-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "Kaper",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 10,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S255"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC1145",
+        "SRC1144",
+        "SRC1151"
+      ]
+    },
+    {
+      "id": "CON-S255-L-P226",
+      "role": "lyricist",
+      "nameAsPrinted": "Jerry",
+      "displayCredit": "Polish words",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 20,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S255"
+      ],
+      "personIds": [
+        "P226"
+      ],
+      "sourceIds": [
+        "SRC1145",
+        "SRC1144",
+        "SRC1151"
+      ]
+    },
+    {
+      "id": "CON-S255-LAB-ORG150",
+      "role": "record_label",
+      "nameAsPrinted": "Odeon",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S255"
+      ],
+      "organizationIds": [
+        "ORG150"
+      ],
+      "sourceIds": [
+        "SRC1145",
+        "SRC1151"
+      ],
+      "scopeNote": "Issued the Mieczysław Fogg recording as Odeon O236282."
+    },
+    {
+      "id": "CON-S255-LAB-ORG132",
+      "role": "record_label",
+      "nameAsPrinted": "Syrena-Electro",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 61,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S255"
+      ],
+      "organizationIds": [
+        "ORG132"
+      ],
+      "sourceIds": [
+        "SRC1144"
+      ],
+      "scopeNote": "Issued the song in 1932 as “Czemu ciągle mi powtarzasz?”, Syrena-Electro 3915."
+    },
+    {
+      "id": "CON-S255-P-P166",
+      "role": "performer",
+      "nameAsPrinted": "Leo Monosson",
+      "displayCredit": "Vocal performance",
+      "evidenceContext": [
+        "online_recording"
+      ],
+      "sortOrder": 50,
+      "certainty": "probable",
+      "workIds": [
+        "W-S255"
+      ],
+      "personIds": [
+        "P166"
+      ],
+      "sourceIds": [
+        "SRC1161"
+      ],
+      "scopeNote": "Named by the uploader. The label is not shown."
     }
   ]
 }

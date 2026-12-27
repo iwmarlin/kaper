@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 83,
+  "count": 85,
   "records": [
     {
       "id": "PNV0001",
@@ -1986,6 +1986,38 @@
         "SRC0927",
         "SRC1131",
         "SRC1132"
+      ]
+    },
+    {
+      "id": "PNV0091",
+      "variantName": "Dorian",
+      "variantType": "pseudonym",
+      "identityScope": "single_person",
+      "evidenceContext": "recording_label",
+      "attestedWording": "Dorian",
+      "certainty": "confirmed",
+      "publicNote": "Name under which Aleksander Sienkiewicz signed the Polish words of “Jutro będzie lepiej”. The Biblioteka Narodowa identifies him.",
+      "personIds": [
+        "P224"
+      ],
+      "sourceIds": [
+        "SRC1139"
+      ]
+    },
+    {
+      "id": "PNV0092",
+      "variantName": "Jerry",
+      "variantType": "pseudonym",
+      "identityScope": "single_person",
+      "evidenceContext": "recording_label",
+      "attestedWording": "Jerry",
+      "certainty": "confirmed",
+      "publicNote": "Name under which Jerzy Ryba signed his lyrics. The Biblioteka Narodowa identifies him.",
+      "personIds": [
+        "P226"
+      ],
+      "sourceIds": [
+        "SRC1141"
       ]
     }
   ]

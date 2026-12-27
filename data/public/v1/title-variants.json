@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 66,
+  "count": 70,
   "records": [
     {
       "id": "TV0002",
@@ -1123,6 +1123,73 @@
       ],
       "sourceIds": [
         "SRC0216"
+      ]
+    },
+    {
+      "id": "TV0326",
+      "variantTitle": "Czemu ciągle mi powtarzasz?",
+      "titleAsSource": "Czemu ciągle mi powtarzasz?",
+      "variantType": "alternate_title",
+      "variantTypeAsSource": "title of the Syrena-Electro issue",
+      "language": "pl",
+      "languageStatus": "source",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S255"
+      ],
+      "sourceIds": [
+        "SRC1144"
+      ]
+    },
+    {
+      "id": "TV0327",
+      "variantTitle": "Dobre serce",
+      "titleAsSource": "Dobre serce",
+      "variantType": "alternate_title",
+      "variantTypeAsSource": "title of the Columbia issue",
+      "language": "pl",
+      "languageStatus": "source",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S243"
+      ],
+      "sourceIds": [
+        "SRC1147",
+        "SRC1152"
+      ]
+    },
+    {
+      "id": "TV0328",
+      "variantTitle": "Moskiewskie noce",
+      "titleAsSource": "Moskiewskie noce",
+      "variantType": "language_version",
+      "variantTypeAsSource": "Polish release title",
+      "language": "pl",
+      "languageStatus": "source",
+      "certainty": "confirmed",
+      "note": "Title under which Les nuits moscovites was shown in Poland, as given on the Odeon disc of two songs from the film. The Syrena-Electro disc has “Noce moskiewskie”.",
+      "workIds": [
+        "W-F031"
+      ],
+      "sourceIds": [
+        "SRC1140"
+      ]
+    },
+    {
+      "id": "TV0329",
+      "variantTitle": "Przygoda na Lido",
+      "titleAsSource": "Przygoda na Lido",
+      "variantType": "language_version",
+      "variantTypeAsSource": "Polish release title",
+      "language": "pl",
+      "languageStatus": "source",
+      "certainty": "confirmed",
+      "note": "Title under which Abenteuer am Lido was shown in Poland, as given on the Odeon disc of “Adieu”.",
+      "workIds": [
+        "W-F026"
+      ],
+      "sourceIds": [
+        "SRC1138"
       ]
     }
   ]

@@ -41,11 +41,16 @@ LEGACY_WITHDRAWN_REDIRECTS = {
 # of the time, nor Sieghardt or Görner, names the song, which came from the
 # site's first version. Its address leads to the film it was given.
 LEGACY_WITHDRAWN_REDIRECTS[("work", "W-S032")] = ("work", "W-F007")
-# The Commons portrait of Emanuel Schlechter (M442, SRC0839), of undetermined
-# rights and unknown origin, was replaced in November 2026 by a detail of a
-# captioned NAC photograph; its addresses lead to the replacement.
-LEGACY_WITHDRAWN_REDIRECTS[("media", "M442")] = ("media", "M467")
-LEGACY_WITHDRAWN_REDIRECTS[("source", "SRC0839")] = ("source", "SRC1002")
+# Emanuel Schlechter (P175) was withdrawn in December 2026: the Polish words of
+# "San Francisco" are Zenon Friedwald's on both the Odeon and the Syrena disc.
+# He was here only for that song, whose page replaces his and his portraits'.
+LEGACY_WITHDRAWN_REDIRECTS |= {
+    (kind, old): ("work", "W-S218")
+    for kind, old in (
+        ("person", "P175"), ("media", "M442"), ("media", "M467"),
+        ("source", "SRC0839"), ("source", "SRC1002"),
+    )
+}
 # The police certificate of April 1920 (TE0045) was folded into the baptism
 # event in November 2026: it is evidence for that change, not an event.
 LEGACY_WITHDRAWN_REDIRECTS[("event", "TE0045")] = ("event", "TE0005")
@@ -1049,8 +1054,8 @@ def static_page(
         page_title = f"{title} ({label.lower()})"
     browser_title = f"{page_title} | {PAGE_TITLE_SUFFIX}"
     record_id = record["id"]
-    style_version = "b8a5f23995"
-    record_script_version = "b8a5f23995"
+    style_version = "3fdada2cde"
+    record_script_version = "3fdada2cde"
     route = f"records/{record_type}/{quote(record_id, safe='')}/"
     canonical = f"{ORIGIN}{route}"
     og_image = og_image_for(record_type, record, tables, image_mapping)
@@ -1088,8 +1093,8 @@ def static_page(
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/kaper-sans.woff2?v=b8a5f23995" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/kaper-display.woff2?v=b8a5f23995" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/kaper-sans.woff2?v=3fdada2cde" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/kaper-display.woff2?v=3fdada2cde" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site/styles.css?v={style_version}">
   <title>{esc(browser_title)}</title>
   {ld_json}

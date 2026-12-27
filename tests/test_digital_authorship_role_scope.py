@@ -55,15 +55,6 @@ class DigitalAuthorshipRoleScopeTests(unittest.TestCase):
             self.assertIn("SRC0878", self.names["PNV0005"]["sourceIds"])
             self.assertEqual(self.overrides["records"]["Contributions"][cid]["fields"]["scopeNote"], c["scopeNote"])
 
-    def test_polish_upload_attributions_remain_probable(self):
-        for cid in ("CON-S218-L-P175",):
-            c = self.credits[cid]
-            self.assertEqual(c["evidenceContext"], ["online_recording"])
-            self.assertEqual(c["certainty"], "probable")
-            self.assertEqual(c["sourceIds"], ["SRC0759"])
-            self.assertIn(cid, self.sources["SRC0759"]["contributionIds"])
-            self.assertEqual(self.overrides["records"]["Contributions"][cid]["fields"]["evidenceContext"], c["evidenceContext"])
-
     def test_polish_san_francisco_rests_on_the_national_library(self):
         # The Odeon disc catalogued by the Biblioteka Narodowa names Kaper, Jurmann and Friedwald.
         for cid in ("CON-S218-C-P009", "CON-S218-C-P077", "CON-S218-L-P223"):
@@ -71,6 +62,12 @@ class DigitalAuthorshipRoleScopeTests(unittest.TestCase):
             self.assertEqual(c["certainty"], "confirmed")
             self.assertIn("SRC1135", c["sourceIds"])
             self.assertIn(cid, self.sources["SRC1135"]["contributionIds"])
+
+    def test_the_uploader_credit_to_schlechter_is_not_carried(self):
+        # The Syrena transfer has Friedwald's words, and KPPG names him for Syrena-Electro 8892.
+        self.assertNotIn("CON-S218-L-P175", self.credits)
+        self.assertIn("SRC1146", self.credits["CON-S218-L-P223"]["sourceIds"])
+        self.assertIn("The words sung are those of Zenon Friedwald", self.sources["SRC0759"]["researchNote"])
 
 
 if __name__ == "__main__":
