@@ -11,15 +11,15 @@ import {
   renderError,
   resultsCount,
   sortKey,
-} from "./core.js?v=c21528f141";
-import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=c21528f141";
+} from "./core.js?v=6b828a173c";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=6b828a173c";
 import {
   LIST_SEARCH_TEXT,
   readQuery,
   showCorrection,
   suggestOtherLists,
-} from "./search.js?v=c21528f141";
-import { renderWorkIndexRow } from "./catalogue-results.js?v=c21528f141";
+} from "./search.js?v=6b828a173c";
+import { renderWorkIndexRow } from "./catalogue-results.js?v=6b828a173c";
 
 mountSiteChrome("works");
 
