@@ -39,23 +39,23 @@ UNICODES = (
     "U+2030,U+2039-203A,U+20AC,U+2122,U+2197,U+2212,U+FEFF,U+FFFD"
 )
 
-# Fraunces and Archivo each ship axes this archive has no use for, and both
-# default to a value it must not inherit. Fraunces arrives at wght 900 with
-# WONK 1 — black, and with the swashed forms switched on — which is a display
-# mannerism, not the voice of a catalogue. SOFT and WONK are therefore pinned
-# at zero and Archivo's width at normal, before subsetting: a pinned axis is
-# removed from the file, so the settings cannot be overridden by accident and
-# the file is smaller for their absence.
-PINNED = {
-    "Fraunces": {"SOFT": 0, "WONK": 0},
-    "Archivo": {"wdth": 100},
+# Both families carry a weight axis and nothing else, so there is nothing to
+# pin. An axis the archive has no use for would be fixed here, by family, before
+# subsetting: a pinned axis is removed from the file.
+PINNED: dict[str, dict[str, float]] = {}
+
+# Jost draws its hyphen very short and its en dash nearly as long as an em dash,
+# so "1902–1983" read as if it had a dash in it. Both are left out of the file,
+# and the stylesheet's next family, Libre Franklin, supplies them.
+LEFT_OUT: dict[str, set[int]] = {
+    "Jost": {0x002D, 0x2010, 0x2011, 0x2013},
 }
 
 TARGETS = {
-    ("Fraunces", False): "kaper-serif",
-    ("Fraunces", True): "kaper-serif-italic",
-    ("Archivo", False): "kaper-sans",
-    ("Archivo", True): "kaper-sans-italic",
+    ("Jost", False): "kaper-display",
+    ("Jost", True): "kaper-display-italic",
+    ("LibreFranklin", False): "kaper-sans",
+    ("LibreFranklin", True): "kaper-sans-italic",
 }
 
 
@@ -68,17 +68,16 @@ def pick(prefix: str, italic: bool) -> Path | None:
     return candidates[0] if candidates else None
 
 
-def build(source: Path, stem: str, pins: dict) -> dict:
+def build(source: Path, stem: str, pins: dict, left_out: set[int]) -> dict:
     font = TTFont(source)
     if pins and "fvar" in font:
         present = {axis.axisTag for axis in font["fvar"].axes}
         applicable = {tag: value for tag, value in pins.items() if tag in present}
         if applicable:
             font = instancer.instantiateVariableFont(font, applicable, updateFontNames=False)
-    # Fraunces carries glyphs that have no entry in gvar at all — ĝ among them,
-    # a Latin Extended-A form that never moves along any axis. The subsetter
-    # looks every retained glyph up in that table and raises on the first one
-    # missing, so the table is filled out with empty deltas first.
+    # A glyph that never moves along any axis may have no entry in gvar at all.
+    # The subsetter looks every retained glyph up in that table and raises on the
+    # first one missing, so the table is filled out with empty deltas first.
     if "gvar" in font:
         gvar = font["gvar"]
         gvar.variations = {
@@ -93,7 +92,7 @@ def build(source: Path, stem: str, pins: dict) -> dict:
     options.notdef_outline = True
     options.recalc_bounds = True
     subsetter = Subsetter(options=options)
-    subsetter.populate(unicodes=parse_unicodes(UNICODES))
+    subsetter.populate(unicodes=set(parse_unicodes(UNICODES)) - left_out)
     subsetter.subset(font)
     target = OUT / f"{stem}.woff2"
     font.flavor = "woff2"
@@ -119,7 +118,7 @@ def main() -> int:
             style = "italic" if italic else "roman"
             print(f"no variable {style} .ttf found for {prefix} in {SRC}", file=sys.stderr)
             return 1
-        results.append(build(source, stem, PINNED.get(prefix, {})))
+        results.append(build(source, stem, PINNED.get(prefix, {}), LEFT_OUT.get(prefix, set())))
     for item in results:
         print(
             f"{item['source']} -> {item['output']}  "

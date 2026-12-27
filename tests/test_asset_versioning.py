@@ -46,7 +46,7 @@ class FontVersioningTests(unittest.TestCase):
             import stamp_assets
         finally:
             sys.path.pop(0)
-        font = ROOT / "assets/fonts/kaper-serif.woff2"
+        font = ROOT / "assets/fonts/kaper-display.woff2"
         before = stamp_assets.build_id()
         original = font.read_bytes()
         try:
