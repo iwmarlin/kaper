@@ -17,7 +17,7 @@
    the swashed display forms can never appear by accident. */
 @font-face {
   font-family: "Fraunces";
-  src: url("../fonts/kaper-serif.woff2?v=52f3704a30") format("woff2");
+  src: url("../fonts/kaper-serif.woff2?v=ebe98151f0") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Fraunces";
-  src: url("../fonts/kaper-serif-italic.woff2?v=52f3704a30") format("woff2");
+  src: url("../fonts/kaper-serif-italic.woff2?v=ebe98151f0") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Archivo";
-  src: url("../fonts/kaper-sans.woff2?v=52f3704a30") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=ebe98151f0") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@
 
 @font-face {
   font-family: "Archivo";
-  src: url("../fonts/kaper-sans-italic.woff2?v=52f3704a30") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=ebe98151f0") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -5025,16 +5025,16 @@ button.record-gallery__image {
   .timeline-entry--milestone.timeline-entry--has-media .timeline-entry__body {
     grid-column: 2;
     grid-row: 2;
-    grid-template-columns: minmax(0, 1fr) 6.5rem;
+    grid-template-columns: minmax(0, 1fr) 7.5rem;
   }
 
-  .timeline-entry:not(.timeline-entry--has-media) .timeline-entry__body {
+  /* A milestone shows its picture large, under the text. */
+  .timeline-entry:not(.timeline-entry--has-media) .timeline-entry__body,
+  .timeline-entry--milestone.timeline-entry--has-media .timeline-entry__body {
     grid-template-columns: minmax(0, 1fr);
   }
 
   .timeline-entry--milestone .timeline-entry__copy {
-    grid-column: 2;
-    grid-row: 1;
     padding: 0 0 0.8rem;
     text-align: left;
   }
@@ -5046,11 +5046,6 @@ button.record-gallery__image {
   .timeline-entry--milestone .timeline-entry__summary {
     margin-right: 0;
     margin-left: 0;
-  }
-
-  .timeline-entry--milestone .timeline-entry__media--feature {
-    grid-column: 2;
-    grid-row: 2;
   }
 
   .timeline-entry--milestone {
@@ -6019,6 +6014,48 @@ button.record-gallery__image {
 
   .section-heading .button {
     display: none !important;
+  }
+
+  /* The label of a control, over the picture itself. */
+  .record-gallery__image > span {
+    display: none !important;
+  }
+
+  /* On screen the list opens with the first few places. Paper gets them all. */
+  .map-explorer,
+  .map-panel,
+  .place-list {
+    display: block !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  .place-list > li[hidden] {
+    display: list-item !important;
+  }
+
+  /* Lines shortened to fit a card on screen are printed in full. */
+  .work-row__credits,
+  .source-index-row__citation,
+  .source-index-row__repository,
+  .media-card p {
+    display: block !important;
+    overflow: visible !important;
+    white-space: normal !important;
+    -webkit-line-clamp: unset !important;
+  }
+
+  .work-row,
+  .person-row,
+  .source-index-row,
+  .media-card,
+  .timeline-entry,
+  .route-stage,
+  .place-list > li,
+  .record-gallery__item,
+  .entity-list > li {
+    break-inside: avoid-page;
   }
 
   .print-citation {

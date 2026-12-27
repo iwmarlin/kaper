@@ -960,6 +960,18 @@ export function mountSiteChrome(activePage) {
     }
   }
 
+  // A closed note cannot be opened on paper, so printing opens them all and the
+  // page goes back to the reader's own state afterwards.
+  let openedForPrint = [];
+  window.addEventListener("beforeprint", () => {
+    openedForPrint = [...document.querySelectorAll("#main-content details:not([open])")];
+    openedForPrint.forEach((details) => { details.open = true; });
+  });
+  window.addEventListener("afterprint", () => {
+    openedForPrint.forEach((details) => { details.open = false; });
+    openedForPrint = [];
+  });
+
   const footer = document.querySelector("[data-site-footer]");
   if (footer) {
     footer.innerHTML = `

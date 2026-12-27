@@ -34,6 +34,17 @@ class RecordPrintTests(unittest.TestCase):
         self.assertIn(".record-contents,", css)
         self.assertIn("break-inside: avoid-page", css)
 
+    def test_print_shows_what_the_screen_folds_away(self) -> None:
+        css = CSS.read_text(encoding="utf-8")
+        printed = css[css.index("@media print"):]
+        self.assertRegex(printed, r"\.place-list > li\[hidden\] \{\s*display: list-item !important")
+        self.assertRegex(printed, r"\.timeline-entry,[\s\S]*?break-inside: avoid-page")
+        self.assertRegex(printed, r"\.map-explorer,[\s\S]*?height: auto !important")
+        self.assertRegex(printed, r"\.work-row__credits,[\s\S]*?white-space: normal !important")
+        core = (ROOT / "assets/site/core.js").read_text(encoding="utf-8")
+        self.assertIn('addEventListener("beforeprint"', core)
+        self.assertIn('addEventListener("afterprint"', core)
+
 
 class LanguageMarkupTests(unittest.TestCase):
     def assert_lang(self, relative: str, language: str, text: str) -> None:
