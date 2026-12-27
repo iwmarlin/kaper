@@ -17,7 +17,7 @@
    continuous axis they are real. */
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display.woff2?v=f00d1cd2b3") format("woff2");
+  src: url("../fonts/kaper-display.woff2?v=9c7eda0c15") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display-italic.woff2?v=f00d1cd2b3") format("woff2");
+  src: url("../fonts/kaper-display-italic.woff2?v=9c7eda0c15") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans.woff2?v=f00d1cd2b3") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=9c7eda0c15") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans-italic.woff2?v=f00d1cd2b3") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=9c7eda0c15") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -94,7 +94,7 @@
    sizes are clustered apart from text sizes: collapsing them into the text
    steps would be a design decision, not hygiene. */
 :root {
-  --fs-label: var(--fs-1);   /* badges and small capitals; a larger step on phones */
+  --fs-label: var(--fs-1);   /* badges and the timeline's capitals; a larger step on phones */
   --fs-1: 0.66rem;   /* 10.6px */
   --fs-2: 0.72rem;   /* 11.5px */
   --fs-3: 0.76rem;   /* 12.2px */
@@ -243,11 +243,14 @@ h3 {
 .eyebrow {
   margin-bottom: 0.65rem;
   color: var(--ink-soft);
-  font-size: var(--fs-3);
+  font-size: var(--fs-4);
   font-weight: 750;
-  letter-spacing: 0.15em;
   line-height: 1.3;
-  text-transform: uppercase;
+}
+
+/* The kicker over a chosen place has nothing to say until one is chosen. */
+.eyebrow:empty {
+  display: none;
 }
 
 .lead {
@@ -280,26 +283,12 @@ h3 {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.85rem;
   color: var(--ink);
   text-decoration: none;
 }
 
 .brand:hover {
   color: var(--ink);
-}
-
-.brand__monogram {
-  display: grid;
-  width: 2.45rem;
-  aspect-ratio: 1;
-  place-items: center;
-  border: 1px solid var(--line-dark);
-  border-radius: 50%;
-  color: var(--accent);
-  font-family: var(--display);
-  font-size: var(--fs-7);
-  letter-spacing: 0.05em;
 }
 
 .brand__text {
@@ -316,9 +305,7 @@ h3 {
 .brand__text small {
   margin-top: 0.25rem;
   color: var(--ink-soft);
-  font-size: var(--fs-2);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: var(--fs-4);
 }
 
 .site-nav {
@@ -388,56 +375,6 @@ main {
 
 .home-page .hero {
   padding: clamp(2.35rem, 4.4vw, 3.45rem) 0 clamp(2rem, 3.8vw, 3rem);
-}
-
-/* The hero's one ornament is an arc, as it always was — but drawn rather
-   than cut. The old one was a full circle that the section's own overflow
-   happened to slice, so the page decided where it ended: at 700px sixty-nine
-   per cent of what was drawn lay behind the portrait, and between a 1280px
-   window and a 1920px one the visible share grew from forty per cent of the
-   circle to sixty-three, because past 1404px its offset pulled it back
-   inside. This one is a path with two ends of its own, struck from the centre
-   of the photograph at a radius wider than the frame's half-diagonal, so it
-   cannot meet the picture at any width: the collision became the relation.
-   Three of them, a hair over nine hundredths of the frame apart, because one
-   curve beside a photograph is a stray line and three are the grooves of a
-   shellac disc, with the picture sitting where the label goes.
-   It is struck inside the frame and measured in the frame's own width — the
-   margins are percentages, which resolve against that width on both axes —
-   so it stays concentric while the column narrows. Fixed lengths did not:
-   below about 1150px the frame stops reaching 18.5rem, and a rem-sized arc
-   drifted off centre and crossed the lead at 1024. */
-.hero__arc {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  width: 196%;
-  /* The base rule caps every svg at the width of its container, which quietly
-     halved this one: 294px where 533 was asked for, and an arc 166px off the
-     centre it is struck from. */
-  max-width: none;
-  margin-top: -48%;
-  margin-left: -98%;
-  aspect-ratio: 1;
-  pointer-events: none;
-}
-
-/* The rule colour is a stroke, never a text colour: on paper it reaches 2.5:1,
-   which is right for a hairline and wrong for type, and the palette guard in
-   the tests says so. */
-.hero__arc path {
-  stroke: var(--line-dark);
-}
-
-/* The gutter the arc stands in is what is left when the frame has reached its
-   full 18.5rem; below about 1150px the copy column goes on widening into it
-   and the stroke meets the lead — 54px of clearance at 1150, none at 1100.
-   Narrower still, the portrait is a thumbnail beside the title. An ornament
-   goes where there is room for it, or it does not go. */
-@media (max-width: 1149px) {
-  .hero__arc {
-    display: none;
-  }
 }
 
 .hero__grid {
@@ -677,8 +614,6 @@ main {
   color: var(--ink-soft);
   font-size: var(--fs-4);
   font-weight: 680;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 .card-grid {
@@ -771,10 +706,8 @@ main {
 .home-event-card__date {
   margin: 0;
   color: var(--period, var(--ink-soft));
-  font-size: var(--fs-3);
+  font-size: var(--fs-4);
   font-weight: 740;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
 }
 
 .home-event-card h3 {
@@ -825,7 +758,7 @@ main {
   font-size: clamp(1.6rem, 2.2vw, 2rem);
 }
 
-.home-method p:not(.eyebrow) {
+.home-method p {
   max-width: 44rem;
   margin-bottom: 0;
   color: var(--ink-soft);
@@ -1012,10 +945,6 @@ main {
   max-width: none;
   margin-bottom: 0.45rem;
   font-size: clamp(2.1rem, 3.4vw, 2.7rem);
-}
-
-.page-hero--compact .eyebrow {
-  margin-bottom: 0.45rem;
 }
 
 .page-hero--compact .lead {
@@ -1249,10 +1178,8 @@ main {
 
 .field label {
   color: var(--ink-soft);
-  font-size: var(--fs-label);
+  font-size: var(--fs-4);
   font-weight: 740;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 .field input,
@@ -1391,20 +1318,9 @@ main {
   white-space: nowrap;
 }
 
-/* The separator belongs to the end of the first line. When the total
-   drops to a line of its own on a narrow screen, it goes without one
-   rather than opening the line with a stray dot. */
-.results-bar__scope::before {
-  content: "· ";
-}
-
 @media (max-width: 680px) {
   .results-bar__scope {
     display: block;
-  }
-
-  .results-bar__scope::before {
-    content: none;
   }
 }
 
@@ -2308,10 +2224,6 @@ main {
   font-size: clamp(1.45rem, 2.3vw, 1.9rem);
 }
 
-.map-toolbar .eyebrow {
-  margin-bottom: 0.35rem;
-}
-
 .map-toolbar__controls {
   display: grid;
   grid-template-columns: minmax(14rem, 1.35fr) minmax(10rem, 0.65fr);
@@ -2394,11 +2306,9 @@ main {
 
 .map-layer-status strong {
   color: var(--ink);
-  font-size: var(--fs-2);
+  font-size: var(--fs-4);
   font-weight: 760;
-  letter-spacing: 0.045em;
   line-height: 1.25;
-  text-transform: uppercase;
 }
 
 .map-layer-status span {
@@ -2482,10 +2392,8 @@ main {
 
 .map-selection__facts dt {
   color: var(--ink-soft);
-  font-size: var(--fs-label);
+  font-size: var(--fs-4);
   font-weight: 740;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
 }
 
 .map-selection__facts dd {
@@ -2504,10 +2412,8 @@ main {
   padding: 0.75rem 1rem;
   border-bottom: 1px solid var(--line);
   color: var(--ink-soft);
-  font-size: var(--fs-2);
+  font-size: var(--fs-4);
   font-weight: 740;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 .map-results-heading strong {
@@ -2603,9 +2509,7 @@ main {
   color: var(--accent-dark);
   font-size: var(--fs-3);
   font-weight: 720;
-  letter-spacing: 0.045em;
   line-height: 1.2;
-  text-transform: uppercase;
 }
 
 .place-list__main strong {
@@ -2674,12 +2578,10 @@ main {
 .map-legend__title {
   flex-basis: 100%;
   color: var(--ink);
-  font-size: var(--fs-label);
+  font-size: var(--fs-4);
   font-weight: 780;
-  letter-spacing: 0.07em;
   line-height: 1.2;
   text-align: right;
-  text-transform: uppercase;
 }
 
 .map-legend__hint {
@@ -2975,8 +2877,18 @@ main {
   transition: transform 220ms ease;
 }
 
-.media-card:has(.media-card__image-link) {
+/* A gallery holds several pictures, so its card lies on two more: their lower
+   edges show under it, and nothing covers the picture itself. */
+.media-card--gallery,
+.media-card--gallery:hover {
+  height: auto;
+  margin-bottom: 14px;
   border-color: var(--line-dark);
+  box-shadow:
+    0 11px 0 -5px var(--surface),
+    0 11px 0 -4px var(--line-dark),
+    0 21px 0 -10px var(--surface),
+    0 21px 0 -9px var(--line-dark);
 }
 
 .media-card__image-link {
@@ -3010,25 +2922,6 @@ main {
 .media-card__image-link:hover img,
 .media-card__image-link:focus-visible img {
   transform: scale(1.018);
-}
-
-.media-card__image-link > span {
-  position: absolute;
-  right: 0.65rem;
-  bottom: 0.65rem;
-  left: 0.65rem;
-  padding: 0.55rem 0.7rem;
-  border-radius: var(--radius-sm);
-  background: rgba(21, 44, 51, 0.9);
-  color: white;
-  font-size: var(--fs-3);
-  font-weight: 720;
-  text-align: center;
-  transition: background 180ms ease;
-}
-
-.media-card__image-link:hover > span {
-  background: var(--accent-dark);
 }
 
 .media-card__body {
@@ -3069,8 +2962,9 @@ main {
 .media-card__actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.65rem 1rem;
-  margin-top: 0.7rem;
+  margin-top: auto;
   padding-top: 0.7rem;
   border-top: 1px solid var(--line);
   font-size: var(--fs-4);
@@ -3079,6 +2973,12 @@ main {
 
 .media-card__actions a {
   color: var(--accent-dark);
+}
+
+.media-card__id {
+  margin-left: auto;
+  color: var(--ink-soft);
+  font-weight: 400;
 }
 
 .media-card__actions a:first-child {
@@ -3130,9 +3030,7 @@ main {
 
 .media-preview__audio-mark strong {
   color: white;
-  font-size: var(--fs-3);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: var(--fs-4);
 }
 
 .media-preview--audio audio {
@@ -3293,10 +3191,8 @@ main {
   margin-bottom: 0.3rem;
   color: var(--ink-soft);
   font-family: var(--sans);
-  font-size: var(--fs-2);
+  font-size: var(--fs-4);
   font-weight: 740;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
 }
 
 .source-hero__citation p {
@@ -3326,10 +3222,8 @@ main {
 
 .record-id {
   color: var(--ink-soft);
-  font-size: var(--fs-2);
+  font-size: var(--fs-4);
   font-weight: 720;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
 }
 
 .record-facts {
@@ -3354,10 +3248,8 @@ main {
 
 .record-facts dt {
   color: var(--ink-soft);
-  font-size: var(--fs-label);
+  font-size: var(--fs-4);
   font-weight: 740;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
 }
 
 .record-facts dd {
@@ -3745,10 +3637,8 @@ main {
   gap: 0.35rem;
   padding: 0.9rem 0 0.55rem;
   color: var(--ink-soft);
-  font-size: var(--fs-2);
+  font-size: var(--fs-4);
   font-weight: 760;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 .progressive-list__search input {
@@ -4148,8 +4038,6 @@ html:not(.js) .source-group__head {
   color: var(--warning);
   font-size: var(--fs-2);
   font-weight: 760;
-  letter-spacing: 0.055em;
-  text-transform: uppercase;
 }
 
 .media-disclosure__rationale {
@@ -4381,10 +4269,8 @@ button.record-gallery__image {
 .site-footer__heading {
   margin-bottom: 0.75rem;
   color: white;
-  font-size: var(--fs-3);
+  font-size: var(--fs-4);
   font-weight: 750;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
 }
 
 .site-footer .eyebrow {
@@ -4786,10 +4672,6 @@ button.record-gallery__image {
     padding: 0.95rem 0 0.8rem;
   }
 
-  .sources-page .page-hero--compact .eyebrow {
-    margin-bottom: 0.3rem;
-  }
-
   .sources-page .page-hero--compact h1 {
     margin-bottom: 0.35rem;
     font-size: clamp(1.9rem, 9vw, 2.25rem);
@@ -4940,6 +4822,10 @@ button.record-gallery__image {
   .site-footer__bottom {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  .home-section .section-heading {
+    gap: 0.6rem;
   }
 
   .filters {
@@ -5597,8 +5483,6 @@ button.record-gallery__image {
   color: var(--ink-soft);
   font-size: var(--fs-4);
   font-variant-numeric: tabular-nums;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
 }
 
 .route-stage__path {
@@ -5664,10 +5548,8 @@ button.record-gallery__image {
     display: block;
     padding: 0.4rem 0.6rem;
     color: var(--ink);
-    font-size: var(--fs-3);
+    font-size: var(--fs-4);
     font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
     cursor: pointer;
     list-style: none;
   }
@@ -5820,10 +5702,8 @@ button.record-gallery__image {
 .record-contents__title {
   margin-bottom: 0.5rem;
   color: var(--ink-soft);
-  font-size: var(--fs-label);
+  font-size: var(--fs-4);
   font-weight: 780;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
 }
 
 .record-contents ul {

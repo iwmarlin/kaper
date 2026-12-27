@@ -1,0 +1,49 @@
+from __future__ import annotations
+
+import re
+import unittest
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+SITE = ROOT / "assets/site"
+PAGES = ("index", "works", "people", "life", "map", "media", "sources", "cite")
+
+
+class PlainLabelTests(unittest.TestCase):
+    """Capitals belong to the badges and to the two marks of the timeline. An
+    arrow says that a link leaves the site, or that a journey led somewhere."""
+
+    def test_only_badges_and_timeline_marks_are_set_in_capitals(self) -> None:
+        found = set()
+        for name in ("styles.css", "home.css"):
+            css = re.sub(r"/\*.*?\*/", "", (SITE / name).read_text(encoding="utf-8"), flags=re.DOTALL)
+            for selector, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css):
+                if "text-transform: uppercase" in body:
+                    found.add(selector.strip())
+        self.assertEqual(found, {".badge", ".timeline-chapter__number", ".timeline-entry__kicker"})
+
+    def test_no_small_label_stands_over_a_page_title(self) -> None:
+        for page in PAGES:
+            with self.subTest(page=page):
+                html = (ROOT / f"{page}.html").read_text(encoding="utf-8")
+                main = html[html.index("<main"):html.index("</main>")]
+                self.assertNotRegex(main, r'<p class="eyebrow">')
+                self.assertNotIn('aria-hidden="true">→</span></a>', main)
+
+    def test_a_media_card_names_its_kind_once(self) -> None:
+        html = (ROOT / "media.html").read_text(encoding="utf-8")
+        cards = re.findall(r'<article class="media-card[" ].*?</article>', html, re.DOTALL)
+        self.assertGreater(len(cards), 0)
+        for card in cards:
+            self.assertEqual(card.count("badge--type"), 1)
+            self.assertNotIn("card__footer", card)
+            self.assertEqual(card.count('class="media-card__id"'), 1)
+        for card in cards:
+            self.assertEqual("media-card--gallery" in card, ">Gallery</span>" in card)
+        self.assertIn('<span class="badge badge--type">Gallery</span>', cards[0])
+        self.assertIn(">View 11 images</a>", cards[0])
+
+
+if __name__ == "__main__":
+    unittest.main()

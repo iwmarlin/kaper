@@ -10,10 +10,10 @@ import {
   periodValues,
   recordUrl,
   renderError,
-} from "./core.js?v=f00d1cd2b3";
-import { readQuery } from "./search.js?v=f00d1cd2b3";
-import { createQueryState } from "./catalogue-filters.js?v=f00d1cd2b3";
-import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=f00d1cd2b3";
+} from "./core.js?v=9c7eda0c15";
+import { readQuery } from "./search.js?v=9c7eda0c15";
+import { createQueryState } from "./catalogue-filters.js?v=9c7eda0c15";
+import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=9c7eda0c15";
 import {
   eventCount,
   evidenceSummary,
@@ -21,7 +21,7 @@ import {
   placeListContent,
   precisionMeta,
   sortPlaces,
-} from "./map-places.js?v=f00d1cd2b3";
+} from "./map-places.js?v=9c7eda0c15";
 
 mountSiteChrome("map");
 
@@ -123,7 +123,7 @@ function updateBasemap(zoom = map?.getZoom()) {
   if (!layerStatus || !layerStatusLabel || !layerStatusDetail) return;
   if (historical >= 0.75) {
     layerStatus.dataset.mode = "historical";
-    layerStatusLabel.textContent = "Historical map · 1926";
+    layerStatusLabel.textContent = "Historical map, 1926";
     layerStatusDetail.textContent = "Edward Stanford Ltd.";
   } else if (historical > 0.02) {
     layerStatus.dataset.mode = "transition";
@@ -181,7 +181,7 @@ function resetSelection({ syncUrl = true } = {}) {
   document.querySelectorAll("#place-list button").forEach((button) => {
     button.setAttribute("aria-current", "false");
   });
-  selectionKicker.textContent = "Explore the map";
+  selectionKicker.textContent = "";
   selectionTitle.textContent = "Select a place";
   selectionMeta.textContent = "Choose a marker or a place from the list to see what happened there.";
   if (selectionFacts) selectionFacts.hidden = true;

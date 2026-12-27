@@ -16,10 +16,11 @@ import {
   sourceDateRoleLabel,
   sourceTypeIconFamily,
   sourceTypeLabel,
+  mediaKindBadge,
   typeBadge,
   responsiveImage,
   registerImageDerivatives,
-} from "./core.js?v=f00d1cd2b3";
+} from "./core.js?v=9c7eda0c15";
 
 // Build-time prerendering and browser rendering must configure the exact same
 // core module instance. Query-stamped ES module URLs are distinct module keys
@@ -207,7 +208,7 @@ export function renderMediaResultsCount({ shown, matched, scope, publicTotal, fi
     return `public media ${matched === 1 ? "record" : "records"}`;
   })();
   const total = scope !== "all" || filtered
-    ? `<span class="results-bar__scope">${publicTotal} public media ${publicTotal === 1 ? "record" : "records"} in total</span>`
+    ? `<span class="results-bar__scope">(${publicTotal} public media ${publicTotal === 1 ? "record" : "records"} in total)</span>`
     : "";
   return `<strong>Showing ${shown}</strong> of ${matched} ${noun}${total ? ` ${total}` : ""}`;
 }
@@ -221,14 +222,14 @@ export function renderMediaIndexCard(item) {
     sizes: "(max-width: 680px) calc(100vw - 2rem), (max-width: 1100px) 46vw, 27rem",
   });
   const previewMarkup = isGallery
-    ? `<a class="media-card__image-link" href="${recordUrl("media", item.id)}">${preview}<span>Open gallery · ${item.assetPaths.length} images</span></a>`
+    ? `<a class="media-card__image-link" href="${recordUrl("media", item.id)}" aria-label="View gallery: ${escapeHtml(item.title)}">${preview}</a>`
     : (isLocalVisual
       ? `<a class="media-card__preview-link" href="${recordUrl("media", item.id)}" aria-label="View media record: ${escapeHtml(item.title)}">${preview}</a>`
       : preview);
-  return `<article class="media-card" data-media-id="${escapeHtml(item.id)}">
+  return `<article class="media-card${isGallery ? " media-card--gallery" : ""}" data-media-id="${escapeHtml(item.id)}">
     <figure>${previewMarkup}</figure>
     <div class="media-card__body">
-      <div class="meta-row">${typeBadge(item.mediaType)}${periodBadge(item.periods || item.period)}${mediaRightsBadge(item)}</div>
+      <div class="meta-row">${mediaKindBadge(item)}${periodBadge(item.periods || item.period)}${mediaRightsBadge(item)}</div>
       <h2><a href="${recordUrl("media", item.id)}">${escapeHtml(item.title)}</a></h2>
       <p>${escapeHtml(item.publicCaption || item.description || "")}</p>
       ${isFairUse ? renderMediaDisclosure(item, item.sourceRefs || [], {
@@ -239,10 +240,10 @@ export function renderMediaIndexCard(item) {
         includeRightsBadge: false,
         includeFullRightsNote: false,
       }) : ""}
-      <div class="card__footer"><span>${escapeHtml(humanize(item.category || item.mediaType))}</span><span>${escapeHtml(item.id)}</span></div>
       <div class="media-card__actions">
-        <a href="${recordUrl("media", item.id)}">${isGallery ? `Open gallery (${item.assetPaths.length})` : "View record"} <span aria-hidden="true">→</span></a>
+        <a href="${recordUrl("media", item.id)}">${isGallery ? `View ${item.assetPaths.length} images` : "View record"}</a>
         ${external ? `<a href="${escapeHtml(external)}" target="_blank" rel="noreferrer">${escapeHtml(externalMediaActionLabel(item))} <span aria-hidden="true">↗</span></a>` : ""}
+        <span class="media-card__id">${escapeHtml(item.id)}</span>
       </div>
     </div>
   </article>`;

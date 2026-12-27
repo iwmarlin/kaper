@@ -55,7 +55,7 @@ class HomeTypeFloorTests(unittest.TestCase):
     PROSE_AND_CONTROLS = (
         ".home-page .hero__portrait figcaption",
         ".home-page .hero__actions .button",
-        ".home-page .pathways-intro > p:not(.eyebrow)",
+        ".home-page .pathways-intro > p",
         ".home-page .pathway-row__description",
     )
 
@@ -73,9 +73,8 @@ class HomeTypeFloorTests(unittest.TestCase):
                     self.assertGreaterEqual(declared_rem(body, "font-size"), 0.72)
 
     def test_no_rule_on_the_page_goes_below_the_label_size(self) -> None:
-        # The eyebrows were once set at 0.64rem, in family with the badges the rest
-        # of the site sets at --fs-1. That is the floor for a tracked uppercase
-        # label, and nothing on the page has any business below it.
+        # The badges are the smallest lettering on the page, and nothing has any
+        # business below them.
         offenders = [
             (float(match.group(1)), self.css[: match.start()].count("\n") + 1)
             for match in re.finditer(r"font-size:\s*([0-9.]+)rem", self.css)

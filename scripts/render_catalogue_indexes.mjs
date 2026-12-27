@@ -75,7 +75,6 @@ function homePathways(pathways) {
           <span class="pathway-row__description">${core.escapeHtml(pathway.description)}</span>
         </span>
         <span class="pathway-row__count">${numberFormat.format(pathway.count)}</span>
-        <span class="pathway-row__arrow" aria-hidden="true">→</span>
       </a>
     </li>`).join("");
 }
@@ -84,6 +83,10 @@ function homePathways(pathways) {
 // and a link to its own record. The picture leads there too, because that is
 // what a reader clicks; it stays out of the tab order and out of the
 // accessibility tree, so the caption's link is announced once, not twice.
+// Kaper signed his student record book under the photograph pasted into it.
+// The ink was lifted from the scan of that page, which this record shows whole.
+const SIGNATURE_RECORD_ID = "M227";
+
 function homePortrait(portrait) {
   if (!portrait?.assetPath) return "";
   return `
@@ -91,8 +94,9 @@ function homePortrait(portrait) {
       eager: true,
       sizes: "(max-width: 680px) 9rem, 20rem",
     })}</a>
+    <a class="hero__signature" href="${core.recordUrl("media", SIGNATURE_RECORD_ID)}"><img src="assets/site/kaper-signature.png" width="777" height="276" alt="Signature of Bronisław Kaper, from his student record book" decoding="async"></a>
     <figcaption>
-      <span class="hero__portrait-caption">${core.escapeHtml(portrait.publicCaption || portrait.title || "")}</span>
+      <span class="hero__portrait-caption">Photograph and signature from his student file at the University of Warsaw.</span>
       <a href="${core.recordUrl("media", portrait.id)}">See the record</a>
     </figcaption>`;
 }
@@ -121,7 +125,7 @@ function homeEvents(events) {
         </div>
         <h3><a href="${core.recordUrl("event", event.id)}">${core.escapeHtml(event.title)}</a></h3>
         <p class="card__description">${core.escapeHtml(event.shortDescription || event.longDescription || "")}</p>
-        <div class="home-event-card__footer"><span>${core.escapeHtml(event.placeDisplay || "")}</span><span aria-hidden="true">→</span></div>
+        <div class="home-event-card__footer"><span>${core.escapeHtml(event.placeDisplay || "")}</span></div>
       </div>
     </article>`).join("");
 }
@@ -135,15 +139,14 @@ function homeFigures(glance) {
   const certainty = glance.certainty || {};
   const total = Object.values(certainty).reduce((sum, value) => sum + (value || 0), 0);
   const qualified = (certainty.probable || 0) + (certainty.uncertain || 0);
-  const parts = [];
+  const sentences = [];
   if (total) {
-    parts.push(qualified
-      ? `<strong>${numberFormat.format(total)}</strong> works, of which <strong>${qualified}</strong> carry a probable or uncertain attribution`
-      : `<strong>${numberFormat.format(total)}</strong> works`);
+    const span = glance.span ? ` from <strong>${glance.span.start}–${glance.span.end}</strong>` : "";
+    const doubt = qualified ? `, <strong>${qualified}</strong> of them with a probable or uncertain attribution` : "";
+    sentences.push(`<strong>${numberFormat.format(total)}</strong> works${span}${doubt}.`);
   }
-  if (glance.span) parts.push(`documented <strong>${glance.span.start}–${glance.span.end}</strong>`);
-  if (glance.sources) parts.push(`<strong>${numberFormat.format(glance.sources)}</strong> linked sources`);
-  return parts.join(" · ");
+  if (glance.sources) sentences.push(`<strong>${numberFormat.format(glance.sources)}</strong> linked sources.`);
+  return sentences.join(" ");
 }
 
 // A reader without saved filters first sees the highlights over every event.
