@@ -20,7 +20,7 @@ class TimelinePrerenderTests(unittest.TestCase):
         cls.script = (ROOT / "assets/site/timeline-20260714.js").read_text(encoding="utf-8")
 
     def test_the_highlights_are_printed_into_the_document(self) -> None:
-        count = re.search(r"<strong>(\d+)</strong> highlights selected from (\d+) matching events", self.page)
+        count = re.search(r"<strong>Showing (\d+)</strong> of (\d+) events", self.page)
         self.assertIsNotNone(count)
         self.assertEqual(int(count.group(2)), self.index["count"])
         self.assertEqual(

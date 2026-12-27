@@ -45,7 +45,7 @@ const page = (items, limit, renderer, noun) => {
   const shown = items.slice(0, limit);
   return {
     markup: shown.map(renderer).join("\n"),
-    countText: `Showing ${shown.length} of ${items.length} ${items.length === 1 ? noun[0] : noun[1]}`,
+    countText: core.resultsCount(shown.length, items.length, noun),
     shown: shown.length,
   };
 };
@@ -180,7 +180,7 @@ process.stdout.write(JSON.stringify({
     header: core.siteHeaderMarkup(),
     footer: core.siteFooterMarkup({ address: "{address}" }),
   },
-  works: page(works, 36, views.renderWorkIndexRow, ["record", "records"]),
+  works: page(works, 36, views.renderWorkIndexRow, ["work", "works"]),
   people: page(people, 48, views.renderPersonIndexRow, ["person", "people"]),
   media: mediaPage,
   sources: page(sources, 40, views.renderSourceIndexRow, ["source", "sources"]),

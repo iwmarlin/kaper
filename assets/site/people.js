@@ -1,4 +1,4 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=6a1d3d675f";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=c3c226eba7";
 import {
   compareText,
   debounce,
@@ -7,22 +7,23 @@ import {
   loadSiteIndex,
   mountSiteChrome,
   nameKey,
-  periodLabel,
   PERIOD_ORDER,
+  periodLabel,
   PERSON_FUNCTION_ORDER,
   renderError,
-} from "./core.js?v=6a1d3d675f";
-import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=6a1d3d675f";
+  resultsCount,
+} from "./core.js?v=c3c226eba7";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=c3c226eba7";
 import {
   LIST_SEARCH_TEXT,
   readQuery,
   showCorrection,
   suggestOtherLists,
-} from "./search.js?v=6a1d3d675f";
+} from "./search.js?v=c3c226eba7";
 import {
   registerCatalogueImageDerivatives,
   renderPersonIndexRow,
-} from "./catalogue-results.js?v=6a1d3d675f";
+} from "./catalogue-results.js?v=c3c226eba7";
 
 registerCatalogueImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("people");
@@ -106,7 +107,7 @@ try {
     });
 
     const shown = filtered.slice(0, showingAll ? filtered.length : visibleCount);
-    countTarget.innerHTML = `<strong>Showing ${shown.length}</strong> of ${filtered.length} ${filtered.length === 1 ? "person" : "people"}`;
+    countTarget.innerHTML = resultsCount(shown.length, filtered.length, ["person", "people"]);
     const remaining = filtered.length - shown.length;
     loadMore.hidden = remaining <= 0;
     showAll.hidden = remaining <= 0;

@@ -10,10 +10,10 @@ import {
   periodValues,
   recordUrl,
   renderError,
-} from "./core.js?v=6a1d3d675f";
-import { readQuery } from "./search.js?v=6a1d3d675f";
-import { createQueryState } from "./catalogue-filters.js?v=6a1d3d675f";
-import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=6a1d3d675f";
+} from "./core.js?v=c3c226eba7";
+import { readQuery } from "./search.js?v=c3c226eba7";
+import { createQueryState } from "./catalogue-filters.js?v=c3c226eba7";
+import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=c3c226eba7";
 import {
   eventCount,
   evidenceSummary,
@@ -21,7 +21,7 @@ import {
   placeListContent,
   precisionMeta,
   sortPlaces,
-} from "./map-places.js?v=6a1d3d675f";
+} from "./map-places.js?v=c3c226eba7";
 
 mountSiteChrome("map");
 
@@ -636,7 +636,7 @@ try {
       if (!map || !Number.isFinite(place.latitude) || !Number.isFinite(place.longitude)) continue;
       const precision = precisionMeta(place);
       const periods = linkedPeriodLabel(place);
-      const accessibleLabel = `${place.displayName} — ${precision.label}${periods ? `; linked-event periods: ${periods}` : ""}`;
+      const accessibleLabel = `${place.displayName} — ${precision.label}${periods ? `; periods: ${periods}` : ""}`;
       const marker = window.L.marker([place.latitude, place.longitude], {
         icon: markerIcon(place, place.id === selectedId),
         keyboard: true,

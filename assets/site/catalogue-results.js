@@ -5,22 +5,23 @@ import {
   formatDate,
   humanize,
   mediaIsFairUse,
+  mediaKindBadge,
   mediaPreview,
   mediaRightsBadge,
   periodAttribute,
   periodBadge,
   recordUrl,
+  registerImageDerivatives,
   renderMediaDisclosure,
+  responsiveImage,
+  resultsCount,
   safeExternalUrl,
   scopeBadge,
   sourceDateRoleLabel,
   sourceTypeIconFamily,
   sourceTypeLabel,
-  mediaKindBadge,
   typeBadge,
-  responsiveImage,
-  registerImageDerivatives,
-} from "./core.js?v=6a1d3d675f";
+} from "./core.js?v=c3c226eba7";
 
 // Build-time prerendering and browser rendering must configure the exact same
 // core module instance. Query-stamped ES module URLs are distinct module keys
@@ -196,21 +197,15 @@ export function sortMediaIndex(items) {
   return [...items].sort(compareMedia);
 }
 
-export function renderMediaResultsCount({ shown, matched, scope, publicTotal, filtered = false }) {
-  const noun = (() => {
-    if (scope === "selected") {
-      return `${filtered ? "matching " : ""}curated ${matched === 1 ? "item" : "items"}`;
-    }
-    if (scope === "external_link_only") {
-      return `${filtered ? "matching " : ""}external ${matched === 1 ? "reference" : "references"}`;
-    }
-    if (filtered) return `matching ${matched === 1 ? "record" : "records"}`;
-    return `public media ${matched === 1 ? "record" : "records"}`;
-  })();
-  const total = scope !== "all" || filtered
-    ? `<span class="results-bar__scope">(${publicTotal} public media ${publicTotal === 1 ? "record" : "records"} in total)</span>`
-    : "";
-  return `<strong>Showing ${shown}</strong> of ${matched} ${noun}${total ? ` ${total}` : ""}`;
+export function renderMediaResultsCount({ shown, matched, scope, publicTotal }) {
+  const noun = {
+    selected: ["curated item", "curated items"],
+    external_link_only: ["external reference", "external references"],
+  }[scope] || ["item", "items"];
+  const count = resultsCount(shown, matched, noun);
+  return scope === "selected" && matched
+    ? `${count} <span class="results-bar__scope">(${publicTotal} items in total)</span>`
+    : count;
 }
 
 export function renderMediaIndexCard(item) {

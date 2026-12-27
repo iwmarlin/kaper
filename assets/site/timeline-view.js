@@ -1,4 +1,4 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=6a1d3d675f";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=c3c226eba7";
 import {
   compareEvents,
   escapeHtml,
@@ -9,7 +9,8 @@ import {
   recordUrl,
   renderMediaDisclosure,
   responsiveImage,
-} from "./core.js?v=6a1d3d675f";
+  resultsCount,
+} from "./core.js?v=c3c226eba7";
 
 // The timeline page and the build both render the chronology from this module,
 // so the printed first view and the interactive one cannot describe the same
@@ -135,9 +136,7 @@ export function renderTimeline(matching, view) {
   const filtered = view === "highlights"
     ? matching.filter(isMilestone)
     : matching;
-  const countHtml = view === "highlights"
-    ? `<strong>${filtered.length}</strong> ${filtered.length === 1 ? "highlight" : "highlights"} selected from ${matching.length} matching ${matching.length === 1 ? "event" : "events"}`
-    : `<strong>${filtered.length}</strong> ${filtered.length === 1 ? "event" : "events"} shown`;
+  const countHtml = resultsCount(filtered.length, matching.length, ["event", "events"]);
   if (!filtered.length) {
     return {
       countHtml,

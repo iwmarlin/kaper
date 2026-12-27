@@ -835,7 +835,7 @@ export const PERSON_FUNCTIONS = Object.freeze({
     ]),
   }),
   documented: Object.freeze({
-    label: "Without credits",
+    label: "Family",
     roles: Object.freeze([]),
     described: Object.freeze([]),
   }),
@@ -853,6 +853,13 @@ const FUNCTION_BY_DESCRIBED_ROLE = new Map(
     family.described.map((role) => [role, key])),
 );
 
+/** "Showing 36 of 315 works", "5 works" once all are on the page. */
+export function resultsCount(shown, total, [singular, plural]) {
+  const noun = total === 1 ? singular : plural;
+  if (shown >= total) return `<strong>${total}</strong> ${noun}`;
+  return `<strong>Showing ${shown}</strong> of ${total} ${noun}`;
+}
+
 export function functionLabel(key) {
   return PERSON_FUNCTIONS[key]?.label || humanize(key);
 }
@@ -863,7 +870,7 @@ export function functionLabel(key) {
  * Credits come first, because they are what the sources prove. Someone the
  * archive holds only through a dated event still has a place: a pianist who
  * played at the school concert, a producer Kaper worked under, are filed by
- * the role their record states. Only a person with neither — Kaper's mother,
+ * the role their record states. Only a person with neither — a family member,
  * say — falls to the residual family, which exists so that no filter hides
  * anybody.
  */

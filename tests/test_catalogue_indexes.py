@@ -253,9 +253,9 @@ class CompactCatalogueIndexTests(unittest.TestCase):
             f"<strong>Showing {shown}</strong> of {curated} curated items",
             page,
         )
-        self.assertIn(f"{len(media)} public media records in total", page)
+        self.assertIn(f"({len(media)} items in total)", page)
         self.assertEqual(
-            page.count("public media records in total"),
+            page.count("items in total"),
             1,
             "the generated count must remain idempotent when it contains nested markup",
         )
@@ -284,10 +284,9 @@ class CompactCatalogueIndexTests(unittest.TestCase):
         )
         curated, complete, filtered, external = json.loads(result.stdout)
         self.assertIn("of 90 curated items", curated)
-        self.assertIn("398 public media records in total", curated)
-        self.assertEqual(complete, "<strong>Showing 30</strong> of 398 public media records")
-        self.assertIn("of 12 matching records", filtered)
-        self.assertIn("398 public media records in total", filtered)
+        self.assertIn("(398 items in total)", curated)
+        self.assertEqual(complete, "<strong>Showing 30</strong> of 398 items")
+        self.assertEqual(filtered, "<strong>12</strong> items")
         self.assertIn("of 93 external references", external)
 
 
