@@ -78,7 +78,7 @@ class ListingFilterContractTests(unittest.TestCase):
         self.assertIn("window.history.replaceState", self.shared)
         self.assertIn("url.searchParams.delete", self.shared)
         self.assertIn("fieldValue(field) !== requestedValue", self.shared)
-        self.assertIn('"(max-width: 900px)"', self.shared)
+        self.assertIn('"(max-width: 56.25em)"', self.shared)
 
     def test_the_map_keeps_its_state_in_the_url_through_the_same_layer(self) -> None:
         # The map is not a filtered listing — it has no facets to fold — but it
@@ -217,7 +217,7 @@ class TimelinePeriodFacetTests(unittest.TestCase):
     def test_the_panel_declares_room_for_its_two_facets(self) -> None:
         styles = (ROOT / "assets/site/styles.css").read_text(encoding="utf-8")
         rule = styles.split(".filters__advanced--timeline {", 1)[1].split("}", 1)[0]
-        self.assertEqual(rule.count("fr"), 2)
+        self.assertIn("repeat(auto-fit", rule)
 
 
 class RestingViewTests(unittest.TestCase):
@@ -267,6 +267,13 @@ class FacetPanelTrackTests(unittest.TestCase):
                     re.S,
                 ).group(0)
                 fields = len(re.findall(r'<div class="field">', panel))
+                if re.search(rf"\.filters__advanced--{key}\s*\{{[^}}]*flex-wrap: wrap;", css):
+                    # A row that wraps, with a smallest width for every field.
+                    sized = re.findall(
+                        rf"\.filters__advanced--{key} > \.field:nth-child\(\d\) \{{ flex: [\d.]+ 1 [\d.]+rem;", css
+                    )
+                    self.assertEqual(len(sized), fields)
+                    continue
                 rule = re.search(
                     rf"\.filters__advanced--{key}\s*\{{[^}}]*grid-template-columns:\s*([^;]+);",
                     css,

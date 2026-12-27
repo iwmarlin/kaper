@@ -1,4 +1,4 @@
-import { escapeHtml } from "./core.js?v=e6e36894f9";
+import { escapeHtml } from "./core.js?v=8288a706ad";
 
 const INDEX_RETURN_PREFIX = "kaper:index-return:";
 
@@ -279,7 +279,7 @@ export function createCatalogueFilters({
   onRestore = onChange,
   fieldDefaults = {},
   toggleLabel = "Filters and sort",
-  compactMediaQuery = "(max-width: 900px)",
+  compactMediaQuery = "(max-width: 56.25em)",
   indexType = null,
 }) {
   // A facet states its own default; fieldDefaults is for the fields that are

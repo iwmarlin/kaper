@@ -904,27 +904,64 @@ const FOOTER_EXPLORE_ITEMS = [
   ["sources", "sources.html", "Sources"],
 ];
 
+/* The menu and the footer are printed into every page when the site is built,
+   from these same two templates, so a page read without JavaScript has both and
+   nothing moves when the script arrives. */
+export function siteHeaderMarkup(activePage = "") {
+  return `
+    <div class="site-header__inner shell">
+      <a class="brand" href="index.html">
+        <span class="brand__monogram" aria-hidden="true">BK</span>
+        <span class="brand__text">
+          <strong>Bronisław Kaper</strong>
+          <small>A source-based archive · 1902–1939</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
+        <span></span><span></span><span></span><span class="sr-only">Toggle navigation</span>
+      </button>
+      <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+        ${NAV_ITEMS.map(
+          ([key, href, label]) => `<a href="${href}"${key === activePage ? ' aria-current="page"' : ""}>${label}</a>`,
+        ).join("")}
+      </nav>
+    </div>`;
+}
+
+export function siteFooterMarkup({ address = "", year = "" } = {}) {
+  return `
+    <div class="shell site-footer__grid">
+      <div>
+        <p class="eyebrow">Research archive</p>
+        <p class="site-footer__title">Bronisław Kaper, documented through 1939</p>
+        <p>The data can be downloaded as JSON files. Data and texts may be reused with credit, under <a href="cite.html#licence">CC BY 4.0</a>.</p>
+      </div>
+      <div>
+        <p class="site-footer__heading">Explore</p>
+        <ul class="plain-list">
+          ${FOOTER_EXPLORE_ITEMS.map(([, href, label]) => `<li><a href="${href}">${label}</a></li>`).join("")}
+        </ul>
+      </div>
+      <div>
+        <p class="site-footer__heading">Editorial scope</p>
+        <p>Uncertain attributions are marked as such. Rights are stated with each picture and recording.</p>
+        <ul class="plain-list">
+          <li><a href="cite.html">Cite and reuse</a></li>
+          <li><a href="data/public/v1/manifest.json">Data manifest</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="shell site-footer__bottom">
+      <span>© ${year ? `${year} ` : ""}Bronisław Kaper Research Archive</span>
+      <span>Every record names its sources</span>
+    </div>
+    <p class="print-citation">Bronisław Kaper research archive · ${escapeHtml(address)}</p>`;
+}
+
 export function mountSiteChrome(activePage) {
   const header = document.querySelector("[data-site-header]");
   if (header) {
-    header.innerHTML = `
-      <div class="site-header__inner shell">
-        <a class="brand" href="index.html">
-          <span class="brand__monogram" aria-hidden="true">BK</span>
-          <span class="brand__text">
-            <strong>Bronisław Kaper</strong>
-            <small>A source-based archive · 1902–1939</small>
-          </span>
-        </a>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
-          <span></span><span></span><span></span><span class="sr-only">Toggle navigation</span>
-        </button>
-        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
-          ${NAV_ITEMS.map(
-            ([key, href, label]) => `<a href="${href}"${key === activePage ? ' aria-current="page"' : ""}>${label}</a>`,
-          ).join("")}
-        </nav>
-      </div>`;
+    if (!header.querySelector(".nav-toggle")) header.innerHTML = siteHeaderMarkup(activePage);
 
     const button = header.querySelector(".nav-toggle");
     const nav = header.querySelector(".site-nav");
@@ -974,35 +1011,10 @@ export function mountSiteChrome(activePage) {
 
   const footer = document.querySelector("[data-site-footer]");
   if (footer) {
-    footer.innerHTML = `
-      <div class="shell site-footer__grid">
-        <div>
-          <p class="eyebrow">Research archive</p>
-          <p class="site-footer__title">Bronisław Kaper, documented through 1939</p>
-          <p>The data can be downloaded as JSON files. Data and texts may be reused with credit, under <a href="cite.html#licence">CC BY 4.0</a>.</p>
-        </div>
-        <div>
-          <p class="site-footer__heading">Explore</p>
-          <ul class="plain-list">
-            ${FOOTER_EXPLORE_ITEMS.map(([, href, label]) => `<li><a href="${href}">${label}</a></li>`).join("")}
-          </ul>
-        </div>
-        <div>
-          <p class="site-footer__heading">Editorial scope</p>
-          <p>Uncertain attributions are marked as such. Rights are stated with each picture and recording.</p>
-          <ul class="plain-list">
-            <li><a href="cite.html">Cite and reuse</a></li>
-            <li><a href="data/public/v1/manifest.json">Data manifest</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="shell site-footer__bottom">
-        <span>© ${new Date().getFullYear()} Bronisław Kaper Research Archive</span>
-        <span>Every record names its sources</span>
-      </div>
-      <p class="print-citation">Bronisław Kaper research archive · ${escapeHtml(
-        document.querySelector('link[rel="canonical"]')?.href || location.href,
-      )}</p>`;
+    footer.innerHTML = siteFooterMarkup({
+      address: document.querySelector('link[rel="canonical"]')?.href || location.href,
+      year: new Date().getFullYear(),
+    });
   }
 }
 

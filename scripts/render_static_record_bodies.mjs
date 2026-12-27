@@ -16,9 +16,16 @@ const { IMAGE_DERIVATIVES } = await import(
 );
 registerRecordImageDerivatives(IMAGE_DERIVATIVES);
 
+const { siteFooterMarkup, siteHeaderMarkup } = await import(
+  pathToFileURL(path.join(projectRoot, "assets/site/core.js")).href
+);
+
 const recordsRoot = path.join(projectRoot, "data/site/records");
 const recordTypes = ["work", "event", "place", "media", "person", "organization", "source"];
-const rendered = {};
+const rendered = {
+  "site/header": siteHeaderMarkup(),
+  "site/footer": siteFooterMarkup({ address: "{address}" }),
+};
 
 for (const recordType of recordTypes) {
   const directory = path.join(recordsRoot, recordType);

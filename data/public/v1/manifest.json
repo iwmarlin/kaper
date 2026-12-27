@@ -10,7 +10,7 @@
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "covers": "The data and the archive’s own texts. Pictures, documents, sheet music, sound files and quoted passages are not covered."
   },
-  "publicDataUpdatedAt": "2026-12-26",
+  "publicDataUpdatedAt": "2026-12-27",
   "generator": {
     "file": "export_public_data.py",
     "sha256": "f117cb633528e166568a9dfe992373730b5cbfac16d1e08eed16b98606f48536"
@@ -22,7 +22,7 @@
     },
     "overrides": {
       "file": "public_export_overrides.json",
-      "sha256": "d726bfe23b6f32e9fd1ace3cd9440bf552b350906166022a1ca5b8f540dad99e",
+      "sha256": "1c05cf3f44f312a233fce2a7758ab062e3b41644219831b798b2ef361b65ac59",
       "appliedCount": 1178,
       "additionCount": 348,
       "linkAdditionCount": 729,
@@ -84,8 +84,8 @@
     },
     {
       "file": "media.json",
-      "bytes": 748006,
-      "sha256": "eb45892c4799bb40a6a5646e1ceaaaafc7530a1e793ecb104c88e773bbfc3f55"
+      "bytes": 748011,
+      "sha256": "13326be7f1e7c993c19a52af8d2677eceb6becc58d0f9e52dad8d12c9abe27a7"
     },
     {
       "file": "organizations.json",

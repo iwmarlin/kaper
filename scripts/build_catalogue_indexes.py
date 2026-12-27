@@ -491,6 +491,7 @@ SOCIAL_END_MARKER = "<!-- social-image:end -->"
 # Every top-level page shares the site portrait. Its archival original is
 # 2208 x 2441 px, so these pages take the same metadata-free derivative a record
 # page would and fall under the same social-image contract.
+SITE_ADDRESS = "https://iwmarlin.github.io/kaper/"
 SITE_SOCIAL_IMAGE = "assets/images/portraits/kaper-mature.jpg"
 
 
@@ -521,6 +522,21 @@ def social_image_meta(root: Path) -> str:
             f'<meta name="twitter:image:alt" content="{esc(image["alt"])}">',
         )
     )
+
+
+def inject_chrome(text: str, filename: str, chrome: dict) -> str:
+    """Print the menu and the footer the browser would otherwise add."""
+    canonical = re.search(r'<link rel="canonical" href="([^"]+)"', text)
+    address = canonical.group(1) if canonical else SITE_ADDRESS
+    for tag, markup in (
+        ("header", chrome["headers"].get(filename, chrome["header"])),
+        ("footer", chrome["footer"].replace("{address}", address)),
+    ):
+        pattern = re.compile(rf"(<{tag}\b[^>]*\bdata-site-{tag}>).*?(</{tag}>)", re.DOTALL)
+        if not pattern.search(text):
+            raise ValueError(f"{filename}: no site {tag}")
+        text = pattern.sub(lambda match: f"{match.group(1)}{markup}\n  {match.group(2)}", text, count=1)
+    return text
 
 
 def expected_files(root: Path) -> tuple[dict[Path, bytes], dict[str, dict], dict[str, dict]]:
@@ -564,6 +580,7 @@ def expected_files(root: Path) -> tuple[dict[Path, bytes], dict[str, dict], dict
             for element_id in ("map-total", "place-count"):
                 text = replace_element_text(text, element_id, str(rendered["places"]["shown"]))
         text = replace_between(text, SOCIAL_START_MARKER, SOCIAL_END_MARKER, social)
+        text = inject_chrome(text, path.name, rendered["chrome"])
         files[path] = text.encode("utf-8")
     return files, rendered, payloads
 

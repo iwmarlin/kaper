@@ -890,6 +890,7 @@ def static_page(
     source_description_counts: dict[str, int],
     body_markup: str,
     image_mapping: dict,
+    chrome: dict[str, str],
 ) -> str:
     title = title_for(record_type, record)
     summary = summary_for(record_type, record, tables, source_description_counts)
@@ -921,8 +922,8 @@ def static_page(
         page_title = f"{title} ({label.lower()})"
     browser_title = f"{page_title} | {PAGE_TITLE_SUFFIX}"
     record_id = record["id"]
-    style_version = "e6e36894f9"
-    record_script_version = "e6e36894f9"
+    style_version = "8288a706ad"
+    record_script_version = "8288a706ad"
     route = f"records/{record_type}/{quote(record_id, safe='')}/"
     canonical = f"{ORIGIN}{route}"
     og_image = og_image_for(record_type, record, tables, image_mapping)
@@ -960,24 +961,21 @@ def static_page(
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/kaper-sans.woff2?v=e6e36894f9" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/kaper-serif.woff2?v=e6e36894f9" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/kaper-sans.woff2?v=8288a706ad" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/kaper-serif.woff2?v=8288a706ad" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site/styles.css?v={style_version}">
   <title>{esc(browser_title)}</title>
   {ld_json}
 </head>
 <body>
   <a class="skip-link" href="{esc(route)}#main-content">Skip to main content</a>
-  <header class="site-header" data-site-header>
-    <div class="site-header__inner shell">
-      <a class="brand" href="index.html"><span class="brand__monogram" aria-hidden="true">BK</span><span class="brand__text"><strong>Bronisław Kaper</strong><small>A source-based archive · 1902–1939</small></span></a>
-      <nav class="site-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="works.html">Works</a><a href="people.html">People</a><a href="life.html">Timeline</a><a href="map.html">Map</a><a href="media.html">Media</a></nav>
-    </div>
+  <header class="site-header" data-site-header>{chrome["header"]}
   </header>
   <main id="main-content">
     <div id="record-root" data-record-type="{esc(record_type)}" data-record-id="{esc(record_id)}" data-prerendered="true">{body_markup}</div>
   </main>
-  <footer class="site-footer" data-site-footer><div class="shell"><p>Bronisław Kaper research archive · documented through 1939</p><p class="print-citation">Bronisław Kaper research archive · {canonical}</p></div></footer>
+  <footer class="site-footer" data-site-footer>{chrome["footer"].replace("{address}", esc(canonical))}
+  </footer>
   <script type="module" src="assets/site/record-detail-20260714.js?v={record_script_version}"></script>
 </body>
 </html>
@@ -1000,6 +998,7 @@ def expected_outputs(
         if item.get("fullCitation")
     )
     rendered_bodies = render_static_record_bodies(root)
+    chrome = {part: rendered_bodies.pop(f"site/{part}") for part in ("header", "footer")}
     image_mapping = responsive_image_mapping(root)
     outputs: dict[Path, str] = {}
     routes = []
@@ -1026,6 +1025,7 @@ def expected_outputs(
                 source_description_counts,
                 rendered_bodies[body_key],
                 image_mapping,
+                chrome,
             )
             outputs[output] = document
             if record_type == "work":
