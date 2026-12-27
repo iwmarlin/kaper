@@ -4011,8 +4011,9 @@
       "contributionIds": [
         "CON-S008-C-P009",
         "CON-S008-L-P020",
-        "CON-S008-PUB-ORG029",
-        "CON-S008-P-ORG134"
+        "CON-S008-LAB-ORG146",
+        "CON-S008-P-ORG134",
+        "CON-S008-PUB-ORG029"
       ],
       "nameVariantIds": [
         "PNV0019"
@@ -4023,7 +4024,8 @@
       ],
       "organizationIds": [
         "ORG029",
-        "ORG134"
+        "ORG134",
+        "ORG146"
       ],
       "songIds": [
         "S008"
@@ -4975,6 +4977,7 @@
       "contributionIds": [
         "CON-S031-C-P009",
         "CON-S031-L-P020",
+        "CON-S031-P-ORG120",
         "CON-S031-P-P118",
         "CON-S031-PUB-ORG033"
       ],
@@ -4986,7 +4989,8 @@
         "P020"
       ],
       "organizationIds": [
-        "ORG033"
+        "ORG033",
+        "ORG120"
       ],
       "relationIds": [
         "REL0009"
@@ -6752,6 +6756,8 @@
         "CON-S072-C-P009",
         "CON-S072-C-P077",
         "CON-S072-L-P020",
+        "CON-S072-LAB-ORG154",
+        "CON-S072-P-P166",
         "CON-S072-PUB-ORG044"
       ],
       "nameVariantIds": [
@@ -6760,10 +6766,12 @@
       "personIds": [
         "P009",
         "P020",
-        "P077"
+        "P077",
+        "P166"
       ],
       "organizationIds": [
-        "ORG044"
+        "ORG044",
+        "ORG154"
       ],
       "songIds": [
         "S072"
@@ -6791,6 +6799,7 @@
         "CON-S073-C-P009",
         "CON-S073-C-P077",
         "CON-S073-L-P050",
+        "CON-S073-LAB-ORG133",
         "CON-S073-PUB-ORG039"
       ],
       "personIds": [
@@ -6799,7 +6808,8 @@
         "P077"
       ],
       "organizationIds": [
-        "ORG039"
+        "ORG039",
+        "ORG133"
       ],
       "relationIds": [
         "REL0038",
@@ -6883,6 +6893,7 @@
         "CON-S075-C-P009",
         "CON-S075-C-P077",
         "CON-S075-L-P020",
+        "CON-S075-P-ORG121",
         "CON-S075-PUB-ORG113"
       ],
       "personIds": [
@@ -6891,7 +6902,8 @@
         "P077"
       ],
       "organizationIds": [
-        "ORG113"
+        "ORG113",
+        "ORG121"
       ],
       "relationIds": [
         "REL0040"
@@ -12519,7 +12531,8 @@
       ],
       "contributionIds": [
         "CON-S216-C-P009",
-        "CON-S216-L-P159"
+        "CON-S216-L-P159",
+        "CON-S216-LAB-ORG151"
       ],
       "personIds": [
         "P009",
@@ -12536,6 +12549,9 @@
       ],
       "mediaIds": [
         "M399"
+      ],
+      "organizationIds": [
+        "ORG151"
       ]
     },
     {
@@ -13618,6 +13634,7 @@
         "CON-S235-C-P009",
         "CON-S235-C-P077",
         "CON-S235-L-P214",
+        "CON-S235-LAB-ORG151",
         "CON-S235-PUB-ORG249"
       ],
       "personIds": [
@@ -13626,7 +13643,8 @@
         "P214"
       ],
       "organizationIds": [
-        "ORG249"
+        "ORG249",
+        "ORG151"
       ],
       "relationIds": [
         "REL0222"
@@ -13695,6 +13713,7 @@
         "CON-S237-C-P009",
         "CON-S237-C-P077",
         "CON-S237-L-P215",
+        "CON-S237-LAB-ORG147",
         "CON-S237-PUB-ORG250"
       ],
       "personIds": [
@@ -13703,7 +13722,8 @@
         "P215"
       ],
       "organizationIds": [
-        "ORG250"
+        "ORG250",
+        "ORG147"
       ],
       "relationIds": [
         "REL0224"
@@ -13978,7 +13998,8 @@
       "contributionIds": [
         "CON-S245-C-P009",
         "CON-S245-C-P077",
-        "CON-S245-L-P220"
+        "CON-S245-L-P220",
+        "CON-S245-P-P220"
       ],
       "personIds": [
         "P009",
@@ -14013,7 +14034,8 @@
         "CON-S246-C-P009",
         "CON-S246-C-P077",
         "CON-S246-L-P221",
-        "CON-S246-L-P222"
+        "CON-S246-L-P222",
+        "CON-S246-LAB-ORG150"
       ],
       "personIds": [
         "P009",
@@ -14029,6 +14051,9 @@
       ],
       "nameVariantIds": [
         "PNV0089"
+      ],
+      "organizationIds": [
+        "ORG150"
       ]
     },
     {

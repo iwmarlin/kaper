@@ -8197,12 +8197,14 @@
       "workIds": [
         "W-S011",
         "W-S045",
-        "W-S049"
+        "W-S049",
+        "W-S072"
       ],
       "contributionIds": [
         "CON-S011-P-P166",
         "CON-S045-P-P166",
-        "CON-S049-P-P166"
+        "CON-S049-P-P166",
+        "CON-S072-P-P166"
       ],
       "sourceIds": [
         "SRC0003",
@@ -9975,7 +9977,8 @@
       "slug": "sven-olof-sandberg",
       "primaryRole": "lyricist",
       "roles": [
-        "lyricist"
+        "lyricist",
+        "singer"
       ],
       "birthYear": 1905,
       "deathYear": 1974,
@@ -9995,7 +9998,8 @@
         }
       ],
       "contributionIds": [
-        "CON-S245-L-P220"
+        "CON-S245-L-P220",
+        "CON-S245-P-P220"
       ],
       "workIds": [
         "W-S245"

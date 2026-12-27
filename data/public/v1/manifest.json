@@ -63,19 +63,19 @@
     "Work Relations": 217,
     "Timeline Events": 55,
     "Places": 45,
-    "Contributions": 1421,
+    "Contributions": 1432,
     "Person Name Variants": 83
   },
   "files": [
     {
       "file": "build-report.json",
       "bytes": 114687,
-      "sha256": "7f6ef3f5cc2d45baa8e74b5acbc0b69277f7bd9d34d92124b9c8ec90451260cc"
+      "sha256": "6041191dc43931fb188a36aba65d189ab46e241a1a92222b60037dda35ea781f"
     },
     {
       "file": "contributions.json",
-      "bytes": 564342,
-      "sha256": "73e3737cf7a3d9d9b67c8d3e78571d2f3b1152eebb06d786832ca9f61a986732"
+      "bytes": 569874,
+      "sha256": "e997a744e2d16af82887587198325e9ac85cb7459b4cb722bc627e901caca8b4"
     },
     {
       "file": "films.json",
@@ -84,13 +84,13 @@
     },
     {
       "file": "media.json",
-      "bytes": 747983,
-      "sha256": "6040938aa0ff6ea9b444c4415d0fd6597f0e8c35cb0bbb07a90d348c5456488a"
+      "bytes": 748140,
+      "sha256": "43cf0753b5c9546adea0b0b2570dce505777bf866a14cc5af6d88cfcbf2626e0"
     },
     {
       "file": "organizations.json",
-      "bytes": 204184,
-      "sha256": "d228997737b95fedf51e3d6b9a3688edab2b1436dabbb205b3fe88b16f478aec"
+      "bytes": 204681,
+      "sha256": "8a53934dea38322b3d548a68952220e1b7ca60c98138bfc92698724f764c64ab"
     },
     {
       "file": "other-works.json",
@@ -99,8 +99,8 @@
     },
     {
       "file": "people.json",
-      "bytes": 233945,
-      "sha256": "97becd5fca442872b6b73547106611fa7c39807addb1bc10190d7e61f40c8d5c"
+      "bytes": 234035,
+      "sha256": "77dfadd6b4126f7a12fd304c91f7b22b3c08aa425d629411d3f6a1413610e4b1"
     },
     {
       "file": "person-name-variants.json",
@@ -119,8 +119,8 @@
     },
     {
       "file": "sources.json",
-      "bytes": 1605395,
-      "sha256": "7207c40c1cb850ea6960a468879b8aa569906c06ed2e8b3ae1fcf1062307df31"
+      "bytes": 1605825,
+      "sha256": "bc0c47daa050a54de424e1cabac013a4acda12226d0a34fb43e7d203b5cd77d0"
     },
     {
       "file": "timeline-events.json",
@@ -139,8 +139,8 @@
     },
     {
       "file": "works.json",
-      "bytes": 315050,
-      "sha256": "7428118625590985e250a5310cd250e948300908d2f2dda9dcafe33d36f8506c"
+      "bytes": 315627,
+      "sha256": "e34574713e3edb0bdd04ddaed7f5adae489b9bd351a020dcb24fca9c9a9bc93e"
     }
   ]
 }

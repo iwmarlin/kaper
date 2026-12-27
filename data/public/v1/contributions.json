@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1421,
+  "count": 1432,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -27102,6 +27102,238 @@
         "SRC1132"
       ],
       "scopeNote": "Issued Oskar Joost’s recording as Ultraphon A 1074."
+    },
+    {
+      "id": "CON-S245-P-P220",
+      "role": "performer",
+      "nameAsPrinted": "Sven-Olof Sandberg",
+      "displayCredit": "Vocal performance",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 55,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S245"
+      ],
+      "personIds": [
+        "P220"
+      ],
+      "sourceIds": [
+        "SRC1118"
+      ],
+      "scopeNote": "Sings the song on Scala 53, recorded in Stockholm on 5 February 1937."
+    },
+    {
+      "id": "CON-S072-P-P166",
+      "role": "performer",
+      "nameAsPrinted": "Leo Monosson",
+      "displayCredit": "Refrain vocal",
+      "evidenceContext": [
+        "discography"
+      ],
+      "sortOrder": 55,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S072"
+      ],
+      "personIds": [
+        "P166"
+      ],
+      "sourceIds": [
+        "SRC0807"
+      ],
+      "scopeNote": "Named as the singer of the refrain on Grammophon 885, recorded with Fred Marley’s dance orchestra on 15 August 1932."
+    },
+    {
+      "id": "CON-S075-P-ORG121",
+      "role": "performer",
+      "nameAsPrinted": "Bernhard Etté Orchestra",
+      "displayCredit": "Orchestra",
+      "evidenceContext": [
+        "online_recording"
+      ],
+      "sortOrder": 56,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S075"
+      ],
+      "organizationIds": [
+        "ORG121"
+      ],
+      "sourceIds": [
+        "SRC0797"
+      ],
+      "scopeNote": "Named with Wolfgang Schmidt on the Jube Pops digital reissue. The original label has not been seen."
+    },
+    {
+      "id": "CON-S031-P-ORG120",
+      "role": "performer",
+      "nameAsPrinted": "Odeon Künstlerorchester",
+      "displayCredit": "Orchestra",
+      "evidenceContext": [
+        "online_recording"
+      ],
+      "sortOrder": 56,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S031"
+      ],
+      "organizationIds": [
+        "ORG120"
+      ],
+      "sourceIds": [
+        "SRC0693"
+      ],
+      "scopeNote": "Named with Richard Tauber on the Jube Classic digital reissue. The original label has not been seen."
+    },
+    {
+      "id": "CON-S072-LAB-ORG154",
+      "role": "record_label",
+      "nameAsPrinted": "Grammophon",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "discography"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S072"
+      ],
+      "organizationIds": [
+        "ORG154"
+      ],
+      "sourceIds": [
+        "SRC0807"
+      ],
+      "scopeNote": "Issued the disc as Grammophon 885."
+    },
+    {
+      "id": "CON-S008-LAB-ORG146",
+      "role": "record_label",
+      "nameAsPrinted": "Parlophon",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "recording_label"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S008"
+      ],
+      "organizationIds": [
+        "ORG146"
+      ],
+      "sourceIds": [
+        "SRC0766"
+      ],
+      "scopeNote": "Issued the disc as Parlophon B 4502."
+    },
+    {
+      "id": "CON-S216-LAB-ORG151",
+      "role": "record_label",
+      "nameAsPrinted": "Columbia",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S216"
+      ],
+      "organizationIds": [
+        "ORG151"
+      ],
+      "sourceIds": [
+        "SRC0964",
+        "SRC0658"
+      ],
+      "scopeNote": "Issued the Zofia Terné recording as Columbia DM 1624."
+    },
+    {
+      "id": "CON-S073-LAB-ORG133",
+      "role": "record_label",
+      "nameAsPrinted": "Pathé",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S073"
+      ],
+      "organizationIds": [
+        "ORG133"
+      ],
+      "sourceIds": [
+        "SRC0975"
+      ],
+      "scopeNote": "Issued the Réda Caire recording as Pathé X 96231."
+    },
+    {
+      "id": "CON-S235-LAB-ORG151",
+      "role": "record_label",
+      "nameAsPrinted": "Columbia",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S235"
+      ],
+      "organizationIds": [
+        "ORG151"
+      ],
+      "sourceIds": [
+        "SRC0995"
+      ],
+      "scopeNote": "Issued the disc in Milan as Columbia DQ 1824."
+    },
+    {
+      "id": "CON-S237-LAB-ORG147",
+      "role": "record_label",
+      "nameAsPrinted": "HMV",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S237"
+      ],
+      "organizationIds": [
+        "ORG147"
+      ],
+      "sourceIds": [
+        "SRC0998"
+      ],
+      "scopeNote": "Issued the Marius Jacobsen recording as HMV X. 4197."
+    },
+    {
+      "id": "CON-S246-LAB-ORG150",
+      "role": "record_label",
+      "nameAsPrinted": "Odeon",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S246"
+      ],
+      "organizationIds": [
+        "ORG150"
+      ],
+      "sourceIds": [
+        "SRC1119"
+      ],
+      "scopeNote": "Issued the disc in Sweden as Odeon D 2438."
     }
   ]
 }
