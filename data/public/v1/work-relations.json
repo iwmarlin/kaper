@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 228,
+  "count": 229,
   "records": [
     {
       "id": "REL0001",
@@ -3942,7 +3942,7 @@
       "relationType": "language_version_of",
       "targetWorkTitle": "Natacha",
       "direction": "source_to_target",
-      "publicNote": "Polish song from the same film, translated from French according to the Biblioteka Narodowa. The catalogue does not name the original. The title points to “Natacha”.",
+      "publicNote": "Polish song from the same film, translated from French according to the Biblioteka Narodowa. The catalogue does not name the original. The title points to “Natacha”. “Towariszcz Sonia” has the same melody.",
       "certainty": "probable",
       "sourceWorkIds": [
         "W-S250"
@@ -4094,6 +4094,24 @@
       "sourceIds": [
         "SRC1151",
         "SRC1145"
+      ]
+    },
+    {
+      "id": "REL0243",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "Natacha",
+      "direction": "source_to_target",
+      "publicNote": "The recordings of “Towariszcz Sonia” by Adam Aston and “Nataszka” by Andrzej Bogucki have the same melody. The title “Nataszka” points to “Natacha”.",
+      "certainty": "probable",
+      "sourceWorkIds": [
+        "W-S253"
+      ],
+      "targetWorkIds": [
+        "W-S104"
+      ],
+      "sourceIds": [
+        "SRC1153",
+        "SRC1156"
       ]
     }
   ]
