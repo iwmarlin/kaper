@@ -228,7 +228,7 @@ AUDITED_VIDEO_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
     },
     "SRC0681": {
         "accessDate": "2026-10-26",
-        "researchNote": "The Bundesarchiv gives 1932 as the year of production, which is used here, and 9 January 1933 as the date of a censorship decision. The viewing copy has the signature 26405 and runs for 1:16:00.",
+        "researchNote": "The Bundesarchiv gives 1932 as the year of production and 9 January 1933 as the date of a censorship decision. The viewing copy has the signature 26405 and runs for 1:16:00.",
         "researchNoteType": "object_context",
         "sourceType": "online_video_source"
     },
