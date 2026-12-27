@@ -17,7 +17,7 @@
    continuous axis they are real. */
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display.woff2?v=c3c226eba7") format("woff2");
+  src: url("../fonts/kaper-display.woff2?v=7024f16860") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display-italic.woff2?v=c3c226eba7") format("woff2");
+  src: url("../fonts/kaper-display-italic.woff2?v=7024f16860") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans.woff2?v=c3c226eba7") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=7024f16860") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans-italic.woff2?v=c3c226eba7") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=7024f16860") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -3545,6 +3545,7 @@ main {
 
 .source-row__meta .badge--reliability {
   display: inline-block;
+  white-space: nowrap;
   margin-top: 0.2rem;
   padding-inline: 0.4rem;
   font-size: var(--fs-label);
@@ -4044,6 +4045,12 @@ html:not(.js) .source-group__head {
   flex-wrap: wrap;
   gap: 0.4rem 0.65rem;
   margin-top: 0.65rem;
+}
+
+/* The longest label has to fit on one line of the narrowest card. */
+.media-disclosure__meta .badge--rights {
+  padding-inline: 0.45rem;
+  letter-spacing: 0.02em;
 }
 
 .media-disclosure__meta a {
@@ -5280,7 +5287,7 @@ button.record-gallery__image {
 
 .source-row__summary {
   display: grid;
-  grid-template-columns: 5.6rem minmax(0, 1fr) 1rem;
+  grid-template-columns: 7.4rem minmax(0, 1fr) 1rem;
   gap: 0.75rem;
   align-items: baseline;
   width: 100%;
@@ -5343,7 +5350,7 @@ button.record-gallery__image {
 }
 
 .source-row__detail {
-  padding: 0.55rem 0.15rem 0.85rem 6.15rem;
+  padding: 0.55rem 0.15rem 0.85rem 7.95rem;
   border-bottom: 1px solid var(--line);
 }
 
@@ -5394,7 +5401,7 @@ button.record-gallery__image {
    cutting a citation off from its own links. */
 .source-row--open {
   display: grid;
-  grid-template-columns: 5.6rem minmax(0, 1fr);
+  grid-template-columns: 7.4rem minmax(0, 1fr);
   gap: 0.2rem 0.75rem;
   align-items: baseline;
   padding: 0.6rem 0.15rem;

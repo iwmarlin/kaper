@@ -148,6 +148,14 @@ class SocialImageTests(unittest.TestCase):
                 offenders.append(page.relative_to(ROOT).as_posix())
         self.assertEqual(offenders, [])
 
+    def test_a_description_of_a_work_never_cuts_a_list_of_names(self) -> None:
+        cut = [
+            page.parent.name
+            for page in sorted((ROOT / "records/work").glob("*/index.html"))
+            if re.search(r'<meta name="description" content="[^"]*…"', page.read_text(encoding="utf-8"))
+        ]
+        self.assertEqual(cut, [])
+
     def test_descriptions_keep_the_certainty_of_the_credit(self) -> None:
         """A search result must not turn a probable attribution into a fact."""
         data = ROOT / "data/public/v1"
