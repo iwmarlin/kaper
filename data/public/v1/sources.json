@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1036,
+  "count": 1033,
   "records": [
     {
       "id": "SRC0001",
@@ -19633,54 +19633,6 @@
       ]
     },
     {
-      "id": "SRC0532",
-      "shortCitation": "BnF, “Coup de feu à l’aube (film),” FRBNF14664260",
-      "fullCitation": "Bibliothèque nationale de France. “Coup de feu à l’aube (film).” Notice de titre conventionnel, FRBNF14664260, ark:/12148/cb14664260c.",
-      "sourceType": "authority_record",
-      "title": "Coup de feu à l’aube",
-      "creator": "Bibliothèque nationale de France",
-      "repository": "Bibliothèque nationale de France (BnF)",
-      "publication": "Catalogue général de la BnF",
-      "date": "1932",
-      "dateRole": "described_item",
-      "dateQualifier": "confirmed",
-      "accessDate": "2026-08-01",
-      "reliability": "high",
-      "sourceStatus": "verified",
-      "slug": "src0532-bnf-coup-de-feu-a-laube-film-1932",
-      "organizationIds": [
-        "ORG011",
-        "ORG062",
-        "ORG109"
-      ],
-      "workIds": [
-        "W-F015",
-        "W-F056"
-      ],
-      "filmIds": [
-        "F015",
-        "F056"
-      ],
-      "workRelationIds": [
-        "REL0196"
-      ],
-      "contributionIds": [
-        "CON-F056-D-P124",
-        "CON-F056-PC-ORG011",
-        "CON-F056-PC-ORG109"
-      ],
-      "primaryUrl": "https://catalogue.bnf.fr/ark:/12148/cb14664260c",
-      "identifiers": [
-        {
-          "scheme": "ark",
-          "value": "ark:/12148/cb14664260c"
-        }
-      ],
-      "researchNote": "The record identifies the film as a French-German production directed by Serge de Poligny, filmed in 1932 and released in France on 17 August 1932.",
-      "researchNoteType": "evidence_note",
-      "authoritySubject": "work"
-    },
-    {
       "id": "SRC0533",
       "shortCitation": "Wikipedia (DE), “Kind, ich freu’ mich auf Dein Kommen”",
       "fullCitation": "“Kind, ich freu’ mich auf Dein Kommen.” Wikipedia, die freie Enzyklopädie.",
@@ -22436,39 +22388,6 @@
       "organizationIds": [],
       "authoritySubject": "person",
       "identityRelation": "same"
-    },
-    {
-      "id": "SRC0624",
-      "shortCitation": "Thomas Sessler Verlag, remake-rights title list: Schuß im Morgengrauen = Coup de feu à l’aube",
-      "fullCitation": "Thomas Sessler Verlag. “Filmtitelliste Remakerechte.” Remake-rights film-title catalogue.",
-      "researchNote": "The alphabetical rights catalogue identifies “Schuß im Morgengrauen” and “Coup de feu à l’aube” as corresponding titles.",
-      "researchNoteType": "evidence_note",
-      "sourceType": "copyright_catalogue",
-      "title": "Filmtitelliste Remakerechte",
-      "creator": "Thomas Sessler Verlag",
-      "repository": "Thomas Sessler Verlag",
-      "publication": "Remake-rights film-title catalogue",
-      "dateRole": "described_item",
-      "dateQualifier": "unknown",
-      "accessDate": "2026-08-01",
-      "reliability": "high",
-      "sourceStatus": "verified",
-      "slug": "src0624-sessler-remake-rights-schuss-coup-de-feu",
-      "workIds": [
-        "W-F015",
-        "W-F056"
-      ],
-      "filmIds": [
-        "F015",
-        "F056"
-      ],
-      "workRelationIds": [
-        "REL0196"
-      ],
-      "primaryUrl": "https://sesslerverlag.at/fileadmin/user_upload/news/Filmkataloge/Remakerechte_Filmliste_nach_Titel.pdf",
-      "organizationIds": [
-        "ORG199"
-      ]
     },
     {
       "id": "SRC0625",
@@ -29878,35 +29797,6 @@
         }
       ],
       "researchNote": "Péguy welcomes the French film decree. For him the cinema is an art but above all a force, and France should regain the rank it has lost. He mentions his film Paris-New-York-Paris. No photographer is credited.",
-      "researchNoteType": "object_context"
-    },
-    {
-      "id": "SRC0833",
-      "shortCitation": "“Retour des Baléares” — Pour vous",
-      "fullCitation": "“Retour des Baléares. A bord du navire: Bourdelle, le metteur en scène Serge de Poligny et Jean Gabin.” Photograph. Pour vous: l’hebdomadaire du cinéma (Paris), 9 March 1933, p. 7. Bibliothèque nationale de France / RetroNews.",
-      "sourceType": "press_item",
-      "title": "Retour des Baléares",
-      "creator": "Photographer unidentified",
-      "repository": "Bibliothèque nationale de France / RetroNews",
-      "publication": "Pour vous",
-      "date": "1933-03-09",
-      "dateRole": "publication",
-      "dateQualifier": "confirmed",
-      "accessDate": "2026-08-25",
-      "reliability": "high",
-      "sourceStatus": "verified",
-      "slug": "src0833-pour-vous-serge-de-poligny-1933",
-      "personIds": [
-        "P124"
-      ],
-      "mediaIds": [
-        "M436"
-      ],
-      "organizationIds": [
-        "ORG062"
-      ],
-      "primaryUrl": "https://www.retronews.fr/journal/pour-vous/09-mars-1933/7/394cee7f-0c67-4ab0-9307-25ee1c3304dd",
-      "researchNote": "The caption names the three men but no film. In 1933 de Poligny directed L’Étoile de Valencia for Ufa, with Thomy Bourdelle and Jean Gabin, a story that begins in a cabaret in Palma. The photograph probably shows the unit returning from its locations. No photographer is credited.",
       "researchNoteType": "object_context"
     },
     {

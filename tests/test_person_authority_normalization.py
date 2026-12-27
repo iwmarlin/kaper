@@ -82,8 +82,6 @@ class PersonAuthorityNormalizationTests(unittest.TestCase):
             for error in authority_source_semantic_errors(source)
         ]
         self.assertEqual(errors, [])
-        self.assertEqual(self.sources_by_id["SRC0532"]["authoritySubject"], "work")
-        self.assertNotIn("identityRelation", self.sources_by_id["SRC0532"])
         self.assertEqual(self.sources_by_id["SRC0632"]["identityRelation"], "candidate")
         self.assertEqual(self.sources_by_id["SRC0686"]["identityRelation"], "alternate")
 
@@ -104,13 +102,6 @@ class PersonAuthorityNormalizationTests(unittest.TestCase):
             if "bnf.fr" in url
         ]
         self.assertEqual(varna_bnf, ["https://catalogue.bnf.fr/ark:/12148/cb14785637s"])
-
-    def test_work_authority_is_not_presented_as_person_identity_evidence(self):
-        source = self.sources_by_id["SRC0532"]
-        self.assertEqual(source["authoritySubject"], "work")
-        self.assertNotIn("P124", source.get("personIds", []))
-        self.assertNotIn("SRC0532", self.people_by_id["P124"].get("sourceIds", []))
-        self.assertIn("CON-F056-D-P124", source.get("contributionIds", []))
 
     def test_work_authority_rejects_a_direct_person_link(self):
         errors = authority_source_semantic_errors(

@@ -1,4 +1,4 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=cd3b7e7f7f";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=b8a5f23995";
 import {
   debounce,
   humanize,
@@ -10,21 +10,21 @@ import {
   periodValues,
   registerImageDerivatives,
   renderError,
-} from "./core.js?v=cd3b7e7f7f";
-import { createCatalogueFilters } from "./catalogue-filters.js?v=cd3b7e7f7f";
+} from "./core.js?v=b8a5f23995";
+import { createCatalogueFilters } from "./catalogue-filters.js?v=b8a5f23995";
 import {
   LIST_SEARCH_TEXT,
   readQuery,
   showCorrection,
   suggestOtherLists,
-} from "./search.js?v=cd3b7e7f7f";
+} from "./search.js?v=b8a5f23995";
 import {
   GROUP_LABELS,
   GROUP_ORDER,
   eventGroup,
   renderTimeline,
   sortEvents,
-} from "./timeline-view.js?v=cd3b7e7f7f";
+} from "./timeline-view.js?v=b8a5f23995";
 
 registerImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("timeline");

@@ -49,12 +49,11 @@ class RestoredCopyrightTests(unittest.TestCase):
                     break
         self.assertEqual(offenders, [], "a public-domain claim stops at the source country")
 
-    def test_the_two_restored_photographs_are_not_offered_for_reuse(self) -> None:
-        # Pour vous 1933 and Excelsior 1936: anonymous French works whose terms
-        # ran to 2003 and 2006, so the restored United States terms run to 2028
-        # and 2031.
+    def test_the_restored_photograph_is_not_offered_for_reuse(self) -> None:
+        # Excelsior 1936: an anonymous French work whose term ran to 2006, so
+        # the restored United States term runs to 2031.
         records = {record["id"]: record for record in media_records()}
-        for media_id, until in (("M436", "2028"), ("M433", "2031")):
+        for media_id, until in (("M433", "2031"),):
             with self.subTest(media=media_id):
                 record = records[media_id]
                 self.assertEqual(record["rightsStatus"], "restricted")
