@@ -21,7 +21,7 @@ import {
   sourceTypeIconFamily,
   sourceTypeLabel,
   typeBadge,
-} from "./core.js?v=3fdada2cde";
+} from "./core.js?v=433ba4f488";
 
 // Build-time prerendering and browser rendering must configure the exact same
 // core module instance. Query-stamped ES module URLs are distinct module keys
