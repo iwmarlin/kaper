@@ -5,15 +5,15 @@ import {
   indexText,
   loadTables,
   mountSiteChrome,
-  normalizeSearch,
   PERIOD_ORDER,
   periodLabel,
   periodValues,
   recordUrl,
   renderError,
-} from "./core.js?v=ebe98151f0";
-import { createQueryState } from "./catalogue-filters.js?v=ebe98151f0";
-import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=ebe98151f0";
+} from "./core.js?v=e6e36894f9";
+import { readQuery } from "./search.js?v=e6e36894f9";
+import { createQueryState } from "./catalogue-filters.js?v=e6e36894f9";
+import { HISTORICAL_PLATE_VARIANTS } from "./map-plate.js?v=e6e36894f9";
 import {
   eventCount,
   evidenceSummary,
@@ -21,7 +21,7 @@ import {
   placeListContent,
   precisionMeta,
   sortPlaces,
-} from "./map-places.js?v=ebe98151f0";
+} from "./map-places.js?v=e6e36894f9";
 
 mountSiteChrome("map");
 
@@ -595,26 +595,29 @@ try {
     placeListToggle.textContent = expanded ? "Show fewer places" : `Show all ${items.length} places`;
   }
 
+  const placeTexts = new Map(publicPlaces.map((place) => [place.id, indexText([
+    place.id,
+    place.displayName,
+    place.city,
+    CITY_NAMES_ELSEWHERE[place.city],
+    place.region,
+    place.country,
+    place.placeType,
+  ].filter(Boolean).join(" "))]));
+
   function render() {
-    const query = normalizeSearch(search.value.trim());
-    const filtered = sortPlaces(publicPlaces.filter((place) => (
-      !query || indexText([
-        place.id,
-        place.displayName,
-        place.city,
-        CITY_NAMES_ELSEWHERE[place.city],
-        place.region,
-        place.country,
-        place.placeType,
-      ].filter(Boolean).join(" ")).includes(query)
-    )));
+    const query = readQuery([...placeTexts.values()], search.value);
+    const filtered = sortPlaces(publicPlaces.filter((place) => query.matches(placeTexts.get(place.id))));
 
     countTarget.textContent = String(filtered.length);
     // The map carries a search and a chosen place in its address like every
     // other listing, and was the only one with no way to put them down.
     updateResetVisibility();
+    const correction = query.corrected
+      ? `<li class="place-list__empty">Nothing here matches “${escapeHtml(search.value.trim())}”. These results are for “${escapeHtml(query.corrected)}”.</li>`
+      : "";
     listTarget.innerHTML = filtered.length
-      ? filtered.map((place) => `
+      ? correction + filtered.map((place) => `
             <li>
               <button type="button" data-id="${escapeHtml(place.id)}" aria-current="${String(place.id === selectedId)}">${placeListContent(place)}
               </button>

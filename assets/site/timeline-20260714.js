@@ -1,26 +1,30 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=ebe98151f0";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=e6e36894f9";
 import {
   debounce,
   humanize,
-  indexText,
   loadSiteIndex,
   matchesPeriod,
   mountSiteChrome,
-  normalizeSearch,
   PERIOD_ORDER,
   periodLabel,
   periodValues,
   registerImageDerivatives,
   renderError,
-} from "./core.js?v=ebe98151f0";
-import { createCatalogueFilters } from "./catalogue-filters.js?v=ebe98151f0";
+} from "./core.js?v=e6e36894f9";
+import { createCatalogueFilters } from "./catalogue-filters.js?v=e6e36894f9";
+import {
+  LIST_SEARCH_TEXT,
+  readQuery,
+  showCorrection,
+  suggestOtherLists,
+} from "./search.js?v=e6e36894f9";
 import {
   GROUP_LABELS,
   GROUP_ORDER,
   eventGroup,
   renderTimeline,
   sortEvents,
-} from "./timeline-view.js?v=ebe98151f0";
+} from "./timeline-view.js?v=e6e36894f9";
 
 registerImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("timeline");
@@ -83,17 +87,10 @@ try {
 
   const indexed = sortEvents(timelineEvents).map((event) => ({
     ...event,
-    _search: indexText([
-      event.id,
-      event.title,
-      event.displayDate,
-      event.placeDisplay,
-      event.shortDescription,
-      event.longDescription,
-      event.searchPeople,
-    ].filter(Boolean).join(" ")),
+    _search: LIST_SEARCH_TEXT.timeline(event),
   }));
 
+  const searchTexts = indexed.map((event) => event._search);
   let activeView = "highlights";
   let filterController;
 
@@ -108,19 +105,21 @@ try {
     if (renderNow) render();
   }
 
-  function matchesFilters(event) {
-    const query = normalizeSearch(controls.search.value.trim());
-    return (!query || event._search.includes(query))
+  function matchesFilters(event, query = readQuery(searchTexts, controls.search.value)) {
+    return query.matches(event._search)
       && (!controls.category.value || eventGroup(event) === controls.category.value)
       && matchesPeriod(event, controls.period.value);
   }
 
   function render() {
-    const matching = indexed.filter(matchesFilters);
+    const query = readQuery(searchTexts, controls.search.value);
+    const matching = indexed.filter((event) => matchesFilters(event, query));
     const { countHtml, markup } = renderTimeline(matching, activeView);
     countTarget.innerHTML = countHtml;
     target.innerHTML = markup;
     target.dataset.prerendered = "false";
+    showCorrection(target, controls.search.value, matching.length ? query.corrected : "");
+    if (!matching.length) suggestOtherLists(target, "timeline", controls.search.value);
     filterController?.update();
     filterController?.write();
   }
