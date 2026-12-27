@@ -3,6 +3,8 @@ import {
   referenceLinkList,
   certaintyBadge,
   escapeHtml,
+  eventGroup,
+  GROUP_LABELS,
   formatDate,
   getIds,
   humanize,
@@ -36,8 +38,8 @@ import {
   mediaKindBadge,
   typeBadge,
   updateMeta,
-} from "./core.js?v=9c7eda0c15";
-import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=9c7eda0c15";
+} from "./core.js?v=73ae944872";
+import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=73ae944872";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -461,7 +463,7 @@ function contributionList(items, indexes, {
         || /^(?:AU|A2|RIS)\b/i.test(item.creditAsPrinted || "")
       );
       const printed = item.nameAsPrinted && !catalogueName && !names.some((name) => name.includes(escapeHtml(item.nameAsPrinted)))
-        ? ` · ${escapeHtml(creditLabel)} “${escapeHtml(item.nameAsPrinted)}”`
+        ? `, ${escapeHtml(creditLabel)} “${escapeHtml(item.nameAsPrinted)}”`
         : "";
       const publicNote = item.publicNote && !redundantNoteSet.has(item.publicNote) ? item.publicNote : "";
       // evidenceContext stood third in the second branch, and every work is a
@@ -489,7 +491,7 @@ function contributionList(items, indexes, {
       // printed as written; the two values that named their sources by record
       // id rather than by name were rewritten before this line was added.
       const locator = String(item.evidenceLocator || "").trim();
-      return `<li data-contribution-role="${escapeHtml(item.role || "unresolved")}"><span><strong>${names.join(" · ") || escapeHtml(item.nameAsPrinted || "Unresolved contributor")}</strong>${printed}${note ? `<br><small>${linkRecordIds(note)}</small>` : ""}${locator ? `<br><small class="credit-locator">Reference: ${escapeHtml(locator)}</small>` : ""}</span><span>${typeBadge(item.role)} ${certainty}</span></li>`;
+      return `<li class="entity-list__noted" data-contribution-role="${escapeHtml(item.role || "unresolved")}"><span><strong>${names.join(" · ") || escapeHtml(item.nameAsPrinted || "Unresolved contributor")}</strong>${printed}</span><span>${typeBadge(item.role)} ${certainty}</span>${note ? `<small>${linkRecordIds(note)}</small>` : ""}${locator ? `<small class="credit-locator">Reference: ${escapeHtml(locator)}</small>` : ""}</li>`;
     }).join("")}</ul>`;
 }
 
@@ -998,9 +1000,10 @@ function renderEvent(event, data, indexes) {
   return {
     title: event.title,
     label: "Timeline event",
-    // Where the category is itself a period, the period badge already says it.
-    badges: `${typeBadge(periodValues(event).includes(event.category) ? event.eventType : event.category || event.eventType)}${periodBadge(event.periods || event.period)}`,
-    facts: `${fact("Date", event.displayDate || event.dateStart)}${fact("Period", periodValues(event).map(periodLabel).join(", "))}${fact("Precision", humanize(event.datePrecision))}${fact("Place", event.placeDisplay)}${fact("Category", humanize(event.category))}`,
+    // The timeline sorts its events under five headings, and the record carries
+    // the same one. The stored category is a key for sorting, not a label.
+    badges: `${typeBadge(GROUP_LABELS[eventGroup(event)])}${periodBadge(event.periods || event.period)}`,
+    facts: `${fact("Date", event.displayDate || event.dateStart)}${fact("Period", periodValues(event).map(periodLabel).join(", "))}${fact("Place", event.placeDisplay)}`,
     main: [
       section("Event", publicText(event.longDescription, event.shortDescription)),
       section("People", entityList(people, "person", (item) => humanize(item.primaryRole)), "", people.length),
@@ -1028,7 +1031,7 @@ function renderPlace(place, data, indexes) {
     title: place.displayName,
     label: "Place",
     badges: typeBadge(place.placeType),
-    facts: `${fact("City", place.city)}${fact("Region", place.region)}${fact("Country", place.country)}${fact("Place type", humanize(place.placeType))}${fact("Coordinate precision", mapPrecisionLabel(place.mapPrecision))}${fact("Reference coordinates", Number.isFinite(place.latitude) && Number.isFinite(place.longitude) ? `${place.latitude}, ${place.longitude}` : "")}${fact("Linked-event periods", periodValues(place).map(periodLabel).join(", "))}`,
+    facts: `${fact("City", place.city)}${fact("Region", place.region)}${fact("Country", place.country)}${fact("Coordinate precision", mapPrecisionLabel(place.mapPrecision))}${fact("Reference coordinates", Number.isFinite(place.latitude) && Number.isFinite(place.longitude) ? `${place.latitude}, ${place.longitude}` : "")}${fact("Period", periodValues(place).map(periodLabel).join(", "))}`,
     main: [
       section("About this place", publicText(place.publicNote)),
       section("Documented events", entityList(events, "event", (item) => item.displayDate || item.dateStart), "", events.length),
@@ -1327,7 +1330,7 @@ function renderPerson(person, data, indexes) {
     title: person.displayName,
     label: "Person",
     badges: displayedRoles.map(typeBadge).join(""),
-    facts: `${factHtml("Life dates", lifeDates(person))}${fact("Roles", displayedRoles.map(humanize))}${authorityFacts(person)}`,
+    facts: `${factHtml("Life dates", lifeDates(person))}${authorityFacts(person)}`,
     // The portrait belongs to the identity of the record, not to a stack of
     // boxes below it: it used to sit third in the aside, under a navigation
     // panel, while the authority links took a section heading of their own for
@@ -1346,7 +1349,7 @@ function renderPerson(person, data, indexes) {
       section("Pseudonyms and other names", progressiveList(identities, {
         className: "entity-list identity-list",
         label: "documented identities",
-        renderItem: (item) => `<li><span><strong>${escapeHtml(item.variantName)}</strong>${item.publicNote ? `<br><small>${escapeHtml(item.publicNote)}</small>` : ""}</span>${typeBadge(item.variantType)}</li>`,
+        renderItem: (item) => `<li class="entity-list__noted"><span><strong>${escapeHtml(item.variantName)}</strong></span><span>${typeBadge(item.variantType)}</span>${item.publicNote ? `<small>${escapeHtml(item.publicNote)}</small>` : ""}</li>`,
         showTotal: false,
       }), "", identities.length),
       ledger.items.length
@@ -1940,7 +1943,7 @@ export function renderRecordView(requestedType, requestedId, data) {
 
 function recordContextMarkup(view, requestedId, requestedType) {
   const index = RECORD_INDEXES[requestedType];
-  const sectionLabel = index?.label || TYPE_CONFIG[requestedType]?.label || "Record";
+  const sectionLabel = index?.label || (requestedType === "organization" ? "Organizations" : TYPE_CONFIG[requestedType]?.label || "Record");
   const sectionCrumb = index
     ? `<a href="${escapeHtml(index.file)}" data-record-index-link>${escapeHtml(sectionLabel)}</a>`
     : `<span>${escapeHtml(sectionLabel)}</span>`;
@@ -2114,7 +2117,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=9c7eda0c15"),
+      import("./image-derivatives.js?v=73ae944872"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);

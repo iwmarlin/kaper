@@ -1,37 +1,20 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=9c7eda0c15";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=73ae944872";
 import {
   escapeHtml,
+  eventGroup,
+  GROUP_LABELS,
+  GROUP_ORDER,
   periodBadge,
   recordUrl,
   renderMediaDisclosure,
   responsiveImage,
-} from "./core.js?v=9c7eda0c15";
+} from "./core.js?v=73ae944872";
 
 // The timeline page and the build both render the chronology from this module,
 // so the printed first view and the interactive one cannot describe the same
 // events differently.
 
-const CATEGORY_GROUPS = {
-  birth_family: "life", family: "life", religion_identity: "life", military: "life", citizenship: "life",
-  education: "education", law_studies: "education", music_education: "education",
-  composition: "music", warsaw_music: "music", concert_life: "music", recording: "music",
-  publication: "music", performance: "music", berlin: "music",
-  film_career: "career", hollywood: "career", professional_network: "career",
-  collaboration: "career", paris: "career", reception: "career",
-  migration: "migration", refugee_support: "migration",
-};
-export const GROUP_LABELS = {
-  life: "Life & family",
-  education: "Education",
-  music: "Music & performance",
-  career: "Film & career",
-  migration: "Migration",
-};
-export const GROUP_ORDER = ["life", "education", "music", "career", "migration"];
-
-export function eventGroup(event) {
-  return CATEGORY_GROUPS[event.category] || (event.eventType === "life" ? "life" : "career");
-}
+export { eventGroup, GROUP_LABELS, GROUP_ORDER };
 
 const TIMELINE_CHAPTERS = {
   warsaw: {

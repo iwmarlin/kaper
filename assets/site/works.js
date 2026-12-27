@@ -10,15 +10,15 @@ import {
   periodValues,
   renderError,
   sortKey,
-} from "./core.js?v=9c7eda0c15";
-import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=9c7eda0c15";
+} from "./core.js?v=73ae944872";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=73ae944872";
 import {
   LIST_SEARCH_TEXT,
   readQuery,
   showCorrection,
   suggestOtherLists,
-} from "./search.js?v=9c7eda0c15";
-import { renderWorkIndexRow } from "./catalogue-results.js?v=9c7eda0c15";
+} from "./search.js?v=73ae944872";
+import { renderWorkIndexRow } from "./catalogue-results.js?v=73ae944872";
 
 mountSiteChrome("works");
 

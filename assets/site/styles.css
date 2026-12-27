@@ -17,7 +17,7 @@
    continuous axis they are real. */
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display.woff2?v=9c7eda0c15") format("woff2");
+  src: url("../fonts/kaper-display.woff2?v=73ae944872") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display-italic.woff2?v=9c7eda0c15") format("woff2");
+  src: url("../fonts/kaper-display-italic.woff2?v=73ae944872") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans.woff2?v=9c7eda0c15") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=73ae944872") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans-italic.woff2?v=9c7eda0c15") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=73ae944872") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -3351,6 +3351,23 @@ main {
 
 .entity-list small {
   color: var(--ink-soft);
+}
+
+/* A note belongs to the whole row. Set beside the badge, it was squeezed into
+   half the width of a phone. */
+.entity-list li.entity-list__noted {
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+}
+
+.entity-list__noted > span:first-child {
+  flex: 1 1 8rem;
+}
+
+.entity-list__noted > small {
+  flex: 0 0 100%;
+  max-width: 72ch;
+  line-height: 1.55;
 }
 
 .series-contents {

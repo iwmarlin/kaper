@@ -244,6 +244,30 @@ export function typeBadge(type) {
   return `<span class="badge badge--type">${escapeHtml(humanize(type))}</span>`;
 }
 
+// The five headings the timeline sorts its events under, and the key each
+// stored category belongs to.
+const CATEGORY_GROUPS = {
+  birth_family: "life", family: "life", religion_identity: "life", military: "life", citizenship: "life",
+  education: "education", law_studies: "education", music_education: "education",
+  composition: "music", warsaw_music: "music", concert_life: "music", recording: "music",
+  publication: "music", performance: "music", berlin: "music",
+  film_career: "career", hollywood: "career", professional_network: "career",
+  collaboration: "career", paris: "career", reception: "career",
+  migration: "migration", refugee_support: "migration",
+};
+export const GROUP_LABELS = {
+  life: "Life & family",
+  education: "Education",
+  music: "Music & performance",
+  career: "Film & career",
+  migration: "Migration",
+};
+export const GROUP_ORDER = ["life", "education", "music", "career", "migration"];
+
+export function eventGroup(event) {
+  return CATEGORY_GROUPS[event.category] || (event.eventType === "life" ? "life" : "career");
+}
+
 // The badge names the kind of item: a portrait, a press clipping, a poster.
 // Two categories say less than the medium does, so there the medium stands.
 const MEDIA_KIND_LABELS = Object.freeze({
