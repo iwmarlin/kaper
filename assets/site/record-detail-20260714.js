@@ -35,8 +35,8 @@ import {
   sourceTypePluralLabel,
   typeBadge,
   updateMeta,
-} from "./core.js?v=ab44fa0717";
-import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=ab44fa0717";
+} from "./core.js?v=c55656f79e";
+import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=c55656f79e";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -2112,7 +2112,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=ab44fa0717"),
+      import("./image-derivatives.js?v=c55656f79e"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);

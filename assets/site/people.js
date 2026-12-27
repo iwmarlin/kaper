@@ -1,4 +1,4 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=ab44fa0717";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=c55656f79e";
 import {
   compareText,
   debounce,
@@ -11,18 +11,18 @@ import {
   PERIOD_ORDER,
   PERSON_FUNCTION_ORDER,
   renderError,
-} from "./core.js?v=ab44fa0717";
-import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=ab44fa0717";
+} from "./core.js?v=c55656f79e";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=c55656f79e";
 import {
   LIST_SEARCH_TEXT,
   readQuery,
   showCorrection,
   suggestOtherLists,
-} from "./search.js?v=ab44fa0717";
+} from "./search.js?v=c55656f79e";
 import {
   registerCatalogueImageDerivatives,
   renderPersonIndexRow,
-} from "./catalogue-results.js?v=ab44fa0717";
+} from "./catalogue-results.js?v=c55656f79e";
 
 registerCatalogueImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("people");
