@@ -50,7 +50,15 @@
   ],
   "mediaExceptions": {
     "sourceOptionalForExternalContextCards": [],
-    "externalAudioMultiplicityExceptions": {}
+    "externalAudioMultiplicityExceptions": {
+      "W-S255": {
+        "mediaIds": [
+          "M509",
+          "M510"
+        ],
+        "rationale": "Two different Polish recordings. Mieczysław Fogg made the Warsaw disc, and Leo Monosson, who also recorded the German original, sang the Polish words."
+      }
+    }
   },
   "titleStyle": {
     "canonicalDisplayTitles": {

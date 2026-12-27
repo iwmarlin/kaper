@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1050,
+  "count": 1057,
   "records": [
     {
       "id": "SRC0001",
@@ -28708,7 +28708,10 @@
         "CON-S106-P-P198"
       ],
       "researchNote": "The uploader names Tino Rossi, the Orchestre de Tango Rafaelo and “Columbia 1934”, but does not show the label. The BnF lists the title with the same performers on Columbia DF 1622.",
-      "researchNoteType": "discographic_note"
+      "researchNoteType": "discographic_note",
+      "workRelationIds": [
+        "REL0238"
+      ]
     },
     {
       "id": "SRC0800",
@@ -28807,6 +28810,10 @@
           "url": "https://www.tinorossi.fr/discographie-78t-partie-1/",
           "role": "catalogue_entry"
         }
+      ],
+      "workRelationIds": [
+        "REL0238",
+        "REL0239"
       ]
     },
     {
@@ -40579,6 +40586,7 @@
       "slug": "src1150-stare-melodie-bo-w-zyciu",
       "primaryUrl": "https://staremelodie.pl/piosenka/2955/Bo_w_zyciu_mozna_tylko_raz_jeden_kochac_sie",
       "organizationIds": [
+        "ORG150",
         "ORG175"
       ],
       "workIds": [
@@ -40596,6 +40604,9 @@
         "CON-S252-C-P077",
         "CON-S252-L-P227",
         "CON-S252-LAB-ORG150"
+      ],
+      "mediaIds": [
+        "M512"
       ]
     },
     {
@@ -40757,6 +40768,223 @@
       ],
       "researchNote": "Stare Melodie does not name the periodical. The date is that of the film.",
       "researchNoteType": "evidence_note"
+    },
+    {
+      "id": "SRC1156",
+      "shortCitation": "YouTube, Andrzej Bogucki — “Natasza” (Odeon)",
+      "fullCitation": "“Andrzej Bogucki - Natasza (z filmu Noce Moskiewskie) (Syrena Record).” Digital transfer on YouTube, published by syrenarecord.",
+      "sourceType": "online_audio_source",
+      "title": "Natasza — Andrzej Bogucki, YouTube",
+      "creator": "Andrzej Bogucki, vocal; Orkiestra taneczna “Odeon”",
+      "repository": "YouTube",
+      "date": "1935",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1156-youtube-bogucki-natasza",
+      "primaryUrl": "https://www.youtube.com/watch?v=3SG0YINXUuE",
+      "organizationIds": [
+        "ORG093",
+        "ORG150"
+      ],
+      "workIds": [
+        "W-S250"
+      ],
+      "songIds": [
+        "S250"
+      ],
+      "mediaIds": [
+        "M505"
+      ],
+      "researchNote": "The words “Syrena Record” in the title of the upload are the name of the channel. Stare Melodie identifies the disc as Odeon O. 271104.",
+      "researchNoteType": "discographic_note"
+    },
+    {
+      "id": "SRC1157",
+      "shortCitation": "YouTube, Adam Aston — “Jutro będzie lepiej”",
+      "fullCitation": "“Henryk Gold Orch. and Adam Aston - Jutro będzie lepiej, 1932.” Digital transfer on YouTube, published by 240252.",
+      "sourceType": "online_audio_source",
+      "title": "Jutro będzie lepiej — Adam Aston, YouTube",
+      "creator": "Adam Aston, vocal; dance orchestra of Henryk Gold",
+      "repository": "YouTube",
+      "date": "1932",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1157-youtube-jutro-bedzie-lepiej-aston",
+      "primaryUrl": "https://www.youtube.com/watch?v=OXq7iEGlEuA",
+      "organizationIds": [
+        "ORG093",
+        "ORG151"
+      ],
+      "workIds": [
+        "W-S248"
+      ],
+      "songIds": [
+        "S248"
+      ],
+      "mediaIds": [
+        "M506"
+      ],
+      "researchNote": "Stare Melodie links to this transfer and identifies the disc as Columbia DM. 1564.",
+      "researchNoteType": "discographic_note"
+    },
+    {
+      "id": "SRC1158",
+      "shortCitation": "YouTube, Stefan Witas — “Adieu”",
+      "fullCitation": "“‘ADIEU... !’ - to the Year 2009 (Stefan Witas, tenor, 1934).” Digital transfer on YouTube, published by jurek46pink.",
+      "sourceType": "online_audio_source",
+      "title": "Adieu — Stefan Witas, YouTube",
+      "creator": "Stefan Witas, vocal; Odeon orchestra",
+      "repository": "YouTube",
+      "date": "1934",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1158-youtube-adieu-pl-witas",
+      "primaryUrl": "https://www.youtube.com/watch?v=f2riJUY3YL4",
+      "organizationIds": [
+        "ORG093",
+        "ORG150"
+      ],
+      "workIds": [
+        "W-S249"
+      ],
+      "songIds": [
+        "S249"
+      ],
+      "mediaIds": [
+        "M507"
+      ],
+      "researchNote": "Stare Melodie links to this transfer and identifies the disc as Odeon O. 236497.",
+      "researchNoteType": "discographic_note"
+    },
+    {
+      "id": "SRC1159",
+      "shortCitation": "YouTube, Andrzej Bogucki — “Naprzód marsz”",
+      "fullCitation": "“Andrzej Bogucki - Naprzód marsz! (Syrena Record).” Digital transfer on YouTube, published by syrenarecord.",
+      "sourceType": "online_audio_source",
+      "title": "Naprzód marsz — Andrzej Bogucki, YouTube",
+      "creator": "Andrzej Bogucki, vocal; Orkiestra taneczna “Odeon”",
+      "repository": "YouTube",
+      "date": "1935",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1159-youtube-naprzod-marsz-bogucki",
+      "primaryUrl": "https://www.youtube.com/watch?v=X7WssBOrmgo",
+      "organizationIds": [
+        "ORG093",
+        "ORG150"
+      ],
+      "workIds": [
+        "W-S251"
+      ],
+      "songIds": [
+        "S251"
+      ],
+      "mediaIds": [
+        "M508"
+      ],
+      "researchNote": "The words “Syrena Record” in the title of the upload are the name of the channel. Stare Melodie identifies the disc as Odeon O. 271104.",
+      "researchNoteType": "discographic_note"
+    },
+    {
+      "id": "SRC1160",
+      "shortCitation": "YouTube, Mieczysław Fogg — “Czemu jeszcze raz powtarzasz”",
+      "fullCitation": "“Mieczysław Fogg-Czemu jeszcze raz powtarzasz-1932!.” Digital transfer on YouTube, published by Bartek D..",
+      "sourceType": "online_audio_source",
+      "title": "Czemu jeszcze raz powtarzasz — Mieczysław Fogg, YouTube",
+      "creator": "Mieczysław Fogg, vocal",
+      "repository": "YouTube",
+      "date": "1932",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1160-youtube-czemu-jeszcze-raz-powtarzasz-fogg",
+      "primaryUrl": "https://www.youtube.com/watch?v=64PdKILF8V8",
+      "organizationIds": [
+        "ORG093"
+      ],
+      "workIds": [
+        "W-S255"
+      ],
+      "songIds": [
+        "S255"
+      ],
+      "mediaIds": [
+        "M509"
+      ]
+    },
+    {
+      "id": "SRC1161",
+      "shortCitation": "YouTube, Leo Monosson — “Czemu jeszcze raz powtarzasz”",
+      "fullCitation": "“Spiel mir auf der Balalaika - Leo Monosson in Polish.” Digital transfer on YouTube, published by Jan Gramofonoman.",
+      "sourceType": "online_audio_source",
+      "title": "Czemu jeszcze raz powtarzasz — Leo Monosson, YouTube",
+      "creator": "Leo Monosson, vocal",
+      "repository": "YouTube",
+      "dateRole": "described_item",
+      "dateQualifier": "unknown",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1161-youtube-czemu-jeszcze-raz-powtarzasz-monosson",
+      "primaryUrl": "https://www.youtube.com/watch?v=-WsIiDQUCR4",
+      "organizationIds": [
+        "ORG093"
+      ],
+      "workIds": [
+        "W-S255"
+      ],
+      "songIds": [
+        "S255"
+      ],
+      "mediaIds": [
+        "M510"
+      ],
+      "contributionIds": [
+        "CON-S255-P-P166"
+      ]
+    },
+    {
+      "id": "SRC1162",
+      "shortCitation": "YouTube, Tola Mankiewiczówna — “Dobre serce”",
+      "fullCitation": "“Tola Mankiewiczówna - Dobre serce (1932).” Digital transfer on YouTube, published by Wspomnienie Dawnej Piosenki.",
+      "sourceType": "online_audio_source",
+      "title": "Dobre serce — Tola Mankiewiczówna, YouTube",
+      "creator": "Tola Mankiewiczówna, vocal",
+      "repository": "YouTube",
+      "date": "1932",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-27",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1162-youtube-ja-mam-dobre-serce-mankiewiczowna",
+      "primaryUrl": "https://www.youtube.com/watch?v=Z1WoNoN-3Gw",
+      "organizationIds": [
+        "ORG093"
+      ],
+      "workIds": [
+        "W-S243"
+      ],
+      "songIds": [
+        "S243"
+      ],
+      "mediaIds": [
+        "M511"
+      ]
     }
   ],
   "recordCount": null

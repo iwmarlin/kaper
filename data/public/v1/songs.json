@@ -6124,13 +6124,17 @@
         "SRC1037",
         "SRC0490",
         "SRC1147",
-        "SRC1152"
+        "SRC1152",
+        "SRC1162"
       ],
       "periods": [
         "european"
       ],
       "lyricistAsPrinted": "Andrzej Włast",
-      "jurmannCollaboration": true
+      "jurmannCollaboration": true,
+      "mediaIds": [
+        "M511"
+      ]
     },
     {
       "id": "S244",
@@ -6245,10 +6249,14 @@
         "W-S248"
       ],
       "sourceIds": [
-        "SRC1139"
+        "SRC1139",
+        "SRC1157"
       ],
       "periods": [
         "european"
+      ],
+      "mediaIds": [
+        "M506"
       ]
     },
     {
@@ -6269,10 +6277,14 @@
       ],
       "sourceIds": [
         "SRC1138",
-        "SRC1148"
+        "SRC1148",
+        "SRC1158"
       ],
       "periods": [
         "european"
+      ],
+      "mediaIds": [
+        "M507"
       ]
     },
     {
@@ -6292,10 +6304,14 @@
         "W-S250"
       ],
       "sourceIds": [
-        "SRC1140"
+        "SRC1140",
+        "SRC1156"
       ],
       "periods": [
         "hollywood"
+      ],
+      "mediaIds": [
+        "M505"
       ]
     },
     {
@@ -6316,10 +6332,14 @@
       ],
       "sourceIds": [
         "SRC1140",
-        "SRC1149"
+        "SRC1149",
+        "SRC1159"
       ],
       "periods": [
         "hollywood"
+      ],
+      "mediaIds": [
+        "M508"
       ]
     },
     {
@@ -6344,6 +6364,9 @@
       ],
       "periods": [
         "hollywood"
+      ],
+      "mediaIds": [
+        "M512"
       ]
     },
     {
@@ -6412,10 +6435,16 @@
       "sourceIds": [
         "SRC1145",
         "SRC1144",
-        "SRC1151"
+        "SRC1151",
+        "SRC1160",
+        "SRC1161"
       ],
       "periods": [
         "european"
+      ],
+      "mediaIds": [
+        "M509",
+        "M510"
       ]
     }
   ],

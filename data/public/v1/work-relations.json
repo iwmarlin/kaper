@@ -4011,8 +4011,8 @@
       "relationType": "language_version_of",
       "targetWorkTitle": "On n’aime qu’une fois",
       "direction": "source_to_target",
-      "publicNote": "Stare Melodie gives “On n’aime qu’une fois” as the original of this song.",
-      "certainty": "probable",
+      "publicNote": "Polish version of “On n’aime qu’une fois”. The recordings by Tino Rossi and Stefan Witas have the same melody, and Stare Melodie names the French song as the original.",
+      "certainty": "confirmed",
       "sourceWorkIds": [
         "W-S252"
       ],
@@ -4020,7 +4020,9 @@
         "W-S106"
       ],
       "sourceIds": [
-        "SRC1150"
+        "SRC1150",
+        "SRC0799",
+        "SRC0801"
       ]
     },
     {
@@ -4029,7 +4031,7 @@
       "targetWorkTitle": "Les nuits moscovites",
       "targetTitleAsSource": "Moskiewskie noce",
       "direction": "source_to_target",
-      "certainty": "probable",
+      "certainty": "confirmed",
       "sourceWorkIds": [
         "W-S252"
       ],
@@ -4037,9 +4039,9 @@
         "W-F031"
       ],
       "sourceIds": [
-        "SRC1150"
-      ],
-      "publicNote": "Stare Melodie gives the film."
+        "SRC1150",
+        "SRC0801"
+      ]
     },
     {
       "id": "REL0240",

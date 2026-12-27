@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1463,
+  "count": 1464,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -27972,6 +27972,27 @@
         "SRC1144"
       ],
       "scopeNote": "Issued the song in 1932 as “Czemu ciągle mi powtarzasz?”, Syrena-Electro 3915."
+    },
+    {
+      "id": "CON-S255-P-P166",
+      "role": "performer",
+      "nameAsPrinted": "Leo Monosson",
+      "displayCredit": "Vocal performance",
+      "evidenceContext": [
+        "online_recording"
+      ],
+      "sortOrder": 50,
+      "certainty": "probable",
+      "workIds": [
+        "W-S255"
+      ],
+      "personIds": [
+        "P166"
+      ],
+      "sourceIds": [
+        "SRC1161"
+      ],
+      "scopeNote": "Named by the uploader. The label is not shown."
     }
   ]
 }

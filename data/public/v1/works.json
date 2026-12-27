@@ -13888,7 +13888,8 @@
         "SRC1037",
         "SRC0490",
         "SRC1147",
-        "SRC1152"
+        "SRC1152",
+        "SRC1162"
       ],
       "contributionIds": [
         "CON-S243-C-P009",
@@ -13918,6 +13919,9 @@
       ],
       "titleVariantIds": [
         "TV0327"
+      ],
+      "mediaIds": [
+        "M511"
       ]
     },
     {
@@ -14094,7 +14098,8 @@
       "certainty": "confirmed",
       "publicScope": "standalone_page",
       "sourceIds": [
-        "SRC1139"
+        "SRC1139",
+        "SRC1157"
       ],
       "contributionIds": [
         "CON-S248-C-P009",
@@ -14120,6 +14125,9 @@
       ],
       "periods": [
         "european"
+      ],
+      "mediaIds": [
+        "M506"
       ]
     },
     {
@@ -14134,7 +14142,8 @@
       "publicScope": "standalone_page",
       "sourceIds": [
         "SRC1138",
-        "SRC1148"
+        "SRC1148",
+        "SRC1158"
       ],
       "contributionIds": [
         "CON-S249-C-P009",
@@ -14159,6 +14168,9 @@
       ],
       "periods": [
         "european"
+      ],
+      "mediaIds": [
+        "M507"
       ]
     },
     {
@@ -14172,7 +14184,8 @@
       "certainty": "confirmed",
       "publicScope": "standalone_page",
       "sourceIds": [
-        "SRC1140"
+        "SRC1140",
+        "SRC1156"
       ],
       "contributionIds": [
         "CON-S250-C-P009",
@@ -14197,6 +14210,9 @@
       ],
       "periods": [
         "hollywood"
+      ],
+      "mediaIds": [
+        "M505"
       ]
     },
     {
@@ -14211,7 +14227,8 @@
       "publicScope": "standalone_page",
       "sourceIds": [
         "SRC1140",
-        "SRC1149"
+        "SRC1149",
+        "SRC1159"
       ],
       "contributionIds": [
         "CON-S251-C-P009",
@@ -14236,6 +14253,9 @@
       ],
       "periods": [
         "hollywood"
+      ],
+      "mediaIds": [
+        "M508"
       ]
     },
     {
@@ -14275,6 +14295,9 @@
       ],
       "periods": [
         "hollywood"
+      ],
+      "mediaIds": [
+        "M512"
       ]
     },
     {
@@ -14370,17 +14393,21 @@
       "sourceIds": [
         "SRC1145",
         "SRC1144",
-        "SRC1151"
+        "SRC1151",
+        "SRC1160",
+        "SRC1161"
       ],
       "contributionIds": [
         "CON-S255-C-P009",
         "CON-S255-L-P226",
         "CON-S255-LAB-ORG150",
-        "CON-S255-LAB-ORG132"
+        "CON-S255-LAB-ORG132",
+        "CON-S255-P-P166"
       ],
       "personIds": [
         "P009",
-        "P226"
+        "P226",
+        "P166"
       ],
       "organizationIds": [
         "ORG150",
@@ -14397,6 +14424,10 @@
       ],
       "titleVariantIds": [
         "TV0326"
+      ],
+      "mediaIds": [
+        "M509",
+        "M510"
       ]
     }
   ],
