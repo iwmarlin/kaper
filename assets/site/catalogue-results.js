@@ -7,6 +7,7 @@ import {
   mediaIsFairUse,
   mediaPreview,
   mediaRightsBadge,
+  periodAttribute,
   periodBadge,
   recordUrl,
   renderMediaDisclosure,
@@ -18,7 +19,7 @@ import {
   typeBadge,
   responsiveImage,
   registerImageDerivatives,
-} from "./core.js?v=c55656f79e";
+} from "./core.js?v=06b6424498";
 
 // Build-time prerendering and browser rendering must configure the exact same
 // core module instance. Query-stamped ES module URLs are distinct module keys
@@ -86,7 +87,7 @@ export function renderWorkIndexRow(work) {
     work.certainty && work.certainty !== "confirmed" ? certaintyBadge(work.certainty) : "",
   ].join("");
   const credits = principalCreditText(work);
-  return `<article class="work-row">
+  return `<article class="work-row"${periodAttribute(work.periods || work.period)}>
     <div class="work-row__year">${escapeHtml(work.year || "—")}</div>
     <div class="work-row__identity">
       <h2><a href="${recordUrl("work", work.id)}">${escapeHtml(work.title)}</a></h2>

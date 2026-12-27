@@ -1,11 +1,11 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=c55656f79e";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=06b6424498";
 import {
   escapeHtml,
   periodBadge,
   recordUrl,
   renderMediaDisclosure,
   responsiveImage,
-} from "./core.js?v=c55656f79e";
+} from "./core.js?v=06b6424498";
 
 // The timeline page and the build both render the chronology from this module,
 // so the printed first view and the interactive one cannot describe the same
@@ -66,7 +66,7 @@ function chapterForEvent(event) {
 function chapterMarkup(key) {
   const chapter = TIMELINE_CHAPTERS[key];
   return `
-    <div class="timeline-chapter" id="chapter-${key}" role="group" aria-label="${escapeHtml(`${chapter.title}, ${chapter.range}`)}">
+    <div class="timeline-chapter" id="chapter-${key}" data-period="${key}" role="group" aria-label="${escapeHtml(`${chapter.title}, ${chapter.range}`)}">
       <div class="timeline-chapter__inner">
         <div class="timeline-chapter__eyebrow"><span class="timeline-chapter__number">Chapter ${chapter.number}</span><span class="timeline-chapter__range">${escapeHtml(chapter.range)}</span><h2>${escapeHtml(chapter.title)}</h2></div>
         <p class="timeline-chapter__summary">${escapeHtml(chapter.summary)}</p>
@@ -189,7 +189,7 @@ export function renderTimeline(matching, view) {
     // is the same chronicle with fewer rows.
     const copy = eventCopyMarkup(event, presentation, dates, description, { includeDate: false });
     timelineMarkup.push(`
-        <article class="timeline-entry timeline-entry--${presentation}${heroPortrait ? " timeline-entry--portrait" : ""}${hero ? " timeline-entry--has-media" : ""}" id="event-${escapeHtml(event.id)}" data-event-id="${escapeHtml(event.id)}" data-chapter="${escapeHtml(chapter)}">
+        <article class="timeline-entry timeline-entry--${presentation}${heroPortrait ? " timeline-entry--portrait" : ""}${hero ? " timeline-entry--has-media" : ""}" id="event-${escapeHtml(event.id)}" data-event-id="${escapeHtml(event.id)}" data-chapter="${escapeHtml(chapter)}" data-period="${escapeHtml(chapter)}">
           <time class="timeline-entry__rail-date" datetime="${escapeHtml(event.dateStart || event.sortDate || "")}">${escapeHtml(dates.railDate)}</time>
           <span class="timeline-entry__node" aria-hidden="true"></span>
           <div class="timeline-entry__body">
