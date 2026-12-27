@@ -17,7 +17,7 @@
    the swashed display forms can never appear by accident. */
 @font-face {
   font-family: "Fraunces";
-  src: url("../fonts/kaper-serif.woff2?v=ab44fa0717") format("woff2");
+  src: url("../fonts/kaper-serif.woff2?v=c55656f79e") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Fraunces";
-  src: url("../fonts/kaper-serif-italic.woff2?v=ab44fa0717") format("woff2");
+  src: url("../fonts/kaper-serif-italic.woff2?v=c55656f79e") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Archivo";
-  src: url("../fonts/kaper-sans.woff2?v=ab44fa0717") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=c55656f79e") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@
 
 @font-face {
   font-family: "Archivo";
-  src: url("../fonts/kaper-sans-italic.woff2?v=ab44fa0717") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=c55656f79e") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -4395,6 +4395,32 @@ button.record-gallery__image {
 
   .filters__shell {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Media and Sources have a search field and four facets with long labels. They
+   stand on one grid, search first and twice as wide, so no corner is empty. */
+@media (min-width: 56.26em) {
+  .filters__shell--media,
+  .filters__shell--sources {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filters__shell--media > .filters__search,
+  .filters__shell--sources > .filters__search {
+    grid-column: span 2;
+  }
+
+  .filters__advanced--media,
+  .filters__advanced--sources {
+    display: contents;
+  }
+}
+
+@media (min-width: 67.51em) {
+  .filters__shell--media,
+  .filters__shell--sources {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 

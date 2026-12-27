@@ -286,6 +286,23 @@ class FacetPanelTrackTests(unittest.TestCase):
 
 
 
+class SharedFilterGridTests(unittest.TestCase):
+    """Beside a search field, four long facets wrapped into two rows and left
+    the corner above the search field empty. The five now share one grid."""
+
+    def test_media_and_sources_fill_every_corner_of_the_grid(self) -> None:
+        css = (ROOT / "assets/site/styles.css").read_text(encoding="utf-8")
+        block = css.split("@media (min-width: 56.26em) {", 1)[1].split("\n}\n", 1)[0]
+        for key in ("media", "sources"):
+            with self.subTest(page=key):
+                self.assertIn(f".filters__shell--{key} > .filters__search", block)
+                self.assertIn(f".filters__advanced--{key}", block)
+        self.assertIn("grid-column: span 2;", block)
+        self.assertIn("display: contents;", block)
+        # Search takes two tracks and four facets one each: six, in two or three columns.
+        self.assertIn("repeat(3, minmax(0, 1fr));", css.split("@media (min-width: 67.51em) {", 1)[1][:260])
+
+
 class SearchClearControlTests(unittest.TestCase):
     """A search field used to carry whatever clear control the browser felt
     like drawing: a grey cross against the border in Chrome and Safari, none at
