@@ -66,5 +66,42 @@ class StaticMediaSchemaTests(unittest.TestCase):
         self.assertNotIn("contentUrl", payload)
 
 
+class PublishedSearchDataTests(unittest.TestCase):
+    """What a page tells a search engine is no more than the record says."""
+
+    @staticmethod
+    def page(kind: str, record_id: str) -> dict:
+        text = (ROOT / f"records/{kind}/{record_id}/index.html").read_text(encoding="utf-8")
+        return json.loads(text.split('<script type="application/ld+json">', 1)[1].split("</script>", 1)[0])
+
+    @staticmethod
+    def names(value) -> list[str]:
+        items = value if isinstance(value, list) else [value] if value else []
+        return [item["name"] for item in items]
+
+    def test_a_probable_credit_is_not_stated_as_a_fact(self) -> None:
+        self.assertEqual(self.names(self.page("work", "W-S175").get("composer")), ["Bronisław Kaper"])
+        self.assertNotIn("composer", self.page("work", "W-S135"))
+
+    def test_a_song_in_a_film_does_not_make_its_author_the_composer_of_the_score(self) -> None:
+        self.assertEqual(self.names(self.page("work", "W-F036").get("musicBy")), ["Herbert Stothart"])
+        self.assertIn("Bronisław Kaper", self.names(self.page("work", "W-F033").get("musicBy")))
+
+    def test_a_transcription_names_its_arranger(self) -> None:
+        self.assertEqual(self.names(self.page("work", "W-O018").get("contributor")), ["Bronisław Kaper"])
+
+    def test_an_unpublished_manuscript_has_no_date_of_publication(self) -> None:
+        page = self.page("work", "W-O001")
+        self.assertEqual(page["dateCreated"], "1923")
+        self.assertNotIn("datePublished", page)
+
+    def test_an_event_dated_by_its_year_keeps_the_year(self) -> None:
+        self.assertEqual(self.page("event", "TE0028")["startDate"], "1933")
+        self.assertEqual(self.page("event", "TE0005")["startDate"], "1920-07-14")
+
+    def test_an_article_names_its_author(self) -> None:
+        self.assertEqual(self.names(self.page("source", "SRC0490")["author"]), ["Iwona Lindstedt"])
+
+
 if __name__ == "__main__":
     unittest.main()

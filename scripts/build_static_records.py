@@ -797,12 +797,17 @@ WORK_SCHEMA_TYPE = {"song": "MusicComposition", "film": "Movie"}
 
 
 def agent_entities(tables: dict, work_id: str, role: str) -> list[dict]:
-    """Linked-data entities for a credited role, carrying record URLs and authority IDs."""
+    """Linked-data entities for a credited role, carrying record URLs and authority IDs.
+
+    The vocabulary has no way to say "probably", so only confirmed credits go in.
+    """
     people, orgs = _people_index(tables), _org_index(tables)
     out: list[dict] = []
     seen: set[str] = set()
     for item in sorted(tables.get("contributions", []), key=lambda c: c.get("sortOrder") or 999):
         if item.get("role") != role or work_id not in (item.get("workIds") or []):
+            continue
+        if item.get("certainty", "confirmed") != "confirmed":
             continue
         for pid in item.get("personIds") or []:
             person = people.get(pid)
@@ -834,8 +839,14 @@ def agent_entities(tables: dict, work_id: str, role: str) -> list[dict]:
 def work_structured_data(record: dict, tables: dict, data: dict) -> None:
     work_type = str(record.get("workType") or "").lower()
     data["@type"] = WORK_SCHEMA_TYPE.get(work_type, "CreativeWork")
+    subtype = next(
+        (item for table in ("films", "songs", "otherWorks") for item in tables.get(table, [])
+         if record["id"] in (item.get("workIds") or [])),
+        {},
+    )
     if record.get("year"):
-        data["datePublished"] = str(record["year"])
+        unpublished = subtype.get("materialStatus") in {"manuscript", "press_documented"}
+        data["dateCreated" if unpublished else "datePublished"] = str(record["year"])
     mapping = (
         [("director", "film_director"), ("musicBy", "composer"), ("productionCompany", "production_company")]
         if work_type == "film"
@@ -843,8 +854,15 @@ def work_structured_data(record: dict, tables: dict, data: dict) -> None:
     )
     for key, role in mapping:
         entities = agent_entities(tables, record["id"], role)
+        if role == "composer" and work_type == "film" and subtype.get("creditType") not in {"composer", "music_score"}:
+            # "musicBy" names the author of the score. Here Kaper and Jurmann
+            # wrote songs or cues for a film whose score is by someone else.
+            entities = [item for item in entities if not item["@id"].endswith(("/P009/", "/P077/"))]
         if entities:
             data[key] = entities[0] if len(entities) == 1 else entities
+    arrangers = agent_entities(tables, record["id"], "arranger") if work_type == "other" else []
+    if arrangers:
+        data["contributor"] = arrangers[0] if len(arrangers) == 1 else arrangers
     works = {item["id"]: item for item in tables.get("works", [])}
     parents = []
     for relation in tables.get("workRelations", []):
@@ -862,6 +880,10 @@ def work_structured_data(record: dict, tables: dict, data: dict) -> None:
                 })
     if parents:
         data["isPartOf"] = parents[0] if len(parents) == 1 else parents
+
+
+_PERSON_NAME = re.compile(r"[^\W\d_][\w.’-]*(?: [\w.’-]+)+")
+_CORPORATE_NAME = re.compile(r"\b(?:Society|and|of works|S\.A\.)")
 
 
 def structured_data(
@@ -913,13 +935,27 @@ def structured_data(
             }:
                 data["dateCreated"] = value
         if record.get("creator"):
-            data["creator"] = {"@type": "Person", "name": record["creator"]}
+            names = str(record["creator"]).split("; ")
+            if (
+                record.get("sourceType") in {"book", "periodical_article", "secondary_literature"}
+                and all(_PERSON_NAME.fullmatch(name) and not _CORPORATE_NAME.search(name) for name in names)
+            ):
+                authors = [{"@type": "Person", "name": name} for name in names]
+                data["author"] = authors[0] if len(authors) == 1 else authors
+            else:
+                # Orchestras, offices and joint credits "as printed" are not
+                # the name of a person.
+                data["creditText"] = record["creator"]
         if record.get("repository"):
             data["holdingArchive"] = {"@type": "Organization", "name": record["repository"]}
     if record_type == "person":
         same_as = authority_urls(record)
         if same_as:
             data["sameAs"] = same_as[0] if len(same_as) == 1 else same_as
+        if record.get("lifeDatesCertainty") == "confirmed":
+            for key, field in (("birthDate", "birthYear"), ("deathDate", "deathYear")):
+                if record.get(field):
+                    data[key] = str(record[field])
     if record_type == "place":
         lat, lon = record.get("latitude"), record.get("longitude")
         if isinstance(lat, (int, float)) and isinstance(lon, (int, float)):
@@ -928,7 +964,13 @@ def structured_data(
         if locality:
             data["address"] = locality
     if record_type == "event" and record.get("dateStart"):
-        data["startDate"] = record["dateStart"]
+        # "1933" is stored as 1 January 1933 for sorting: only what the record
+        # prints is said here.
+        exact = re.search(r"[A-Z][a-z]{2}", str(record.get("displayDate") or record["dateStart"]))
+        length = 10 if exact or not record.get("displayDate") else 4
+        data["startDate"] = record["dateStart"][:length]
+        if record.get("dateEnd"):
+            data["endDate"] = record["dateEnd"][:length]
     payload = json.dumps(data, ensure_ascii=False)
     return f'<script type="application/ld+json">{payload}</script>'
 
