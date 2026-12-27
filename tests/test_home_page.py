@@ -49,7 +49,7 @@ class HomePagePrerenderTests(unittest.TestCase):
         asks for a slope any more."""
         self.assertNotIn("<em>", self.page)
         self.assertNotIn("<i>", self.page)
-        self.assertIn('<span class="hero-title__arrival">early Hollywood</span>', self.page)
+        self.assertIn('<span class="hero-title__arrival" data-period="hollywood">early Hollywood</span>', self.page)
         css = (ROOT / "assets/site/home.css").read_text(encoding="utf-8")
         self.assertIn(".home-page .hero-title__arrival", css)
         self.assertNotIn(".home-page .hero-title__route em", css)

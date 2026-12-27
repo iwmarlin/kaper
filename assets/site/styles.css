@@ -17,7 +17,7 @@
    the swashed display forms can never appear by accident. */
 @font-face {
   font-family: "Fraunces";
-  src: url("../fonts/kaper-serif.woff2?v=c55656f79e") format("woff2");
+  src: url("../fonts/kaper-serif.woff2?v=06b6424498") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Fraunces";
-  src: url("../fonts/kaper-serif-italic.woff2?v=c55656f79e") format("woff2");
+  src: url("../fonts/kaper-serif-italic.woff2?v=06b6424498") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Archivo";
-  src: url("../fonts/kaper-sans.woff2?v=c55656f79e") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=06b6424498") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,30 +41,41 @@
 
 @font-face {
   font-family: "Archivo";
-  src: url("../fonts/kaper-sans-italic.woff2?v=c55656f79e") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=06b6424498") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
 }
 
 :root {
-  --paper: #f4f0e7;
-  --paper-deep: #e9e1d2;
-  --surface: #fffdf8;
+  --paper: #f4f4f2;
+  --paper-deep: #e6e6e3;
+  --surface: #ffffff;
   --ink: #152c33;
-  --ink-soft: #486067;
-  --line: #d7cbbb;
-  --line-dark: #a99984;
-  --accent: #a64228;
-  --accent-dark: #74301f;
-  --gold: #b78b45;
-  --gold-deep: #896834;
-  --blue: #285f72;
-  --green: #356651;
+  --ink-soft: #465a61;
+  --line: #d5d7d4;
+  --line-dark: #969d9c;
+  --accent: #1b4b59;
+  --accent-dark: #12343e;
   --warning: #8c571d;
-  --map-warsaw: var(--accent);
-  --map-european: var(--blue);
-  --map-hollywood: var(--green);
+  /* The one use of colour that carries meaning: each period of Kaper's career
+     has the colour of a print from it. Warsaw is the vermilion of the cover of
+     "A zresztą niech pan do mnie zadzwoni" (1926), Europe the green of the
+     Illustrierter Film-Kurier for Alraune (1930), Hollywood the blue of the
+     Everybody Sing poster (1938). The name of the period always stands beside
+     it, so nothing rests on colour alone. */
+  --period-warsaw: #b5441c;
+  --period-warsaw-tint: #fbf1ec;
+  --period-warsaw-line: #dba893;
+  --period-european: #2f6157;
+  --period-european-tint: #edf2f0;
+  --period-european-line: #9db5b0;
+  --period-hollywood: #37508a;
+  --period-hollywood-tint: #eef0f6;
+  --period-hollywood-line: #a1aec8;
+  --map-warsaw: var(--period-warsaw);
+  --map-european: var(--period-european);
+  --map-hollywood: var(--period-hollywood);
   --shadow-sm: 0 8px 24px rgba(21, 44, 51, 0.08);
   --shadow-lg: 0 24px 64px rgba(21, 44, 51, 0.14);
   --radius-sm: 0.45rem;
@@ -125,18 +136,6 @@ body {
   font-size: var(--fs-8);
   line-height: 1.6;
   text-rendering: optimizeLegibility;
-}
-
-body::before {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  background-image:
-    radial-gradient(circle at 12% 8%, rgba(183, 139, 69, 0.12), transparent 22rem),
-    linear-gradient(rgba(21, 44, 51, 0.018) 1px, transparent 1px);
-  background-size: auto, 100% 4px;
-  content: "";
-  pointer-events: none;
 }
 
 img,
@@ -243,7 +242,7 @@ h3 {
 
 .eyebrow {
   margin-bottom: 0.65rem;
-  color: var(--accent);
+  color: var(--ink-soft);
   font-size: var(--fs-3);
   font-weight: 750;
   letter-spacing: 0.15em;
@@ -263,8 +262,8 @@ h3 {
   position: sticky;
   top: 0;
   z-index: 50;
-  border-bottom: 1px solid rgba(215, 203, 187, 0.75);
-  background: rgba(244, 240, 231, 0.92);
+  border-bottom: 1px solid rgba(213, 215, 212, 0.75);
+  background: rgba(244, 244, 242, 0.92);
   backdrop-filter: blur(14px);
 }
 
@@ -423,11 +422,11 @@ main {
   pointer-events: none;
 }
 
-/* The gold is a stroke, never a text colour: on paper it reaches 2.4:1,
+/* The rule colour is a stroke, never a text colour: on paper it reaches 2.5:1,
    which is right for a hairline and wrong for type, and the palette guard in
    the tests says so. */
 .hero__arc path {
-  stroke: var(--gold);
+  stroke: var(--line-dark);
 }
 
 /* The gutter the arc stands in is what is left when the frame has reached its
@@ -509,7 +508,7 @@ main {
   max-width: 20.5rem;
   margin: 0 0 0 auto;
   padding: 0.65rem;
-  border: 1px solid var(--gold);
+  border: 1px solid var(--line-dark);
   border-radius: var(--radius-lg);
   background: var(--surface);
   box-shadow: var(--shadow-lg);
@@ -594,7 +593,7 @@ main {
 
 .section--surface {
   border-block: 1px solid var(--line);
-  background: rgba(255, 253, 248, 0.7);
+  background: rgba(255, 255, 255, 0.7);
 }
 
 .section-heading {
@@ -638,7 +637,7 @@ main {
 }
 
 .home-stats .stats {
-  background: rgba(255, 253, 248, 0.34);
+  background: rgba(255, 255, 255, 0.34);
 }
 
 .home-stats .stat {
@@ -743,7 +742,7 @@ main {
 .home-event-card__figure {
   margin: 0;
   border-bottom: 1px solid var(--line);
-  background: rgba(232, 224, 209, 0.55);
+  background: rgba(230, 230, 227, 0.55);
 }
 
 .home-event-card__figure img {
@@ -771,7 +770,7 @@ main {
 
 .home-event-card__date {
   margin: 0;
-  color: var(--accent);
+  color: var(--period, var(--ink-soft));
   font-size: var(--fs-3);
   font-weight: 740;
   letter-spacing: 0.06em;
@@ -917,10 +916,28 @@ main {
   text-transform: uppercase;
 }
 
+[data-period="warsaw"] {
+  --period: var(--period-warsaw);
+  --period-tint: var(--period-warsaw-tint);
+  --period-line: var(--period-warsaw-line);
+}
+
+[data-period="european"] {
+  --period: var(--period-european);
+  --period-tint: var(--period-european-tint);
+  --period-line: var(--period-european-line);
+}
+
+[data-period="hollywood"] {
+  --period: var(--period-hollywood);
+  --period-tint: var(--period-hollywood-tint);
+  --period-line: var(--period-hollywood-line);
+}
+
 .badge--type {
-  border-color: rgba(40, 95, 114, 0.35);
-  background: rgba(40, 95, 114, 0.08);
-  color: var(--blue);
+  border-color: var(--line-dark);
+  background: transparent;
+  color: var(--ink-soft);
 }
 
 .badge--context {
@@ -936,20 +953,22 @@ main {
 }
 
 .badge--period {
-  border-color: rgba(183, 139, 69, 0.4);
-  background: rgba(183, 139, 69, 0.1);
-  color: #785a27;
+  border-color: var(--period-line, var(--line-dark));
+  background: var(--period-tint, transparent);
+  color: var(--period, var(--ink-soft));
 }
 
+/* What is settled is stated in ink on a filled ground. A green here could not be
+   told from the green of the European period. */
 .badge--confirmed,
 .badge--public_domain,
 .badge--open_licence,
 .badge--provider_terms,
 .badge--permission_granted,
 .badge--own_work {
-  border-color: rgba(53, 102, 81, 0.38);
-  background: rgba(53, 102, 81, 0.09);
-  color: var(--green);
+  border-color: transparent;
+  background: var(--paper-deep);
+  color: var(--ink);
 }
 
 .badge--probable,
@@ -1022,8 +1041,8 @@ main {
 
 .scope-note {
   padding: 1rem;
-  border-left: 3px solid var(--gold);
-  background: rgba(255, 253, 248, 0.62);
+  border-left: 3px solid var(--line-dark);
+  background: rgba(255, 255, 255, 0.62);
   color: var(--ink-soft);
   font-size: var(--fs-7);
 }
@@ -1041,7 +1060,7 @@ main {
   z-index: 20;
   padding: 0.58rem 0;
   border-bottom: 1px solid var(--line);
-  background: rgba(244, 240, 231, 0.95);
+  background: rgba(244, 244, 242, 0.95);
   backdrop-filter: blur(12px);
 }
 
@@ -1192,7 +1211,7 @@ main {
   padding: 0.28rem 0.42rem 0.28rem 0.62rem;
   border: 1px solid rgba(21, 44, 51, 0.24);
   border-radius: 999px;
-  background: rgba(255, 253, 248, 0.82);
+  background: rgba(255, 255, 255, 0.82);
   color: var(--ink-soft);
   font-size: var(--fs-3);
   font-weight: 650;
@@ -1407,7 +1426,7 @@ main {
   padding: 0.85rem 1rem;
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
-  background: rgba(255, 253, 248, 0.72);
+  background: rgba(255, 255, 255, 0.72);
   transition: background 180ms ease, border-color 180ms ease;
 }
 
@@ -1417,7 +1436,7 @@ main {
 }
 
 .work-row__year {
-  color: var(--accent);
+  color: var(--period, var(--ink-soft));
   font-family: var(--serif);
   font-size: var(--fs-11);
 }
@@ -1498,7 +1517,7 @@ main {
   padding: 0.8rem 1rem;
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
-  background: rgba(255, 253, 248, 0.72);
+  background: rgba(255, 255, 255, 0.72);
   transition: background 180ms ease, border-color 180ms ease;
 }
 
@@ -1521,7 +1540,7 @@ main {
   display: grid;
   place-items: center;
   border: 1px solid var(--line-dark);
-  background: rgba(232, 224, 209, 0.55);
+  background: rgba(230, 230, 227, 0.55);
   box-shadow: 0 1px 2px rgba(21, 44, 51, 0.07);
 }
 
@@ -1592,8 +1611,8 @@ main {
 
 .person-row__identity .badge {
   padding: 0.2rem 0.48rem;
-  border-color: rgba(40, 95, 114, 0.22);
-  background: rgba(40, 95, 114, 0.045);
+  border-color: rgba(27, 75, 89, 0.22);
+  background: rgba(27, 75, 89, 0.045);
   color: var(--ink-soft);
   font-size: var(--fs-label);
   font-weight: 620;
@@ -1671,7 +1690,7 @@ main {
   padding: 0.9rem 1rem;
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
-  background: rgba(255, 253, 248, 0.72);
+  background: rgba(255, 255, 255, 0.72);
   transition: background 180ms ease, border-color 180ms ease;
 }
 
@@ -1797,7 +1816,7 @@ main {
   padding: 0.25rem;
   border: 1px solid var(--line-dark);
   border-radius: 999px;
-  background: rgba(255, 253, 248, 0.7);
+  background: rgba(255, 255, 255, 0.7);
 }
 
 .timeline-view__button {
@@ -1889,7 +1908,7 @@ main {
   right: 0;
   left: 0;
   height: 1.1rem;
-  background: linear-gradient(to bottom, var(--paper), rgba(244, 240, 231, 0));
+  background: linear-gradient(to bottom, var(--paper), rgba(244, 244, 242, 0));
   content: "";
   pointer-events: none;
 }
@@ -1904,7 +1923,7 @@ main {
 }
 
 .timeline-chapter__number {
-  color: var(--accent-dark);
+  color: var(--period, var(--ink-soft));
   font-family: var(--sans);
   font-size: var(--fs-label);
   font-weight: 720;
@@ -1913,7 +1932,7 @@ main {
 }
 
 .timeline-chapter__range {
-  color: var(--gold-deep);
+  color: var(--period, var(--ink-soft));
   font-family: var(--sans);
   font-size: var(--fs-2);
   font-variant-numeric: tabular-nums;
@@ -1953,8 +1972,8 @@ main {
   margin-top: 0.42rem;
   border: 2px solid var(--paper);
   border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 0 3px rgba(244, 240, 231, 0.9);
+  background: var(--period, var(--accent));
+  box-shadow: 0 0 0 3px rgba(244, 244, 242, 0.9);
 }
 
 .timeline-entry__rail-date {
@@ -1963,7 +1982,7 @@ main {
   justify-self: end;
   max-width: 12rem;
   padding: 0.12rem 1rem 0 0;
-  color: var(--accent-dark);
+  color: var(--period, var(--ink-soft));
   font-family: var(--serif);
   font-size: var(--fs-8);
   font-weight: 650;
@@ -2007,14 +2026,14 @@ main {
 
 .timeline-entry__copy h3 a:hover {
   text-decoration: underline;
-  text-decoration-color: var(--gold);
+  text-decoration-color: var(--line-dark);
   text-underline-offset: 0.16em;
 }
 
 .timeline-entry__date {
   display: block;
   margin: 0 0 0.35rem;
-  color: var(--accent-dark);
+  color: var(--period, var(--ink-soft));
   font-family: var(--serif);
   font-size: var(--fs-8);
   font-weight: 650;
@@ -2031,7 +2050,7 @@ main {
 }
 
 .timeline-entry__fulldate {
-  color: var(--accent-dark);
+  color: var(--period, var(--ink-soft));
   font-family: var(--serif);
   font-weight: 620;
 }
@@ -2051,7 +2070,7 @@ main {
 .timeline-entry__kicker {
   display: block;
   margin: 0 0 0.35rem;
-  color: var(--accent-dark);
+  color: var(--period, var(--ink-soft));
   font-family: var(--sans);
   font-size: var(--fs-label);
   font-weight: 740;
@@ -2067,7 +2086,7 @@ main {
   font-family: var(--sans);
   font-size: var(--fs-4);
   font-weight: 680;
-  text-decoration-color: var(--gold);
+  text-decoration-color: var(--line-dark);
   text-underline-offset: 0.22em;
 }
 
@@ -2088,7 +2107,7 @@ main {
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
   background:
-    linear-gradient(145deg, rgba(255, 253, 248, 0.78), rgba(232, 226, 214, 0.78)),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.78), rgba(230, 230, 227, 0.78)),
     var(--paper-deep);
   object-fit: contain;
   object-position: center;
@@ -2115,7 +2134,7 @@ main {
 .timeline-entry--period .timeline-entry__body {
   padding: 0.85rem 0.9rem 0.9rem;
   border-bottom: 0;
-  border-left: 3px solid var(--gold);
+  border-left: 3px solid var(--period-line, var(--line-dark));
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   background: rgba(216, 226, 226, 0.38);
 }
@@ -2135,8 +2154,8 @@ main {
 .timeline-entry--milestone .timeline-entry__node {
   width: 1rem;
   margin-top: 0.3rem;
-  background: var(--gold);
-  box-shadow: 0 0 0 4px rgba(183, 139, 69, 0.2);
+  background: var(--period, var(--accent));
+  box-shadow: 0 0 0 4px var(--period-tint, var(--paper-deep));
 }
 
 .timeline-entry--milestone .timeline-entry__rail-date {
@@ -2234,7 +2253,7 @@ main {
 
 .map-hero__summary {
   padding: 0.3rem 0 0.35rem 1.4rem;
-  border-left: 3px solid var(--gold);
+  border-left: 3px solid var(--line-dark);
 }
 
 .map-hero__summary strong,
@@ -2350,9 +2369,9 @@ main {
   max-width: min(19rem, calc(100% - 5.5rem));
   gap: 0.12rem;
   padding: 0.55rem 0.7rem;
-  border: 1px solid rgba(169, 153, 132, 0.78);
+  border: 1px solid rgba(150, 157, 156, 0.78);
   border-radius: var(--radius-sm);
-  background: rgba(255, 253, 248, 0.92);
+  background: rgba(255, 255, 255, 0.92);
   box-shadow: var(--shadow-sm);
   pointer-events: none;
 }
@@ -2373,8 +2392,8 @@ main {
 }
 
 .map-layer-status[data-mode="historical"] {
-  border-color: rgba(138, 90, 43, 0.68);
-  background: rgba(246, 237, 216, 0.94);
+  border-color: rgba(150, 157, 156, 0.9);
+  background: rgba(255, 255, 255, 0.94);
 }
 
 .map-panel {
@@ -2548,7 +2567,7 @@ main {
 
 .place-list button:hover,
 .place-list a:hover {
-  background: rgba(233, 225, 210, 0.55);
+  background: rgba(230, 230, 227, 0.55);
 }
 
 .place-list button[aria-current="true"] {
@@ -2614,9 +2633,9 @@ main {
   display: block;
   max-width: 33rem;
   padding: 0.55rem 0.7rem;
-  border: 1px solid rgba(169, 153, 132, 0.72);
+  border: 1px solid rgba(150, 157, 156, 0.72);
   border-radius: var(--radius-sm);
-  background: rgba(255, 253, 248, 0.92);
+  background: rgba(255, 255, 255, 0.92);
   box-shadow: var(--shadow-sm);
   color: var(--ink-soft);
   font-size: var(--fs-2);
@@ -2633,7 +2652,7 @@ main {
 
 .map-legend__group--precision {
   padding-top: 0.38rem;
-  border-top: 1px solid rgba(169, 153, 132, 0.52);
+  border-top: 1px solid rgba(150, 157, 156, 0.52);
 }
 
 .map-legend__title {
@@ -2677,7 +2696,7 @@ main {
 
 /* Precision is carried by the marker's outline — dashed for an approximate
    site, squared for a district or city. The period was carried by colour and
-   by nothing else, and terracotta against green is the pair that closes up
+   by nothing else, and red against green is the pair that closes up
    under the commonest form of colour blindness, so a reader who could not
    separate red from green could not tell Warsaw from Hollywood. Each period
    now also has a fill: Warsaw solid, European pierced, Hollywood barred. The
@@ -2762,7 +2781,7 @@ main {
 
 .map-place-marker.is-selected {
   border-color: var(--ink);
-  box-shadow: 0 0 0 3px rgba(255, 253, 248, 0.9), 0 4px 14px rgba(21, 44, 51, 0.4);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.9), 0 4px 14px rgba(21, 44, 51, 0.4);
   transform: scale(1.2);
 }
 
@@ -2770,7 +2789,7 @@ main {
   display: grid;
   width: 2.65rem;
   height: 2.65rem;
-  border: 3px solid rgba(255, 253, 248, 0.92);
+  border: 3px solid rgba(255, 255, 255, 0.92);
   border-radius: 50%;
   background: var(--ink);
   box-shadow: 0 4px 14px rgba(21, 44, 51, 0.32);
@@ -2934,7 +2953,7 @@ main {
   height: 100%;
   padding: 0.6rem;
   background:
-    linear-gradient(145deg, rgba(255, 253, 248, 0.62), rgba(232, 226, 214, 0.78)),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.62), rgba(230, 230, 227, 0.78)),
     var(--paper-deep);
   object-fit: contain;
   transition: transform 220ms ease;
@@ -3072,7 +3091,6 @@ main {
   gap: 1.35rem;
   padding: 1.7rem 1rem;
   background:
-    radial-gradient(circle at 20% 15%, rgba(215, 170, 99, 0.2), transparent 30%),
     linear-gradient(135deg, var(--ink), #294d56);
 }
 
@@ -3303,7 +3321,7 @@ main {
   padding: 0.6rem 0.8rem;
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
-  background: rgba(255, 253, 248, 0.72);
+  background: rgba(255, 255, 255, 0.72);
 }
 
 .record-facts div {
@@ -3462,11 +3480,11 @@ main {
 
 /* The editorial line among the printed ones. It was set in italic, which made
    this one record fetch a 42KB italic face for a single sentence; it carries
-   the same gold rule the scope notes use, which says the same thing in the
+   the same rule the scope notes use, which says the same thing in the
    archive's own vocabulary and costs nothing. */
 .series-contents__status {
   padding-left: 0.5rem;
-  border-left: 2px solid var(--gold);
+  border-left: 2px solid var(--line-dark);
 }
 
 .record-section__intro {
@@ -3819,9 +3837,9 @@ html:not(.js) .source-group__head {
 
 .rights-panel {
   padding: 1rem;
-  border: 1px solid rgba(140, 87, 29, 0.38);
+  border: 1px solid var(--line-dark);
   border-radius: var(--radius-md);
-  background: rgba(255, 247, 227, 0.75);
+  background: var(--surface);
 }
 
 .rights-panel h2 {
@@ -3829,7 +3847,7 @@ html:not(.js) .source-group__head {
 }
 
 .rights-panel p {
-  color: #5d472d;
+  color: var(--ink-soft);
   font-size: var(--fs-6);
 }
 
@@ -3857,7 +3875,7 @@ html:not(.js) .source-group__head {
   place-items: center;
   padding: clamp(0.7rem, 2.2vw, 1.5rem);
   background:
-    linear-gradient(rgba(255, 253, 248, 0.72), rgba(255, 253, 248, 0.72)),
+    linear-gradient(rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.72)),
     repeating-linear-gradient(0deg, transparent 0 3px, rgba(21, 44, 51, 0.025) 3px 4px);
 }
 
@@ -3881,7 +3899,7 @@ html:not(.js) .source-group__head {
   padding: 0.48rem 0.72rem;
   border: 1px solid rgba(21, 44, 51, 0.24);
   border-radius: 999px;
-  background: rgba(255, 253, 248, 0.94);
+  background: rgba(255, 255, 255, 0.94);
   box-shadow: 0 4px 16px rgba(21, 44, 51, 0.14);
   color: var(--ink);
   cursor: pointer;
@@ -3918,7 +3936,7 @@ html:not(.js) .source-group__head {
   border-radius: var(--radius-md);
   background: #14272d;
   box-shadow: 0 30px 90px rgba(0, 0, 0, 0.38);
-  color: #f8f4ea;
+  color: #f4f4f2;
   overflow: hidden;
 }
 
@@ -3955,9 +3973,9 @@ html:not(.js) .source-group__head {
 }
 
 .media-lightbox__toolbar button[aria-pressed="true"] {
-  border-color: #f2d5a2;
-  background: rgba(242, 213, 162, 0.14);
-  color: #f2d5a2;
+  border-color: #ffffff;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
 }
 
 .media-lightbox__toolbar [data-media-view-status] {
@@ -4120,7 +4138,7 @@ html:not(.js) .source-group__head {
 
 .media-disclosure__rationale {
   padding-left: 0.65rem;
-  border-left: 2px solid rgba(140, 87, 29, 0.45);
+  border-left: 2px solid var(--line-dark);
 }
 
 .media-disclosure__details {
@@ -4137,7 +4155,7 @@ html:not(.js) .source-group__head {
 }
 
 .media-disclosure__details p {
-  color: #5d472d;
+  color: var(--ink-soft);
   font-size: var(--fs-4);
 }
 
@@ -4156,7 +4174,7 @@ html:not(.js) .source-group__head {
   color: var(--ink);
   font-size: var(--fs-4);
   line-height: 1.3;
-  text-decoration-color: var(--gold);
+  text-decoration-color: var(--line-dark);
   text-underline-offset: 0.16em;
 }
 
@@ -4261,7 +4279,7 @@ button.record-gallery__image {
 }
 
 .notice--error {
-  border-color: rgba(166, 66, 40, 0.45);
+  border-color: rgba(140, 87, 29, 0.45);
 }
 
 /* The fallback record route needs a heading before its record arrives, but
@@ -4321,10 +4339,10 @@ button.record-gallery__image {
 }
 
 .site-footer a {
-  color: #f2d5a2;
+  color: #ffffff;
 }
 
-/* The accent outline is drawn for the paper ground and reaches only 2.38:1 on
+/* The accent outline is drawn for the paper ground and all but disappears on
    the footer's ink, so the one dark region on the site takes the paper colour
    instead and reads at about 13:1. */
 .site-footer :focus-visible {
@@ -4354,7 +4372,7 @@ button.record-gallery__image {
 }
 
 .site-footer .eyebrow {
-  color: #d7aa63;
+  color: #b9c5c4;
 }
 
 .site-footer p,
@@ -4517,8 +4535,8 @@ button.record-gallery__image {
 
   .source-index-scope--compact {
     display: block;
-    border-left: 3px solid var(--gold);
-    background: rgba(255, 253, 248, 0.62);
+    border-left: 3px solid var(--line-dark);
+    background: rgba(255, 255, 255, 0.62);
   }
 
   .source-index-scope--compact summary {
@@ -4558,7 +4576,7 @@ button.record-gallery__image {
     margin-top: 0.85rem;
     border: 1px solid var(--line);
     border-radius: var(--radius-sm);
-    background: rgba(255, 253, 248, 0.72);
+    background: rgba(255, 255, 255, 0.72);
   }
 
   .record-facts-disclosure summary {
@@ -4992,12 +5010,47 @@ button.record-gallery__image {
     max-width: calc(100% - 5rem);
   }
 
+  /* The year is set in the colour of its period, so the period has to be named
+     here too. It takes the free end of the line that already holds the type. */
   .work-row {
-    grid-template-columns: 3.7rem minmax(0, 1fr);
+    grid-template-columns: 3.7rem minmax(0, auto) minmax(0, 1fr);
+    gap: 0.34rem 0;
+  }
+
+  .work-row__year {
+    grid-row: 1 / span 3;
+  }
+
+  .work-row__identity {
+    display: contents;
+  }
+
+  .work-row h2 {
+    grid-column: 2 / -1;
+    grid-row: 1;
+  }
+
+  .work-row__credits {
+    grid-column: 2 / -1;
+    grid-row: 2;
+  }
+
+  .work-row .meta-row {
+    grid-column: 2;
+    grid-row: 3;
   }
 
   .work-row__period {
-    display: none;
+    grid-column: 3;
+    grid-row: 3;
+    margin-left: 0.28rem;
+  }
+
+  .work-row__period .badge {
+    padding: 0.2rem 0.48rem;
+    font-size: var(--fs-label);
+    font-weight: 620;
+    letter-spacing: 0.045em;
   }
 
   .person-row {
@@ -5169,6 +5222,24 @@ button.record-gallery__image {
 
   .site-footer__grid > div:first-child {
     grid-column: auto;
+  }
+}
+
+/* On the narrowest phones, or with enlarged text, a type, a certainty and a
+   period do not fit on one line. */
+@media (max-width: 24em) {
+  .work-row__year {
+    grid-row: 1 / span 4;
+  }
+
+  .work-row .meta-row,
+  .work-row__period {
+    grid-column: 2 / -1;
+  }
+
+  .work-row__period {
+    grid-row: 4;
+    margin-left: 0;
   }
 }
 
@@ -6173,7 +6244,7 @@ button.record-gallery__image {
 
 .guide__citation {
   padding: 0.9rem 1.1rem;
-  border-left: 3px solid var(--gold);
+  border-left: 3px solid var(--line-dark);
   background: var(--surface);
   font-family: var(--serif);
   overflow-wrap: anywhere;

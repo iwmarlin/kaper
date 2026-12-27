@@ -109,7 +109,7 @@ class HeroArcTests(unittest.TestCase):
         self.assertIn('focusable="false"', self.svg)
         self.assertIn("pointer-events: none", self.box)
         self.assertNotIn("183, 139, 69", self.svg)
-        self.assertIn("stroke: var(--gold)", rule_body(self.css, ".hero__arc path"))
+        self.assertIn("stroke: var(--line-dark)", rule_body(self.css, ".hero__arc path"))
 
     def test_it_is_not_drawn_where_there_is_no_room(self) -> None:
         guard = re.search(

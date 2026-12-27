@@ -110,7 +110,7 @@ function homeEventImageSizes(assetPath) {
 
 function homeEvents(events) {
   return events.map((event) => `
-    <article class="home-event-card">
+    <article class="home-event-card"${core.periodAttribute(event.periods || event.period)}>
       ${event.image ? `<figure class="home-event-card__figure">${core.responsiveImage(event.image.assetPath, event.image.altText || event.title, {
         sizes: homeEventImageSizes(event.image.assetPath),
       })}</figure>` : ""}

@@ -189,19 +189,26 @@ export function matchesPeriod(record, selectedPeriod) {
   return !selectedPeriod || periodValues(record).includes(selectedPeriod);
 }
 
+// Written on a row or card so that its year takes the colour of the period.
+// A record that spans two periods has no single colour and gets none.
+export function periodAttribute(period) {
+  const keys = periodValues(period);
+  return keys.length === 1 ? ` data-period="${escapeHtml(keys[0])}"` : "";
+}
+
 export function periodBadge(period) {
   return periodValues(period)
     .map((key) => {
       const meta = PERIOD_META[key];
       const label = meta?.label || humanize(key);
       const fullLabel = periodLabel(key);
-      return `<span class="badge badge--period" title="${escapeHtml(fullLabel)}">${escapeHtml(label)}</span>`;
+      return `<span class="badge badge--period" data-period="${escapeHtml(key)}" title="${escapeHtml(fullLabel)}">${escapeHtml(label)}</span>`;
     })
     .join("");
 }
 
 // A language was being drawn with the period badge — the one that says Warsaw,
-// European, Hollywood. Given "de" it produced a gold plaque reading "De", with
+// European, Hollywood. Given "de" it produced a period plaque reading "De", with
 // "De" as its accessible name too, so a reader was told a two-letter word and
 // nothing about what it meant. Languages get their own mark, and it says the
 // language in full.
