@@ -12610,18 +12610,21 @@
       "workType": "Song",
       "year": 1937,
       "period": "hollywood",
-      "certainty": "probable",
+      "certainty": "confirmed",
       "publicScope": "standalone_page",
       "contributionIds": [
         "CON-S218-C-P009",
         "CON-S218-C-P077",
         "CON-S218-L-P175",
-        "CON-S218-LAB-ORG132"
+        "CON-S218-LAB-ORG132",
+        "CON-S218-L-P223",
+        "CON-S218-LAB-ORG150"
       ],
       "personIds": [
         "P009",
         "P077",
-        "P175"
+        "P175",
+        "P223"
       ],
       "songIds": [
         "S218"
@@ -12633,10 +12636,12 @@
         "M393"
       ],
       "sourceIds": [
+        "SRC1135",
         "SRC0759"
       ],
       "organizationIds": [
-        "ORG132"
+        "ORG132",
+        "ORG150"
       ],
       "relationIds": [
         "REL0202"

@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 192,
+  "count": 193,
   "records": [
     {
       "id": "P001",
@@ -581,7 +581,8 @@
         "SRC1032",
         "SRC1130",
         "SRC1131",
-        "SRC1132"
+        "SRC1132",
+        "SRC1135"
       ],
       "timelineEventIds": [
         "TE0001",
@@ -4419,7 +4420,8 @@
         "SRC0951",
         "SRC0976",
         "SRC0977",
-        "SRC1028"
+        "SRC1028",
+        "SRC1135"
       ],
       "timelineEventIds": [
         "TE0026",
@@ -9646,8 +9648,8 @@
       "id": "P208",
       "displayName": "Maurice Kusell",
       "sortName": "Kusell, Maurice",
-      "authorizedName": "Kusell, Maurice",
-      "authorizedNameSource": "local heading",
+      "authorizedName": "Kusell, Maurice L. (Maurice Lincoln)",
+      "authorizedNameSource": "LCNAF",
       "slug": "maurice-kusell",
       "primaryRole": "film director",
       "roles": [
@@ -9662,6 +9664,15 @@
       "sourceIds": [
         "SRC0373",
         "SRC1105"
+      ],
+      "birthYear": 1902,
+      "deathYear": 1992,
+      "lifeDatesCertainty": "confirmed",
+      "authorities": [
+        {
+          "scheme": "lcnaf",
+          "url": "https://id.loc.gov/authorities/names/no2004006434"
+        }
       ]
     },
     {
@@ -9757,6 +9768,13 @@
       ],
       "workIds": [
         "W-S231"
+      ],
+      "birthYear": 1891,
+      "deathYear": 1970,
+      "lifeDatesCertainty": "confirmed",
+      "sourceIds": [
+        "SRC1136",
+        "SRC1137"
       ]
     },
     {
@@ -10091,6 +10109,40 @@
       ],
       "nameVariantIds": [
         "PNV0089"
+      ]
+    },
+    {
+      "id": "P223",
+      "displayName": "Zenon Friedwald",
+      "sortName": "Friedwald, Zenon",
+      "authorizedName": "Friedwald, Zenon",
+      "authorizedNameSource": "BN",
+      "slug": "zenon-friedwald",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist"
+      ],
+      "birthYear": 1906,
+      "deathYear": 1976,
+      "lifeDatesCertainty": "confirmed",
+      "sourceIds": [
+        "SRC1135"
+      ],
+      "contributionIds": [
+        "CON-S218-L-P223"
+      ],
+      "workIds": [
+        "W-S218"
+      ],
+      "authorities": [
+        {
+          "scheme": "bn",
+          "url": "https://dbn.bn.org.pl/descriptor-details/9810569095405606"
+        },
+        {
+          "scheme": "viaf",
+          "url": "https://viaf.org/viaf/162718006"
+        }
       ]
     }
   ],

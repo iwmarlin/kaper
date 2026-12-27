@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1432,
+  "count": 1434,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -22429,13 +22429,14 @@
     {
       "id": "CON-S218-C-P009",
       "role": "composer",
-      "nameAsPrinted": "Bronisław Kaper",
+      "nameAsPrinted": "Kaper",
       "displayCredit": "Music",
       "evidenceContext": [
+        "online_catalogue",
         "online_recording"
       ],
       "sortOrder": 10,
-      "certainty": "probable",
+      "certainty": "confirmed",
       "workIds": [
         "W-S218"
       ],
@@ -22443,20 +22444,22 @@
         "P009"
       ],
       "sourceIds": [
+        "SRC1135",
         "SRC0759"
       ],
-      "scopeNote": "Named by the uploader. The label is not shown."
+      "scopeNote": "Named on the Odeon disc, as catalogued by the Biblioteka Narodowa. The uploader of the Syrena Record disc gives the same names."
     },
     {
       "id": "CON-S218-C-P077",
       "role": "composer",
-      "nameAsPrinted": "Walter Jurmann",
+      "nameAsPrinted": "Jurmann",
       "displayCredit": "Music",
       "evidenceContext": [
+        "online_catalogue",
         "online_recording"
       ],
       "sortOrder": 11,
-      "certainty": "probable",
+      "certainty": "confirmed",
       "workIds": [
         "W-S218"
       ],
@@ -22464,9 +22467,10 @@
         "P077"
       ],
       "sourceIds": [
+        "SRC1135",
         "SRC0759"
       ],
-      "scopeNote": "Named by the uploader. The label is not shown."
+      "scopeNote": "Named on the Odeon disc, as catalogued by the Biblioteka Narodowa. The uploader of the Syrena Record disc gives the same names."
     },
     {
       "id": "CON-S218-L-P175",
@@ -22487,7 +22491,7 @@
       "sourceIds": [
         "SRC0759"
       ],
-      "scopeNote": "Named by the uploader. The label is not shown. The Biblioteka Narodowa lists a Polish “San Francisco” only on Odeon, with words by Zenon Friedwald, and has no Syrena issue. There may have been two Polish texts."
+      "scopeNote": "Named by the uploader. The label is not shown. The Biblioteka Narodowa has no Syrena issue and gives Zenon Friedwald as the author of the words on Odeon. There may have been two Polish texts."
     },
     {
       "id": "CON-S218-LAB-ORG132",
@@ -27334,6 +27338,47 @@
         "SRC1119"
       ],
       "scopeNote": "Issued the disc in Sweden as Odeon D 2438."
+    },
+    {
+      "id": "CON-S218-L-P223",
+      "role": "lyricist",
+      "nameAsPrinted": "Friedwald",
+      "displayCredit": "Polish words",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 19,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S218"
+      ],
+      "personIds": [
+        "P223"
+      ],
+      "sourceIds": [
+        "SRC1135"
+      ],
+      "scopeNote": "Words of the version recorded for Odeon."
+    },
+    {
+      "id": "CON-S218-LAB-ORG150",
+      "role": "record_label",
+      "nameAsPrinted": "Odeon",
+      "displayCredit": "Issuing label",
+      "evidenceContext": [
+        "online_catalogue"
+      ],
+      "sortOrder": 59,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S218"
+      ],
+      "organizationIds": [
+        "ORG150"
+      ],
+      "sourceIds": [
+        "SRC1135"
+      ]
     }
   ]
 }
