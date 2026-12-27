@@ -9,16 +9,17 @@ import {
   periodLabel,
   periodValues,
   renderError,
+  resultsCount,
   sortKey,
-} from "./core.js?v=6a1d3d675f";
-import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=6a1d3d675f";
+} from "./core.js?v=c3c226eba7";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=c3c226eba7";
 import {
   LIST_SEARCH_TEXT,
   readQuery,
   showCorrection,
   suggestOtherLists,
-} from "./search.js?v=6a1d3d675f";
-import { renderWorkIndexRow } from "./catalogue-results.js?v=6a1d3d675f";
+} from "./search.js?v=c3c226eba7";
+import { renderWorkIndexRow } from "./catalogue-results.js?v=c3c226eba7";
 
 mountSiteChrome("works");
 
@@ -40,7 +41,7 @@ const advancedFilters = document.querySelector("#work-filter-options");
 const activeFilters = document.querySelector("#work-active-filters");
 const filterCount = document.querySelector("#work-filter-count");
 const filterOptions = [
-  { key: "type", label: "Type", defaultValue: "" },
+  { key: "type", label: "Work type", defaultValue: "" },
   { key: "period", label: "Period", defaultValue: "" },
   { key: "year", label: "Year", defaultValue: "" },
   { key: "certainty", label: "Certainty", defaultValue: "" },
@@ -105,7 +106,7 @@ try {
     });
 
     const shown = filtered.slice(0, showingAll ? filtered.length : visibleCount);
-    countTarget.innerHTML = `<strong>Showing ${shown.length}</strong> of ${filtered.length} ${filtered.length === 1 ? "record" : "records"}`;
+    countTarget.innerHTML = resultsCount(shown.length, filtered.length, ["work", "works"]);
     const remaining = filtered.length - shown.length;
     loadMore.hidden = remaining <= 0;
     showAll.hidden = remaining <= 0;

@@ -1,4 +1,4 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=6a1d3d675f";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=c3c226eba7";
 import {
   debounce,
   humanize,
@@ -11,21 +11,21 @@ import {
   periodValues,
   renderError,
   rightsLabel,
-} from "./core.js?v=6a1d3d675f";
-import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=6a1d3d675f";
+} from "./core.js?v=c3c226eba7";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=c3c226eba7";
 import {
   LIST_SEARCH_TEXT,
   readQuery,
   showCorrection,
   suggestOtherLists,
-} from "./search.js?v=6a1d3d675f";
+} from "./search.js?v=c3c226eba7";
 import {
   curatedMediaOrder,
   registerCatalogueImageDerivatives,
   renderMediaIndexCard,
   renderMediaResultsCount,
   sortMediaIndex,
-} from "./catalogue-results.js?v=6a1d3d675f";
+} from "./catalogue-results.js?v=c3c226eba7";
 
 registerCatalogueImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("media");
@@ -159,12 +159,6 @@ try {
     filterController.update();
     const query = normalizeSearch(controls.search.value.trim());
     const reading = readQuery(searchTexts, controls.search.value);
-    const filtered = Boolean(
-      query
-      || controls.category.value
-      || controls.period.value
-      || controls.rights.value
-    );
     current = indexed
       .filter((item) => (
         reading.matches(item._search)
@@ -185,7 +179,6 @@ try {
       matched: current.length,
       scope: controls.scope.value,
       publicTotal: indexed.length,
-      filtered,
     });
     const remaining = current.length - shown.length;
     more.hidden = remaining <= 0;

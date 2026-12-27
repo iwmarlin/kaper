@@ -4,22 +4,23 @@ import {
   loadSiteIndex,
   mountSiteChrome,
   renderError,
+  resultsCount,
   safeExternalUrl,
-} from "./core.js?v=6a1d3d675f";
-import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=6a1d3d675f";
+} from "./core.js?v=c3c226eba7";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=c3c226eba7";
 import {
   LIST_SEARCH_TEXT,
   readQuery,
   showCorrection,
   suggestOtherLists,
-} from "./search.js?v=6a1d3d675f";
+} from "./search.js?v=c3c226eba7";
 import {
   dateRoleLabel,
   renderSourceIndexRow,
   sourceTitle,
   sourceTypeLabel,
   sourceYear,
-} from "./catalogue-results.js?v=6a1d3d675f";
+} from "./catalogue-results.js?v=c3c226eba7";
 
 // This page is intentionally not part of NAV_ITEMS yet. It can be reviewed as
 // a direct route without changing the site's established primary pathways.
@@ -42,7 +43,7 @@ const advancedFilters = document.querySelector("#source-filter-options");
 const activeFilters = document.querySelector("#source-active-filters");
 const filterCount = document.querySelector("#source-filter-count");
 const filterOptions = [
-  { key: "type", label: "Type", defaultValue: "" },
+  { key: "type", label: "Source type", defaultValue: "" },
   { key: "dateRole", label: "Date represents", defaultValue: "" },
   { key: "access", label: "Access", defaultValue: "" },
   { key: "sort", label: "Sort", defaultValue: "date-asc" },
@@ -113,7 +114,7 @@ try {
     });
 
     const shown = filtered.slice(0, showingAll ? filtered.length : visibleCount);
-    countTarget.innerHTML = `<strong>Showing ${shown.length}</strong> of ${filtered.length} ${filtered.length === 1 ? "source" : "sources"}`;
+    countTarget.innerHTML = resultsCount(shown.length, filtered.length, ["source", "sources"]);
     const remaining = filtered.length - shown.length;
     loadMore.hidden = remaining <= 0;
     showAll.hidden = remaining <= 0;

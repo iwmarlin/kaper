@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import re
 import unittest
 from pathlib import Path
@@ -58,6 +59,16 @@ class PlainLabelTests(unittest.TestCase):
         for kind, record, label in (("person", "P077", "Roles"), ("place", "PL013", "Place type")):
             html = (ROOT / f"records/{kind}/{record}/index.html").read_text(encoding="utf-8")
             self.assertNotIn(f"<dt>{label}</dt>", html)
+
+    def test_the_residual_function_holds_only_the_family(self) -> None:
+        """People labels this group "Family", so nobody else may fall into it."""
+        page = json.loads((ROOT / "data/site/indexes/people.json").read_text(encoding="utf-8"))
+        people = json.loads((ROOT / "data/public/v1/people.json").read_text(encoding="utf-8"))["records"]
+        roles = {person["id"]: person.get("roles") or [person.get("primaryRole")] for person in people}
+        residual = [row["id"] for row in page["records"] if row.get("functions") == ["documented"]]
+        self.assertTrue(residual)
+        for person_id in residual:
+            self.assertEqual(roles[person_id], ["family member"], person_id)
 
 
 if __name__ == "__main__":

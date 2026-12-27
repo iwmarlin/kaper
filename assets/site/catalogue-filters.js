@@ -1,4 +1,4 @@
-import { escapeHtml } from "./core.js?v=6a1d3d675f";
+import { escapeHtml } from "./core.js?v=c3c226eba7";
 
 const INDEX_RETURN_PREFIX = "kaper:index-return:";
 
@@ -260,7 +260,10 @@ export function createQueryState(fields, {
 }
 
 function selectedOptionLabel(control) {
-  return control?.options?.[control.selectedIndex]?.textContent?.trim() || fieldValue(control);
+  // The option carries the size of its kind in the whole list, "Book (8)"; a
+  // chip stands beside the count of the present results and leaves it out.
+  return control?.options?.[control.selectedIndex]?.textContent?.trim().replace(/ \(\d+\)$/, "")
+    || fieldValue(control);
 }
 
 /* Works, People, Media and Sources share one accessible disclosure and active-

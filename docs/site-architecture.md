@@ -68,7 +68,7 @@ as a noindex compatibility route and declares the static path as canonical.
 - A place's `periods` are derived from its linked public timeline events. They
   describe the chronology of those links, not an independently asserted span of
   Kaper's residence or physical presence at that place. The map labels them
-  explicitly as “Linked-event periods”.
+  explicitly as “Period”.
 - The historical basemap is contextual. At close zoom it gives way to a
   present-day geographic reference; neither layer silently changes the fixed
   project coordinates.
