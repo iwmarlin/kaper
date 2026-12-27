@@ -187,8 +187,7 @@ with it.
 
 Neither field is validated, so nothing caught any of this. Note also that
 `creditType` and `attributionNote` did not reach a reader either, which is a
-separate finding recorded in `docs/public-data-audit.md`; the card now states
-them.
+separate finding; the card now states them.
 
 ## Decision: the credit-level value stands
 

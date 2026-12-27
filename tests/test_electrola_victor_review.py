@@ -74,7 +74,7 @@ class ElectrolaVictorReviewTests(unittest.TestCase):
 
     def test_recordings_are_not_used_as_sheet_music_publisher_evidence(self):
         # CON-S119-PUB-ORG001 is now CON-S119-CC-ORG001: the registration names
-        # MGM as copyright claimant (docs/sieghardt-comparison.md).
+        # MGM as copyright claimant.
         for sid, logged, cid, remaining in (
             ("SRC0005", "CON-S045-PUB-ORG029", "CON-S045-PUB-ORG029", "SRC0101"),
             ("SRC0006", "CON-S119-PUB-ORG001", "CON-S119-CC-ORG001", "SRC0228"),

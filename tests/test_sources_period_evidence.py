@@ -1,6 +1,6 @@
 """A secondary catalogue alone does not make a statement confirmed.
 
-docs/sources-audit.md, "Period evidence, 21 November 2026": Sieghardt's work
+From the review of period evidence, 21 November 2026: Sieghardt's work
 catalogue, Görner's work list and the Walter Jurmann website may be wrong, and
 a title variant or a relation between works that rests on them alone is at
 most probable.

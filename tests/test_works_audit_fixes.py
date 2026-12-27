@@ -10,7 +10,7 @@ def table(name):
     return {r["id"]: r for r in json.loads((DATA / f"{name}.json").read_text(encoding="utf-8"))["records"]}
 
 
-# Each title is the form its earliest primary Source prints (docs/works-audit.md, finding 1).
+# Each title is the form its earliest primary Source prints.
 PRINTED_TITLES = {
     "S002": "Jak się da, to się zrobi!",
     "S003": "Zgaś lampę!",
@@ -34,7 +34,7 @@ PRINTED_TITLES = {
 
 
 class WorksAuditFixTests(unittest.TestCase):
-    """Fixes from docs/works-audit.md, findings 1 to 4."""
+    """Corrections from the audit of works, held in place."""
 
     @classmethod
     def setUpClass(cls):

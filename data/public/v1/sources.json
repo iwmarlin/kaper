@@ -563,7 +563,10 @@
       "primaryUrl": "https://polona.pl/item-view/91b0892b-9073-4e61-a00f-3565adc7bea3?page=3",
       "accessUrl": "https://polona.pl/item-view/91b0892b-9073-4e61-a00f-3565adc7bea3?page=3&searchQuery=%22B.%20Kapera%22",
       "researchNote": "The review concerns Eliza Rozenblum’s recital and describes three piano pieces by B. Kaper as revealing the young composer’s promising talent: “Trzy utwory fortepianowe B. Kapera zdradzają obiecujący talent młodego autora.”",
-      "researchNoteType": "evidence_note"
+      "researchNoteType": "evidence_note",
+      "contributionIds": [
+        "CON-O005-P-P160"
+      ]
     },
     {
       "id": "SRC0018",
@@ -2104,7 +2107,10 @@
       "primaryUrl": "https://polona.pl/item-view/c6d71bfb-176c-46f7-9c9f-f81458ba9b20?page=4",
       "accessUrl": "https://polona.pl/item-view/c6d71bfb-176c-46f7-9c9f-f81458ba9b20?page=4&searchQuery=%22B.%20Kapera%22",
       "researchNote": "The review concerns a piano recital by Eliza Rozenblum and mentions music by B. Kaper.",
-      "researchNoteType": "evidence_note"
+      "researchNoteType": "evidence_note",
+      "contributionIds": [
+        "CON-O005-P-P160"
+      ]
     },
     {
       "id": "SRC0069",
@@ -2140,7 +2146,10 @@
       "primaryUrl": "https://polona.pl/item-view/86884264-15cc-4187-9a54-103bc126e7eb?page=4",
       "accessUrl": "https://polona.pl/item-view/86884264-15cc-4187-9a54-103bc126e7eb?page=4&searchQuery=%22Eliza%20Rozenblum%22",
       "researchNote": "The review identifies Eliza Rozenblum as a pupil of Zbigniew Drzewiecki and mentions three piano pieces by B. Kaper.",
-      "researchNoteType": "evidence_note"
+      "researchNoteType": "evidence_note",
+      "contributionIds": [
+        "CON-O005-P-P160"
+      ]
     },
     {
       "id": "SRC0070",
@@ -18081,7 +18090,8 @@
         "P119",
         "P121",
         "P122",
-        "P123"
+        "P123",
+        "P160"
       ],
       "timelineEventIds": [
         "TE0002",
@@ -18144,7 +18154,8 @@
         "CON-S004-C-P009",
         "CON-S004-C-P020",
         "CON-S004-L-P020",
-        "CON-S080-L-P020"
+        "CON-S080-L-P020",
+        "CON-O005-P-P160"
       ],
       "workIds": [
         "W-O005",

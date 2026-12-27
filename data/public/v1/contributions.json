@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1420,
+  "count": 1421,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -5260,6 +5260,30 @@
         "SRC0490",
         "SRC0494",
         "SRC0503"
+      ],
+      "evidenceContext": [
+        "newspaper_or_periodical",
+        "secondary_literature"
+      ]
+    },
+    {
+      "id": "CON-O005-P-P160",
+      "role": "performer",
+      "nameAsPrinted": "Eliza Rozenblum",
+      "scopeNote": "Rozenblum played three piano pieces by Kaper at the Warsaw Conservatory. The recital was reviewed on 18 January 1928 and in the days after. The reviews do not name the pieces. The Sonatina was probably among them, either as one of the three or as all three, counted by its movements.",
+      "sortOrder": 3,
+      "certainty": "probable",
+      "workIds": [
+        "W-O005"
+      ],
+      "personIds": [
+        "P160"
+      ],
+      "sourceIds": [
+        "SRC0016",
+        "SRC0068",
+        "SRC0069",
+        "SRC0490"
       ],
       "evidenceContext": [
         "newspaper_or_periodical",

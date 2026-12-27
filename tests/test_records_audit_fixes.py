@@ -11,7 +11,7 @@ def table(name):
 
 
 class RecordsAuditFixTests(unittest.TestCase):
-    """Fixes from docs/records-audit.md, findings 1, 2 and 5."""
+    """Corrections from the audit of the records, held in place."""
 
     @classmethod
     def setUpClass(cls):

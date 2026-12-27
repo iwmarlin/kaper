@@ -25,11 +25,11 @@ ORIGIN = "https://iwmarlin.github.io/kaper/"
 # catalogue records or sitemap entries.
 LEGACY_SOURCE_REDIRECTS = {"SRC0526": "SRC0074"}
 # Works merged into another remain navigable the same way: "Signorina! komm zu
-# mir" is the printed title of "Oh Madonna!" (docs/sieghardt-comparison.md).
+# mir" is the printed title of "Oh Madonna!".
 LEGACY_WORK_REDIRECTS = {"W-S068": "W-S078"}
 # Records withdrawn with the film they belonged to lead to that film: the
 # Ub Iwerks cartoon recorded as "Little Boy Blue" until November 2026 was not
-# the film Kaper and Jurmann scored (docs/sieghardt-comparison.md).
+# the film Kaper and Jurmann scored.
 LEGACY_WITHDRAWN_REDIRECTS = {
     (kind, old): ("work", "W-F052")
     for kind, old in (
@@ -529,8 +529,7 @@ NEUTRAL_OG_IMAGE_PATH = "apple-touch-icon.png"
 
 # Rights statuses under which a locally held image may be featured: shown on
 # the home page, in the chronology, or as a link-preview image. Restricted,
-# undetermined and mixed-rights media stay on the records that document them
-# (docs/media-rights-audit.md, finding 6).
+# undetermined and mixed-rights media stay on the records that document them.
 FEATURABLE_RIGHTS_STATUSES = frozenset({
     "public_domain",
     "open_licence",
