@@ -53,7 +53,7 @@
   "counts": {
     "People": 197,
     "Organizations": 241,
-    "Sources": 1070,
+    "Sources": 1072,
     "Media": 453,
     "Works": 322,
     "Films": 55,
@@ -61,7 +61,7 @@
     "Other Works": 30,
     "Title Variants": 70,
     "Work Relations": 229,
-    "Timeline Events": 55,
+    "Timeline Events": 56,
     "Places": 45,
     "Contributions": 1469,
     "Person Name Variants": 89
@@ -70,7 +70,7 @@
     {
       "file": "build-report.json",
       "bytes": 114687,
-      "sha256": "04becaae55950babcac0d3ee46d58183e12da705a6e2e459b6348baa661ff709"
+      "sha256": "df95ca4089180ef3df9da81b8f4fa95606a3979099ce12e12f7ab7a99284d6a5"
     },
     {
       "file": "contributions.json",
@@ -84,13 +84,13 @@
     },
     {
       "file": "media.json",
-      "bytes": 765185,
-      "sha256": "f80b455d2bac2304ab70e7829d92b2017de5a4c35c2f202d8eab84e5f17c6f68"
+      "bytes": 765221,
+      "sha256": "d65d4428b816fedd3ed465abadbbd0eb2daab82d55348fe4d17338fca09e563b"
     },
     {
       "file": "organizations.json",
-      "bytes": 204867,
-      "sha256": "09433df857cb73905a462c09f133c334d3fe29971644855489107ca546e85fd9"
+      "bytes": 204940,
+      "sha256": "4b2af4cf34b120c79020388246026a7b948476e56a9e0ace72f0f405f1594c9a"
     },
     {
       "file": "other-works.json",
@@ -99,8 +99,8 @@
     },
     {
       "file": "people.json",
-      "bytes": 239624,
-      "sha256": "ab7bd207caccda5f3da6c5f2ad03ba35138f55e6d5cd0d9c09f9aec412828ca6"
+      "bytes": 239736,
+      "sha256": "3e8054a025fd69ebb27413a1116f72296d1afa654ac16cd25c8f9c0a87c65003"
     },
     {
       "file": "person-name-variants.json",
@@ -119,13 +119,13 @@
     },
     {
       "file": "sources.json",
-      "bytes": 1660556,
-      "sha256": "bc469c4fe37c667684d720d7e12f6b88255a76639afcdebe17129db201e7f2d3"
+      "bytes": 1663383,
+      "sha256": "0a39008c9288e600b2db8d0a6f4b3f4e2aa72aa716f86dfcccc0eb75569332fc"
     },
     {
       "file": "timeline-events.json",
-      "bytes": 97890,
-      "sha256": "a4c6bd00520479696c77587e0626bebd0b348ea076c9763b22ce6f489a443e55"
+      "bytes": 99886,
+      "sha256": "0f178dd5bd20c82f8278ac34bde29ef8acb612adac346e0b3c2f17038cf40bd9"
     },
     {
       "file": "title-variants.json",

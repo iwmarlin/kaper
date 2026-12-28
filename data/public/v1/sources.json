@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1070,
+  "count": 1072,
   "records": [
     {
       "id": "SRC0001",
@@ -41516,6 +41516,62 @@
       "accessDate": "2026-12-28",
       "reliability": "high",
       "sourceStatus": "verified"
+    },
+    {
+      "id": "SRC1176",
+      "shortCitation": "“Die alten Talmudschliche” — Der Stürmer, June 1937",
+      "fullCitation": "H. B. “Die alten Talmudschliche: Die Musikjuden werden wieder frech.” Der Stürmer (Nuremberg), vol. 15, no. 26, June 1937, unpaginated [p. 6]. Held in the original and on microfilm by the library of the Institut für Zeitgeschichte, Munich (Z 1013, MZ 017).",
+      "sourceType": "press_item",
+      "title": "Die alten Talmudschliche: Die Musikjuden werden wieder frech",
+      "creator": "H. B.",
+      "repository": "Institut für Zeitgeschichte, Munich",
+      "publication": "Der Stürmer",
+      "date": "1937-06",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "slug": "src1176-der-stuermer-june-1937",
+      "primaryUrl": "https://zdb-katalog.de/title.xhtml?idn=011848715",
+      "personIds": [
+        "P009",
+        "P077"
+      ],
+      "organizationIds": [
+        "ORG035"
+      ],
+      "timelineEventIds": [
+        "TE0061"
+      ],
+      "accessDate": "2026-12-28",
+      "reliability": "medium",
+      "sourceStatus": "verified_with_attribution_note",
+      "researchNote": "Der Stürmer was an antisemitic propaganda newspaper. The article is cited as a document of persecution, not as an authority on the facts it reports. It says that Jack Robbins emigrated to New York in 1933, but his firm was already publishing there in 1928. The article was read in a digital copy. The link leads to the union catalogue record, which lists the libraries that hold the newspaper.",
+      "researchNoteType": "evidence_note"
+    },
+    {
+      "id": "SRC1177",
+      "shortCitation": "Card index of Der Stürmer, Stadtarchiv Nürnberg, GSI 134",
+      "fullCitation": "Stadtarchiv Nürnberg, GSI 134, “Stürmer-Kartei”, series I, persons and subjects. Transcribed list, version of 7 December 2021, p. 357 of the PDF: “Bronislaw Kaper, New York”, “Die alten Talmudschliche”, 1937/26.",
+      "sourceType": "archival_document",
+      "title": "Stürmer-Kartei, GSI 134",
+      "repository": "Stadtarchiv Nürnberg",
+      "date": "1934",
+      "dateEnd": "1943",
+      "dateRole": "creation",
+      "dateQualifier": "confirmed",
+      "slug": "src1177-stadtarchiv-nuernberg-stuermer-kartei",
+      "primaryUrl": "https://www.nuernberg.de/imperia/md/stadtarchiv/dokumente/gsi_134_a_z.pdf",
+      "personIds": [
+        "P009",
+        "P077"
+      ],
+      "timelineEventIds": [
+        "TE0061"
+      ],
+      "accessDate": "2026-12-28",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "researchNote": "The editorial office of Der Stürmer kept this index to the articles it published from 1934 to 1943. Jurmann, Robbins and STAGMA have entries for the same article.",
+      "researchNoteType": "evidence_note"
     }
   ],
   "recordCount": null
