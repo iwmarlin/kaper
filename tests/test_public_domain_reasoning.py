@@ -181,6 +181,26 @@ class GalleryRightsTests(unittest.TestCase):
                 out.append(record)
         return out
 
+    def test_a_gallery_gathers_documents_of_kaper_himself(self) -> None:
+        """Galleries follow the stages of Kaper's life. Buildings and portraits
+        of other people belong to the pages of places and people, and two
+        images do not make a gallery."""
+        seen = []
+        for gallery in self.media:
+            if gallery.get("mediaType") != "document_gallery":
+                continue
+            members = gallery["galleryMemberIds"]
+            seen += members
+            with self.subTest(gallery=gallery["id"]):
+                self.assertGreaterEqual(len(members), 5)
+                self.assertEqual(len(gallery["periods"]), 1)
+                for member in members:
+                    record = self.by_id[member]
+                    self.assertNotEqual(record["category"], "place / context image", member)
+                    if record["category"] == "portrait":
+                        self.assertTrue(record["title"].startswith("Bronisław Kaper"), member)
+        self.assertEqual(len(seen), len(set(seen)), "an image stands in two galleries")
+
     def test_a_gallery_cover_is_a_member_that_may_be_shown(self) -> None:
         """The index prints one image per gallery card, taken from the gallery's
         own assetPath. Three covers were members that had just been confined to
