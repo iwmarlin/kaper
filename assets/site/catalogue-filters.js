@@ -1,4 +1,4 @@
-import { escapeHtml } from "./core.js?v=25f9668920";
+import { escapeHtml } from "./core.js?v=119bad01fe";
 
 const INDEX_RETURN_PREFIX = "kaper:index-return:";
 
@@ -111,27 +111,42 @@ export function recordIndexReturn(recordType) {
    the reader opened a record and returned, and the place in it was lost. How
    far the list had been opened, and which record was chosen, is kept for the
    browser tab. It is used only on the way back, by the browser's own button or
-   from a record page, and only for the same search and filters. */
+   by the return link of a record page, and only for the same search and
+   filters. A visit from the menu and a reload start at the first page, so that
+   "Load more" and "Show all" are there again. */
 const LIST_DEPTH_PREFIX = "kaper:list-depth:";
+const LIST_RETURN_KEY = "kaper:list-return";
 
-function returningToList() {
-  const navigation = window.performance?.getEntriesByType?.("navigation")?.[0]?.type;
-  if (navigation === "back_forward" || navigation === "reload") return true;
+/** Note that the reader leaves a record page by its link back to the list. */
+export function markListReturn(recordType) {
   try {
-    const referrer = new URL(document.referrer);
-    return referrer.origin === window.location.origin && referrer.pathname.includes("/records/");
+    window.sessionStorage.setItem(LIST_RETURN_KEY, recordType);
   } catch {
-    return false;
+    // Without storage the list opens at its first page.
   }
+}
+
+function returningToList(recordType) {
+  let marked = "";
+  try {
+    marked = window.sessionStorage.getItem(LIST_RETURN_KEY) || "";
+    window.sessionStorage.removeItem(LIST_RETURN_KEY);
+  } catch {
+    marked = "";
+  }
+  const navigation = window.performance?.getEntriesByType?.("navigation")?.[0]?.type;
+  if (navigation === "back_forward") return true;
+  return navigation !== "reload" && marked === recordType;
 }
 
 export function createListDepth(recordType, target) {
   const key = `${LIST_DEPTH_PREFIX}${recordType}`;
   const address = () => `${window.location.pathname}${window.location.search}`;
+  const returning = returningToList(recordType);
   let saved = null;
   try {
     const candidate = JSON.parse(window.sessionStorage.getItem(key) || "null");
-    if (candidate && candidate.address === address() && returningToList()) saved = candidate;
+    if (candidate && candidate.address === address() && returning) saved = candidate;
   } catch {
     saved = null;
   }
