@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 453,
+  "count": 455,
   "records": [
     {
       "id": "M001",
@@ -1492,12 +1492,10 @@
         "SRC0334"
       ],
       "timelineEventIds": [
-        "TE0026",
-        "TE0061"
+        "TE0026"
       ],
       "heroTimelineEventIds": [
-        "TE0026",
-        "TE0061"
+        "TE0026"
       ],
       "periods": [
         "hollywood"
@@ -14678,6 +14676,74 @@
       "periods": [
         "hollywood"
       ]
+    },
+    {
+      "id": "M516",
+      "title": "Der Stürmer, June 1937 — article attacking Kaper and Jurmann",
+      "mediaType": "image",
+      "storageType": "local",
+      "period": "hollywood",
+      "description": "Part of the article in Der Stürmer, June 1937, that names Kaper and Jurmann and describes how their music was copied by hand in Hamburg. The newspaper was an organ of antisemitic propaganda.",
+      "assetPath": "assets/images/historical-context/der-stuermer-1937-06-kaper-jurmann.jpg",
+      "assetPaths": [
+        "assets/images/historical-context/der-stuermer-1937-06-kaper-jurmann.jpg"
+      ],
+      "assetCount": 1,
+      "altText": "Part of a German newspaper column in blackletter type, with the names Bronislaw Kaper and Walter Jurmann in bold and the subheading “Woher kamen die Noten?”.",
+      "rightsStatus": "restricted",
+      "rightsNote": "Reuse rights are not cleared. The article is signed only with the initials H. B. The German term for an anonymous work, seventy years from publication, ran out at the end of 2007, so it was protected on 1 January 1996 and United States copyright runs to the end of 2032. The clipping is shown as a historical document. The copy shown here is reduced to 795 × 800 px.",
+      "slug": "der-stuermer-june-1937-kaper-jurmann-m516",
+      "publicCaption": "Part of the article in Der Stürmer, June 1937, that names Kaper and Jurmann and describes how their music was copied by hand in Hamburg. The newspaper was an organ of antisemitic propaganda.",
+      "publicCreditLine": "Der Stürmer (Nuremberg), vol. 15, no. 26, June 1937; from a digital copy in the Internet Archive.",
+      "category": "press clipping",
+      "galleryStatus": "detail_only",
+      "sourceIds": [
+        "SRC1176"
+      ],
+      "timelineEventIds": [
+        "TE0061"
+      ],
+      "heroTimelineEventIds": [
+        "TE0061"
+      ],
+      "periods": [
+        "hollywood"
+      ],
+      "sortOrder": 516
+    },
+    {
+      "id": "M517",
+      "title": "Der Stürmer, no. 26, June 1937 — masthead",
+      "mediaType": "image",
+      "storageType": "local",
+      "period": "hollywood",
+      "description": "Masthead of Der Stürmer, no. 26, June 1937, the issue with the article on Kaper and Jurmann.",
+      "assetPath": "assets/images/historical-context/der-stuermer-1937-06-masthead.jpg",
+      "assetPaths": [
+        "assets/images/historical-context/der-stuermer-1937-06-masthead.jpg"
+      ],
+      "assetCount": 1,
+      "altText": "Masthead of the newspaper Der Stürmer in heavy blackletter, with a box giving the number 26, Nuremberg, June 1937, and the fifteenth year.",
+      "rightsStatus": "public_domain",
+      "rightsNote": "Public domain. The masthead consists of lettering and publication details and names no designer. The German term for an anonymous work, seventy years from first publication, has run out, and lettering of this kind has no copyright in the United States.",
+      "slug": "der-stuermer-june-1937-masthead-m517",
+      "publicCaption": "Masthead of Der Stürmer, no. 26, June 1937, the issue with the article on Kaper and Jurmann.",
+      "publicCreditLine": "Der Stürmer (Nuremberg), vol. 15, no. 26, June 1937, p. 1; from a digital copy in the Internet Archive.",
+      "category": "press clipping",
+      "galleryStatus": "eligible",
+      "sourceIds": [
+        "SRC1176"
+      ],
+      "timelineEventIds": [
+        "TE0061"
+      ],
+      "heroTimelineEventIds": [
+        "TE0061"
+      ],
+      "periods": [
+        "hollywood"
+      ],
+      "sortOrder": 517
     }
   ],
   "recordCount": null
