@@ -43,8 +43,8 @@ import {
   mediaKindBadge,
   typeBadge,
   updateMeta,
-} from "./core.js?v=b748cec684";
-import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=b748cec684";
+} from "./core.js?v=25f9668920";
+import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=25f9668920";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -1254,7 +1254,7 @@ function renderMedia(media, data, indexes) {
     facts: `${fact("Period", periodValues(media).map(periodLabel).join(", "))}${fact("Items", gallery ? media.assetPaths.length : "")}`,
     main: [
       section("About this item", publicText(context)),
-      gallery ? section("Other pages", gallery, "record-section--gallery") : "",
+      gallery ? section(media.category === "press clipping" ? "Full article" : "Other pages", gallery, "record-section--gallery") : "",
       section("Rights and provenance", `${renderMediaDisclosure(media, sources, {
         compact: mediaIsFairUse(media),
         includeCaption: false,
@@ -2125,7 +2125,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=b748cec684"),
+      import("./image-derivatives.js?v=25f9668920"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);

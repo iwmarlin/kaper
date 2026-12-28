@@ -871,12 +871,13 @@
         "SRC0490"
       ],
       "mediaIds": [
-        "M237",
         "M085",
+        "M237",
         "M100",
         "M101"
       ],
       "heroMediaIds": [
+        "M085",
         "M237"
       ],
       "placeIds": [
@@ -984,8 +985,7 @@
         "SRC0494"
       ],
       "mediaIds": [
-        "M056",
-        "M215"
+        "M056"
       ],
       "heroMediaIds": [
         "M056"
@@ -1039,12 +1039,12 @@
         "W-O011"
       ],
       "mediaIds": [
-        "M057",
-        "M138"
+        "M138",
+        "M057"
       ],
       "heroMediaIds": [
-        "M057",
-        "M138"
+        "M138",
+        "M057"
       ],
       "placeIds": [
         "PL013"
@@ -1458,12 +1458,12 @@
         "SRC0442"
       ],
       "mediaIds": [
-        "M471",
-        "M059"
+        "M059",
+        "M471"
       ],
       "heroMediaIds": [
-        "M471",
-        "M059"
+        "M059",
+        "M471"
       ],
       "placeIds": [
         "PL003",
@@ -1563,12 +1563,12 @@
         "SRC0370"
       ],
       "mediaIds": [
-        "M238",
-        "M073"
+        "M073",
+        "M238"
       ],
       "heroMediaIds": [
-        "M238",
-        "M073"
+        "M073",
+        "M238"
       ],
       "placeIds": [
         "PL003",
@@ -1845,7 +1845,7 @@
       "placeDisplay": "Hollywood/Los Angeles",
       "cityKey": "hollywood",
       "shortDescription": "The title song from San Francisco became a major hit, while Kaper and Jurmann also wrote for Universal’s Three Smart Girls.",
-      "longDescription": "San Francisco, with words by Gus Kahn, made the names of Kaper and Jurmann known in Hollywood. In the same year they wrote for Three Smart Girls, made at Universal with Deanna Durbin, with Joe Pasternak as associate producer. On 9 October Motion Picture Daily reported that the two had signed new contracts with MGM. The Times Union of Brooklyn carried the news the next day. Tommy Dorsey’s recording of the San Francisco title song stood third in the Victor column of The Billboard’s ten best records for the week ended 3 August 1936.",
+      "longDescription": "San Francisco, with words by Gus Kahn, made the names of Kaper and Jurmann known in Hollywood. In the same year they wrote for Three Smart Girls, made at Universal with Deanna Durbin, with Joe Pasternak as associate producer. Two songs from the film, both with words by Kahn, were registered for copyright in October 1936: “Someone to care for me” on the 5th and “My heart is singing” on the 22nd. The Brooklyn Daily Eagle later wrote that they had been composed specially for Durbin. On 9 October Motion Picture Daily reported that the two had signed new contracts with MGM. The Times Union of Brooklyn carried the news the next day. Tommy Dorsey’s recording of the San Francisco title song stood third in the Victor column of The Billboard’s ten best records for the week ended 3 August 1936.",
       "roles": [
         "work_milestone",
         "reception_publicity",
@@ -1862,19 +1862,26 @@
         "SRC0145",
         "SRC0491",
         "SRC1183",
-        "SRC1197"
+        "SRC1197",
+        "SRC0254",
+        "SRC1066",
+        "SRC0380"
       ],
       "workIds": [
         "W-F042",
-        "W-F043"
+        "W-F043",
+        "W-S133",
+        "W-S132"
       ],
       "mediaIds": [
         "M210",
+        "M529",
         "M038",
         "M027"
       ],
       "heroMediaIds": [
         "M210",
+        "M529",
         "M038"
       ],
       "placeIds": [
@@ -2526,8 +2533,8 @@
       ],
       "placeDisplay": "Berlin; Paris; Vienna",
       "cityKey": "europe",
-      "shortDescription": "Several films with music by Kaper and Jurmann were shot in more than one language.",
-      "longDescription": "In the early years of sound, before dubbing became usual, a film was often shot in two or three languages with different casts. Many such films were shot at the Ufa studios in Babelsberg. The music could be kept while the words and the singers changed. Several of the films on which Kaper and Jurmann worked were made in this way, so that their songs were known abroad before the two men were forced to leave Germany.",
+      "shortDescription": "Several films with music by Kaper and Jurmann were made in German and in French.",
+      "longDescription": "In the early years of sound, before dubbing became usual, a film was often shot in two or three languages with different casts. The music could be kept while the words and the singers changed. Several of the films on which Kaper and Jurmann worked were made in this way. Hochzeitsreise zu Dritt was shot in Vienna in German and in French, as Voyage de noces. Brigitte Helm played the lead in both, and Albert Préjean was her partner in the French one. Madame wünscht keine Kinder also had a French version, Madame ne veut pas d’enfants. Ein Lied für Dich became Tout pour l’amour. Jenny Jugo recalled that during the shooting at Neubabelsberg and Cap Martin Jan Kiepura would sing a piece fifteen times in German and then twenty-five times in French.",
       "roles": [
         "industry_context",
         "career_mechanism",
@@ -2540,26 +2547,32 @@
       "sourceIds": [
         "SRC0490",
         "SRC0491",
-        "SRC0352"
+        "SRC0352",
+        "SRC1098",
+        "SRC1099"
       ],
       "workIds": [
         "W-F005",
+        "W-F014",
         "W-F016",
+        "W-F017",
+        "W-F020",
+        "W-F023",
+        "W-F025",
         "W-F018",
-        "W-F019",
-        "W-F020"
+        "W-F019"
       ],
       "mediaIds": [
         "M108",
-        "M189",
-        "M150",
-        "M157",
+        "M077",
         "M186",
-        "M190"
+        "M162",
+        "M150",
+        "M192",
+        "M147"
       ],
       "heroMediaIds": [
-        "M108",
-        "M189"
+        "M108"
       ],
       "placeIds": [
         "PL002",
