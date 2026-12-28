@@ -38,9 +38,6 @@ const sources = [...indexes.sources.records].sort((left, right) => {
     || byTitle
     || byId;
 });
-const selectedMedia = indexes.media.records.filter((item) => item.galleryStatus === "selected");
-const media = views.curatedMediaOrder(selectedMedia);
-
 const page = (items, limit, renderer, noun) => {
   const shown = items.slice(0, limit);
   return {
@@ -50,13 +47,12 @@ const page = (items, limit, renderer, noun) => {
   };
 };
 
-const mediaPage = page(media, 30, views.renderMediaIndexCard, ["item", "items"]);
-mediaPage.countText = views.renderMediaResultsCount({
-  shown: mediaPage.shown,
-  matched: media.length,
-  scope: "selected",
-  publicTotal: indexes.media.records.length,
-});
+const allMedia = indexes.media.records;
+const mediaPage = {
+  markup: views.renderMediaOverview(allMedia),
+  countText: core.resultsCount(allMedia.length, allMedia.length, ["item", "items"]),
+  shown: views.MEDIA_GROUPS.reduce((sum, group) => sum + group.shown.length, 0),
+};
 
 // The home sections render through this script's own core instance. The
 // catalogue module imports core under its stamped URL, which Node keys as a

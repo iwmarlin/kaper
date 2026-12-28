@@ -16,6 +16,7 @@ import sys
 from pathlib import Path
 
 from build_record_payloads import group_portrait_names
+from media_groups import group_of, order_key
 from build_static_records import esc, featurable_media, og_image_for, responsive_image_mapping
 
 
@@ -345,9 +346,15 @@ def sources_index(data_root: Path, schema_version: str) -> dict:
 
 def media_index(data_root: Path, schema_version: str) -> dict:
     sources = {item["id"]: item for item in records(data_root, "sources.json")}
+    works = {item["id"]: item for item in records(data_root, "works.json")}
+    names = [
+        (person["displayName"], person.get("sortName") or person["displayName"])
+        for person in records(data_root, "people.json")
+    ]
     output = []
-    for media in records(data_root, "media.json"):
+    for media in sorted(records(data_root, "media.json"), key=lambda item: order_key(item, works, names)):
         item = {key: media[key] for key in MEDIA_FIELDS if key in media and media[key] not in (None, "", [])}
+        item["group"] = group_of(media)
         item["searchSupplement"] = ""
         source_refs = []
         for source_id in media.get("sourceIds") or []:

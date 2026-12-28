@@ -256,50 +256,43 @@ class CompactCatalogueIndexTests(unittest.TestCase):
         )
         self.assertNotIn("0 documented works", people_page)
 
-    def test_media_landing_count_names_the_curated_and_complete_scopes(self) -> None:
-        media = read(PUBLIC / "media.json")["records"]
-        curated = sum(item.get("galleryStatus") == "selected" for item in media)
-        shown = min(CONFIG["media"][3], curated)
+    def test_the_media_page_opens_with_every_kind_of_material(self) -> None:
+        records = read(INDEXES / "media.json")["records"]
+        script = (ROOT / "assets/site/catalogue-results.js").read_text(encoding="utf-8")
+        block = script.split("export const MEDIA_GROUPS = [", 1)[1].split("\n];", 1)[0]
+        groups = dict(zip(
+            re.findall(r'key: "(\w+)"', block),
+            [re.findall(r'"(M\d+)"', shown) for shown in re.findall(r"shown: \[(.*?)\]", block)],
+            strict=True,
+        ))
+        self.assertEqual(list(groups), list(dict.fromkeys(item["group"] for item in records)))
+        by_id = {item["id"]: item for item in records}
         page = (ROOT / "media.html").read_text(encoding="utf-8")
-        self.assertIn(
-            f"<strong>Showing {shown}</strong> of {curated} curated items",
-            page,
-        )
-        self.assertIn(f"({len(media)} items in total)", page)
-        self.assertEqual(
-            page.count("items in total"),
-            1,
-            "the generated count must remain idempotent when it contains nested markup",
-        )
+        self.assertIn(f"<strong>{len(records)}</strong> items", page)
+        for key, shown in groups.items():
+            with self.subTest(group=key):
+                total = sum(item["group"] == key for item in records)
+                self.assertIn(f'href="media.html?kind={key}"', page)
+                self.assertIn(f">See all {total}</a>", page)
+                self.assertEqual(len(shown) % 3, 0, "a row of cards is not full")
+                for media_id in shown:
+                    self.assertEqual(by_id[media_id]["group"], key)
+                    self.assertNotIn(by_id[media_id]["rightsStatus"], {"restricted", "copyright_undetermined", "mixed_rights"})
+                    self.assertIn(f'data-media-id="{media_id}"', page)
 
-    def test_media_count_language_covers_every_scope_and_filtered_state(self) -> None:
-        node = node_binary()
-        if not node:
-            self.skipTest("Node.js is required to exercise the shared Media counter")
-        module_url = (ROOT / "assets/site/catalogue-results.js").as_uri()
-        script = f"""
-          const {{ renderMediaResultsCount }} = await import({json.dumps(module_url)});
-          const cases = [
-            {{ shown: 30, matched: 90, scope: "selected", publicTotal: 398 }},
-            {{ shown: 30, matched: 398, scope: "all", publicTotal: 398 }},
-            {{ shown: 12, matched: 12, scope: "all", publicTotal: 398, filtered: true }},
-            {{ shown: 30, matched: 93, scope: "external_link_only", publicTotal: 398 }},
-          ];
-          process.stdout.write(JSON.stringify(cases.map(renderMediaResultsCount)));
-        """
-        result = subprocess.run(
-            [node, "--input-type=module", "--eval", script],
-            cwd=ROOT,
-            check=True,
-            capture_output=True,
-            text=True,
-        )
-        curated, complete, filtered, external = json.loads(result.stdout)
-        self.assertIn("of 90 curated items", curated)
-        self.assertIn("(398 items in total)", curated)
-        self.assertEqual(complete, "<strong>Showing 30</strong> of 398 items")
-        self.assertEqual(filtered, "<strong>12</strong> items")
-        self.assertIn("of 93 external references", external)
+    def test_media_run_by_date_and_people_by_surname(self) -> None:
+        records = read(INDEXES / "media.json")["records"]
+
+        def ids(group: str) -> list[str]:
+            return [item["id"] for item in records if item["group"] == group]
+
+        press = ids("press")
+        order = [press.index(key) for key in ("M083", "M085", "M101", "M100", "M062", "M210", "M202", "M525")]
+        self.assertEqual(order, sorted(order))
+        people = ids("people")
+        order = [people.index(key) for key in ("M254", "M489", "M515", "M153", "M239", "M248")]
+        self.assertEqual(order, sorted(order), "Śmidowicz stands under S")
+        self.assertEqual(ids("kaper")[:2], ["M048", "M135"])
 
 
 if __name__ == "__main__":

@@ -150,7 +150,7 @@ class ListDepthTests(unittest.TestCase):
           }};
           const {{ createListDepth, markListReturn }} = await import({json.dumps(module_url)});
           values.set("kaper:list-depth:media", JSON.stringify(
-            {{ address: "/media.html", href: "records/media/M030/", visible: 90, showingAll: true }}));
+            {{ address: "/media.html", href: "records/media/M227/", visible: 90, showingAll: true }}));
           const open = (navigation) => {{
             type = navigation;
             return createListDepth("media", null).showingAll();
