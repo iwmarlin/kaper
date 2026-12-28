@@ -2119,7 +2119,8 @@
         "SRC0089",
         "SRC0171",
         "SRC0373",
-        "SRC0386"
+        "SRC0386",
+        "SRC1189"
       ],
       "mediaIds": [
         "M170",
@@ -2221,14 +2222,18 @@
         "SRC0319",
         "SRC0373",
         "SRC0395",
-        "SRC0965"
+        "SRC0965",
+        "SRC1178",
+        "SRC1183"
       ],
       "mediaIds": [
         "M027",
-        "M038"
+        "M038",
+        "M518"
       ],
       "timelineEventIds": [
-        "TE0038"
+        "TE0038",
+        "TE0062"
       ],
       "contributionIds": [
         "CON-F043-C-P009",
@@ -2421,7 +2426,8 @@
         "SRC0240",
         "SRC0373",
         "SRC0390",
-        "SRC0949"
+        "SRC0949",
+        "SRC1181"
       ],
       "mediaIds": [
         "M196"
@@ -2469,7 +2475,9 @@
         "SRC0373",
         "SRC0391",
         "SRC0809",
-        "SRC1029"
+        "SRC1029",
+        "SRC1190",
+        "SRC1191"
       ],
       "timelineEventIds": [
         "TE0040"
@@ -2507,7 +2515,8 @@
         "REL0115",
         "REL0116",
         "REL0117",
-        "REL0118"
+        "REL0118",
+        "REL0244"
       ],
       "filmIds": [
         "F048"
@@ -8984,7 +8993,9 @@
         "SRC0228",
         "SRC0443",
         "SRC0569",
-        "SRC0373"
+        "SRC0373",
+        "SRC1186",
+        "SRC1187"
       ],
       "mediaIds": [
         "M006",
@@ -9171,7 +9182,9 @@
         "SRC0486",
         "SRC0630",
         "SRC0729",
-        "SRC0373"
+        "SRC0373",
+        "SRC1186",
+        "SRC1187"
       ],
       "titleVariantIds": [
         "TV0288"
@@ -9441,7 +9454,9 @@
         "SRC0242",
         "SRC0251",
         "SRC0319",
-        "SRC1172"
+        "SRC1172",
+        "SRC1178",
+        "SRC1183"
       ],
       "titleVariantIds": [
         "TV0292",
@@ -9480,7 +9495,11 @@
       ],
       "mediaIds": [
         "M027",
-        "M259"
+        "M259",
+        "M518"
+      ],
+      "timelineEventIds": [
+        "TE0062"
       ]
     },
     {
@@ -9938,7 +9957,8 @@
       "publicScope": "standalone_page",
       "sourceIds": [
         "SRC0089",
-        "SRC0250"
+        "SRC0250",
+        "SRC1189"
       ],
       "mediaIds": [
         "M203"
@@ -9982,7 +10002,8 @@
       "publicScope": "standalone_page",
       "sourceIds": [
         "SRC0089",
-        "SRC0282"
+        "SRC0282",
+        "SRC1189"
       ],
       "mediaIds": [
         "M203"
@@ -10025,7 +10046,8 @@
       "certainty": "confirmed",
       "publicScope": "standalone_page",
       "sourceIds": [
-        "SRC0249"
+        "SRC0249",
+        "SRC1188"
       ],
       "contributionIds": [
         "CON-S145-C-P009",
@@ -10049,7 +10071,8 @@
       ],
       "periods": [
         "hollywood"
-      ]
+      ],
+      "publicNote": "In February 1936 Variety reported that MGM would use the song, but it did not name the film."
     },
     {
       "id": "W-S146",
@@ -10491,7 +10514,9 @@
       "publicScope": "standalone_page",
       "sourceIds": [
         "SRC0270",
-        "SRC0306"
+        "SRC0306",
+        "SRC1190",
+        "SRC1191"
       ],
       "contributionIds": [
         "CON-S156-C-P009",
@@ -10537,7 +10562,8 @@
         "SRC0147",
         "SRC0276",
         "SRC0279",
-        "SRC0321"
+        "SRC0321",
+        "SRC1191"
       ],
       "contributionIds": [
         "CON-S157-C-P009",
@@ -10588,7 +10614,8 @@
         "SRC0241",
         "SRC0274",
         "SRC0332",
-        "SRC0783"
+        "SRC0783",
+        "SRC1191"
       ],
       "titleVariantIds": [
         "TV0238"
@@ -10639,7 +10666,8 @@
       "publicScope": "standalone_page",
       "sourceIds": [
         "SRC0268",
-        "SRC1029"
+        "SRC1029",
+        "SRC1190"
       ],
       "contributionIds": [
         "CON-S159-C-P009",
@@ -10680,7 +10708,8 @@
       "publicScope": "standalone_page",
       "sourceIds": [
         "SRC0305",
-        "SRC1069"
+        "SRC1069",
+        "SRC1191"
       ],
       "contributionIds": [
         "CON-S160-C-P009",
@@ -10719,7 +10748,8 @@
         "SRC0271",
         "SRC0277",
         "SRC0332",
-        "SRC0809"
+        "SRC0809",
+        "SRC1191"
       ],
       "titleVariantIds": [
         "TV0239"
@@ -11008,7 +11038,8 @@
         "SRC0238",
         "SRC0306",
         "SRC0373",
-        "SRC0890"
+        "SRC0890",
+        "SRC1181"
       ],
       "titleVariantIds": [
         "TV0315"
@@ -11128,7 +11159,8 @@
       "certainty": "confirmed",
       "publicScope": "standalone_page",
       "sourceIds": [
-        "SRC0269"
+        "SRC0269",
+        "SRC1190"
       ],
       "contributionIds": [
         "CON-S171-C-P009",
@@ -11152,6 +11184,9 @@
       ],
       "periods": [
         "hollywood"
+      ],
+      "relationIds": [
+        "REL0244"
       ]
     },
     {
@@ -11584,14 +11619,18 @@
       "sourceIds": [
         "SRC0310",
         "SRC0750",
-        "SRC0443"
+        "SRC0443",
+        "SRC1184",
+        "SRC1186",
+        "SRC1187"
       ],
       "contributionIds": [
         "CON-S185-C-P009",
         "CON-S185-C-P077",
         "CON-S185-L-P028",
         "CON-S185-PUB-ORG029",
-        "CON-S185-LAB-ORG142"
+        "CON-S185-LAB-ORG142",
+        "CON-S185-PUB-ORG035"
       ],
       "nameVariantIds": [
         "PNV0019"
@@ -11603,7 +11642,8 @@
       ],
       "organizationIds": [
         "ORG029",
-        "ORG142"
+        "ORG142",
+        "ORG035"
       ],
       "relationIds": [
         "REL0155"
@@ -11613,6 +11653,9 @@
       ],
       "periods": [
         "hollywood"
+      ],
+      "mediaIds": [
+        "M519"
       ]
     },
     {
@@ -11734,10 +11777,11 @@
       "year": 1936,
       "period": "hollywood",
       "certainty": "confirmed",
-      "publicNote": "The song was registered for copyright in 1936. The entry does not name a film, so its connection with Maytime is only probable.",
+      "publicNote": "The song was registered for copyright in 1936. The entry does not name a film, so its connection with Maytime is only probable. In August 1935 Motion Picture Daily reported that Kahn, Jurmann and Kaper were working on Maytime.",
       "publicScope": "standalone_page",
       "sourceIds": [
-        "SRC0240"
+        "SRC0240",
+        "SRC1181"
       ],
       "contributionIds": [
         "CON-S192-C-P009",
