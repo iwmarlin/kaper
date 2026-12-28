@@ -37,7 +37,7 @@ Sources on the card.
 
 ## What changed
 
-Seventeen songs, checked one by one against their Sources.
+Eighteen songs, checked one by one against their Sources.
 
 **Earlier**
 
@@ -45,6 +45,7 @@ Seventeen songs, checked one by one against their Sources.
 | --- | --- | --- | --- |
 | *Was macht jede Nacht so ein kleines Baby in der Bar?* | 1930 | 1927 | holograph manuscript, signed and dated Berlin 1927, read on a reproduction (`SRC0888`) |
 | *Ich hab’ heut’ grad’ Geburtstag* | 1930 | 1929 | registered 10 October 1929 (`SRC0465`) |
+| *Du lieber Geiger, spiel einen Tango für mich* | 1931 | 1930 | recorded in Berlin on 15 December 1930, Odeon Be 9297 (`SRC1171`) |
 | *Tränen in der Geige* | 1933 | 1932 | Hofmeister, November 1932, months before the film’s 1933 release |
 | *The One I Love* | 1937 | 1936 | registered unpublished 17 February 1936 (`SRC0241`) |
 | *Keep the Magic of Springtime* | 1937 | 1936 | registered as *Keep the Magic of Maytime*, 17 February 1936 |

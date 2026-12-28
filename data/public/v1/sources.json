@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1062,
+  "count": 1070,
   "records": [
     {
       "id": "SRC0001",
@@ -19225,13 +19225,14 @@
       ],
       "contributionIds": [
         "CON-O021-A-P009",
-        "CON-O021-C-P187",
         "CON-O021-PUB-ORG054"
       ],
       "nameVariantIds": [
         "PNV0021"
       ],
-      "primaryUrl": "https://stabikat.de/Record/1898666407"
+      "primaryUrl": "https://stabikat.de/Record/1898666407",
+      "researchNote": "The catalogue names Jesse Greer as the composer. The American edition of 1928 (SRC1168) names Joe Burke.",
+      "researchNoteType": "identity_assessment"
     },
     {
       "id": "SRC0515",
@@ -36352,8 +36353,15 @@
         "O020",
         "O018"
       ],
-      "researchNote": "The same page registers the separate Alberti edition of “Miss Annabelle Lee” for piano four hands, arranged by B. Kaper (1929, two copies needed), which is the first number of the series.",
-      "researchNoteType": "evidence_note"
+      "researchNote": "The same issue also registers the five transcriptions separately, all by B. Kaper and published by Alberti: “Sunshine” (p. 139), “Miss Annabelle Lee” (p. 140), “One Step to Heaven” and “Raquel” (p. 143) and “Get Out and Get Under the Moon” (p. 150).",
+      "researchNoteType": "evidence_note",
+      "contributionIds": [
+        "CON-O018-A-P009",
+        "CON-O019-A-P009",
+        "CON-O020-A-P009",
+        "CON-O021-A-P009",
+        "CON-O022-A-P009"
+      ]
     },
     {
       "id": "SRC1033",
@@ -41195,6 +41203,319 @@
       "organizationIds": [
         "ORG067"
       ]
+    },
+    {
+      "id": "SRC1168",
+      "shortCitation": "Burke and Whiting, “Raquel” (Robbins, 1928)",
+      "fullCitation": "Joe Burke, “Raquel.” Lyric by George Whiting. From Earl Carroll’s Vanities, 7th edition. New York: Robbins Music Corporation, 1928. Plate SH 487-3. Internet Archive scan, leaves n30–n31.",
+      "sourceType": "sheet_music",
+      "title": "Raquel",
+      "creator": "Joe Burke; George Whiting",
+      "repository": "Internet Archive",
+      "publication": "Robbins Music Corporation, New York",
+      "date": "1928",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "slug": "src1168-burke-whiting-raquel-robbins-1928",
+      "primaryUrl": "https://archive.org/details/ragtime-sheetmusic-burkejoe02/page/n31/mode/1up",
+      "organizationIds": [
+        "ORG067"
+      ],
+      "researchNote": "The cover and the first page name Joe Burke as composer and George Whiting as author of the words. The cover lists three songs from the revue. Another of them, “Once in a Lifetime”, is by Jesse Greer. This may explain why the German catalogues name Greer for “Raquel”. Christian Zwarg’s Odeon list (SRC1171) also credits “Raquel” to Burke and Whiting, in a Berlin recording by Richard Tauber of June 1929.",
+      "researchNoteType": "identity_assessment",
+      "accessDate": "2026-12-28",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "workIds": [
+        "W-O021"
+      ],
+      "otherWorkIds": [
+        "O021"
+      ],
+      "contributionIds": [
+        "CON-O021-C-P229"
+      ],
+      "personIds": [
+        "P229"
+      ]
+    },
+    {
+      "id": "SRC1169",
+      "shortCitation": "Hofmeister, February 1930, pp. 39, 50 — “Russian Cocktail” and “Sonny Boy”",
+      "fullCitation": "“Kaper, B. Russian cocktail. Foxtr. Transcription on celebrated Tschaikowsky melodies, f. 2 Pfte zu 4 Hdn. [1930.]” and “Sonny boy. Slow Fox, f. 2 Pfte zu 4 Hdn bearb. v. B. Kaper. [1930.]” Berlin: Alberti. Hofmeisters Musikalisch-literarischer Monatsbericht 102 (February 1930): 39, 50. Internet Archive scan.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "Hofmeisters Musikalisch-literarischer Monatsbericht: “Russian Cocktail” and “Sonny Boy”",
+      "creator": "B. Kaper (transcriptions for two pianos)",
+      "repository": "Internet Archive / Friedrich Hofmeister",
+      "publication": "Alberti, Berlin",
+      "date": "1930-02",
+      "dateRole": "catalogue_volume",
+      "dateQualifier": "confirmed",
+      "slug": "src1169-hofmeister-1930-02-russian-cocktail-sonny-boy",
+      "primaryUrl": "https://archive.org/details/Musikalisch-literarischerMonatsbericht1930/page/n38/mode/1up",
+      "organizationIds": [
+        "ORG054",
+        "ORG067"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "researchNote": "Hofmeister names Alberti as the publisher of “Russian Cocktail”. The Staatsbibliothek zu Berlin names Alrobi. Hofmeister dates “Sonny Boy” [1930], the Staatsbibliothek 1929.",
+      "researchNoteType": "evidence_note",
+      "accessDate": "2026-12-28",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "workIds": [
+        "W-O016",
+        "W-O017"
+      ],
+      "otherWorkIds": [
+        "O016",
+        "O017"
+      ],
+      "contributionIds": [
+        "CON-O016-A-P009",
+        "CON-O017-A-P009"
+      ]
+    },
+    {
+      "id": "SRC1170",
+      "shortCitation": "Hofmeister, March 1930, pp. 63, 64, 67 — “Cocktails”, nos. 8 and 9",
+      "fullCitation": "“The wedding of the painted doll. Foxtr., f. 2 Pfte zu 4 Hdn, bearb. v. B. Kaper”, “Cocktails. Jazz transcriptions for two pianos”, nos. 8 and 9, and “Kaper, B. Austrian cocktail. Foxtr. transcription on famous Strauss melodies, f. 2 Pfte zu 4 Hdn.” Berlin: Alberti-Verlag. Hofmeisters Musikalisch-literarischer Monatsbericht 102 (March 1930): 63, 64, 67. Internet Archive scan.",
+      "sourceType": "sheet_music_catalogue",
+      "title": "Hofmeisters Musikalisch-literarischer Monatsbericht: “Cocktails”",
+      "creator": "B. Kaper (transcriptions for two pianos)",
+      "repository": "Internet Archive / Friedrich Hofmeister",
+      "publication": "Alberti, Berlin",
+      "date": "1930-03",
+      "dateRole": "catalogue_volume",
+      "dateQualifier": "confirmed",
+      "slug": "src1170-hofmeister-1930-03-cocktails-nos-8-9",
+      "primaryUrl": "https://archive.org/details/Musikalisch-literarischerMonatsbericht1930/page/n63/mode/1up",
+      "organizationIds": [
+        "ORG054",
+        "ORG067"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "researchNote": "“The Wedding of the Painted Doll” is no. 8 of the series and “Austrian Cocktail” no. 9. Hofmeister names Alberti as the publisher of both. For “Austrian Cocktail” the Staatsbibliothek zu Berlin names Alrobi.",
+      "researchNoteType": "evidence_note",
+      "accessDate": "2026-12-28",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "workIds": [
+        "W-O007",
+        "W-O014",
+        "W-O015"
+      ],
+      "otherWorkIds": [
+        "O007",
+        "O014",
+        "O015"
+      ],
+      "contributionIds": [
+        "CON-O014-A-P009",
+        "CON-O015-A-P009"
+      ]
+    },
+    {
+      "id": "SRC1171",
+      "shortCitation": "Zwarg, Odeon matrix numbers, Berlin, xBe 250–Be 9999",
+      "fullCitation": "Christian Zwarg, ODEON Matrix Numbers — xBe 250–9999 (Berlin). Discography compiled for GHT Wien, 2018. Internet Archive.",
+      "title": "ODEON Matrix Numbers — xBe 250–9999 (Berlin)",
+      "slug": "src1171-zwarg-odeon-matrix-numbers-xbe-250-be-9999",
+      "primaryUrl": "https://archive.org/details/odeon-matrix-numbers-25-cm-x-be-250-9999-berlin",
+      "researchNote": "The list gives the dates of the Berlin sessions for sixteen of these songs, from “Tränen weint jede Frau so gern” (Be 8095, 19 March 1929) to “Du liebst mich nicht mehr” (Be 9947, 10 June 1932). “Du lieber Geiger” was recorded on 15 December 1930 (Be 9297). The list is not always right about the composers. It adds Kaper to “Frauen brauchen immer einen Hausfreund” and “Spiel mir ein Lied auf der Geige”. The US copyright catalogue of 1930 gives the music of the first to Rotter and Jurmann and of the second to Jurmann. Hofmeister does not name Kaper either. It also credits Kaper and Rotter with an “Adieu” sung by Trude Hesterberg on 19 March 1929 (Be 8093). No other source for that song has been found.",
+      "sourceType": "sound_recording_catalogue",
+      "creator": "Christian Zwarg",
+      "repository": "Internet Archive",
+      "publication": "Gesellschaft für Historische Tonträger, Vienna",
+      "date": "2018",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "organizationIds": [
+        "ORG067"
+      ],
+      "researchNoteType": "discographic_note",
+      "accessDate": "2026-12-28",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "workIds": [
+        "W-S008",
+        "W-S009",
+        "W-S010",
+        "W-S014",
+        "W-S017",
+        "W-S018",
+        "W-S031",
+        "W-S033",
+        "W-S034",
+        "W-S038",
+        "W-S048",
+        "W-S059",
+        "W-S060",
+        "W-S062",
+        "W-S064",
+        "W-S071"
+      ],
+      "songIds": [
+        "S008",
+        "S009",
+        "S010",
+        "S014",
+        "S017",
+        "S018",
+        "S031",
+        "S033",
+        "S034",
+        "S038",
+        "S048",
+        "S059",
+        "S060",
+        "S062",
+        "S064",
+        "S071"
+      ]
+    },
+    {
+      "id": "SRC1172",
+      "shortCitation": "Zwarg, Odeon matrix numbers, Berlin, from Be 10000",
+      "fullCitation": "Christian Zwarg, ODEON Matrix Numbers — xBe 10000–19999 (Berlin). Discography compiled for GHT Wien, 2018. Internet Archive.",
+      "title": "ODEON Matrix Numbers — xBe 10000–19999 (Berlin)",
+      "slug": "src1172-zwarg-odeon-matrix-numbers-from-be-10000",
+      "primaryUrl": "https://archive.org/details/odeon-matrix-numbers-25-cm-ab-10000-be",
+      "researchNote": "The list dates the Berlin sessions of these songs. “Tränen in der Geige” and “Schön ist das ganze Leben” were recorded on 24 August 1932, “Signorina, ich liebe dich” on 12 December 1932, Jan Kiepura’s “Ninon” and “Oh Madonna!” on 7 and 11 February 1933, and the songs of Hans Albers on 9 and 13 February 1933. “San Francisco” was recorded in January 1937.",
+      "sourceType": "sound_recording_catalogue",
+      "creator": "Christian Zwarg",
+      "repository": "Internet Archive",
+      "publication": "Gesellschaft für Historische Tonträger, Vienna",
+      "date": "2018",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "organizationIds": [
+        "ORG067"
+      ],
+      "researchNoteType": "discographic_note",
+      "accessDate": "2026-12-28",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "workIds": [
+        "W-S057",
+        "W-S058",
+        "W-S076",
+        "W-S078",
+        "W-S080",
+        "W-S081",
+        "W-S082",
+        "W-S084",
+        "W-S130"
+      ],
+      "songIds": [
+        "S057",
+        "S058",
+        "S076",
+        "S078",
+        "S080",
+        "S081",
+        "S082",
+        "S084",
+        "S130"
+      ]
+    },
+    {
+      "id": "SRC1173",
+      "shortCitation": "Małe RA, 21 May 1933 — songs and “Russian Cocktail” on Polish Radio",
+      "fullCitation": "“Stare i nowe przeboje w różnych odmianach”, 10 p.m. Małe RA: programy Polskiego Radja (Warsaw), vol. 2, no. 21 (1933), p. 6, programme of the Warsaw station for 21 May 1933. Biblioteka Jagiellońska, digital copy in the Internet Archive.",
+      "sourceType": "press_item",
+      "title": "Polish Radio programme for 21 May 1933",
+      "repository": "Internet Archive",
+      "publication": "Małe RA: programy Polskiego Radja",
+      "date": "1933-05-18",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "slug": "src1173-male-ra-21-may-1933",
+      "primaryUrl": "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS015620_1933_021/page/n5/mode/1up",
+      "organizationIds": [
+        "ORG067"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "researchNote": "The programme was given by O. Łada (voice) with M. Altenberg and W. Rybczyński (two pianos). It included Kaper’s “Russian Cocktail”, two songs from Pieśń dla ciebie, “Ninon” and “O Madonna”, and “Byłaś mi przeżyciem”, also under Kaper’s name. The original of this last song has not been identified. The date of publication is that of the issue, 18 May 1933.",
+      "researchNoteType": "evidence_note",
+      "accessDate": "2026-12-28",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "workIds": [
+        "W-O016",
+        "W-S076",
+        "W-S078"
+      ],
+      "songIds": [
+        "S076",
+        "S078"
+      ],
+      "otherWorkIds": [
+        "O016"
+      ]
+    },
+    {
+      "id": "SRC1174",
+      "shortCitation": "Małe RA, 24 August 1933 — “Raquel” on Polish Radio",
+      "fullCitation": "“Taniec jazzowy w ostatniem dziesięcioleciu”, 6.35 p.m. Małe RA: programy Polskiego Radja (Warsaw), vol. 2, no. 34 (1933), p. 11, programme of the Warsaw station for 24 August 1933. Biblioteka Jagiellońska, digital copy in the Internet Archive.",
+      "sourceType": "press_item",
+      "title": "Polish Radio programme for 24 August 1933",
+      "repository": "Internet Archive",
+      "publication": "Małe RA: programy Polskiego Radja",
+      "date": "1933-08-17",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "slug": "src1174-male-ra-24-august-1933",
+      "primaryUrl": "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS015620_1933_034/page/n10/mode/1up",
+      "organizationIds": [
+        "ORG067"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "researchNote": "The programme was given by O. Łada (voice) with M. Altenberg and W. Rybczyński (two pianos). “Raquel” is announced as an English waltz for two pianos by Br. Kaper. He was the arranger. The date of publication is that of the issue, 17 August 1933.",
+      "researchNoteType": "evidence_note",
+      "accessDate": "2026-12-28",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "workIds": [
+        "W-O021"
+      ],
+      "otherWorkIds": [
+        "O021"
+      ]
+    },
+    {
+      "id": "SRC1175",
+      "shortCitation": "“Z życia Polonii berlińskiej” — Dziennik Bydgoski",
+      "fullCitation": "“Z życia Polonii berlińskiej.” Dziennik Bydgoski (Bydgoszcz), vol. 23, no. 78, 4 April 1929, p. 5. Kujawsko-Pomorska Biblioteka Cyfrowa, digital copy in the Internet Archive.",
+      "sourceType": "press_item",
+      "title": "Z życia Polonii berlińskiej",
+      "repository": "Internet Archive",
+      "publication": "Dziennik Bydgoski",
+      "date": "1929-04-04",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "slug": "src1175-dziennik-bydgoski-1929-polonia-berlinska",
+      "primaryUrl": "https://archive.org/details/kpbc.umk.pl.publikacja29078_187941/page/n4/mode/1up",
+      "organizationIds": [
+        "ORG067"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "timelineEventIds": [
+        "TE0022"
+      ],
+      "accessDate": "2026-12-28",
+      "reliability": "high",
+      "sourceStatus": "verified"
     }
   ],
   "recordCount": null

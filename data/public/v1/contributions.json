@@ -5641,7 +5641,8 @@
       ],
       "sourceIds": [
         "SRC0227",
-        "SRC0507"
+        "SRC0507",
+        "SRC1170"
       ],
       "nameVariantIds": [
         "PNV0021"
@@ -5680,7 +5681,8 @@
         "P009"
       ],
       "sourceIds": [
-        "SRC0508"
+        "SRC0508",
+        "SRC1170"
       ],
       "nameVariantIds": [
         "PNV0023"
@@ -5702,7 +5704,8 @@
       ],
       "sourceIds": [
         "SRC0508"
-      ]
+      ],
+      "scopeNote": "The Staatsbibliothek zu Berlin names Alrobi, Hofmeister (March 1930) Alberti."
     },
     {
       "id": "CON-O016-A-P009",
@@ -5719,7 +5722,8 @@
         "P009"
       ],
       "sourceIds": [
-        "SRC0509"
+        "SRC0509",
+        "SRC1169"
       ],
       "nameVariantIds": [
         "PNV0023"
@@ -5741,7 +5745,8 @@
       ],
       "sourceIds": [
         "SRC0509"
-      ]
+      ],
+      "scopeNote": "The Staatsbibliothek zu Berlin names Alrobi, Hofmeister (February 1930) Alberti."
     },
     {
       "id": "CON-O017-A-P009",
@@ -5761,7 +5766,8 @@
       ],
       "sourceIds": [
         "SRC0227",
-        "SRC0510"
+        "SRC0510",
+        "SRC1169"
       ],
       "nameVariantIds": [
         "PNV0021"
@@ -5803,7 +5809,8 @@
       ],
       "sourceIds": [
         "SRC0227",
-        "SRC0511"
+        "SRC0511",
+        "SRC1032"
       ],
       "nameVariantIds": [
         "PNV0021"
@@ -5845,7 +5852,8 @@
       ],
       "sourceIds": [
         "SRC0227",
-        "SRC0512"
+        "SRC0512",
+        "SRC1032"
       ],
       "nameVariantIds": [
         "PNV0021"
@@ -5887,7 +5895,8 @@
       ],
       "sourceIds": [
         "SRC0227",
-        "SRC0513"
+        "SRC0513",
+        "SRC1032"
       ],
       "nameVariantIds": [
         "PNV0021"
@@ -5929,7 +5938,8 @@
       ],
       "sourceIds": [
         "SRC0227",
-        "SRC0514"
+        "SRC0514",
+        "SRC1032"
       ],
       "nameVariantIds": [
         "PNV0021"
@@ -5971,7 +5981,8 @@
       ],
       "sourceIds": [
         "SRC0227",
-        "SRC0515"
+        "SRC0515",
+        "SRC1032"
       ],
       "nameVariantIds": [
         "PNV0021"
@@ -23079,23 +23090,24 @@
       ]
     },
     {
-      "id": "CON-O021-C-P187",
+      "id": "CON-O021-C-P229",
       "role": "composer",
-      "nameAsPrinted": "Jesse Greer",
+      "nameAsPrinted": "Joe Burke",
       "evidenceContext": [
         "original_composition"
       ],
       "sortOrder": 20,
-      "certainty": "confirmed",
+      "certainty": "probable",
       "workIds": [
         "W-O021"
       ],
       "personIds": [
-        "P187"
+        "P229"
       ],
       "sourceIds": [
-        "SRC0514"
-      ]
+        "SRC1168"
+      ],
+      "scopeNote": "Named in the American edition of 1928. The German catalogues name Jesse Greer."
     },
     {
       "id": "CON-O022-C-P188",
