@@ -54,6 +54,10 @@ LEGACY_WITHDRAWN_REDIRECTS |= {
 # The police certificate of April 1920 (TE0045) was folded into the baptism
 # event in November 2026: it is evidence for that change, not an event.
 LEGACY_WITHDRAWN_REDIRECTS[("event", "TE0045")] = ("event", "TE0005")
+# "Films still shown in Germany and France" (TE0034) rested on two notices and was
+# withdrawn in December 2026. The Stuttgart one is cited in TE0059, the Vichy one
+# on the page of Tout pour l’amour.
+LEGACY_WITHDRAWN_REDIRECTS[("event", "TE0034")] = ("work", "W-F025")
 # Maxim-Film GmbH (ORG007) was withdrawn in November 2026: no source names it
 # among the producers of Ihre Majestät die Liebe, whose page replaces it.
 LEGACY_WITHDRAWN_REDIRECTS[("organization", "ORG007")] = ("work", "W-F004")

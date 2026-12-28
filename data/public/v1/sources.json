@@ -2810,7 +2810,6 @@
         "M058"
       ],
       "timelineEventIds": [
-        "TE0034",
         "TE0059"
       ],
       "titleVariantIds": [
@@ -2840,9 +2839,6 @@
       "mediaIds": [
         "M063"
       ],
-      "timelineEventIds": [
-        "TE0034"
-      ],
       "primaryUrl": "https://gallica.bnf.fr/ark:/12148/bd6t52695246j/f3",
       "identifiers": [
         {
@@ -2851,7 +2847,13 @@
         }
       ],
       "researchNote": "The article shows that Tout pour l’amour was still in circulation in June 1936.",
-      "researchNoteType": "evidence_note"
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-F025"
+      ],
+      "filmIds": [
+        "F025"
+      ]
     },
     {
       "id": "SRC0085",
@@ -18225,7 +18227,6 @@
         "TE0025",
         "TE0028",
         "TE0029",
-        "TE0034",
         "TE0035",
         "TE0036",
         "TE0037",
