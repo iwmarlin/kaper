@@ -29,7 +29,7 @@
       "label": "Media",
       "description": "Images, documents and sound",
       "href": "media.html",
-      "count": 460
+      "count": 465
     }
   ],
   "portrait": {
@@ -162,7 +162,7 @@
       "placeDisplay": "Berlin",
       "cityKey": "europe",
       "shortDescription": "Fritz Rotter brought Kaper and Walter Jurmann together in 1931, and they wrote together until 1939.",
-      "longDescription": "Fritz Rotter brought the two composers together in 1931. Each had already had successes of his own, and sound film was creating a demand for songs. Their names first appear together in the credits of Die große Attraktion, directed by Max Reichmann, but three of the film’s songs were registered under Kaper’s name alone: “Du warst mir ein Roman”, the slow fox written for Richard Tauber, “Das verliebte Orchester” and “Ich steh’ im Schnee und wart’ auf dich”. The first film with music credited throughout to both of them is Ehe mit beschränkter Haftung.",
+      "longDescription": "Fritz Rotter brought the two composers together in 1931. Each had already had successes of his own, and sound film was creating a demand for songs. Their names first appear together in the credits of Die große Attraktion, directed by Max Reichmann, but three of the film’s songs were registered under Kaper’s name alone: “Du warst mir ein Roman”, the slow fox written for Richard Tauber, “Das verliebte Orchester” and “Ich steh’ im Schnee und wart’ auf dich”. The first film with music credited throughout to both of them is Ehe mit beschränkter Haftung. Hofmeister’s register listed its songs under both names in February 1932.",
       "featured": true,
       "roles": [
         "professional_network",
@@ -179,20 +179,22 @@
         "SRC0178",
         "SRC0207",
         "SRC0373",
-        "SRC0490"
+        "SRC0490",
+        "SRC0184"
       ],
       "workIds": [
         "W-F007",
         "W-S039"
       ],
       "mediaIds": [
-        "M031",
         "M046",
+        "M528",
+        "M031",
         "M212"
       ],
       "heroMediaIds": [
         "M046",
-        "M212"
+        "M528"
       ],
       "placeIds": [
         "PL002"
@@ -201,9 +203,9 @@
         "european"
       ],
       "image": {
-        "id": "M212",
-        "assetPath": "assets/images/historical-context/tauber-das-kino-journal-1930-12-20.jpg",
-        "altText": "Clipping headed “Der neue Tauber-Film” from Das Kino-Journal, 20 December 1930."
+        "id": "M528",
+        "assetPath": "assets/images/historical-context/hofmeister-1932-02-kaper-jurmann-ehe-mbh.jpg",
+        "altText": "Printed entry headed “Kaper, B. und Walter Jurmann” with the songs of the film Ehe m. b. H., arrangements, prices and publisher."
       }
     },
     {
@@ -288,6 +290,6 @@
       "probable": 44,
       "uncertain": 0
     },
-    "sources": 1085
+    "sources": 1091
   }
 }

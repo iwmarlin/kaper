@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 460,
+  "count": 465,
   "records": [
     {
       "id": "M001",
@@ -1707,6 +1707,9 @@
       ],
       "timelineEventIds": [
         "TE0023"
+      ],
+      "heroTimelineEventIds": [
+        "TE0023"
       ]
     },
     {
@@ -2316,7 +2319,6 @@
         "SRC0366"
       ],
       "timelineEventIds": [
-        "TE0015",
         "TE0016"
       ],
       "periods": [
@@ -2429,6 +2431,12 @@
       ],
       "placeIds": [
         "PL003"
+      ],
+      "timelineEventIds": [
+        "TE0028"
+      ],
+      "heroTimelineEventIds": [
+        "TE0028"
       ]
     },
     {
@@ -3219,6 +3227,9 @@
       ],
       "sortOrder": 108,
       "timelineEventIds": [
+        "TE0051"
+      ],
+      "heroTimelineEventIds": [
         "TE0051"
       ]
     },
@@ -4216,8 +4227,8 @@
         "hollywood"
       ],
       "sortOrder": 142,
-      "timelineEventIds": [
-        "TE0043"
+      "organizationIds": [
+        "ORG001"
       ]
     },
     {
@@ -5624,11 +5635,10 @@
       ],
       "sortOrder": 195,
       "timelineEventIds": [
-        "TE0029",
-        "TE0028"
+        "TE0029"
       ],
       "heroTimelineEventIds": [
-        "TE0028"
+        "TE0029"
       ]
     },
     {
@@ -5966,9 +5976,6 @@
       "sortOrder": 207,
       "timelineEventIds": [
         "TE0029"
-      ],
-      "heroTimelineEventIds": [
-        "TE0029"
       ]
     },
     {
@@ -6109,9 +6116,6 @@
         "W-F007"
       ],
       "timelineEventIds": [
-        "TE0026"
-      ],
-      "heroTimelineEventIds": [
         "TE0026"
       ]
     },
@@ -13304,12 +13308,10 @@
         "european"
       ],
       "timelineEventIds": [
-        "TE0048",
-        "TE0015"
+        "TE0048"
       ],
       "heroTimelineEventIds": [
-        "TE0048",
-        "TE0015"
+        "TE0048"
       ]
     },
     {
@@ -13403,6 +13405,9 @@
       ],
       "timelineEventIds": [
         "TE0030"
+      ],
+      "heroTimelineEventIds": [
+        "TE0030"
       ]
     },
     {
@@ -13417,9 +13422,9 @@
       "galleryStatus": "selected",
       "period": "european",
       "sortOrder": 472,
-      "description": "Kiepura, the star of Ein Lied für Dich and Tout pour l’amour, went on singing the songs of Kaper and Jurmann in Europe after the composers had left for America.",
+      "description": "Jan Kiepura, the star of Tout pour l’amour, singing from a balcony on Plac Piłsudskiego, Warsaw, 1936, photographed by Henryk Poddębski.",
       "altText": "Black-and-white photograph of Jan Kiepura singing from a decorated balcony above a large open-air crowd, with long banners hanging from the colonnade.",
-      "publicCaption": "Jan Kiepura singing from a balcony on Plac Piłsudskiego, Warsaw, 1936, photographed by Henryk Poddębski.",
+      "publicCaption": "Jan Kiepura, the star of Tout pour l’amour, singing from a balcony on Plac Piłsudskiego, Warsaw, 1936, photographed by Henryk Poddębski.",
       "publicCreditLine": "Henryk Poddębski; Biblioteka Narodowa / Polona; via Wikimedia Commons.",
       "rightsStatus": "public_domain",
       "rightsNote": "Public domain. Henryk Poddębski died in 1945, so the Polish term of life and seventy years ran out at the end of 2015. In the United States the photograph is free either way. If it was published in Poland without a reservation of copyright, it was never protected there and the URAA restored nothing. If it stayed unpublished, its term of life and seventy years ran out with the Polish one. The copy shown here is reduced to 2000 px.",
@@ -14801,13 +14806,7 @@
       "periods": [
         "hollywood"
       ],
-      "sortOrder": 521,
-      "timelineEventIds": [
-        "TE0043"
-      ],
-      "heroTimelineEventIds": [
-        "TE0043"
-      ]
+      "sortOrder": 521
     },
     {
       "id": "M522",
@@ -14879,9 +14878,186 @@
       "sortOrder": 523,
       "timelineEventIds": [
         "TE0053"
+      ]
+    },
+    {
+      "id": "M524",
+      "title": "The Washington Times, 23 November 1934 — “Vienna’s favorite composers”",
+      "mediaType": "image",
+      "storageType": "local",
+      "period": "european",
+      "description": "The Washington Times, 23 November 1934, reports that Walter Jurmann and Kaper, “a couple of Vienna’s favorite composers”, have arrived to write songs for MGM.",
+      "assetPath": "assets/images/historical-context/washington-times-1934-11-23-vienna-composers.jpg",
+      "assetPaths": [
+        "assets/images/historical-context/washington-times-1934-11-23-vienna-composers.jpg"
+      ],
+      "assetCount": 1,
+      "altText": "Newspaper item that calls Walter Jurmann and Bronislav Kaper “a couple of Vienna’s favorite composers” who have arrived to write for MGM.",
+      "rightsStatus": "public_domain",
+      "rightsNote": "Public domain in the United States. The University of Pennsylvania inventory of periodical renewals records no renewal of the copyright in any issue of The Washington Times.",
+      "slug": "washington-times-november-1934-vienna-composers-m524",
+      "publicCaption": "The Washington Times, 23 November 1934, reports that Walter Jurmann and Kaper, “a couple of Vienna’s favorite composers”, have arrived to write songs for MGM.",
+      "publicCreditLine": "The Washington Times, 23 November 1934; Library of Congress, Chronicling America.",
+      "category": "press clipping",
+      "galleryStatus": "eligible",
+      "sourceIds": [
+        "SRC1192"
+      ],
+      "periods": [
+        "european"
+      ],
+      "sortOrder": 524,
+      "organizationIds": [
+        "ORG001"
+      ],
+      "timelineEventIds": [
+        "TE0053"
       ],
       "heroTimelineEventIds": [
         "TE0053"
+      ]
+    },
+    {
+      "id": "M525",
+      "title": "Variety, 26 July 1939 — Gus Kahn and Kaper on Guns and Fiddles",
+      "mediaType": "image",
+      "storageType": "local",
+      "period": "hollywood",
+      "description": "Variety, 26 July 1939, p. 47, reports that Gus Kahn and Kaper are writing songs for Guns and Fiddles, an MGM film planned for Miliza Korjus.",
+      "assetPath": "assets/images/historical-context/variety-1939-07-26-kahn-kaper-guns-and-fiddles.jpg",
+      "assetPaths": [
+        "assets/images/historical-context/variety-1939-07-26-kahn-kaper-guns-and-fiddles.jpg"
+      ],
+      "assetCount": 1,
+      "altText": "Trade-paper note that Gus Kahn and Bronislaw Kaper are writing songs for Guns and Fiddles, with Miliza Korjus, at Metro.",
+      "rightsStatus": "public_domain",
+      "rightsNote": "Public domain in the United States. The University of Pennsylvania inventory of periodical renewals records no renewal of the copyright in any issue of the weekly Variety.",
+      "slug": "variety-july-1939-guns-and-fiddles-m525",
+      "publicCaption": "Variety, 26 July 1939, p. 47, reports that Gus Kahn and Kaper are writing songs for Guns and Fiddles, an MGM film planned for Miliza Korjus.",
+      "publicCreditLine": "Variety, 26 July 1939, p. 47; from the Internet Archive.",
+      "category": "press clipping",
+      "galleryStatus": "eligible",
+      "sourceIds": [
+        "SRC1193"
+      ],
+      "periods": [
+        "hollywood"
+      ],
+      "sortOrder": 525,
+      "organizationIds": [
+        "ORG001"
+      ],
+      "timelineEventIds": [
+        "TE0043"
+      ],
+      "heroTimelineEventIds": [
+        "TE0043"
+      ]
+    },
+    {
+      "id": "M526",
+      "title": "Gloria-Palast, Berlin — auditorium, 1929",
+      "mediaType": "image",
+      "storageType": "local",
+      "period": "european",
+      "description": "The auditorium of the Gloria-Palast in Berlin, an Ufa cinema, in Deutsche Bauzeitung, September 1929. Ein Lied für Dich had its premiere here in April 1933.",
+      "assetPath": "assets/images/historical-context/gloria-palast-berlin-deutsche-bauzeitung-1929.jpg",
+      "assetPaths": [
+        "assets/images/historical-context/gloria-palast-berlin-deutsche-bauzeitung-1929.jpg"
+      ],
+      "assetCount": 1,
+      "altText": "Auditorium of the Gloria-Palast cinema in Berlin, with rows of seats facing a curtained screen.",
+      "rightsStatus": "public_domain",
+      "rightsNote": "Public domain. The photograph was published in 1929 without a photographer’s name. The German term of seventy years from publication for an anonymous work and the United States term of ninety-five years have both expired.",
+      "slug": "gloria-palast-berlin-1929-m526",
+      "publicCaption": "The auditorium of the Gloria-Palast in Berlin, an Ufa cinema, in Deutsche Bauzeitung, September 1929. Ein Lied für Dich had its premiere here in April 1933.",
+      "publicCreditLine": "Deutsche Bauzeitung, 14 September 1929, p. 637, fig. 12; from the Internet Archive.",
+      "category": "place / context image",
+      "galleryStatus": "eligible",
+      "sourceIds": [
+        "SRC1194"
+      ],
+      "periods": [
+        "european"
+      ],
+      "sortOrder": 526,
+      "timelineEventIds": [
+        "TE0059"
+      ],
+      "heroTimelineEventIds": [
+        "TE0059"
+      ]
+    },
+    {
+      "id": "M527",
+      "title": "Hochschule für Musik, Berlin-Charlottenburg — photograph, 1903",
+      "mediaType": "image",
+      "storageType": "local",
+      "period": "european",
+      "description": "The Hochschule für Musik in Berlin-Charlottenburg, in Berliner Architekturwelt, 1903. Kaper came to Berlin meaning to enrol here.",
+      "assetPath": "assets/images/historical-context/hochschule-fuer-musik-berlin-1903.jpg",
+      "assetPaths": [
+        "assets/images/historical-context/hochschule-fuer-musik-berlin-1903.jpg"
+      ],
+      "assetCount": 1,
+      "altText": "Domed building of the Hochschule für Musik in Charlottenburg, seen from the street corner.",
+      "rightsStatus": "public_domain",
+      "rightsNote": "Public domain. The photograph was published in 1903 without a photographer’s name. The German term of seventy years from publication for an anonymous work and the United States term of ninety-five years have both expired.",
+      "slug": "hochschule-fuer-musik-berlin-1903-m527",
+      "publicCaption": "The Hochschule für Musik in Berlin-Charlottenburg, in Berliner Architekturwelt, 1903. Kaper came to Berlin meaning to enrol here.",
+      "publicCreditLine": "Berliner Architekturwelt, vol. 5, 1903, p. 373, fig. 580; from the Internet Archive.",
+      "category": "place / context image",
+      "galleryStatus": "eligible",
+      "sourceIds": [
+        "SRC1195"
+      ],
+      "periods": [
+        "european"
+      ],
+      "sortOrder": 527,
+      "timelineEventIds": [
+        "TE0015"
+      ],
+      "heroTimelineEventIds": [
+        "TE0015"
+      ]
+    },
+    {
+      "id": "M528",
+      "title": "Kaper and Walter Jurmann — Hofmeister’s register, February 1932",
+      "mediaType": "image",
+      "storageType": "local",
+      "period": "european",
+      "description": "The songs from Ehe mit beschränkter Haftung in Hofmeister’s register for February 1932, listed under Kaper and Walter Jurmann.",
+      "assetPath": "assets/images/historical-context/hofmeister-1932-02-kaper-jurmann-ehe-mbh.jpg",
+      "assetPaths": [
+        "assets/images/historical-context/hofmeister-1932-02-kaper-jurmann-ehe-mbh.jpg"
+      ],
+      "assetCount": 1,
+      "altText": "Printed entry headed “Kaper, B. und Walter Jurmann” with the songs of the film Ehe m. b. H., arrangements, prices and publisher.",
+      "rightsStatus": "public_domain",
+      "rightsNote": "Public domain. The entry lists only names, titles, arrangements, prices and a publisher, and such facts are not protected by copyright.",
+      "slug": "hofmeister-february-1932-kaper-jurmann-m528",
+      "publicCaption": "The songs from Ehe mit beschränkter Haftung in Hofmeister’s register for February 1932, listed under Kaper and Walter Jurmann.",
+      "publicCreditLine": "Hofmeisters Musikalisch-literarischer Monatsbericht, February 1932, p. 38; from the Internet Archive.",
+      "category": "archival document",
+      "galleryStatus": "eligible",
+      "sourceIds": [
+        "SRC0184"
+      ],
+      "workIds": [
+        "W-S033",
+        "W-S034"
+      ],
+      "periods": [
+        "european"
+      ],
+      "sortOrder": 528,
+      "timelineEventIds": [
+        "TE0026"
+      ],
+      "heroTimelineEventIds": [
+        "TE0026"
       ]
     }
   ],
