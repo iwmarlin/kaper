@@ -42,7 +42,6 @@
         "SRC0110"
       ],
       "mediaIds": [
-        "M030",
         "M087"
       ],
       "heroMediaIds": [
@@ -93,7 +92,6 @@
         "SRC0110"
       ],
       "mediaIds": [
-        "M030",
         "M084",
         "M464"
       ],
@@ -143,7 +141,6 @@
         "SRC0490"
       ],
       "mediaIds": [
-        "M030",
         "M048"
       ],
       "heroMediaIds": [
@@ -294,7 +291,6 @@
         "SRC0490"
       ],
       "mediaIds": [
-        "M030",
         "M070",
         "M096"
       ],
@@ -662,14 +658,11 @@
         "SRC0494"
       ],
       "mediaIds": [
-        "M030",
-        "M068",
         "M079",
-        "M451"
+        "M468"
       ],
       "heroMediaIds": [
-        "M068",
-        "M451"
+        "M468"
       ],
       "placeIds": [
         "PL001",
@@ -724,7 +717,6 @@
         "SRC0494"
       ],
       "mediaIds": [
-        "M031",
         "M044",
         "M079"
       ],
@@ -773,7 +765,6 @@
         "SRC0313"
       ],
       "mediaIds": [
-        "M031",
         "M060",
         "M061"
       ],
@@ -949,11 +940,12 @@
       "mediaIds": [
         "M031",
         "M053",
-        "M137"
+        "M137",
+        "M522"
       ],
       "heroMediaIds": [
         "M053",
-        "M137"
+        "M522"
       ],
       "placeIds": [
         "PL002"
@@ -1054,12 +1046,10 @@
         "W-O011"
       ],
       "mediaIds": [
-        "M031",
         "M138",
         "M057"
       ],
       "heroMediaIds": [
-        "M057",
         "M138"
       ],
       "placeIds": [
@@ -1106,7 +1096,8 @@
       ],
       "mediaIds": [
         "M031",
-        "M062"
+        "M062",
+        "M451"
       ],
       "heroMediaIds": [
         "M062"
@@ -1168,7 +1159,6 @@
       ],
       "mediaIds": [
         "M016",
-        "M031",
         "M036",
         "M037"
       ],
@@ -1230,11 +1220,11 @@
       "mediaIds": [
         "M031",
         "M046",
-        "M229"
+        "M212"
       ],
       "heroMediaIds": [
         "M046",
-        "M229"
+        "M212"
       ],
       "placeIds": [
         "PL002"
@@ -1346,11 +1336,10 @@
       ],
       "mediaIds": [
         "M023",
-        "M031",
-        "M082"
+        "M195"
       ],
       "heroMediaIds": [
-        "M082"
+        "M195"
       ],
       "placeIds": [
         "PL002",
@@ -1424,15 +1413,14 @@
         "W-S105"
       ],
       "mediaIds": [
-        "M031",
         "M032",
         "M054",
-        "M111",
-        "M195"
+        "M195",
+        "M207"
       ],
       "heroMediaIds": [
         "M054",
-        "M195"
+        "M207"
       ],
       "placeIds": [
         "PL003",
@@ -1478,14 +1466,11 @@
         "SRC0442"
       ],
       "mediaIds": [
-        "M031",
-        "M032",
         "M059",
         "M471"
       ],
       "heroMediaIds": [
-        "M059",
-        "M471"
+        "M059"
       ],
       "placeIds": [
         "PL003",
@@ -1643,7 +1628,6 @@
         "W-F025"
       ],
       "mediaIds": [
-        "M031",
         "M063",
         "M472"
       ],
@@ -1701,11 +1685,12 @@
         "M033",
         "M034",
         "M121",
-        "M275"
+        "M275",
+        "M228"
       ],
       "heroMediaIds": [
         "M121",
-        "M275"
+        "M228"
       ],
       "placeIds": [
         "PL004",
@@ -2138,10 +2123,10 @@
         "hollywood"
       ],
       "heroMediaIds": [
-        "M152"
+        "M520"
       ],
       "mediaIds": [
-        "M152"
+        "M520"
       ]
     },
     {
@@ -2166,7 +2151,7 @@
       "placeDisplay": "Hollywood/Los Angeles",
       "cityKey": "hollywood",
       "shortDescription": "Kaper remained at MGM after the partnership with Jurmann ended.",
-      "longDescription": "Working on his own, Kaper moved from writing songs to composing film scores. By his own account this happened gradually.",
+      "longDescription": "Working on his own, Kaper moved from writing songs to composing film scores. By his own account this happened gradually. “My Heart Is a Gypsy”, for Balalaika, was registered on 25 February 1939 as his music alone, although two later catalogues name Jurmann as well.",
       "featured": true,
       "roles": [
         "career_milestone",
@@ -2176,7 +2161,10 @@
         "P009"
       ],
       "sourceIds": [
-        "SRC0864"
+        "SRC0864",
+        "SRC0281",
+        "SRC0306",
+        "SRC0373"
       ],
       "placeIds": [
         "PL004",
@@ -2191,10 +2179,14 @@
         "hollywood"
       ],
       "heroMediaIds": [
-        "M142"
+        "M521"
       ],
       "mediaIds": [
-        "M142"
+        "M142",
+        "M521"
+      ],
+      "workIds": [
+        "W-S175"
       ]
     },
     {
@@ -2403,7 +2395,6 @@
         "W-S004"
       ],
       "mediaIds": [
-        "M031",
         "M043",
         "M468"
       ],
@@ -2461,7 +2452,6 @@
       ],
       "mediaIds": [
         "M016",
-        "M031",
         "M036"
       ],
       "heroMediaIds": [
@@ -2691,7 +2681,7 @@
       "placeDisplay": "Hollywood/Los Angeles",
       "cityKey": "hollywood",
       "shortDescription": "American publicity presented Kaper and Jurmann as “Viennese composers”, although Kaper came from Warsaw by way of Berlin and Paris.",
-      "longDescription": "Soon after they arrived, American newspapers and MGM’s publicity were calling Kaper and Jurmann “Viennese composers”. This fitted Escapade, their first MGM film, which was a remake of the Viennese film Maskerade. Jurmann really was from Vienna, but Kaper had trained in Warsaw and made his career in Berlin. The description stuck, and in December 1936 even the Viennese paper Telegraf wrote of “die Wiener Komponisten Kaper und Jurmann”.",
+      "longDescription": "Soon after they arrived, American newspapers and MGM’s publicity were calling Kaper and Jurmann “Viennese composers”. This fitted Escapade, their first MGM film, which was a remake of the Viennese film Maskerade. Jurmann really was from Vienna, but Kaper had trained in Warsaw and made his career in Berlin. The description stuck. Motion Picture Daily still used it in December 1935, and in December 1936 even the Viennese paper Telegraf wrote of “die Wiener Komponisten Kaper und Jurmann”.",
       "featured": true,
       "roles": [
         "reception_publicity",
@@ -2706,7 +2696,8 @@
         "SRC0491",
         "SRC0494",
         "SRC0550",
-        "SRC0859"
+        "SRC0859",
+        "SRC1182"
       ],
       "workIds": [
         "W-F033",
@@ -2714,11 +2705,10 @@
       ],
       "mediaIds": [
         "M034",
-        "M051",
-        "M228"
+        "M523"
       ],
       "heroMediaIds": [
-        "M228"
+        "M523"
       ],
       "placeIds": [
         "PL004",
@@ -2904,8 +2894,8 @@
         "career",
         "europe"
       ],
-      "shortDescription": "An amendment tied the definition of a “German film” to the citizenship and descent of everyone working on it, closing the German market to Kaper and Jurmann.",
-      "longDescription": "Exclusion was written into law in two steps. The implementing ordinance of 1 July 1932 required that 75 per cent of a film production’s personnel be German, which already put foreign composers at a disadvantage. The amendment of 28 June 1933 defined a “German film” by the German citizenship and descent of all those involved in the production. Kaper and Jurmann, Jewish citizens of Poland and Austria, met neither condition, and the German market was closed to them.",
+      "shortDescription": "An ordinance tied the definition of a “German film” to the citizenship and descent of everyone working on it, closing the German market to Kaper and Jurmann.",
+      "longDescription": "Exclusion was written into law in two steps. The implementing ordinance of 1 July 1932 required that 75 per cent of a film production’s personnel be German, which already put foreign composers at a disadvantage. A law of 23 June 1933 extended the rules on foreign films until 1936 and left the ordinances under them to the Ministry of Propaganda. The ordinance of 28 June 1933 defined a “German film” by the German citizenship and descent of all those involved in the production. Kaper and Jurmann, Jewish citizens of Poland and Austria, met neither condition, and the German market was closed to them.",
       "featured": false,
       "roles": [
         "industry_context",
@@ -2917,7 +2907,8 @@
       ],
       "sourceIds": [
         "SRC0491",
-        "SRC0946"
+        "SRC0946",
+        "SRC1007"
       ],
       "periods": [
         "european"
@@ -2967,7 +2958,6 @@
         "SRC0904"
       ],
       "mediaIds": [
-        "M031",
         "M088",
         "M090",
         "M276",
@@ -2984,7 +2974,7 @@
         "european"
       ],
       "heroMediaIds": [
-        "M276"
+        "M457"
       ],
       "placeDisplay": "Berlin"
     },
@@ -3036,12 +3026,10 @@
       "mediaIds": [
         "M130",
         "M105",
-        "M058",
-        "M188"
+        "M058"
       ],
       "heroMediaIds": [
-        "M130",
-        "M188"
+        "M130"
       ],
       "organizationIds": [
         "ORG011"

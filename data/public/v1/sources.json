@@ -3517,6 +3517,9 @@
       ],
       "timelineEventIds": [
         "TE0021"
+      ],
+      "mediaIds": [
+        "M522"
       ]
     },
     {
@@ -11037,6 +11040,9 @@
       ],
       "timelineEventIds": [
         "TE0042"
+      ],
+      "mediaIds": [
+        "M520"
       ]
     },
     {
@@ -11092,6 +11098,12 @@
           "scheme": "usco_registration",
           "value": "E unp. 188960"
         }
+      ],
+      "mediaIds": [
+        "M521"
+      ],
+      "timelineEventIds": [
+        "TE0043"
       ]
     },
     {
@@ -12336,7 +12348,10 @@
         "TV0324"
       ],
       "researchNote": "For “À Paris tiguidiguidi” and “Pourvu qu’on ait vingt ans” the online entries repeat the attributions in Sieghardt’s opus list in Buxbaum (SRC0373).",
-      "researchNoteType": "verification_note"
+      "researchNoteType": "verification_note",
+      "timelineEventIds": [
+        "TE0043"
+      ]
     },
     {
       "id": "SRC0307",
@@ -14283,7 +14298,8 @@
       ],
       "timelineEventIds": [
         "TE0026",
-        "TE0042"
+        "TE0042",
+        "TE0043"
       ],
       "filmIds": [
         "F004",
@@ -35500,7 +35516,10 @@
       ],
       "primaryUrl": "https://commons.wikimedia.org/wiki/File:Deutsches_Reichsgesetzblatt_33T1_069_0393.jpg",
       "researchNote": "The law of 23 June 1933 extended the 1930 law on the showing of foreign films to 30 June 1936 and empowered the Reich Minister for Popular Enlightenment and Propaganda to issue ordinances under it. The ordinance of 28 June 1933, which defined a “German film” by citizenship and descent, was issued under this law but was not printed in the Reichsgesetzblatt.",
-      "researchNoteType": "evidence_note"
+      "researchNoteType": "evidence_note",
+      "timelineEventIds": [
+        "TE0057"
+      ]
     },
     {
       "id": "SRC1008",
@@ -41713,7 +41732,11 @@
         "ORG001"
       ],
       "timelineEventIds": [
-        "TE0037"
+        "TE0037",
+        "TE0053"
+      ],
+      "mediaIds": [
+        "M523"
       ]
     },
     {
