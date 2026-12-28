@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1060,
+  "count": 1062,
   "records": [
     {
       "id": "SRC0001",
@@ -40315,6 +40315,9 @@
         "CON-S252-C-P077",
         "CON-S252-L-P227",
         "CON-S252-LAB-ORG150"
+      ],
+      "nameVariantIds": [
+        "PNV0096"
       ]
     },
     {
@@ -41111,6 +41114,64 @@
       ],
       "researchNote": "The print is undated. It announces that Aston records only for Syrena-Electro.",
       "researchNoteType": "evidence_note"
+    },
+    {
+      "id": "SRC1166",
+      "shortCitation": "Narodowe Archiwum Cyfrowe, Aleksander Sienkiewicz (1938), ref. 3/1/0/11/6910/1",
+      "fullCitation": "“Aleksander Sienkiewicz. Fotografia sytuacyjna.” Photograph, 1938. Narodowe Archiwum Cyfrowe, Koncern Ilustrowany Kurier Codzienny — Archiwum Ilustracji, object 3/1/0/11/6910/1.",
+      "sourceType": "archival_photograph",
+      "title": "Aleksander Sienkiewicz — photograph, 1938",
+      "creator": "Photographer unidentified",
+      "repository": "Narodowe Archiwum Cyfrowe",
+      "publication": "Zbiory NAC on-line",
+      "date": "1938",
+      "dateRole": "creation",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-28",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1166-nac-aleksander-sienkiewicz-1938",
+      "organizationIds": [
+        "ORG070"
+      ],
+      "mediaIds": [
+        "M515"
+      ],
+      "primaryUrl": "https://audiovis.nac.gov.pl/haslo/226:90/",
+      "personIds": [
+        "P224"
+      ],
+      "researchNote": "The photograph is inscribed in Polish “Najserdeczniejsze życzenia noworoczne dla Redakcji I.K.C. przesyła Al. Sienkiewicz” (warmest New Year wishes to the editors of the I.K.C.) and dated from Berlin, 21 December.",
+      "researchNoteType": "evidence_note"
+    },
+    {
+      "id": "SRC1167",
+      "shortCitation": "ASCAP, List of Members (1 January 1936), p. M-1 — “Machnicki, Jerzy”",
+      "fullCitation": "American Society of Composers, Authors and Publishers. List of Members of the American Society of Composers, Authors and Publishers and Similar Foreign Societies as of January 1st, 1936. [New York]: ASCAP, 1936, p. M-1, entry “Machnicki, Jerzy (x)”. Internet Archive.",
+      "sourceType": "book",
+      "title": "List of Members of the American Society of Composers, Authors and Publishers and Similar Foreign Societies",
+      "creator": "American Society of Composers, Authors and Publishers",
+      "repository": "Internet Archive",
+      "publication": "ASCAP",
+      "date": "1936",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-28",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1167-ascap-list-of-members-1936-machnicki",
+      "primaryUrl": "https://archive.org/details/listofmembersoft001828mbp/page/n312/mode/1up",
+      "personIds": [
+        "P227"
+      ],
+      "researchNote": "The entry reads “Machnicki, Jerzy (x)”, author, ZAIKS. The key to the list explains “(x)” as a pseudonym. It is the only Machnicki in the list, which does not give the real name.",
+      "researchNoteType": "identity_assessment",
+      "nameVariantIds": [
+        "PNV0095"
+      ],
+      "organizationIds": [
+        "ORG067"
+      ]
     }
   ],
   "recordCount": null

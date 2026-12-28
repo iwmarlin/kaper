@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 87,
+  "count": 89,
   "records": [
     {
       "id": "PNV0001",
@@ -2054,6 +2054,38 @@
       "sourceIds": [
         "SRC1139",
         "SRC1163"
+      ]
+    },
+    {
+      "id": "PNV0095",
+      "variantName": "Jerzy Machnicki",
+      "variantType": "pseudonym",
+      "identityScope": "single_person",
+      "evidenceContext": "other",
+      "attestedWording": "Machnicki, Jerzy (x)",
+      "certainty": "probable",
+      "publicNote": "The Biblioteka Narodowa gives only the surname for the disc of “Nataszka”. A list of authors from January 1936 has only one Machnicki. It gives the first name Jerzy and membership of ZAiKS, and marks the name as a pseudonym. This is probably the author of these songs. The real name is not known.",
+      "personIds": [
+        "P227"
+      ],
+      "sourceIds": [
+        "SRC1167"
+      ]
+    },
+    {
+      "id": "PNV0096",
+      "variantName": "M. Machnicki",
+      "variantType": "initials",
+      "identityScope": "single_person",
+      "evidenceContext": "other",
+      "attestedWording": "M. Machnicki",
+      "certainty": "probable",
+      "publicNote": "Form used by the Katalog Polskich Płyt Gramofonowych. No other source explains the initial.",
+      "personIds": [
+        "P227"
+      ],
+      "sourceIds": [
+        "SRC1142"
       ]
     }
   ]

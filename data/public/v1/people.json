@@ -10138,6 +10138,9 @@
       ],
       "nameVariantIds": [
         "PNV0091"
+      ],
+      "sourceIds": [
+        "SRC1166"
       ]
     },
     {
@@ -10216,9 +10219,9 @@
     },
     {
       "id": "P227",
-      "displayName": "M. Machnicki",
-      "sortName": "Machnicki, M.",
-      "slug": "m-machnicki",
+      "displayName": "Jerzy Machnicki",
+      "sortName": "Machnicki, Jerzy",
+      "slug": "jerzy-machnicki",
       "primaryRole": "lyricist",
       "roles": [
         "lyricist"
@@ -10233,8 +10236,15 @@
         "W-S251",
         "W-S252"
       ],
-      "authorizedName": "Machnicki, M.",
-      "authorizedNameSource": "local heading"
+      "authorizedName": "Machnicki, Jerzy",
+      "authorizedNameSource": "local heading",
+      "sourceIds": [
+        "SRC1167"
+      ],
+      "nameVariantIds": [
+        "PNV0095",
+        "PNV0096"
+      ]
     },
     {
       "id": "P228",
