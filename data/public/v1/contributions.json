@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1469,
+  "count": 1470,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -28119,6 +28119,26 @@
         "SRC1143"
       ],
       "scopeNote": "Sings the song on Syrena-Electro 8315."
+    },
+    {
+      "id": "CON-S185-PUB-ORG035",
+      "role": "publisher",
+      "nameAsPrinted": "Robbins Music Corporation",
+      "evidenceContext": [
+        "newspaper_or_periodical"
+      ],
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S185"
+      ],
+      "organizationIds": [
+        "ORG035"
+      ],
+      "sourceIds": [
+        "SRC1184",
+        "SRC1187"
+      ],
+      "scopeNote": "Published the song in the United States."
     }
   ]
 }

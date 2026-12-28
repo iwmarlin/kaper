@@ -22,7 +22,7 @@
     },
     "overrides": {
       "file": "public_export_overrides.json",
-      "sha256": "288e4a78e315c75cbc3367a88a30003edf923d03799f15d04345ed91e9d66f1f",
+      "sha256": "7ccdce4e944e15c0679f2623ed7e0152a00a7dee3a0806e92fdc431a57a690a5",
       "appliedCount": 1177,
       "additionCount": 348,
       "linkAdditionCount": 729,
@@ -53,44 +53,44 @@
   "counts": {
     "People": 197,
     "Organizations": 241,
-    "Sources": 1072,
-    "Media": 455,
+    "Sources": 1085,
+    "Media": 456,
     "Works": 322,
     "Films": 55,
     "Songs": 237,
     "Other Works": 30,
     "Title Variants": 70,
-    "Work Relations": 229,
+    "Work Relations": 230,
     "Timeline Events": 56,
     "Places": 45,
-    "Contributions": 1469,
+    "Contributions": 1470,
     "Person Name Variants": 89
   },
   "files": [
     {
       "file": "build-report.json",
       "bytes": 114687,
-      "sha256": "64efd92e54bf6939c0b6d9ed405d11920cfbfd48dc72d9cb73c19eab4677950e"
+      "sha256": "876d01dc729e9ccd463e9a5dd057f2e26c1ea1c24c9d4da5b34387fa246713da"
     },
     {
       "file": "contributions.json",
-      "bytes": 586206,
-      "sha256": "d9cd65024c0a8eeff33e3826831d921ab4fe78ed9db3dd09cef48284c3af71db"
+      "bytes": 586662,
+      "sha256": "1ef1c7bc5ba44ab5205ba7ac5984d7b1ff0151c34c52894ff81c6e0652f9bc20"
     },
     {
       "file": "films.json",
-      "bytes": 38712,
-      "sha256": "c32ddb96a5c809c08d92afe6abf603856c311895d16b2a16a139569de0935351"
+      "bytes": 38826,
+      "sha256": "4cb31dff3dbbb3296936f8261550d20b07673a2f92de2a841223318a68460adc"
     },
     {
       "file": "media.json",
-      "bytes": 768758,
-      "sha256": "d7a8eec71b287a91787c8a20a922e06bc2446973b6ec37230a9e5651debf51fb"
+      "bytes": 770417,
+      "sha256": "25e92658b1c6ae5ed3a334a9000bb19769640a988d228305104865a96982a048"
     },
     {
       "file": "organizations.json",
-      "bytes": 204940,
-      "sha256": "4b2af4cf34b120c79020388246026a7b948476e56a9e0ace72f0f405f1594c9a"
+      "bytes": 205578,
+      "sha256": "b377d522315d6fdbf1907b0bfc3554be641f65812b64ccfdda7961edfa22b097"
     },
     {
       "file": "other-works.json",
@@ -99,8 +99,8 @@
     },
     {
       "file": "people.json",
-      "bytes": 239736,
-      "sha256": "3e8054a025fd69ebb27413a1116f72296d1afa654ac16cd25c8f9c0a87c65003"
+      "bytes": 239945,
+      "sha256": "c7c59678748517d023764ce8c640b55be866622e8b41e7844697dabfa3f3b61e"
     },
     {
       "file": "person-name-variants.json",
@@ -114,33 +114,33 @@
     },
     {
       "file": "songs.json",
-      "bytes": 170776,
-      "sha256": "6b18a7290ebd17eb8e26d050030030b6417a7f413fab9460b0edb9b7040bd4bf"
+      "bytes": 171293,
+      "sha256": "3dc788a9206d449af7156fcd9d71ecb0da3dd6f0ad423ed2565511a17c399173"
     },
     {
       "file": "sources.json",
-      "bytes": 1663443,
-      "sha256": "20af4258d65da5ebcf64d0286ce1cd2bf436024e23f586fc91a282f6950a4ecb"
+      "bytes": 1681282,
+      "sha256": "b93f25b8d01a9aad0f6132fcf0495a920939d3decbdf8376599243a80944bdf2"
     },
     {
       "file": "timeline-events.json",
-      "bytes": 99918,
-      "sha256": "ab01ebab9e81ed0afb2083bb72d168030fce2bb153eb745cd5f782efad7117b7"
+      "bytes": 100254,
+      "sha256": "0509c723881ef3d0bfc285af009f824f4cf70a368b939f6c77fbe78481e94a8d"
     },
     {
       "file": "title-variants.json",
-      "bytes": 34618,
-      "sha256": "847343563ac5c3cd2d6a3ab5fdb8a676adbf64c4a7991204ccd2f1e9d5aa98e9"
+      "bytes": 34672,
+      "sha256": "e03942e819e9083eb927d7fa79d5f89ee9aa168659fbdf608d34aafeb5ceb9f7"
     },
     {
       "file": "work-relations.json",
-      "bytes": 107017,
-      "sha256": "c21e02c4f421258ccf456f0d641331c9e1b3a1506c7a01954a3ca098394133ed"
+      "bytes": 107917,
+      "sha256": "c455415047dd4e470599c2487eed08088b21a1bf7b318be941e4decf2d9f2cf1"
     },
     {
       "file": "works.json",
-      "bytes": 323551,
-      "sha256": "87143116168821d3b6224f3a2951a3f0312a808581e980a10ea2e1511cdbeabd"
+      "bytes": 324460,
+      "sha256": "0c6e91640f49770caa44e8c49d3460811bbc2451cff5e3d2495bf42c470dc2e6"
     }
   ]
 }

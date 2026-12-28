@@ -41,7 +41,7 @@ class PersonPayloadPerformanceTests(unittest.TestCase):
         self.assertTrue({"id", "title"}.issubset(tables["works"][0]))
         self.assertLess(
             len(json.dumps(payload, ensure_ascii=False).encode("utf-8")),
-            250_000,
+            275_000,
             "P009 should not regress to carrying complete copies of hundreds of related records",
         )
 

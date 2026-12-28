@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 229,
+  "count": 230,
   "records": [
     {
       "id": "REL0001",
@@ -1766,7 +1766,8 @@
         "W-F041"
       ],
       "sourceIds": [
-        "SRC0089"
+        "SRC0089",
+        "SRC1189"
       ]
     },
     {
@@ -1783,7 +1784,8 @@
         "W-F041"
       ],
       "sourceIds": [
-        "SRC0089"
+        "SRC0089",
+        "SRC1189"
       ]
     },
     {
@@ -1864,7 +1866,7 @@
       "targetWorkTitle": "Everybody Sing",
       "targetTitleAsSource": "Everybody sing",
       "direction": "source_to_target",
-      "certainty": "probable",
+      "certainty": "confirmed",
       "sourceWorkIds": [
         "W-S156"
       ],
@@ -1873,9 +1875,11 @@
       ],
       "sourceIds": [
         "SRC0373",
-        "SRC0306"
+        "SRC0306",
+        "SRC1190",
+        "SRC1191"
       ],
-      "publicNote": "According to the Walter Jurmann catalogue the song was composed for the film but not used. No document of the time confirms this."
+      "publicNote": "In August 1937 Variety listed the song among six written for the film, then called The Ugly Duckling. According to the Walter Jurmann catalogue it was not used."
     },
     {
       "id": "REL0111",
@@ -1891,7 +1895,8 @@
         "W-F048"
       ],
       "sourceIds": [
-        "SRC0279"
+        "SRC0279",
+        "SRC1191"
       ]
     },
     {
@@ -1908,7 +1913,8 @@
         "W-F048"
       ],
       "sourceIds": [
-        "SRC0274"
+        "SRC0274",
+        "SRC1191"
       ]
     },
     {
@@ -1926,7 +1932,8 @@
       ],
       "sourceIds": [
         "SRC1029",
-        "SRC0373"
+        "SRC0373",
+        "SRC1190"
       ]
     },
     {
@@ -1935,7 +1942,7 @@
       "targetWorkTitle": "Everybody Sing",
       "targetTitleAsSource": "Everybody sing",
       "direction": "source_to_target",
-      "certainty": "probable",
+      "certainty": "confirmed",
       "sourceWorkIds": [
         "W-S160"
       ],
@@ -1944,9 +1951,10 @@
       ],
       "sourceIds": [
         "SRC0373",
-        "SRC0306"
+        "SRC0306",
+        "SRC1191"
       ],
-      "publicNote": "According to the Walter Jurmann catalogue the song was composed for the film but not used. No document of the time confirms this."
+      "publicNote": "In August 1937 Variety listed the song among six written for the film, then called The Ugly Duckling. According to the Walter Jurmann catalogue it was not used."
     },
     {
       "id": "REL0115",
@@ -1962,7 +1970,8 @@
         "W-F048"
       ],
       "sourceIds": [
-        "SRC0277"
+        "SRC0277",
+        "SRC1191"
       ]
     },
     {
@@ -2089,9 +2098,10 @@
       "sourceIds": [
         "SRC0373",
         "SRC0306",
-        "SRC0890"
+        "SRC0890",
+        "SRC1181"
       ],
-      "publicNote": "According to the Walter Jurmann catalogue and the finding aid of the Walter Jurmann Collection the song was composed for the film but not used. No document of the time confirms this."
+      "publicNote": "According to the Walter Jurmann catalogue and the finding aid of the Walter Jurmann Collection the song was composed for the film but not used. In August 1935 Motion Picture Daily reported that Kahn, Jurmann and Kaper were working on Maytime, but it did not name the songs."
     },
     {
       "id": "REL0123",
@@ -4113,6 +4123,24 @@
         "SRC1153",
         "SRC1156"
       ]
+    },
+    {
+      "id": "REL0244",
+      "relationType": "associated_with_film",
+      "targetWorkTitle": "Everybody Sing",
+      "targetTitleAsSource": "The Ugly Duckling",
+      "direction": "source_to_target",
+      "certainty": "confirmed",
+      "sourceWorkIds": [
+        "W-S171"
+      ],
+      "targetWorkIds": [
+        "W-F048"
+      ],
+      "sourceIds": [
+        "SRC1190"
+      ],
+      "publicNote": "In July 1937 Variety listed the song, as “From Every Lonely Heart”, among three written for the film, then called The Ugly Duckling."
     }
   ]
 }
