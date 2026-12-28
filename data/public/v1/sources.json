@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1085,
+  "count": 1091,
   "records": [
     {
       "id": "SRC0001",
@@ -3517,6 +3517,9 @@
       ],
       "timelineEventIds": [
         "TE0021"
+      ],
+      "mediaIds": [
+        "M522"
       ]
     },
     {
@@ -6816,6 +6819,12 @@
           "url": "https://anno.onb.ac.at/cgi-content/anno-plus?aid=hof&datum=19320052",
           "role": "alternate_access"
         }
+      ],
+      "mediaIds": [
+        "M528"
+      ],
+      "timelineEventIds": [
+        "TE0026"
       ]
     },
     {
@@ -11037,6 +11046,9 @@
       ],
       "timelineEventIds": [
         "TE0042"
+      ],
+      "mediaIds": [
+        "M520"
       ]
     },
     {
@@ -11092,6 +11104,9 @@
           "scheme": "usco_registration",
           "value": "E unp. 188960"
         }
+      ],
+      "mediaIds": [
+        "M521"
       ]
     },
     {
@@ -13546,6 +13561,9 @@
           "scheme": "doi",
           "value": "10.16995/ah.10407"
         }
+      ],
+      "timelineEventIds": [
+        "TE0051"
       ]
     },
     {
@@ -30669,9 +30687,6 @@
       "filmIds": [
         "F017"
       ],
-      "timelineEventIds": [
-        "TE0059"
-      ],
       "primaryUrl": "https://www.filmportal.de/node/7899/material/1237146",
       "researchNote": "The decision concerns the advertising, not the film. The poster showed a young woman in a brief bathing suit pursued by two men, one of them pushing a pram, with the large title “Madame wünscht keine Kinder”. The Filmprüfstelle had refused it because it might act “phantasieüberreizend” (overexciting the imagination) on young viewers (Lichtspielgesetz of 12 May 1920). The Oberprüfstelle upheld the ban. Music is not mentioned.",
       "researchNoteType": "evidence_note",
@@ -35500,7 +35515,10 @@
       ],
       "primaryUrl": "https://commons.wikimedia.org/wiki/File:Deutsches_Reichsgesetzblatt_33T1_069_0393.jpg",
       "researchNote": "The law of 23 June 1933 extended the 1930 law on the showing of foreign films to 30 June 1936 and empowered the Reich Minister for Popular Enlightenment and Propaganda to issue ordinances under it. The ordinance of 28 June 1933, which defined a “German film” by citizenship and descent, was issued under this law but was not printed in the Reichsgesetzblatt.",
-      "researchNoteType": "evidence_note"
+      "researchNoteType": "evidence_note",
+      "timelineEventIds": [
+        "TE0057"
+      ]
     },
     {
       "id": "SRC1008",
@@ -41713,7 +41731,11 @@
         "ORG001"
       ],
       "timelineEventIds": [
-        "TE0037"
+        "TE0037",
+        "TE0053"
+      ],
+      "mediaIds": [
+        "M523"
       ]
     },
     {
@@ -42058,6 +42080,182 @@
       ],
       "titleVariantIds": [
         "TV0322"
+      ]
+    },
+    {
+      "id": "SRC1192",
+      "shortCitation": "Hollywood gossip column — The Washington Times, 23 November 1934",
+      "fullCitation": "[Hollywood gossip column with an item on Walter Jurmann and Kaper.] The Washington Times (Washington, DC), 23 November 1934. Library of Congress / Chronicling America.",
+      "sourceType": "press_item",
+      "title": "Jurmann and Kaper arrive at MGM — The Washington Times, 1934",
+      "repository": "Library of Congress / Chronicling America",
+      "publication": "The Washington Times",
+      "date": "1934-11-23",
+      "slug": "src1192-washington-times-1934-11-23",
+      "researchNote": "The item reads: “Walter Jurmann and Bronislav Kaper, a couple of Vienna’s favorite composers, have arrived to dish up ditties for MGM.”",
+      "researchNoteType": "evidence_note",
+      "personIds": [
+        "P009",
+        "P077"
+      ],
+      "organizationIds": [
+        "ORG001",
+        "ORG066"
+      ],
+      "timelineEventIds": [
+        "TE0053"
+      ],
+      "mediaIds": [
+        "M524"
+      ],
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-28",
+      "reliability": "high",
+      "sourceStatus": "verified"
+    },
+    {
+      "id": "SRC1193",
+      "shortCitation": "Note on Guns and Fiddles — Variety, 26 July 1939, p. 47",
+      "fullCitation": "[Note on Gus Kahn, Kaper and Guns and Fiddles.] Variety (New York), vol. 135, no. 7, 26 July 1939, p. 47. Internet Archive.",
+      "sourceType": "press_item",
+      "title": "Guns and Fiddles — Variety, July 1939",
+      "repository": "Internet Archive",
+      "publication": "Variety",
+      "date": "1939-07-26",
+      "slug": "src1193-variety-1939-07-26-guns-and-fiddles",
+      "primaryUrl": "https://archive.org/details/variety135-1939-07/page/n206/mode/2up",
+      "researchNote": "The note reads: “Gus Kahn and Bronsilaw Kaper cleffing songs for ‘Guns and Fiddles,’ Miliza Korjus starrer at Metro.” Jurmann is not named.",
+      "researchNoteType": "evidence_note",
+      "personIds": [
+        "P009",
+        "P025"
+      ],
+      "organizationIds": [
+        "ORG001",
+        "ORG067"
+      ],
+      "timelineEventIds": [
+        "TE0043"
+      ],
+      "mediaIds": [
+        "M525"
+      ],
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-28",
+      "reliability": "high",
+      "sourceStatus": "verified"
+    },
+    {
+      "id": "SRC1194",
+      "shortCitation": "Herkt, “Das Tonfilmtheater” — Deutsche Bauzeitung, 14 September 1929",
+      "fullCitation": "Günther Herkt, “Das Tonfilmtheater.” Deutsche Bauzeitung (Berlin), vol. 63, no. 74, 14 September 1929, p. 637, fig. 12. Internet Archive.",
+      "sourceType": "periodical_article",
+      "title": "Das Tonfilmtheater",
+      "creator": "Günther Herkt",
+      "repository": "Internet Archive",
+      "publication": "Deutsche Bauzeitung",
+      "date": "1929-09-14",
+      "slug": "src1194-deutsche-bauzeitung-1929-tonfilmtheater",
+      "primaryUrl": "https://archive.org/details/deutschebauzeitu6321unse/page/n188/mode/2up",
+      "researchNote": "Figure 12 is captioned “Gloria-Palast (Ufa) Berlin. Architekten: Lessing u. Bremer, Berlin”. No photographer is named.",
+      "researchNoteType": "evidence_note",
+      "timelineEventIds": [
+        "TE0059"
+      ],
+      "mediaIds": [
+        "M526"
+      ],
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-28",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "organizationIds": [
+        "ORG067"
+      ]
+    },
+    {
+      "id": "SRC1195",
+      "shortCitation": "Hochschule für Musik in Charlottenburg — Berliner Architekturwelt, 1903, p. 373",
+      "fullCitation": "“Königl. Akademische Hochschule für Musik in Charlottenburg. Architekten: Kayser und von Groszheim, Berlin” [photograph]. Berliner Architekturwelt, vol. 5, 1903, p. 373, fig. 580. Internet Archive.",
+      "sourceType": "archival_photograph",
+      "title": "Hochschule für Musik in Charlottenburg",
+      "repository": "Internet Archive",
+      "publication": "Berliner Architekturwelt",
+      "date": "1903",
+      "slug": "src1195-berliner-architekturwelt-1903-hochschule-fuer-musik",
+      "primaryUrl": "https://archive.org/details/berlinerarchitek05vere/page/n418/mode/2up",
+      "researchNote": "The printed caption identifies the building. No photographer is named.",
+      "researchNoteType": "evidence_note",
+      "timelineEventIds": [
+        "TE0015"
+      ],
+      "mediaIds": [
+        "M527"
+      ],
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-28",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "organizationIds": [
+        "ORG067"
+      ]
+    },
+    {
+      "id": "SRC1196",
+      "shortCitation": "Note on Kaper’s MGM contract — Variety, 31 January 1940",
+      "fullCitation": "[Note on Kaper’s contract.] Variety (New York), vol. 137, no. 8, 31 January 1940, p. 4. Internet Archive.",
+      "sourceType": "press_item",
+      "title": "Kaper signed to the MGM music staff — Variety, January 1940",
+      "repository": "Internet Archive",
+      "publication": "Variety",
+      "date": "1940-01-31",
+      "slug": "src1196-variety-1940-01-31-kaper-metro-music-staff",
+      "primaryUrl": "https://archive.org/details/sim_variety_1940-01-31_137_8/page/n3/mode/2up",
+      "researchNote": "The note reads: “Bronislau Kaper signed to Metro’s music staff.” Boxoffice reported the same on 3 February 1940 and called it a term deal.",
+      "researchNoteType": "evidence_note",
+      "personIds": [
+        "P009"
+      ],
+      "organizationIds": [
+        "ORG001",
+        "ORG067"
+      ],
+      "timelineEventIds": [
+        "TE0043"
+      ],
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-28",
+      "reliability": "high",
+      "sourceStatus": "verified"
+    },
+    {
+      "id": "SRC1197",
+      "shortCitation": "“Ten Best Records for Week Ended Aug. 3” — The Billboard, 8 August 1936, p. 71",
+      "fullCitation": "“Ten Best Records for Week Ended Aug. 3.” The Billboard, vol. 48, no. 32, 8 August 1936, p. 71. Internet Archive.",
+      "sourceType": "press_item",
+      "title": "Ten Best Records — The Billboard, 8 August 1936",
+      "repository": "Internet Archive",
+      "publication": "The Billboard",
+      "date": "1936-08-08",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-28",
+      "slug": "src1197-billboard-1936-08-08-ten-best-records",
+      "primaryUrl": "https://archive.org/details/sim_billboard_1936-08-08_48_32/page/n70/mode/2up",
+      "researchNote": "Third in the Victor column is no. 25352, “San Francisco” and “You’ve Gotta Eat Your Spinach, Baby”, by Tommy Dorsey and orchestra.",
+      "researchNoteType": "evidence_note",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "organizationIds": [
+        "ORG067"
+      ],
+      "timelineEventIds": [
+        "TE0038"
       ]
     }
   ],
