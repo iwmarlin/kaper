@@ -572,8 +572,8 @@
       ],
       "placeDisplay": "Warsaw",
       "cityKey": "warsaw",
-      "shortDescription": "Kaper’s Warsaw cabaret songs appeared in print under the pseudonym Bruno Asper.",
-      "longDescription": "The songs were written for Warsaw cabarets, to words by Andrzej Włast, and printed in 1926 under the name Br. Asper. They are the earliest published songs by Kaper found so far. The pseudonym is older and already appears on the 1923 manuscript of Koszutski Girls.",
+      "shortDescription": "Kaper’s first printed songs, to words by Andrzej Włast, came out in Warsaw in 1926 under the name Br. Asper.",
+      "longDescription": "Three foxtrots to words by Andrzej Włast, who signed them “Willy”, were printed in Warsaw in 1926 under the name Br. Asper. All three were sung at the Perskie Oko theatre. They are the earliest published songs by Kaper found so far. Two more, “Ja nie mam głosu!” and “To muszą śpiewać wszyscy”, followed in 1927. The pseudonym is older and already appears on the 1923 manuscript of Koszutski Girls.",
       "featured": true,
       "roles": [
         "publication_event",
@@ -599,7 +599,9 @@
       ],
       "mediaIds": [
         "M232",
-        "M233"
+        "M233",
+        "M206",
+        "M126"
       ],
       "heroMediaIds": [
         "M232"
@@ -1266,7 +1268,6 @@
         "SRC0416"
       ],
       "workIds": [
-        "W-F006",
         "W-F009",
         "W-F010",
         "W-F014"
@@ -2289,7 +2290,7 @@
       "placeDisplay": "Warsaw",
       "cityKey": "warsaw",
       "shortDescription": "Kaper recalled that a friend, “Henry Craig”, introduced him to the lyricist Andrzej Włast. His first songs were then sung in cabaret and printed by Altschuler.",
-      "longDescription": "Kaper recalled that he came to songwriting by accident. A friend whom he called “Henry Craig” introduced him to a leading Warsaw lyricist, who can be identified as Andrzej Włast. Their song was performed in cabaret and then printed. The surviving editions, issued by Altschuler in Warsaw, support this account.",
+      "longDescription": "Kaper recalled that he came to songwriting by accident. A friend whom he called “Henry Craig” introduced him to a leading Warsaw lyricist, who can be identified as Andrzej Włast. Their song was performed in cabaret and then printed. Three foxtrots printed by Altschuler in Warsaw in 1926 support this account.",
       "featured": true,
       "roles": [
         "career_milestone",
@@ -2303,21 +2304,19 @@
         "P119"
       ],
       "sourceIds": [
-        "SRC0053",
         "SRC0054",
-        "SRC0055",
+        "SRC0066",
+        "SRC0067",
         "SRC0490"
       ],
       "workIds": [
+        "W-S001",
         "W-S002",
-        "W-S005",
-        "W-S006"
+        "W-S003"
       ],
       "mediaIds": [
         "M199",
         "M125",
-        "M126",
-        "M206",
         "M200"
       ],
       "heroMediaIds": [
