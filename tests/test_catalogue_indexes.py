@@ -241,7 +241,19 @@ class CompactCatalogueIndexTests(unittest.TestCase):
         self.assertIn("Music: Bronisław Kaper", works_page)
         self.assertIn('class="person-row__documentation"', people_page)
         self.assertIn("2 documented works", people_page)
-        self.assertIn("Documented in the timeline", people_page)
+        # People without works carry this label. Whether one of them stands among the
+        # prerendered rows depends on the alphabet.
+        without_works = {
+            item["id"] for item in read(PUBLIC / "people.json")["records"] if not item.get("workIds")
+        }
+        prerendered = set(re.findall(r"records/person/(P\d+)/", people_page))
+        self.assertTrue(prerendered)
+        if prerendered & without_works:
+            self.assertIn("Documented in the timeline", people_page)
+        self.assertIn(
+            "Documented in the timeline",
+            (ROOT / "assets/site/catalogue-results.js").read_text(encoding="utf-8"),
+        )
         self.assertNotIn("0 documented works", people_page)
 
     def test_media_landing_count_names_the_curated_and_complete_scopes(self) -> None:

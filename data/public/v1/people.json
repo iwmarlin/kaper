@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 196,
+  "count": 197,
   "records": [
     {
       "id": "P001",
@@ -585,7 +585,12 @@
         "SRC1132",
         "SRC1135",
         "SRC1164",
-        "SRC1167"
+        "SRC1167",
+        "SRC1169",
+        "SRC1170",
+        "SRC1173",
+        "SRC1174",
+        "SRC1175"
       ],
       "timelineEventIds": [
         "TE0001",
@@ -8902,12 +8907,10 @@
         "composer"
       ],
       "workIds": [
-        "W-O020",
-        "W-O021"
+        "W-O020"
       ],
       "contributionIds": [
-        "CON-O020-C-P187",
-        "CON-O021-C-P187"
+        "CON-O020-C-P187"
       ],
       "sourceIds": [
         "SRC0813",
@@ -10307,6 +10310,36 @@
       "nameVariantIds": [
         "PNV0093",
         "PNV0094"
+      ]
+    },
+    {
+      "id": "P229",
+      "displayName": "Joe Burke",
+      "authorizedName": "Burke, Joe",
+      "sortName": "Burke, Joe",
+      "slug": "joe-burke",
+      "birthYear": 1884,
+      "deathYear": 1950,
+      "lifeDatesCertainty": "confirmed",
+      "primaryRole": "composer",
+      "roles": [
+        "composer"
+      ],
+      "workIds": [
+        "W-O021"
+      ],
+      "contributionIds": [
+        "CON-O021-C-P229"
+      ],
+      "sourceIds": [
+        "SRC1168"
+      ],
+      "authorizedNameSource": "LCNAF",
+      "authorities": [
+        {
+          "scheme": "lcnaf",
+          "url": "https://id.loc.gov/authorities/names/no95002533"
+        }
       ]
     }
   ],
