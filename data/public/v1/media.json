@@ -969,16 +969,6 @@
         "SRC0556",
         "SRC0559"
       ],
-      "timelineEventIds": [
-        "TE0004",
-        "TE0005",
-        "TE0008",
-        "TE0012",
-        "TE0013",
-        "TE0014",
-        "TE0020",
-        "TE0044"
-      ],
       "galleryMemberIds": [
         "M075",
         "M463",
@@ -1037,16 +1027,6 @@
         "SRC0521",
         "SRC0690"
       ],
-      "timelineEventIds": [
-        "TE0019",
-        "TE0021",
-        "TE0022",
-        "TE0024",
-        "TE0026",
-        "TE0027",
-        "TE0050",
-        "TE0051"
-      ],
       "galleryMemberIds": [
         "M062",
         "M103",
@@ -1091,9 +1071,6 @@
         "SRC0092",
         "SRC0457"
       ],
-      "timelineEventIds": [
-        "TE0029"
-      ],
       "galleryMemberIds": [
         "M195",
         "M207"
@@ -1133,10 +1110,6 @@
         "SRC0350",
         "SRC0371",
         "SRC0635"
-      ],
-      "timelineEventIds": [
-        "TE0035",
-        "TE0036"
       ],
       "galleryMemberIds": [
         "M114",
@@ -1192,14 +1165,6 @@
         "SRC0114",
         "SRC0527"
       ],
-      "timelineEventIds": [
-        "TE0035",
-        "TE0037",
-        "TE0038",
-        "TE0040",
-        "TE0052",
-        "TE0053"
-      ],
       "galleryMemberIds": [
         "M102",
         "M118",
@@ -1246,9 +1211,6 @@
         "SRC0055",
         "SRC0066",
         "SRC0067"
-      ],
-      "timelineEventIds": [
-        "TE0047"
       ],
       "galleryMemberIds": [
         "M199",
@@ -3386,7 +3348,10 @@
       "periods": [
         "hollywood"
       ],
-      "sortOrder": 114
+      "sortOrder": 114,
+      "timelineEventIds": [
+        "TE0039"
+      ]
     },
     {
       "id": "M115",
@@ -5797,7 +5762,10 @@
       "periods": [
         "warsaw"
       ],
-      "sortOrder": 200
+      "sortOrder": 200,
+      "timelineEventIds": [
+        "TE0047"
+      ]
     },
     {
       "id": "M202",
@@ -5898,7 +5866,10 @@
       "periods": [
         "warsaw"
       ],
-      "sortOrder": 205
+      "sortOrder": 205,
+      "timelineEventIds": [
+        "TE0005"
+      ]
     },
     {
       "id": "M206",
