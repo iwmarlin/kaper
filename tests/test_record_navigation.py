@@ -126,5 +126,62 @@ class RecordReturnStateTests(unittest.TestCase):
         self.assertFalse(output["rejected"]["isFiltered"])
 
 
+class ListDepthTests(unittest.TestCase):
+    """A list once opened to its end stayed so on every later visit, and its
+    "Load more" and "Show all" buttons never came back."""
+
+    def test_an_opened_list_is_kept_only_on_the_way_back(self) -> None:
+        node = node_binary()
+        if not node:
+            self.skipTest("Node.js is required to exercise the list state")
+        module_url = (ROOT / "assets/site/catalogue-filters.js").as_uri()
+        script = f"""
+          const values = new Map();
+          let type = "navigate";
+          globalThis.window = {{
+            location: new URL("https://archive.example/media.html"),
+            performance: {{ getEntriesByType: () => [{{ type }}] }},
+            history: {{}},
+            sessionStorage: {{
+              getItem: (key) => values.has(key) ? values.get(key) : null,
+              setItem: (key, value) => values.set(key, value),
+              removeItem: (key) => values.delete(key),
+            }},
+          }};
+          const {{ createListDepth, markListReturn }} = await import({json.dumps(module_url)});
+          values.set("kaper:list-depth:media", JSON.stringify(
+            {{ address: "/media.html", href: "records/media/M030/", visible: 90, showingAll: true }}));
+          const open = (navigation) => {{
+            type = navigation;
+            return createListDepth("media", null).showingAll();
+          }};
+          const result = {{ menu: open("navigate"), reload: open("reload"), back: open("back_forward") }};
+          markListReturn("media");
+          result.link = open("navigate");
+          result.menuAfterLink = open("navigate");
+          markListReturn("work");
+          result.otherList = open("navigate");
+          process.stdout.write(JSON.stringify(result));
+        """
+        result = subprocess.run(
+            [node, "--input-type=module", "--eval", script],
+            cwd=ROOT,
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(
+            json.loads(result.stdout),
+            {
+                "menu": False,
+                "reload": False,
+                "back": True,
+                "link": True,
+                "menuAfterLink": False,
+                "otherList": False,
+            },
+        )
+
+
 if __name__ == "__main__":
     unittest.main()

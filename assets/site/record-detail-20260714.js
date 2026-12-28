@@ -43,8 +43,8 @@ import {
   mediaKindBadge,
   typeBadge,
   updateMeta,
-} from "./core.js?v=25f9668920";
-import { RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=25f9668920";
+} from "./core.js?v=119bad01fe";
+import { markListReturn, RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=119bad01fe";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -1977,6 +1977,9 @@ function initializeRecordNavigation(recordType) {
   if (!destination || !target) return;
   for (const link of target.querySelectorAll("[data-record-index-link], [data-record-back-link]")) {
     link.setAttribute("href", destination.href);
+    link.addEventListener("click", (event) => {
+      if (!event.ctrlKey && !event.metaKey && !event.shiftKey) markListReturn(recordType);
+    });
   }
   const label = target.querySelector("[data-record-back-label]");
   if (label) label.textContent = destination.resolvedBackLabel;
@@ -2125,7 +2128,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=25f9668920"),
+      import("./image-derivatives.js?v=119bad01fe"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);
