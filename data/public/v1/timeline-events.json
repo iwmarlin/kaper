@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 55,
+  "count": 56,
   "records": [
     {
       "id": "TE0001",
@@ -3102,6 +3102,54 @@
       ],
       "workIds": [
         "W-S022"
+      ]
+    },
+    {
+      "id": "TE0061",
+      "slug": "june-1937-der-stuermer-attacks-kaper-and-jurmann",
+      "title": "Der Stürmer attacks Kaper and Jurmann",
+      "label": "June 1937 · Der Stürmer attacks Kaper and Jurmann",
+      "displayDate": "June 1937",
+      "dateStart": "1937-06-01",
+      "dateEnd": "1937-06-30",
+      "datePrecision": "range",
+      "sortDate": "1937-06-30",
+      "sortOrder": 39.7,
+      "displayMode": "point",
+      "eventType": "career",
+      "period": "hollywood",
+      "periodKey": "hollywood",
+      "category": "reception",
+      "filterTags": [
+        "career",
+        "hollywood"
+      ],
+      "shortDescription": "The Nazi weekly Der Stürmer attacked Kaper and Jurmann by name and complained that their music was still being played in Germany.",
+      "longDescription": "In June 1937 the Nazi weekly Der Stürmer, published by Julius Streicher in Nuremberg, attacked Kaper and Jurmann by name as Jewish composers. The article says that German music dealers had refused their music when the New York publisher Jack Robbins offered it, but that it had still been performed several times in German restaurants. According to the article, copyists in Hamburg bought the printed music, copied it by hand and sold the copies to bandleaders for 3 to 5 marks. It also complains that the German performing rights society STAGMA still had to send fees to Jewish emigrants abroad. No other source confirms these claims. The newspaper’s card index has an entry for “Bronislaw Kaper, New York” that refers to this article.",
+      "featured": false,
+      "roles": [
+        "reception_publicity",
+        "industry_context"
+      ],
+      "personIds": [
+        "P009",
+        "P077"
+      ],
+      "sourceIds": [
+        "SRC1176",
+        "SRC1177"
+      ],
+      "organizationIds": [
+        "ORG035"
+      ],
+      "mediaIds": [
+        "M046"
+      ],
+      "heroMediaIds": [
+        "M046"
+      ],
+      "periods": [
+        "hollywood"
       ]
     }
   ]
