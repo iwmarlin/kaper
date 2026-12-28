@@ -627,8 +627,7 @@
       ],
       "mediaIds": [
         "M031",
-        "M056",
-        "M215"
+        "M056"
       ],
       "timelineEventIds": [
         "TE0022"
@@ -2811,7 +2810,6 @@
         "M058"
       ],
       "timelineEventIds": [
-        "TE0034",
         "TE0059"
       ],
       "titleVariantIds": [
@@ -2841,9 +2839,6 @@
       "mediaIds": [
         "M063"
       ],
-      "timelineEventIds": [
-        "TE0034"
-      ],
       "primaryUrl": "https://gallica.bnf.fr/ark:/12148/bd6t52695246j/f3",
       "identifiers": [
         {
@@ -2852,7 +2847,13 @@
         }
       ],
       "researchNote": "The article shows that Tout pour l’amour was still in circulation in June 1936.",
-      "researchNoteType": "evidence_note"
+      "researchNoteType": "evidence_note",
+      "workIds": [
+        "W-F025"
+      ],
+      "filmIds": [
+        "F025"
+      ]
     },
     {
       "id": "SRC0085",
@@ -9845,6 +9846,12 @@
           "scheme": "usco_registration",
           "value": "E unp. 133412"
         }
+      ],
+      "mediaIds": [
+        "M529"
+      ],
+      "timelineEventIds": [
+        "TE0038"
       ]
     },
     {
@@ -15088,6 +15095,9 @@
       "primaryUrl": "https://bklyn.newspapers.com/image/52928131",
       "nameVariantIds": [
         "PNV0046"
+      ],
+      "timelineEventIds": [
+        "TE0038"
       ]
     },
     {
@@ -18217,7 +18227,6 @@
         "TE0025",
         "TE0028",
         "TE0029",
-        "TE0034",
         "TE0035",
         "TE0036",
         "TE0037",
@@ -18386,6 +18395,8 @@
         "TE0022",
         "TE0023",
         "TE0028",
+        "TE0042",
+        "TE0043",
         "TE0052",
         "TE0053",
         "TE0058"
@@ -37765,6 +37776,9 @@
           "scheme": "usco_registration",
           "value": "E unp. 134838"
         }
+      ],
+      "timelineEventIds": [
+        "TE0038"
       ]
     },
     {
@@ -38884,6 +38898,9 @@
       ],
       "workRelationIds": [
         "REL0133"
+      ],
+      "timelineEventIds": [
+        "TE0051"
       ]
     },
     {
@@ -38917,6 +38934,9 @@
       "primaryUrl": "https://resolver.kb.nl/resolve?urn=ddd:011171238:mpeg21:a0036",
       "workRelationIds": [
         "REL0129"
+      ],
+      "timelineEventIds": [
+        "TE0051"
       ]
     },
     {

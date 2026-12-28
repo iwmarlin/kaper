@@ -1577,22 +1577,24 @@
     },
     {
       "id": "M056",
-      "title": "Kurjer Warszawski, 27 March 1929 — Harmonja concert conducted by Kaper",
+      "title": "Kolonja polska w Berlinie — Kurjer Warszawski, 27 March 1929",
       "mediaType": "image",
-      "storageType": "local",
+      "storageType": "multi_local_assets",
       "period": "european",
-      "description": "A report of a concert of the Berlin “Harmonja”, conducted by “the young composer dr. Bronisław Kaper”, with the tenor Salecki of the Dresden Opera and the soprano Głowacka. From the column “Kolonja polska w Berlinie” in Kurjer Warszawski, 27 March 1929.",
+      "description": "“Kolonja polska w Berlinie”, a report signed “Zastępca” in Kurjer Warszawski, 27 March 1929, p. 3. It mentions a concert of the Berlin “Harmonja” conducted by “the young composer dr. Bronisław Kaper”, with the tenor Salecki of the Dresden Opera and the soprano Głowacka.",
+      "externalUrl": "https://polona.pl/item-view/616efbed-980c-484d-9ace-12bf620c545a?page=3&searchQuery=%22Bronis%C5%82awa%20Kapera%22",
       "assetPath": "assets/images/timeline/1929-harmonia.jpg",
       "assetPaths": [
-        "assets/images/timeline/1929-harmonia.jpg"
+        "assets/images/timeline/1929-harmonia.jpg",
+        "assets/images/historical-context/harmonia-kw-27031929.jpg"
       ],
-      "assetCount": 1,
+      "assetCount": 2,
       "altText": "Newspaper paragraph in Polish reporting a concert of the Berlin “Harmonja” conducted by Dr. Bronisław Kaper.",
       "rightsStatus": "public_domain",
-      "rightsNote": "Public domain: anonymous press notice, 1929. The seventy-year term for an anonymous work has expired, and publication before 1931 puts the item out of copyright in the United States.",
+      "rightsNote": "Public domain. The report was published in Kurjer Warszawski on 27 March 1929 over the pen name “Zastępca”, which does not disclose its author, so the Polish term ran seventy years from publication, to 1999. It was therefore still protected on 1 January 1996 and the URAA restored United States copyright for ninety-five years from publication. That term ran out at the end of 2024. Source reproduction accessed through Biblioteka Narodowa / Polona.",
       "sortOrder": 56,
       "slug": "timeline-involvement-in-polish-cultural-life-in-berlin-1929-harmonia",
-      "publicCaption": "A report of a concert of the Berlin “Harmonja”, conducted by “the young composer dr. Bronisław Kaper”, with the tenor Salecki of the Dresden Opera and the soprano Głowacka. From the column “Kolonja polska w Berlinie” in Kurjer Warszawski, 27 March 1929.",
+      "publicCaption": "“Kolonja polska w Berlinie”, a report signed “Zastępca” in Kurjer Warszawski, 27 March 1929, p. 3. It mentions a concert of the Berlin “Harmonja” conducted by “the young composer dr. Bronisław Kaper”, with the tenor Salecki of the Dresden Opera and the soprano Głowacka.",
       "publicCreditLine": "Kurjer Warszawski / Biblioteka Narodowa / Polona, public domain.",
       "category": "press clipping",
       "galleryStatus": "selected",
@@ -1851,12 +1853,6 @@
       ],
       "workIds": [
         "W-F025"
-      ],
-      "timelineEventIds": [
-        "TE0034"
-      ],
-      "heroTimelineEventIds": [
-        "TE0034"
       ],
       "periods": [
         "hollywood"
@@ -2223,6 +2219,9 @@
       ],
       "periods": [
         "european"
+      ],
+      "timelineEventIds": [
+        "TE0051"
       ]
     },
     {
@@ -2478,6 +2477,9 @@
       ],
       "periods": [
         "european"
+      ],
+      "heroTimelineEventIds": [
+        "TE0020"
       ]
     },
     {
@@ -4309,7 +4311,10 @@
       "periods": [
         "european"
       ],
-      "sortOrder": 147
+      "sortOrder": 147,
+      "timelineEventIds": [
+        "TE0051"
+      ]
     },
     {
       "id": "M149",
@@ -4624,9 +4629,6 @@
       "workIds": [
         "W-F018"
       ],
-      "timelineEventIds": [
-        "TE0051"
-      ],
       "periods": [
         "european"
       ],
@@ -4770,7 +4772,10 @@
       "periods": [
         "european"
       ],
-      "sortOrder": 162
+      "sortOrder": 162,
+      "timelineEventIds": [
+        "TE0051"
+      ]
     },
     {
       "id": "M163",
@@ -5445,12 +5450,6 @@
       "workIds": [
         "W-F005"
       ],
-      "timelineEventIds": [
-        "TE0051"
-      ],
-      "heroTimelineEventIds": [
-        "TE0051"
-      ],
       "periods": [
         "european"
       ],
@@ -5486,9 +5485,6 @@
       ],
       "workIds": [
         "W-F019"
-      ],
-      "timelineEventIds": [
-        "TE0051"
       ],
       "periods": [
         "european"
@@ -5526,7 +5522,8 @@
         "W-F023"
       ],
       "timelineEventIds": [
-        "TE0050"
+        "TE0050",
+        "TE0051"
       ],
       "periods": [
         "european"
@@ -6122,38 +6119,6 @@
       "assetPath": "assets/images/historical-context/last-of-the-pagans-trailer.jpg",
       "assetPaths": [
         "assets/images/historical-context/last-of-the-pagans-trailer.jpg"
-      ]
-    },
-    {
-      "id": "M215",
-      "title": "Kolonja polska w Berlinie — Kurjer Warszawski clipping, 27 March 1929",
-      "mediaType": "image",
-      "storageType": "local",
-      "period": "european",
-      "description": "“Kolonja polska w Berlinie”, a report on Polish cultural life in Berlin by the correspondent of Kurjer Warszawski (signed “Zastępca”), 27 March 1929, p. 3. It describes a concert of the Berlin “Harmonja”, given only for the Polish community and conducted by “the young composer dr. Bronisław Kaper”, with the Dresden Opera tenor Salecki and the soprano Głowacka. It also lists recitals by the pianist Róża Etkin.",
-      "externalUrl": "https://polona.pl/item-view/616efbed-980c-484d-9ace-12bf620c545a?page=3&searchQuery=%22Bronis%C5%82awa%20Kapera%22",
-      "assetPath": "assets/images/historical-context/harmonia-kw-27031929.jpg",
-      "assetPaths": [
-        "assets/images/historical-context/harmonia-kw-27031929.jpg"
-      ],
-      "assetCount": 1,
-      "altText": "Two newspaper columns from Kurjer Warszawski, 27 March 1929, with the report “Kolonja polska w Berlinie” and advertisements below.",
-      "rightsStatus": "public_domain",
-      "rightsNote": "Public domain. The report was published in Kurjer Warszawski on 27 March 1929 over the pen name “Zastępca”, which does not disclose its author, so the Polish term ran seventy years from publication, to 1999. It was therefore still protected on 1 January 1996 and the URAA restored United States copyright for ninety-five years from publication. That term ran out at the end of 2024. Source reproduction accessed through Biblioteka Narodowa / Polona.",
-      "slug": "kolonja-polska-w-berlinie-kurjer-warszawski-1929-m215",
-      "publicCaption": "“Kolonja polska w Berlinie”, a report on Polish cultural life in Berlin by the correspondent of Kurjer Warszawski (signed “Zastępca”), 27 March 1929, p. 3. It describes a concert of the Berlin “Harmonja”, given only for the Polish community and conducted by “the young composer dr. Bronisław Kaper”, with the Dresden Opera tenor Salecki and the soprano Głowacka. It also lists recitals by the pianist Róża Etkin.",
-      "publicCreditLine": "Kurjer Warszawski, 27 March 1929; Biblioteka Narodowa / Polona; public domain.",
-      "category": "press clipping",
-      "galleryStatus": "eligible",
-      "sourceIds": [
-        "SRC0020"
-      ],
-      "periods": [
-        "european"
-      ],
-      "sortOrder": 215,
-      "timelineEventIds": [
-        "TE0022"
       ]
     },
     {
@@ -13360,7 +13325,7 @@
       "assetPath": "assets/images/historical-context/kiepura-warsaw-poddebski-1936.jpg",
       "externalUrl": "https://polona.pl/item/wystep-jana-kiepury-na-placu-pilsudskiego-w-warszawie,NjYxNTc3MDc/0/",
       "category": "event photograph",
-      "galleryStatus": "selected",
+      "galleryStatus": "eligible",
       "period": "european",
       "sortOrder": 472,
       "description": "Jan Kiepura, the star of Tout pour l’amour, singing from a balcony on Plac Piłsudskiego, Warsaw, 1936, photographed by Henryk Poddębski.",
@@ -13374,12 +13339,6 @@
       ],
       "periods": [
         "european"
-      ],
-      "timelineEventIds": [
-        "TE0034"
-      ],
-      "heroTimelineEventIds": [
-        "TE0034"
       ]
     },
     {
@@ -14999,6 +14958,44 @@
       ],
       "heroTimelineEventIds": [
         "TE0026"
+      ]
+    },
+    {
+      "id": "M529",
+      "title": "“Someone to care for me” — Catalog of Copyright Entries, 1936",
+      "mediaType": "image",
+      "storageType": "local",
+      "period": "hollywood",
+      "description": "The entry for “Someone to care for me” from Three Smart Girls, registered on 5 October 1936, with words by Gus Kahn and music by Kaper and Walter Jurmann.",
+      "assetPath": "assets/images/historical-context/cce-1936-someone-to-care-for-me.jpg",
+      "assetPaths": [
+        "assets/images/historical-context/cce-1936-someone-to-care-for-me.jpg"
+      ],
+      "assetCount": 1,
+      "altText": "Printed catalogue entry no. 28547 for “Someone to care for me”, from Three smart girls, with the names Gus Kahn, Bronislaw Kaper and Walter Jurmann and the date 5 October 1936.",
+      "rightsStatus": "public_domain",
+      "rightsNote": "Public domain. The Catalog of Copyright Entries is a publication of the United States government, which has no copyright in the United States.",
+      "slug": "someone-to-care-for-me-copyright-entry-1936-m529",
+      "publicCaption": "The entry for “Someone to care for me” from Three Smart Girls, registered on 5 October 1936, with words by Gus Kahn and music by Kaper and Walter Jurmann.",
+      "publicCreditLine": "U.S. Copyright Office, Catalog of Copyright Entries, Part 3: Musical Compositions, 1936, p. 1260, entry 28547; from the Internet Archive.",
+      "category": "archival document",
+      "galleryStatus": "eligible",
+      "sourceIds": [
+        "SRC0254"
+      ],
+      "workIds": [
+        "W-F042",
+        "W-S133"
+      ],
+      "periods": [
+        "hollywood"
+      ],
+      "sortOrder": 529,
+      "timelineEventIds": [
+        "TE0038"
+      ],
+      "heroTimelineEventIds": [
+        "TE0038"
       ]
     }
   ],

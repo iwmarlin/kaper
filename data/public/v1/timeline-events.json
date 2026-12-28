@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 56,
+  "count": 55,
   "records": [
     {
       "id": "TE0001",
@@ -871,12 +871,13 @@
         "SRC0490"
       ],
       "mediaIds": [
-        "M237",
         "M085",
+        "M237",
         "M100",
         "M101"
       ],
       "heroMediaIds": [
+        "M085",
         "M237"
       ],
       "placeIds": [
@@ -984,8 +985,7 @@
         "SRC0494"
       ],
       "mediaIds": [
-        "M056",
-        "M215"
+        "M056"
       ],
       "heroMediaIds": [
         "M056"
@@ -1039,12 +1039,12 @@
         "W-O011"
       ],
       "mediaIds": [
-        "M057",
-        "M138"
+        "M138",
+        "M057"
       ],
       "heroMediaIds": [
-        "M057",
-        "M138"
+        "M138",
+        "M057"
       ],
       "placeIds": [
         "PL013"
@@ -1458,12 +1458,12 @@
         "SRC0442"
       ],
       "mediaIds": [
-        "M471",
-        "M059"
+        "M059",
+        "M471"
       ],
       "heroMediaIds": [
-        "M471",
-        "M059"
+        "M059",
+        "M471"
       ],
       "placeIds": [
         "PL003",
@@ -1563,12 +1563,12 @@
         "SRC0370"
       ],
       "mediaIds": [
-        "M238",
-        "M073"
+        "M073",
+        "M238"
       ],
       "heroMediaIds": [
-        "M238",
-        "M073"
+        "M073",
+        "M238"
       ],
       "placeIds": [
         "PL003",
@@ -1576,59 +1576,6 @@
       ],
       "periods": [
         "european"
-      ]
-    },
-    {
-      "id": "TE0034",
-      "slug": "19341936-european-afterlife",
-      "title": "Films still shown in Germany and France",
-      "label": "1934–1936 · Films still shown in Germany and France",
-      "displayDate": "1934–1936",
-      "dateStart": "1934-01-01",
-      "dateEnd": "1936-12-31",
-      "datePrecision": "range",
-      "sortDate": "1934-11-20",
-      "sortOrder": 35.6,
-      "displayMode": "period band",
-      "eventType": "career",
-      "period": "european",
-      "periodKey": "european",
-      "category": "reception",
-      "filterTags": [
-        "career",
-        "europe"
-      ],
-      "placeDisplay": "Stuttgart; Vichy",
-      "cityKey": "europe",
-      "shortDescription": "Films with music by Kaper and Jurmann went on being shown in Germany and France after the two had left each country.",
-      "longDescription": "In September 1934, more than a year after Kaper and Jurmann had left Germany, a Stuttgart cinema showed Madame wird kinderlieb and named them as its composers. In France, Tout pour l’amour with Kiepura was still being screened in 1936, when the Journal de Vichy called the music “infiniment plaisante”.",
-      "roles": [
-        "reception_publicity",
-        "publication_event"
-      ],
-      "personIds": [
-        "P009",
-        "P077"
-      ],
-      "sourceIds": [
-        "SRC0083",
-        "SRC0084",
-        "SRC0491"
-      ],
-      "workIds": [
-        "W-F025"
-      ],
-      "mediaIds": [
-        "M472",
-        "M063"
-      ],
-      "heroMediaIds": [
-        "M472",
-        "M063"
-      ],
-      "periods": [
-        "european",
-        "hollywood"
       ]
     },
     {
@@ -1845,7 +1792,7 @@
       "placeDisplay": "Hollywood/Los Angeles",
       "cityKey": "hollywood",
       "shortDescription": "The title song from San Francisco became a major hit, while Kaper and Jurmann also wrote for Universal’s Three Smart Girls.",
-      "longDescription": "San Francisco, with words by Gus Kahn, made the names of Kaper and Jurmann known in Hollywood. In the same year they wrote for Three Smart Girls, made at Universal with Deanna Durbin, with Joe Pasternak as associate producer. On 9 October Motion Picture Daily reported that the two had signed new contracts with MGM. The Times Union of Brooklyn carried the news the next day. Tommy Dorsey’s recording of the San Francisco title song stood third in the Victor column of The Billboard’s ten best records for the week ended 3 August 1936.",
+      "longDescription": "San Francisco, with words by Gus Kahn, made the names of Kaper and Jurmann known in Hollywood. In the same year they wrote for Three Smart Girls, made at Universal with Deanna Durbin, with Joe Pasternak as associate producer. Two songs from the film, both with words by Kahn, were registered for copyright in October 1936: “Someone to care for me” on the 5th and “My heart is singing” on the 22nd. The Brooklyn Daily Eagle later wrote that they had been composed specially for Durbin. On 9 October Motion Picture Daily reported that the two had signed new contracts with MGM. The Times Union of Brooklyn carried the news the next day. Tommy Dorsey’s recording of the San Francisco title song stood third in the Victor column of The Billboard’s ten best records for the week ended 3 August 1936.",
       "roles": [
         "work_milestone",
         "reception_publicity",
@@ -1862,19 +1809,26 @@
         "SRC0145",
         "SRC0491",
         "SRC1183",
-        "SRC1197"
+        "SRC1197",
+        "SRC0254",
+        "SRC1066",
+        "SRC0380"
       ],
       "workIds": [
         "W-F042",
-        "W-F043"
+        "W-F043",
+        "W-S133",
+        "W-S132"
       ],
       "mediaIds": [
         "M210",
+        "M529",
         "M038",
         "M027"
       ],
       "heroMediaIds": [
         "M210",
+        "M529",
         "M038"
       ],
       "placeIds": [
@@ -2084,7 +2038,7 @@
       "placeDisplay": "Hollywood/Los Angeles",
       "cityKey": "hollywood",
       "shortDescription": "The last music registered in the names of both Kaper and Jurmann dates from February 1939.",
-      "longDescription": "The last work registered in the names of both composers is “At night”, a cue for The Adventures of Huckleberry Finn written with Franz Waxman and registered in the United States on 25 February 1939. Sieghardt’s catalogue and Görner’s work list name two later songs by the pair, “Harbour Café”, published by Criterion in 1941, and “Blush and Sigh”, written for When Ladies Meet (1941) and not used, but neither has been found in a document of the time. Why the partnership ended is not known.",
+      "longDescription": "Kaper spoke about the separation in his oral history of 1975. He said that after three years he and Jurmann left MGM and that “there was no room for us” then, as no films with songs were being made. Elsewhere in the interview he puts it “after a year or two at MGM”. Kaper then returned to the studio alone. He remembered Jurmann as “a very talented boy” and “a natural talent for songs”, and Elisabeth Buxbaum, Jurmann’s biographer, writes that Kaper mourned at his friend’s grave. The last work registered in the names of both composers is “At night”, a cue for The Adventures of Huckleberry Finn written with Franz Waxman and registered in the United States on 25 February 1939. Sieghardt’s catalogue and Görner’s work list name two later songs by the pair, “Harbour Café”, published by Criterion in 1941, and “Blush and Sigh”, written for When Ladies Meet (1941) and not used, but neither has been found in a document of the time.",
       "roles": [
         "career_milestone",
         "professional_network"
@@ -2096,7 +2050,8 @@
       "sourceIds": [
         "SRC0280",
         "SRC0373",
-        "SRC0992"
+        "SRC0992",
+        "SRC0494"
       ],
       "placeIds": [
         "PL004",
@@ -2134,7 +2089,7 @@
       "placeDisplay": "Hollywood/Los Angeles",
       "cityKey": "hollywood",
       "shortDescription": "Kaper went on working for MGM without Jurmann.",
-      "longDescription": "Working on his own, Kaper moved from writing songs to composing film scores. By his own account this happened gradually. In July 1939 Variety reported that he and Gus Kahn were writing songs for Guns and Fiddles, an MGM film planned for Miliza Korjus. On 31 January 1940 it reported that he had been signed to the studio’s music staff.",
+      "longDescription": "Working on his own, Kaper moved from writing songs to composing film scores. By his own account this happened gradually. The producer Bernie Hyman brought him back to the studio, at first as a writer on the payroll of the story department. In July 1939 Variety reported that he and Gus Kahn were writing songs for Guns and Fiddles, an MGM film planned for Miliza Korjus. On 31 January 1940 it reported that he had been signed to the studio’s music staff.",
       "featured": true,
       "roles": [
         "career_milestone",
@@ -2147,7 +2102,8 @@
       "sourceIds": [
         "SRC0864",
         "SRC1193",
-        "SRC1196"
+        "SRC1196",
+        "SRC0494"
       ],
       "placeIds": [
         "PL004",
@@ -2526,8 +2482,8 @@
       ],
       "placeDisplay": "Berlin; Paris; Vienna",
       "cityKey": "europe",
-      "shortDescription": "Several films with music by Kaper and Jurmann were shot in more than one language.",
-      "longDescription": "In the early years of sound, before dubbing became usual, a film was often shot in two or three languages with different casts. Many such films were shot at the Ufa studios in Babelsberg. The music could be kept while the words and the singers changed. Several of the films on which Kaper and Jurmann worked were made in this way, so that their songs were known abroad before the two men were forced to leave Germany.",
+      "shortDescription": "Several films with music by Kaper and Jurmann were made in German and in French.",
+      "longDescription": "In the early years of sound, before dubbing became usual, a film was often shot in two or three languages with different casts. The music could be kept while the words and the singers changed. Several of the films on which Kaper and Jurmann worked were made in this way. Hochzeitsreise zu Dritt was shot in Vienna in German and in French, as Voyage de noces. Brigitte Helm played the lead in both, and Albert Préjean was her partner in the French one. Madame wünscht keine Kinder also had a French version, Madame ne veut pas d’enfants. Ein Lied für Dich became Tout pour l’amour. Jenny Jugo recalled that during the shooting at Neubabelsberg and Cap Martin Jan Kiepura would sing a piece fifteen times in German and then twenty-five times in French.",
       "roles": [
         "industry_context",
         "career_mechanism",
@@ -2540,26 +2496,34 @@
       "sourceIds": [
         "SRC0490",
         "SRC0491",
-        "SRC0352"
+        "SRC0352",
+        "SRC1098",
+        "SRC1099"
       ],
       "workIds": [
         "W-F005",
-        "W-F016",
-        "W-F018",
+        "W-F022",
         "W-F019",
-        "W-F020"
+        "W-F014",
+        "W-F016",
+        "W-F017",
+        "W-F020",
+        "W-F023",
+        "W-F025",
+        "W-F026",
+        "W-F027"
       ],
       "mediaIds": [
         "M108",
-        "M189",
-        "M150",
-        "M157",
+        "M077",
         "M186",
-        "M190"
+        "M162",
+        "M150",
+        "M192",
+        "M147"
       ],
       "heroMediaIds": [
-        "M108",
-        "M189"
+        "M108"
       ],
       "placeIds": [
         "PL002",
