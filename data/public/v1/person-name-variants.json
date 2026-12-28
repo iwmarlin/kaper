@@ -2100,42 +2100,6 @@
       "sourceIds": [
         "SRC1167"
       ]
-    },
-    {
-      "id": "PNV0093",
-      "variantName": "Adolf Loewinsohn",
-      "variantType": "other",
-      "identityScope": "single_person",
-      "evidenceContext": "authority_record",
-      "attestedWording": "Loewinsohn, Adolf",
-      "certainty": "confirmed",
-      "publicNote": "Birth name of Adam Aston.",
-      "personIds": [
-        "P228"
-      ],
-      "sourceIds": [
-        "SRC1163"
-      ]
-    },
-    {
-      "id": "PNV0094",
-      "variantName": "Adam Wiński",
-      "variantType": "pseudonym",
-      "identityScope": "single_person",
-      "evidenceContext": "recording_label",
-      "attestedWording": "Adam Wiński",
-      "certainty": "confirmed",
-      "publicNote": "Name under which Adam Aston is credited on the Columbia disc of “Jutro będzie lepiej”.",
-      "personIds": [
-        "P228"
-      ],
-      "workIds": [
-        "W-S248"
-      ],
-      "sourceIds": [
-        "SRC1139",
-        "SRC1163"
-      ]
     }
   ]
 }
