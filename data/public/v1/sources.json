@@ -31482,7 +31482,7 @@
       "reliability": "high",
       "sourceStatus": "verified",
       "primaryUrl": "https://portal.gema.de/app/repertoiresuche/werksuche",
-      "researchNote": "Iwona Lindstedt read this entry in the GEMA repertoire search on 22 September 2026. The portal has no permanent links to single entries.",
+      "researchNote": "Iwona Lindstedt read this entry in the GEMA repertoire search on 22 September 2026. The portal has no permanent links to single entries. The Walter Jurmann catalogue gives “Gaston Groener (St. Goldhammer)”. In the ASCAP list of January 1936 they are two authors, Goldhammer in AKM and Groener in SACEM, and neither name is marked as a pseudonym. The printed edition names only Groener and Saudemont.",
       "organizationIds": [
         "ORG086"
       ],
@@ -31503,9 +31503,6 @@
         "CON-S098-C-P077",
         "CON-S098-L-P004",
         "CON-S098-L-P021"
-      ],
-      "nameVariantIds": [
-        "PNV0075"
       ],
       "slug": "src0885-le-bistro-du-port-gema-repertoire-work-detail",
       "researchNoteType": "verification_note"
@@ -41146,8 +41143,8 @@
     },
     {
       "id": "SRC1167",
-      "shortCitation": "ASCAP, List of Members (1 January 1936), p. M-1 — “Machnicki, Jerzy”",
-      "fullCitation": "American Society of Composers, Authors and Publishers. List of Members of the American Society of Composers, Authors and Publishers and Similar Foreign Societies as of January 1st, 1936. [New York]: ASCAP, 1936, p. M-1, entry “Machnicki, Jerzy (x)”. Internet Archive.",
+      "shortCitation": "ASCAP, List of Members (1 January 1936)",
+      "fullCitation": "American Society of Composers, Authors and Publishers. List of Members of the American Society of Composers, Authors and Publishers and Similar Foreign Societies as of January 1st, 1936. [New York]: ASCAP, 1936. Internet Archive.",
       "sourceType": "book",
       "title": "List of Members of the American Society of Composers, Authors and Publishers and Similar Foreign Societies",
       "creator": "American Society of Composers, Authors and Publishers",
@@ -41159,15 +41156,41 @@
       "accessDate": "2026-12-28",
       "reliability": "medium",
       "sourceStatus": "verified",
-      "slug": "src1167-ascap-list-of-members-1936-machnicki",
-      "primaryUrl": "https://archive.org/details/listofmembersoft001828mbp/page/n312/mode/1up",
+      "slug": "src1167-ascap-list-of-members-1936",
+      "primaryUrl": "https://archive.org/details/listofmembersoft001828mbp",
       "personIds": [
+        "P009",
+        "P020",
+        "P021",
+        "P077",
+        "P108",
+        "P114",
+        "P200",
+        "P224",
+        "P226",
         "P227"
       ],
-      "researchNote": "The entry reads “Machnicki, Jerzy (x)”, author, ZAIKS. The key to the list explains “(x)” as a pseudonym. It is the only Machnicki in the list, which does not give the real name.",
-      "researchNoteType": "identity_assessment",
+      "researchNote": "The list gives the society of each author, composer and publisher and marks pseudonyms with “(x)”. Kaper, Jurmann and Rotter are members of the Austrian society AKM. The names B. Asper, Harry Morell, John Davis, Bob Handers, Pierre Candel, Ernst Martin, Erich Walter Schmidt, Peter Kuckuck and Peter Schattner are marked as pseudonyms in AKM, without real names. Bruno Asper is marked as a pseudonym in ZAiKS. Henryk Chwast is also in ZAiKS, without the mark. “Machnicki, Jerzy (x)” is the only Machnicki in the list. ASCAP does not guarantee that the list is correct.",
+      "researchNoteType": "evidence_note",
       "nameVariantIds": [
-        "PNV0095"
+        "PNV0001",
+        "PNV0004",
+        "PNV0005",
+        "PNV0007",
+        "PNV0008",
+        "PNV0009",
+        "PNV0010",
+        "PNV0011",
+        "PNV0037",
+        "PNV0076",
+        "PNV0080",
+        "PNV0081",
+        "PNV0084",
+        "PNV0090",
+        "PNV0091",
+        "PNV0092",
+        "PNV0095",
+        "PNV0097"
       ],
       "organizationIds": [
         "ORG067"

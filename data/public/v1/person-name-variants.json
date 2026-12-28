@@ -15,7 +15,7 @@
       "evidenceContext": "sheet_music_or_printed_credit",
       "attestedWording": "Br. Asper; B. Asper; Asper Bruno",
       "certainty": "confirmed",
-      "publicNote": "Kaper’s pseudonym on his early Warsaw songs. The editions of 1926 print it as Br. Asper and those of 1927 as B. Asper. The ZAiKS membership list of 1931 gives the full name.",
+      "publicNote": "Kaper’s pseudonym on his early Warsaw songs. The editions of 1926 print it as Br. Asper and those of 1927 as B. Asper. The ZAiKS membership list of 1931 gives the full name. In the ASCAP list of January 1936 B. Asper is a pseudonym in AKM, the society to which Kaper belonged, and Bruno Asper a pseudonym in ZAiKS.",
       "personIds": [
         "P009"
       ],
@@ -35,7 +35,8 @@
         "SRC0477",
         "SRC0490",
         "SRC0736",
-        "SRC0863"
+        "SRC0863",
+        "SRC1167"
       ]
     },
     {
@@ -111,7 +112,8 @@
         "SRC0287",
         "SRC0288",
         "SRC0927",
-        "SRC1130"
+        "SRC1130",
+        "SRC1167"
       ]
     },
     {
@@ -137,7 +139,8 @@
         "SRC0210",
         "SRC0306",
         "SRC0790",
-        "SRC0878"
+        "SRC0878",
+        "SRC1167"
       ]
     },
     {
@@ -160,7 +163,8 @@
       "sourceIds": [
         "SRC0217",
         "SRC0218",
-        "SRC0373"
+        "SRC0373",
+        "SRC1167"
       ]
     },
     {
@@ -171,7 +175,7 @@
       "evidenceContext": "sheet_music_or_printed_credit",
       "attestedWording": "P. Kuckuck",
       "certainty": "confirmed",
-      "publicNote": "The name printed as the lyricist of “Mein Gorilla hat ’ne Villa im Zoo”. GEMA and the Library of Congress list Peter Kuckuck as a separate person, but Sikorski’s house history says that Fritz Rotter used the name for this one song in 1933. Rotter is credited with the film’s lyrics and signed its two other songs with his own name.",
+      "publicNote": "The name printed as the lyricist of “Mein Gorilla hat ’ne Villa im Zoo”. GEMA and the Library of Congress list Peter Kuckuck as a separate person, but Sikorski’s house history says that Fritz Rotter used the name for this one song in 1933. Rotter is credited with the film’s lyrics and signed its two other songs with his own name. The ASCAP list of January 1936 marks Peter Kuckuck as a pseudonym in AKM, the society to which Rotter belonged.",
       "personIds": [
         "P020"
       ],
@@ -184,7 +188,8 @@
         "SRC0490",
         "SRC0891",
         "SRC0892",
-        "SRC0895"
+        "SRC0895",
+        "SRC1167"
       ]
     },
     {
@@ -211,7 +216,8 @@
         "SRC0219",
         "SRC0284",
         "SRC0373",
-        "SRC0411"
+        "SRC0411",
+        "SRC1167"
       ]
     },
     {
@@ -237,7 +243,8 @@
         "SRC0373",
         "SRC0475",
         "SRC0476",
-        "SRC0882"
+        "SRC0882",
+        "SRC1167"
       ]
     },
     {
@@ -248,7 +255,7 @@
       "evidenceContext": "copyright_or_registration",
       "attestedWording": "Henryk Chwast",
       "certainty": "probable",
-      "publicNote": "The ZAiKS membership lists of 1927 and 1931 give this as the real name of the composer Asper. The songs printed under the name Asper are Kaper’s, but Chwast may have been someone else. A composer called Henri Chwast, described as French, published songs in Paris in 1929.",
+      "publicNote": "The ZAiKS membership lists of 1927 and 1931 give this as the real name of the composer Asper. The songs printed under the name Asper are Kaper’s, but Chwast may have been someone else. A composer called Henri Chwast, described as French, published songs in Paris in 1929. The ASCAP list of January 1936 has Henryk Chwast as a member of ZAiKS and does not mark the name as a pseudonym. Kaper is listed as a member of AKM.",
       "personIds": [
         "P009"
       ],
@@ -278,7 +285,8 @@
         "SRC1035",
         "SRC1036",
         "SRC1133",
-        "SRC1134"
+        "SRC1134",
+        "SRC1167"
       ]
     },
     {
@@ -1065,8 +1073,8 @@
       "identityScope": "single_person",
       "evidenceContext": "secondary_literature",
       "attestedWording": "Didier Alcan Bloch",
-      "certainty": "probable",
-      "publicNote": "Form used by Sieghardt for the author of the French words. The 1936 sheet music credits Didier Mauprey.",
+      "certainty": "confirmed",
+      "publicNote": "Form used by Sieghardt for the author of the French words. The 1936 sheet music credits Didier Mauprey. Didier Alcan Bloch is listed as a member of SACEM in 1936.",
       "personIds": [
         "P108"
       ],
@@ -1074,7 +1082,8 @@
         "W-S200"
       ],
       "sourceIds": [
-        "SRC0373"
+        "SRC0373",
+        "SRC1167"
       ]
     },
     {
@@ -1688,25 +1697,6 @@
       ]
     },
     {
-      "id": "PNV0075",
-      "variantName": "Stanislaus Goldhamer",
-      "variantType": "registration_identity",
-      "identityScope": "single_person",
-      "evidenceContext": "copyright_or_registration",
-      "attestedWording": "GOLDHAMER, STANISLAUS",
-      "certainty": "probable",
-      "publicNote": "GEMA has two versions of work no. 577359, Le bistrot du port. One names Stanislaus Goldhamer as the lyricist and the other Gaston Groener, with the same co-authors. The Walter Jurmann catalogue gives “Gaston Groener (St. Goldhammer)”. The sources do not say which of the two is the civil name.",
-      "personIds": [
-        "P021"
-      ],
-      "workIds": [
-        "W-S098"
-      ],
-      "sourceIds": [
-        "SRC0885"
-      ]
-    },
-    {
       "id": "PNV0076",
       "variantName": "Gol-Gauty",
       "variantType": "pseudonym",
@@ -1719,7 +1709,8 @@
         "P021"
       ],
       "sourceIds": [
-        "SRC0886"
+        "SRC0886",
+        "SRC1167"
       ]
     },
     {
@@ -1796,7 +1787,8 @@
         "SRC0976",
         "SRC0977",
         "SRC0294",
-        "SRC0373"
+        "SRC0373",
+        "SRC1167"
       ]
     },
     {
@@ -1818,7 +1810,8 @@
         "SRC0976",
         "SRC0977",
         "SRC0294",
-        "SRC0373"
+        "SRC0373",
+        "SRC1167"
       ]
     },
     {
@@ -1866,7 +1859,8 @@
         "P114"
       ],
       "sourceIds": [
-        "SRC0915"
+        "SRC0915",
+        "SRC1167"
       ]
     },
     {
@@ -1985,7 +1979,8 @@
       "sourceIds": [
         "SRC0927",
         "SRC1131",
-        "SRC1132"
+        "SRC1132",
+        "SRC1167"
       ]
     },
     {
@@ -1996,12 +1991,13 @@
       "evidenceContext": "recording_label",
       "attestedWording": "Dorian",
       "certainty": "confirmed",
-      "publicNote": "Name under which Aleksander Sienkiewicz signed the Polish words of “Jutro będzie lepiej”. The Biblioteka Narodowa identifies him.",
+      "publicNote": "Name under which Aleksander Sienkiewicz signed the Polish words of “Jutro będzie lepiej”. The Biblioteka Narodowa and the ASCAP list of January 1936 identify him.",
       "personIds": [
         "P224"
       ],
       "sourceIds": [
-        "SRC1139"
+        "SRC1139",
+        "SRC1167"
       ]
     },
     {
@@ -2017,7 +2013,8 @@
         "P226"
       ],
       "sourceIds": [
-        "SRC1141"
+        "SRC1141",
+        "SRC1167"
       ]
     },
     {
@@ -2086,6 +2083,22 @@
       ],
       "sourceIds": [
         "SRC1142"
+      ]
+    },
+    {
+      "id": "PNV0097",
+      "variantName": "Ralph Stanley",
+      "variantType": "pseudonym",
+      "identityScope": "single_person",
+      "evidenceContext": "other",
+      "attestedWording": "Stanley, Ralph (x)",
+      "certainty": "probable",
+      "publicNote": "The ASCAP list of January 1936 marks Ralph Stanley as a pseudonym of an author in the British society PRS. This is probably the author of these English words. The real name is not known.",
+      "personIds": [
+        "P200"
+      ],
+      "sourceIds": [
+        "SRC1167"
       ]
     }
   ]
