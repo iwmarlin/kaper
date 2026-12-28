@@ -7040,9 +7040,9 @@
       "M031": {
         "reason": "Replace two excluded duplicate records for the Mein Film review with the single canonical source SRC0086, and represent the gallery honestly as a mixed-rights container while directing users to the item-level statements.",
         "fields": {
-          "title": "Documents from Berlin",
-          "description": "Concert, radio and film notices, an advertisement for a song album, the Berlin address book and a drawing of the Ufa studio at Babelsberg.",
-          "publicCaption": "Concert, radio and film notices, an advertisement for a song album, the Berlin address book and a drawing of the Ufa studio at Babelsberg.",
+          "title": "Kaper in Berlin, 1926–1932",
+          "description": "A song manuscript with Fritz Rotter, the marriage register index, concert, radio and film notices, Hofmeister’s register and the Berlin address book. Warsaw papers that wrote about Kaper in these years are included.",
+          "publicCaption": "A song manuscript with Fritz Rotter, the marriage register index, concert, radio and film notices, Hofmeister’s register and the Berlin address book. Warsaw papers that wrote about Kaper in these years are included.",
           "sourceIds": [
             "SRC0086"
           ],
@@ -7233,9 +7233,9 @@
       "M030": {
         "reason": "Keep gallery-container audit notes out of the public export, avoid presenting Warsaw as an exclusively pre-1927 location, and include the documented Andrzej Włast portrait and Warsaw Conservatory photograph as relevant historical context.",
         "fields": {
-          "title": "Documents from Warsaw",
-          "description": "Kaper’s baptism entry, his studies, his first compositions and songs, and later notices of his work in the Warsaw press.",
-          "publicCaption": "Kaper’s baptism entry, his studies, his first compositions and songs, and later notices of his work in the Warsaw press.",
+          "title": "Kaper in Warsaw, 1920–1926",
+          "description": "Pages and portraits from Kaper’s university file, the baptism entry, a review of his playing in 1925 and the covers of two songs printed in 1926.",
+          "publicCaption": "Pages and portraits from Kaper’s university file, the baptism entry, a review of his playing in 1925 and the covers of two songs printed in 1926.",
           "assetPaths": [
             "assets/images/timeline/metryka-kapera-150-u-920.png",
             "assets/images/timeline/biblioteka-UW-1925.jpg",
@@ -7272,9 +7272,9 @@
       "M032": {
         "reason": "Keep gallery-container audit notes and composite-card workflow text out of the public export; remove the duplicate M216 asset while retaining the canonical M195 photograph.",
         "fields": {
-          "title": "Documents from Paris",
-          "description": "A reception for Jan Kiepura in November 1933, with Kaper and Eleonora among the guests, and a trade notice for Une femme au volant.",
-          "publicCaption": "A reception for Jan Kiepura in November 1933, with Kaper and Eleonora among the guests, and a trade notice for Une femme au volant.",
+          "title": "From Paris to Hollywood, 1933–1934",
+          "description": "A notice of Une femme au volant, Kaper at a reception for Jan Kiepura, “Ninon” in a concert programme and three reports of his engagement by MGM.",
+          "publicCaption": "A notice of Une femme au volant, Kaper at a reception for Jan Kiepura, “Ninon” in a concert programme and three reports of his engagement by MGM.",
           "assetPaths": [
             "assets/images/historical-context/abenteuer-mfi-19331409.jpg",
             "assets/images/historical-context/kaper-linformateur-de-seine-1934-03-30.jpg",
@@ -7307,9 +7307,9 @@
       "M034": {
         "reason": "Keep gallery-container audit notes and composite-card workflow text out of the public export; each member medium carries its own public credit, source and rights statement.",
         "fields": {
-          "title": "Documents from the MGM years",
-          "description": "Newspaper and trade-press items on Kaper’s engagement by MGM and his first years there, 1934–1938.",
-          "publicCaption": "Newspaper and trade-press items on Kaper’s engagement by MGM and his first years there, 1934–1938."
+          "title": "Kaper in Hollywood, 1935–1939",
+          "description": "Press items on Kaper’s songs and films at MGM, two entries from the copyright catalogue and the papers of his immigration to the United States.",
+          "publicCaption": "Press items on Kaper’s songs and films at MGM, two entries from the copyright catalogue and the papers of his immigration to the United States."
         },
         "removeFields": [
           "rightsNote",

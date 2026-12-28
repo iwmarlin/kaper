@@ -43,7 +43,7 @@ class PlainLabelTests(unittest.TestCase):
         for card in cards:
             self.assertEqual("media-card--gallery" in card, ">Gallery</span>" in card)
         self.assertIn('<span class="badge badge--type">Gallery</span>', cards[0])
-        self.assertIn(">View 11 images</a>", cards[0])
+        self.assertIn(">View 7 images</a>", cards[0])
 
     def test_an_event_record_carries_a_heading_of_the_timeline(self) -> None:
         labels = {"Life &amp; Family", "Education", "Music &amp; Performance", "Film &amp; Career", "Migration"}

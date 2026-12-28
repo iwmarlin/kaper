@@ -75,6 +75,13 @@ LEGACY_WITHDRAWN_REDIRECTS |= {
         ("source", "SRC0624"), ("source", "SRC0833"),
     )
 }
+# Two small galleries were merged in December 2026 when the galleries were
+# arranged by the stages of Kaper's life: "Journey to America" (M033) held
+# immigration papers of 1935-36, "Early Polish sheet-music covers" (M035) two songs.
+LEGACY_WITHDRAWN_REDIRECTS |= {
+    ("media", "M033"): ("media", "M034"),
+    ("media", "M035"): ("media", "M030"),
+}
 # Each old (kind, id) maps to the (kind, id) whose page replaces it.
 LEGACY_REDIRECTS = (
     {("source", old): ("source", new) for old, new in LEGACY_SOURCE_REDIRECTS.items()}

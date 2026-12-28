@@ -74,7 +74,7 @@ class MediaRightsPresentationTests(unittest.TestCase):
         for media_id in ("M199", "M200"):
             with self.subTest(media=media_id):
                 self.assertIn("cover", self.media[media_id]["rightsNote"])
-                self.assertIn(media_id, self.media["M035"]["galleryMemberIds"])
+                self.assertIn(media_id, self.media["M030"]["galleryMemberIds"])
 
 
 if __name__ == "__main__":
