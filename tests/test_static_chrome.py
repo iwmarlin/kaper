@@ -26,7 +26,7 @@ class StaticChromeTests(unittest.TestCase):
     def test_every_page_has_the_menu_and_the_licence_without_javascript(self) -> None:
         pages = [*ROOT.glob("*.html"), *(
             ROOT / "records" / path / "index.html"
-            for path in ("work/W-F007", "person/P009", "source/SRC0477", "media/M030")
+            for path in ("work/W-F007", "person/P009", "source/SRC0477", "media/M227")
         )]
         self.assertGreater(len(pages), 10)
         for page in pages:

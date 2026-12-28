@@ -79,12 +79,16 @@ LEGACY_WITHDRAWN_REDIRECTS |= {
         ("source", "SRC0624"), ("source", "SRC0833"),
     )
 }
-# Two small galleries were merged in December 2026 when the galleries were
-# arranged by the stages of Kaper's life: "Journey to America" (M033) held
-# immigration papers of 1935-36, "Early Polish sheet-music covers" (M035) two songs.
+# The six galleries (M030-M035) repeated items that have pages of their own. They
+# were withdrawn in December 2026, when the Media page was arranged by kind of
+# material. Each address leads to the item that stood on the gallery's cover.
 LEGACY_WITHDRAWN_REDIRECTS |= {
-    ("media", "M033"): ("media", "M034"),
-    ("media", "M035"): ("media", "M030"),
+    ("media", "M030"): ("media", "M227"),
+    ("media", "M031"): ("media", "M468"),
+    ("media", "M032"): ("media", "M195"),
+    ("media", "M033"): ("media", "M124"),
+    ("media", "M034"): ("media", "M115"),
+    ("media", "M035"): ("media", "M199"),
 }
 # The whole column "Kolonja polska w Berlinie" (M215) and its paragraph on Kaper
 # (M056) were one article on two records until December 2026.
@@ -1068,8 +1072,8 @@ def static_page(
         page_title = f"{title} ({label.lower()})"
     browser_title = f"{page_title} | {PAGE_TITLE_SUFFIX}"
     record_id = record["id"]
-    style_version = "119bad01fe"
-    record_script_version = "119bad01fe"
+    style_version = "0482171146"
+    record_script_version = "0482171146"
     route = f"records/{record_type}/{quote(record_id, safe='')}/"
     canonical = f"{ORIGIN}{route}"
     og_image = og_image_for(record_type, record, tables, image_mapping)
@@ -1107,8 +1111,8 @@ def static_page(
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/kaper-sans.woff2?v=119bad01fe" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/kaper-display.woff2?v=119bad01fe" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/kaper-sans.woff2?v=0482171146" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/kaper-display.woff2?v=0482171146" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site/styles.css?v={style_version}">
   <title>{esc(browser_title)}</title>
   {ld_json}

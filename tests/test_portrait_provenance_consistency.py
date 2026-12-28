@@ -76,10 +76,6 @@ class PortraitProvenanceConsistencyTests(unittest.TestCase):
         source = self.sources["SRC0400"]
         self.assertEqual(source["creator"], "Metro-Goldwyn-Mayer")
         self.assertEqual(normalized_source(dict(source, creator="Trailer frame, Metro-Goldwyn-Mayer")), source)
-        gallery = (ROOT / "assets/site/gallery.js").read_text()
-        self.assertIn('"film still / publicity card": "Film stills and cards"', gallery)
-        self.assertIn('initialUrl.searchParams.get("category") === "lobby card / title card"', gallery)
-        self.assertIn('initialUrl.searchParams.set("category", "film still / publicity card")', gallery)
 
 
 if __name__ == "__main__":

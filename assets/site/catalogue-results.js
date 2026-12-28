@@ -21,7 +21,7 @@ import {
   sourceTypeIconFamily,
   sourceTypeLabel,
   typeBadge,
-} from "./core.js?v=119bad01fe";
+} from "./core.js?v=0482171146";
 
 // Build-time prerendering and browser rendering must configure the exact same
 // core module instance. Query-stamped ES module URLs are distinct module keys
@@ -172,60 +172,106 @@ export function renderSourceIndexRow(source) {
   </article>`;
 }
 
-function compareMedia(itemA, itemB) {
-  return Number(itemA.sortOrder || 99999) - Number(itemB.sortOrder || 99999)
-    || String(itemA.title).localeCompare(String(itemB.title));
+/* The Media page is arranged by kind of material. Which item belongs to which
+   group, and the order inside a group, is decided in scripts/media_groups.py;
+   here are the names of the groups and the items the overview shows of each. */
+export const MEDIA_GROUPS = [
+  {
+    key: "kaper",
+    label: "Photographs of Kaper",
+    description: "Kaper from his student days to 1936, and Eleonora Kaper.",
+    shown: ["M048", "M135", "M195", "M102", "M235", "M272"],
+  },
+  {
+    key: "documents",
+    label: "Documents",
+    description: "Registers, university and immigration papers, catalogue entries and other records, by date.",
+    shown: ["M205", "M227", "M124"],
+  },
+  {
+    key: "press",
+    label: "Press",
+    description: "Articles, reviews, notices and advertisements, by date.",
+    shown: ["M083", "M062", "M210"],
+  },
+  {
+    key: "music",
+    label: "Sheet music",
+    description: "Covers and pages of printed songs, and one title page in manuscript.",
+    shown: ["M468", "M200", "M199"],
+  },
+  {
+    key: "recordings",
+    label: "Recordings",
+    description: "Links to recordings of the songs, and computer renderings of three early works.",
+    shown: ["M011", "M334", "M008"],
+  },
+  {
+    key: "video",
+    label: "Film and video",
+    description: "Links to films and film excerpts, most of them with Kaper’s music.",
+    shown: ["M016", "M328", "M326"],
+  },
+  {
+    key: "posters",
+    label: "Film posters and programmes",
+    description: "Posters, programme covers and lobby cards of the films.",
+    shown: ["M036", "M513", "M081"],
+  },
+  {
+    key: "people",
+    label: "People",
+    description: "Portraits of the people named in the archive, by surname.",
+    shown: ["M233", "M229", "M238"],
+  },
+  {
+    key: "places",
+    label: "Places and contexts",
+    description: "Places where Kaper lived, studied and worked, and other views, by town.",
+    shown: ["M093", "M451", "M286"],
+  },
+];
+
+export function mediaGroupAddress(key) {
+  return `media.html?kind=${encodeURIComponent(key)}`;
 }
 
-export function curatedMediaOrder(items) {
-  const collections = items.filter((item) => item.mediaType === "document_gallery").sort(compareMedia);
-  const images = items.filter((item) => item.mediaType === "image").sort(compareMedia);
-  const references = items.filter((item) => ["video", "audio", "sheet music"].includes(item.mediaType)).sort(compareMedia);
-  const other = items.filter((item) => !["document_gallery", "image", "video", "audio", "sheet music"].includes(item.mediaType)).sort(compareMedia);
-  const result = [...collections];
-  let imageIndex = 0;
-  let referenceIndex = 0;
-  while (imageIndex < images.length || referenceIndex < references.length) {
-    result.push(...images.slice(imageIndex, imageIndex + 2));
-    imageIndex += 2;
-    if (referenceIndex < references.length) result.push(references[referenceIndex++]);
-  }
-  return [...result, ...other];
+/** The page as it opens: a few items of each kind and the way to all of them. */
+export function renderMediaOverview(items) {
+  const byId = new Map(items.map((item) => [item.id, item]));
+  return MEDIA_GROUPS.map((group) => {
+    const total = items.filter((item) => item.group === group.key).length;
+    const shown = group.shown.map((id) => byId.get(id)).filter(Boolean);
+    const all = `<a class="button button--ghost button--small" href="${mediaGroupAddress(group.key)}" aria-label="See all ${total}: ${escapeHtml(group.label)}">See all ${total}</a>`;
+    return `<section class="media-group" aria-labelledby="media-group-${group.key}">
+      <div class="media-group__heading">
+        <div>
+          <h2 id="media-group-${group.key}"><a href="${mediaGroupAddress(group.key)}">${escapeHtml(group.label)}</a></h2>
+          <p>${escapeHtml(group.description)}</p>
+        </div>
+        ${all}
+      </div>
+      <div class="gallery-grid">${shown.map((item) => renderMediaIndexCard(item, 3)).join("")}</div>
+    </section>`;
+  }).join("");
 }
 
-export function sortMediaIndex(items) {
-  return [...items].sort(compareMedia);
-}
-
-export function renderMediaResultsCount({ shown, matched, scope, publicTotal }) {
-  const noun = {
-    selected: ["curated item", "curated items"],
-    external_link_only: ["external reference", "external references"],
-  }[scope] || ["item", "items"];
-  const count = resultsCount(shown, matched, noun);
-  return scope === "selected" && matched
-    ? `${count} <span class="results-bar__scope">(${publicTotal} items in total)</span>`
-    : count;
-}
-
-export function renderMediaIndexCard(item) {
+export function renderMediaIndexCard(item, headingLevel = 2) {
+  const heading = headingLevel === 3 ? "h3" : "h2";
   const external = safeExternalUrl(item.externalUrl);
-  const isGallery = item.mediaType === "document_gallery" && Array.isArray(item.assetPaths) && item.assetPaths.length > 1;
   const isLocalVisual = Boolean(item.assetPath && item.storageType !== "external" && item.mediaType !== "audio");
   const isFairUse = mediaIsFairUse(item);
   const preview = mediaPreview(item, {
     sizes: "(max-width: 680px) calc(100vw - 2rem), (max-width: 1100px) 46vw, 27rem",
   });
-  const previewMarkup = isGallery
-    ? `<a class="media-card__image-link" href="${recordUrl("media", item.id)}" aria-label="View gallery: ${escapeHtml(item.title)}">${preview}</a>`
-    : (isLocalVisual
-      ? `<a class="media-card__preview-link" href="${recordUrl("media", item.id)}" aria-label="View media record: ${escapeHtml(item.title)}">${preview}</a>`
-      : preview);
-  return `<article class="media-card${isGallery ? " media-card--gallery" : ""}" data-media-id="${escapeHtml(item.id)}">
+  const previewMarkup = isLocalVisual
+    ? `<a class="media-card__preview-link" href="${recordUrl("media", item.id)}" aria-label="View media record: ${escapeHtml(item.title)}">${preview}</a>`
+    : preview;
+  return `<article class="media-card" data-media-id="${escapeHtml(item.id)}">
     <figure>${previewMarkup}</figure>
     <div class="media-card__body">
       <div class="meta-row">${mediaKindBadge(item)}${periodBadge(item.periods || item.period)}${mediaRightsBadge(item)}</div>
-      <h2><a href="${recordUrl("media", item.id)}">${escapeHtml(item.title)}</a></h2>
+      <${heading} class="media-card__title"><a href="${recordUrl("media", item.id)}">${escapeHtml(item.title)}</a></${heading}>
       <p>${escapeHtml(item.publicCaption || item.description || "")}</p>
       ${isFairUse ? renderMediaDisclosure(item, item.sourceRefs || [], {
         compact: true,
@@ -236,7 +282,7 @@ export function renderMediaIndexCard(item) {
         includeFullRightsNote: false,
       }) : ""}
       <div class="media-card__actions">
-        <a href="${recordUrl("media", item.id)}">${isGallery ? `View ${item.assetPaths.length} images` : "View record"}</a>
+        <a href="${recordUrl("media", item.id)}">View record</a>
         ${external ? `<a href="${escapeHtml(external)}" target="_blank" rel="noreferrer">${escapeHtml(externalMediaActionLabel(item))} <span aria-hidden="true">↗</span></a>` : ""}
         <span class="media-card__id">${escapeHtml(item.id)}</span>
       </div>

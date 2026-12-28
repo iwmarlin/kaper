@@ -15,7 +15,7 @@ unchanged on GitHub Pages at `/kaper/`, on Netlify, and from a local static serv
 | `people.html` | Searchable index of documented collaborators and contemporaries | People and their authority records |
 | `life.html` | Source-based chronological timeline | Timeline Events |
 | `map.html` | Geographic exploration with an accessible place list | Places and Timeline Events |
-| `media.html` | Curated gallery, audio and external reference cards | Media |
+| `media.html` | Media by kind of material (`scripts/media_groups.py`) | Media |
 | `sources.html` | Searchable catalogue of the documents the archive cites | Sources |
 | `record.html` | Linked detail view for works, events, places, media, people and sources | Public graph |
 
