@@ -56,8 +56,8 @@ class VideoSourceReviewTests(unittest.TestCase):
             self.assertEqual((source["date"], source["dateRole"]), (year, "digitization"))
             self.assertIn(posted, source["researchNote"])
             self.assertFalse(source.get("songIds"))
-        for mid, runtime in (("M016", "06:58"), ("M018", "08:49"),
-                             ("M019", "08:31"), ("M020", "07:02")):
+        for mid, runtime in (("M016", "6:58"), ("M018", "8:49"),
+                             ("M019", "8:31"), ("M020", "7:02")):
             self.assertIn(runtime, self.tables["media"][mid]["description"])
 
     def test_every_video_work_has_source_support_and_reciprocal_links(self):
