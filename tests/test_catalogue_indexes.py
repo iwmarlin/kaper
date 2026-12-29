@@ -15,7 +15,7 @@ INDEXES = ROOT / "data/site/indexes"
 CONFIG = {
     "works": ("works.html", "work-results", "article", 36, "assets/site/works.js"),
     "people": ("people.html", "person-results", "article", 48, "assets/site/people.js"),
-    "media": ("media.html", "media-results", "article", 30, "assets/site/gallery.js"),
+    "media": ("media.html", "media-results", "article", 27, "assets/site/gallery.js"),
     "sources": ("sources.html", "source-results", "article", 40, "assets/site/sources.js"),
 }
 
@@ -274,7 +274,8 @@ class CompactCatalogueIndexTests(unittest.TestCase):
                 total = sum(item["group"] == key for item in records)
                 self.assertIn(f'href="media.html?kind={key}"', page)
                 self.assertIn(f">See all {total}</a>", page)
-                self.assertEqual(len(shown) % 3, 0, "a row of cards is not full")
+                self.assertIn(f'<span class="media-index__count">{total}</span>', page)
+                self.assertEqual(len(shown), 3)
                 for media_id in shown:
                     self.assertEqual(by_id[media_id]["group"], key)
                     self.assertNotIn(by_id[media_id]["rightsStatus"], {"restricted", "copyright_undetermined", "mixed_rights"})

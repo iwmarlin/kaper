@@ -17,7 +17,7 @@
    continuous axis they are real. */
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display.woff2?v=0482171146") format("woff2");
+  src: url("../fonts/kaper-display.woff2?v=6c422f3895") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display-italic.woff2?v=0482171146") format("woff2");
+  src: url("../fonts/kaper-display-italic.woff2?v=6c422f3895") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans.woff2?v=0482171146") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=6c422f3895") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans-italic.woff2?v=0482171146") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=6c422f3895") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -2839,6 +2839,39 @@ main {
   gap: clamp(2.2rem, 4vw, 3.25rem);
 }
 
+.media-index ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.media-index a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line-dark);
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.media-index a:hover {
+  border-color: var(--accent);
+  color: var(--accent-dark);
+}
+
+.media-index__count {
+  color: var(--ink-soft);
+  font-size: var(--fs-6);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
 .media-group__heading {
   display: flex;
   align-items: end;
@@ -3065,6 +3098,62 @@ main {
 .media-preview--external:hover {
   background: linear-gradient(135deg, var(--accent-dark), var(--accent));
   color: white;
+}
+
+/* On a phone the overview prints small cards, the picture beside the title, so
+   that all nine kinds stay within reach. The heading already names the kind.
+   The lists keep the full cards. */
+@media (max-width: 680px) {
+  .media-index ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .media-overview .gallery-grid {
+    gap: 0.6rem;
+  }
+
+  .media-overview .media-card {
+    flex-direction: row;
+  }
+
+  .media-overview .media-card figure {
+    width: 6.5rem;
+    min-height: 6.5rem;
+    flex: none;
+    aspect-ratio: auto;
+    border-right: 1px solid var(--line);
+    border-bottom: 0;
+  }
+
+  .media-overview .media-card figure img {
+    position: absolute;
+    inset: 0;
+    padding: 0.35rem;
+  }
+
+  .media-overview .media-card__body {
+    min-width: 0;
+    justify-content: center;
+    padding: 0.7rem 0.85rem;
+  }
+
+  .media-overview .media-card__title {
+    margin: 0.4rem 0 0;
+    font-size: var(--fs-8);
+  }
+
+  .media-overview .media-card .badge--type,
+  .media-overview .media-card__body > p,
+  .media-overview .media-card__actions,
+  .media-overview .media-preview audio,
+  .media-overview .media-preview__audio-mark strong,
+  .media-overview .media-preview--external span:last-child {
+    display: none;
+  }
+
+  .media-overview .media-preview {
+    padding: 0.5rem;
+  }
 }
 
 .media-preview--unavailable,
