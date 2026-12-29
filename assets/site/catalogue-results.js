@@ -21,7 +21,7 @@ import {
   sourceTypeIconFamily,
   sourceTypeLabel,
   typeBadge,
-} from "./core.js?v=6c422f3895";
+} from "./core.js?v=d1790e534d";
 
 // Build-time prerendering and browser rendering must configure the exact same
 // core module instance. Query-stamped ES module URLs are distinct module keys
@@ -203,13 +203,13 @@ export const MEDIA_GROUPS = [
   {
     key: "recordings",
     label: "Recordings",
-    description: "Links to recordings of the songs, and computer renderings of three early works.",
+    description: "Links to recordings of the songs, and computer renderings of three early works, by year of the work.",
     shown: ["M011", "M334", "M008"],
   },
   {
     key: "video",
     label: "Film and video",
-    description: "Links to films and film excerpts, most of them with Kaper’s music.",
+    description: "Links to films and film excerpts, most of them with Kaper’s music, by year of the film.",
     shown: ["M016", "M328", "M326"],
   },
   {
@@ -258,9 +258,77 @@ export function renderMediaOverview(items) {
         </div>
         ${all}
       </div>
-      <div class="gallery-grid">${shown.map((item) => renderMediaIndexCard(item, 3)).join("")}</div>
+      <div class="gallery-grid">${renderMediaList(shown, 3)}</div>
     </section>`;
   }).join("");
+}
+
+/* Recordings and films have no picture of their own here, so they stand in rows,
+   as works do: the year of the work, the title, who plays or sings, and where
+   the link leads. */
+const isMediaRow = (item) => item.group === "recordings" || item.group === "video";
+
+const MEDIA_HOSTS = {
+  "www.youtube.com": "on YouTube",
+  "open.spotify.com": "on Spotify",
+  "archive.org": "at the Internet Archive",
+  "staremelodie.pl": "at Stare Melodie",
+  "www.filmportal.de": "at filmportal.de",
+  "digitaler-lesesaal.bundesarchiv.de": "at the Bundesarchiv",
+  "www.pbs.org": "at PBS",
+};
+
+function mediaRowAction(item) {
+  const external = safeExternalUrl(item.externalUrl);
+  if (external) {
+    const verb = item.mediaType === "video" ? "Watch" : "Listen";
+    const label = [verb, MEDIA_HOSTS[new URL(external).hostname]].filter(Boolean).join(" ");
+    return `<a href="${escapeHtml(external)}" target="_blank" rel="noreferrer" aria-label="${escapeHtml(`${label}: ${item.title}`)}">${escapeHtml(label)} <span aria-hidden="true">↗</span></a>`;
+  }
+  if (item.mediaType === "audio" && item.assetPath) {
+    return `<audio controls preload="metadata" src="${escapeHtml(item.assetPath)}" aria-label="Play ${escapeHtml(item.title)}">Your browser does not support audio.</audio>`;
+  }
+  return "";
+}
+
+/** The caption without the title it opens with: “Zgaś lampę!” played by… */
+function mediaRowText(item) {
+  const caption = item.publicCaption || item.description || "";
+  const rest = caption.match(/^“[^”]*”,? ((?:played|sung)\b.*)$/s)?.[1];
+  return rest ? rest[0].toUpperCase() + rest.slice(1) : caption;
+}
+
+function renderMediaRow(item, headingLevel) {
+  const title = item.mediaType === "image" ? item.title : item.title.split(" — ")[0];
+  const action = mediaRowAction(item);
+  return `<article class="media-row"${periodAttribute(item.periods || item.period)} data-media-id="${escapeHtml(item.id)}">
+    <div class="media-row__year">${escapeHtml(item.year || "")}</div>
+    <div class="media-row__identity">
+      <h${headingLevel}><a href="${recordUrl("media", item.id)}">${escapeHtml(title)}</a></h${headingLevel}>
+      <p>${escapeHtml(mediaRowText(item))}</p>
+      <div class="meta-row">${mediaKindBadge(item)}${periodBadge(item.periods || item.period)}${safeExternalUrl(item.externalUrl) ? "" : mediaRightsBadge(item)}</div>
+    </div>
+    ${action ? `<div class="media-row__action">${action}</div>` : ""}
+  </article>`;
+}
+
+/** Cards for what can be seen, rows for what is heard or watched elsewhere. */
+export function renderMediaList(items, headingLevel = 2) {
+  let markup = "";
+  let rows = "";
+  const closeRows = () => {
+    if (rows) markup += `<div class="media-rows">${rows}</div>`;
+    rows = "";
+  };
+  for (const item of items) {
+    if (isMediaRow(item)) rows += renderMediaRow(item, headingLevel);
+    else {
+      closeRows();
+      markup += renderMediaIndexCard(item, headingLevel);
+    }
+  }
+  closeRows();
+  return markup;
 }
 
 export function renderMediaIndexCard(item, headingLevel = 2) {

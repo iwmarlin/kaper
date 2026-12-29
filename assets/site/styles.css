@@ -17,7 +17,7 @@
    continuous axis they are real. */
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display.woff2?v=6c422f3895") format("woff2");
+  src: url("../fonts/kaper-display.woff2?v=d1790e534d") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display-italic.woff2?v=6c422f3895") format("woff2");
+  src: url("../fonts/kaper-display-italic.woff2?v=d1790e534d") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans.woff2?v=6c422f3895") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=d1790e534d") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans-italic.woff2?v=6c422f3895") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=d1790e534d") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -1353,7 +1353,8 @@ main {
 /* The year stands in a field of its own, tinted with the period, so that a
    change of period shows while the list is being scrolled. The inner radius is
    the card's less its border. */
-.work-row__year {
+.work-row__year,
+.media-row__year {
   align-self: stretch;
   display: grid;
   place-items: center;
@@ -3100,6 +3101,141 @@ main {
   color: white;
 }
 
+.media-list__note,
+.media-rows {
+  grid-column: 1 / -1;
+}
+
+.media-list__note {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.media-rows {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.65rem;
+}
+
+.media-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr) minmax(0, 15rem);
+  align-items: center;
+  gap: 0.6rem 1.2rem;
+  min-height: 5.5rem;
+  padding-right: 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.72);
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+.media-row:hover {
+  border-color: var(--line-dark);
+  background: var(--surface);
+}
+
+.media-row__identity {
+  min-width: 0;
+  padding: 0.8rem 0;
+}
+
+.media-row h2,
+.media-row h3 {
+  margin: 0;
+  font-size: var(--fs-10);
+  line-height: 1.2;
+}
+
+.media-row h2 a,
+.media-row h3 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.media-row h2 a::after,
+.media-row h3 a::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.media-row p {
+  display: -webkit-box;
+  margin: 0.25rem 0 0.45rem;
+  overflow: hidden;
+  color: var(--ink-soft);
+  font-size: var(--fs-5);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.media-row .meta-row {
+  gap: 0.28rem;
+  margin: 0;
+}
+
+.media-row .badge {
+  padding: 0.2rem 0.48rem;
+  font-size: var(--fs-label);
+  font-weight: 620;
+  letter-spacing: 0.045em;
+}
+
+/* Above the title's link, which covers the row. */
+.media-row__action {
+  position: relative;
+  z-index: 1;
+  justify-self: end;
+  font-size: var(--fs-5);
+  font-weight: 680;
+  text-align: end;
+}
+
+.media-row__action a {
+  display: inline-block;
+  padding: 0.45rem 0;
+  color: var(--accent-dark);
+}
+
+.media-row__action audio {
+  width: 15rem;
+  max-width: 100%;
+  height: 2.5rem;
+}
+
+@media (max-width: 680px) {
+  .media-row {
+    grid-template-columns: 4.1rem minmax(0, 1fr);
+    gap: 0 0.8rem;
+    padding-right: 0.8rem;
+  }
+
+  .media-row__year {
+    grid-row: 1 / span 2;
+  }
+
+  .media-row__identity {
+    padding-bottom: 0.3rem;
+  }
+
+  .media-row p {
+    -webkit-line-clamp: 3;
+  }
+
+  .media-row__identity:last-child {
+    padding-bottom: 0.8rem;
+  }
+
+  .media-row__action {
+    grid-column: 2;
+    justify-self: start;
+    padding-bottom: 0.45rem;
+    text-align: start;
+  }
+}
+
 /* On a phone the overview prints small cards, the picture beside the title, so
    that all nine kinds stay within reach. The heading already names the kind.
    The lists keep the full cards. */
@@ -3144,15 +3280,8 @@ main {
 
   .media-overview .media-card .badge--type,
   .media-overview .media-card__body > p,
-  .media-overview .media-card__actions,
-  .media-overview .media-preview audio,
-  .media-overview .media-preview__audio-mark strong,
-  .media-overview .media-preview--external span:last-child {
+  .media-overview .media-card__actions {
     display: none;
-  }
-
-  .media-overview .media-preview {
-    padding: 0.5rem;
   }
 }
 
@@ -6192,7 +6321,8 @@ button.record-gallery__image {
   .work-row__credits,
   .source-index-row__citation,
   .source-index-row__repository,
-  .media-card p {
+  .media-card p,
+  .media-row p {
     display: block !important;
     overflow: visible !important;
     white-space: normal !important;

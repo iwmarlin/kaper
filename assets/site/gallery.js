@@ -1,4 +1,4 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=6c422f3895";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=d1790e534d";
 import {
   debounce,
   humanize,
@@ -12,20 +12,20 @@ import {
   renderError,
   resultsCount,
   rightsLabel,
-} from "./core.js?v=6c422f3895";
-import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=6c422f3895";
+} from "./core.js?v=d1790e534d";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=d1790e534d";
 import {
   LIST_SEARCH_TEXT,
   readQuery,
   showCorrection,
   suggestOtherLists,
-} from "./search.js?v=6c422f3895";
+} from "./search.js?v=d1790e534d";
 import {
   MEDIA_GROUPS,
   registerCatalogueImageDerivatives,
-  renderMediaIndexCard,
+  renderMediaList,
   renderMediaOverview,
-} from "./catalogue-results.js?v=6c422f3895";
+} from "./catalogue-results.js?v=d1790e534d";
 
 registerCatalogueImageDerivatives(IMAGE_DERIVATIVES);
 mountSiteChrome("media");
@@ -172,7 +172,8 @@ try {
       filterController.write();
       return;
     }
-    target.innerHTML = shown.map(renderMediaIndexCard).join("");
+    const group = MEDIA_GROUPS.find((entry) => entry.key === controls.kind.value);
+    target.innerHTML = `${group && !query ? `<p class="media-list__note">${group.description}</p>` : ""}${renderMediaList(shown)}`;
     target.dataset.prerendered = "false";
     filterController.write();
   }
