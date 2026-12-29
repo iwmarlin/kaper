@@ -97,7 +97,7 @@ class PrimaryLabelReviewTests(unittest.TestCase):
         self.assertIn("but no disc number", source["researchNote"])
         self.assertNotIn("records a single", source["researchNote"])
         media = self.tables["media"]["M380"]
-        self.assertIn("transferred copy is unverified", media["publicCreditLine"])
+        self.assertIn("take heard here is not identified", media["publicCaption"])
 
     def test_reviewed_sources_are_idempotent_and_stale_dates_are_removed(self):
         for sid in ("SRC0001", "SRC0002", "SRC0003", "SRC0007", "SRC0493",

@@ -43,8 +43,8 @@ import {
   mediaKindBadge,
   typeBadge,
   updateMeta,
-} from "./core.js?v=881e3c5f86";
-import { markListReturn, RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=881e3c5f86";
+} from "./core.js?v=a1fd3f62b0";
+import { markListReturn, RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=a1fd3f62b0";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -1194,13 +1194,14 @@ function renderMedia(media, data, indexes) {
     && media.storageType !== "external"
     && ["image", "sheet music"].includes(media.mediaType)
   );
-  // The description and the caption are often one text. It is printed once:
-  // under the picture where the archive shows one, and as the opening paragraph
-  // where the figure is only a tile that leads to a recording elsewhere.
-  const context = isLocalVisual && textCovers(media.publicCaption, fullContext) ? "" : fullContext;
-  const figureCaption = !isLocalVisual && textCovers(context, media.publicCaption)
-    ? ""
-    : media.publicCaption || media.title;
+  // The description and the caption are often one text, and it is printed once.
+  // A picture has its caption beneath it. A recording or a film has no picture,
+  // so the page opens with the caption, and the background follows it.
+  const context = textCovers(media.publicCaption, fullContext) ? "" : fullContext;
+  const figureCaption = isLocalVisual ? media.publicCaption || media.title : "";
+  const about = isLocalVisual
+    ? publicText(context)
+    : `${publicText(media.publicCaption, media.description)}${context ? `<p>${escapeHtml(context)}</p>` : ""}`;
   const enlargement = isLocalVisual ? imageEnlargement(media.assetPath) : null;
   const enlargementPath = enlargement?.path || "";
   // The presentation offers more room than most of these scans have pixels.
@@ -1253,7 +1254,7 @@ function renderMedia(media, data, indexes) {
     badges: `${mediaKindBadge(media)}${periodBadge(media.periods || media.period)}${mediaRightsBadge(media)}`,
     facts: `${fact("Period", periodValues(media).map(periodLabel).join(", "))}${fact("Items", gallery ? media.assetPaths.length : "")}`,
     main: [
-      section("About this item", publicText(context)),
+      section("About this item", about),
       gallery ? section(media.category === "press clipping" ? "Full article" : "Other pages", gallery, "record-section--gallery") : "",
       section("Rights and provenance", `${renderMediaDisclosure(media, sources, {
         compact: mediaIsFairUse(media),
@@ -2128,7 +2129,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=881e3c5f86"),
+      import("./image-derivatives.js?v=a1fd3f62b0"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);
