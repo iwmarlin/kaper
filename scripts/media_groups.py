@@ -48,6 +48,7 @@ YEAR_OF_ITEM = {
     "M114": 1936,
     "M115": 1936,
     "M054": 1934,
+    "M231": 1928,
     "M070": 1920,
     "M464": 1917,
 }
@@ -96,6 +97,8 @@ def group_of(media: dict) -> str:
 
 def work_year(media: dict, works: dict[str, dict]) -> int | None:
     """The year of the song or piece recorded, and of the film for a film excerpt."""
+    if media["id"] in YEAR_OF_ITEM:
+        return YEAR_OF_ITEM[media["id"]]
     linked = [works[key] for key in media.get("workIds") or [] if works[key].get("year")]
     films = [work for work in linked if work["id"].startswith("W-F")]
     others = [work for work in linked if work not in films]

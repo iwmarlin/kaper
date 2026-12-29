@@ -21,7 +21,7 @@ import {
   sourceTypeIconFamily,
   sourceTypeLabel,
   typeBadge,
-} from "./core.js?v=d1790e534d";
+} from "./core.js?v=881e3c5f86";
 
 // Build-time prerendering and browser rendering must configure the exact same
 // core module instance. Query-stamped ES module URLs are distinct module keys
@@ -299,7 +299,7 @@ function mediaRowText(item) {
 }
 
 function renderMediaRow(item, headingLevel) {
-  const title = item.mediaType === "image" ? item.title : item.title.split(" — ")[0];
+  const title = item.title.split(" — ")[0];
   const action = mediaRowAction(item);
   return `<article class="media-row"${periodAttribute(item.periods || item.period)} data-media-id="${escapeHtml(item.id)}">
     <div class="media-row__year">${escapeHtml(item.year || "")}</div>
