@@ -17,7 +17,7 @@
    continuous axis they are real. */
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display.woff2?v=a1fd3f62b0") format("woff2");
+  src: url("../fonts/kaper-display.woff2?v=250c9e6c09") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
   font-family: "Jost";
-  src: url("../fonts/kaper-display-italic.woff2?v=a1fd3f62b0") format("woff2");
+  src: url("../fonts/kaper-display-italic.woff2?v=250c9e6c09") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -33,7 +33,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans.woff2?v=a1fd3f62b0") format("woff2");
+  src: url("../fonts/kaper-sans.woff2?v=250c9e6c09") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@
 
 @font-face {
   font-family: "Libre Franklin";
-  src: url("../fonts/kaper-sans-italic.woff2?v=a1fd3f62b0") format("woff2");
+  src: url("../fonts/kaper-sans-italic.woff2?v=250c9e6c09") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -3513,6 +3513,63 @@ main {
 
 .record-layout--single > .record-layout__aside {
   display: none;
+}
+
+/* A recording or a film: its link stands beside the text on a wide screen and
+   above the text on a narrow one. */
+.record-layout--player {
+  grid-template-rows: auto 1fr;
+  row-gap: 0;
+}
+
+.record-layout--player > .record-media {
+  grid-column: 2;
+}
+
+.record-layout--player > div:not(.record-layout__aside) {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+}
+
+.record-layout--player > .record-layout__aside {
+  grid-column: 2;
+}
+
+@media (max-width: 56.25em) {
+  .record-layout--player {
+    grid-template-rows: none;
+  }
+
+  .record-layout--player > .record-media,
+  .record-layout--player > .record-layout__aside,
+  .record-layout--player > div:not(.record-layout__aside) {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .record-layout--player .media-preview {
+    min-height: 0;
+    padding: 1rem;
+  }
+
+  .record-layout--player .media-preview--external {
+    grid-auto-flow: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+  }
+
+  .record-layout--player .media-preview--external span:first-child {
+    font-size: inherit;
+  }
+
+  .record-layout--player .media-preview--audio {
+    gap: 0.75rem;
+  }
+
+  .record-layout--player .media-preview__audio-mark span {
+    display: none;
+  }
 }
 
 .record-layout > *,

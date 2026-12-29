@@ -43,8 +43,8 @@ import {
   mediaKindBadge,
   typeBadge,
   updateMeta,
-} from "./core.js?v=a1fd3f62b0";
-import { markListReturn, RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=a1fd3f62b0";
+} from "./core.js?v=250c9e6c09";
+import { markListReturn, RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=250c9e6c09";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -1272,7 +1272,8 @@ function renderMedia(media, data, indexes) {
       section("Organizations", entityList(organizations, "organization", (item) => (item.types || []).map(humanize).join(", ")), "", organizations.length),
     ].join(""),
     leading: isLocalVisual ? `${mediaFigure}${mediaLightbox}` : "",
-    aside: isLocalVisual ? rail : `${mediaFigure}${rail}`,
+    player: isLocalVisual ? "" : mediaFigure,
+    aside: rail,
   };
 }
 
@@ -2014,7 +2015,8 @@ export function renderRecordMarkup(view, requestedId, requestedType) {
     </section>
     <section class="section">
       ${view.leading ? `<div class="shell record-leading">${view.leading}</div>` : ""}
-      <div class="shell record-layout${view.fullWidth ? " record-layout--single" : ""}">
+      <div class="shell record-layout${view.fullWidth ? " record-layout--single" : ""}${view.player ? " record-layout--player" : ""}">
+        ${view.player || ""}
         <div>${view.main || `<div class="empty-state"><p>No additional public detail is available.</p></div>`}</div>
         <div class="record-layout__aside">${view.aside || ""}</div>
       </div>
@@ -2129,7 +2131,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=a1fd3f62b0"),
+      import("./image-derivatives.js?v=250c9e6c09"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);

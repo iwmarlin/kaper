@@ -174,7 +174,10 @@ class MediaRecordPresentationTests(unittest.TestCase):
         }
         view, markup = render_media(media)
         self.assertEqual(view["leading"], "")
-        self.assertIn("Listen to recording", view["aside"])
+        self.assertIn("Listen to recording", view["player"])
+        self.assertNotIn("Listen to recording", view["aside"])
+        # The link comes before the text, so a phone shows it first.
+        self.assertLess(markup.index("Listen to recording"), markup.index("Rights and provenance"))
         self.assertNotIn("record-leading", markup)
         self.assertNotIn("data-media-lightbox", markup)
 
