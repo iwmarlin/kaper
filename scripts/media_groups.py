@@ -50,8 +50,6 @@ YEAR_OF_ITEM = {
     "M054": 1934,
     "M070": 1920,
     "M464": 1917,
-    "M023": 1933,
-    "M024": 1935,  # the studio in the 1930s
 }
 MONTHS = {
     name: number
@@ -96,6 +94,15 @@ def group_of(media: dict) -> str:
     return GROUP_OF_CATEGORY[media["category"]]
 
 
+def work_year(media: dict, works: dict[str, dict]) -> int | None:
+    """The year of the song or piece recorded, and of the film for a film excerpt."""
+    linked = [works[key] for key in media.get("workIds") or [] if works[key].get("year")]
+    films = [work for work in linked if work["id"].startswith("W-F")]
+    others = [work for work in linked if work not in films]
+    chosen = (films or others) if group_of(media) == "video" else (others or films)
+    return min((int(work["year"]) for work in chosen), default=None)
+
+
 def date_of(media: dict, works: dict[str, dict]) -> tuple[int, int, int]:
     """Year, month and day, with 0 for what is not known."""
     if media["id"] in YEAR_OF_ITEM:
@@ -107,10 +114,10 @@ def date_of(media: dict, works: dict[str, dict]) -> tuple[int, int, int]:
         ]
         for text in (media["title"], media.get("publicCaption") or "")
     )
-    if group_of(media) in {"recordings", "video"} or (group_of(media) == "music" and not title):
-        years = [int(works[key]["year"]) for key in media.get("workIds") or [] if works[key].get("year")]
-        if years:
-            return min(years), 0, 0
+    if group_of(media) in {"recordings", "video"}:
+        return work_year(media, works) or 9999, 0, 0
+    if group_of(media) == "music" and not title and work_year(media, works):
+        return work_year(media, works), 0, 0
     if title:
         # A title often gives the year alone and the caption the day.
         same_year = [date for date in caption if date[0] == title[0][0]]

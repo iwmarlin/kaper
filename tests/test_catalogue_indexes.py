@@ -281,6 +281,23 @@ class CompactCatalogueIndexTests(unittest.TestCase):
                     self.assertNotIn(by_id[media_id]["rightsStatus"], {"restricted", "copyright_undetermined", "mixed_rights"})
                     self.assertIn(f'data-media-id="{media_id}"', page)
 
+    def test_recordings_and_films_stand_in_rows(self) -> None:
+        """A row names the year of the work and where its link leads."""
+        page = (ROOT / "media.html").read_text(encoding="utf-8")
+        script = (ROOT / "assets/site/catalogue-results.js").read_text(encoding="utf-8")
+        hosts = set(re.findall(r'^  "([^"]+)": "(?:on|at) ', script, re.MULTILINE))
+        items = {item["id"]: item for item in read(INDEXES / "media.json")["records"]}
+        for item in items.values():
+            if item["group"] in {"recordings", "video"} and item.get("externalUrl"):
+                with self.subTest(media=item["id"]):
+                    self.assertIn(item["externalUrl"].split("/")[2], hosts)
+        self.assertEqual(page.count('class="media-row"'), 6)
+        self.assertNotIn("media-preview--external", page)
+        # The film gives the year of an excerpt, the song that of a disc.
+        self.assertEqual(items["M029"]["year"], 1938)
+        self.assertEqual(items["M396"]["year"], 1937)
+        self.assertNotIn("year", items["M023"])
+
     def test_media_run_by_date_and_people_by_surname(self) -> None:
         records = read(INDEXES / "media.json")["records"]
 
