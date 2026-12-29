@@ -21,7 +21,7 @@ import {
   sourceTypeIconFamily,
   sourceTypeLabel,
   typeBadge,
-} from "./core.js?v=0482171146";
+} from "./core.js?v=6c422f3895";
 
 // Build-time prerendering and browser rendering must configure the exact same
 // core module instance. Query-stamped ES module URLs are distinct module keys
@@ -180,7 +180,7 @@ export const MEDIA_GROUPS = [
     key: "kaper",
     label: "Photographs of Kaper",
     description: "Kaper from his student days to 1936, and Eleonora Kaper.",
-    shown: ["M048", "M135", "M195", "M102", "M235", "M272"],
+    shown: ["M048", "M195", "M235"],
   },
   {
     key: "documents",
@@ -236,11 +236,18 @@ export function mediaGroupAddress(key) {
   return `media.html?kind=${encodeURIComponent(key)}`;
 }
 
-/** The page as it opens: a few items of each kind and the way to all of them. */
+/** The page as it opens: a list of the kinds, then a few items of each. */
 export function renderMediaOverview(items) {
   const byId = new Map(items.map((item) => [item.id, item]));
-  return MEDIA_GROUPS.map((group) => {
-    const total = items.filter((item) => item.group === group.key).length;
+  const totals = new Map(MEDIA_GROUPS.map((group) => [
+    group.key,
+    items.filter((item) => item.group === group.key).length,
+  ]));
+  const index = `<nav class="media-index" aria-label="Kinds of material">
+      <ul>${MEDIA_GROUPS.map((group) => `<li><a href="${mediaGroupAddress(group.key)}"><span>${escapeHtml(group.label)}</span> <span class="media-index__count">${totals.get(group.key)}</span></a></li>`).join("")}</ul>
+    </nav>`;
+  return index + MEDIA_GROUPS.map((group) => {
+    const total = totals.get(group.key);
     const shown = group.shown.map((id) => byId.get(id)).filter(Boolean);
     const all = `<a class="button button--ghost button--small" href="${mediaGroupAddress(group.key)}" aria-label="See all ${total}: ${escapeHtml(group.label)}">See all ${total}</a>`;
     return `<section class="media-group" aria-labelledby="media-group-${group.key}">
