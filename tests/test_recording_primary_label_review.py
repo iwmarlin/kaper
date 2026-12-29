@@ -85,12 +85,12 @@ class PrimaryLabelReviewTests(unittest.TestCase):
             self.assertIn(cid, source["contributionIds"])
             self.assertIn("SRC0493", self.tables["contributions"][cid]["sourceIds"])
 
-    def test_label_still_remains_an_image_not_a_new_listening_reference(self):
+    def test_the_japanese_polydor_disc_is_a_recording(self):
         source = self.tables["sources"]["SRC0553"]
         self.assertEqual(source["sourceType"], "recording_discographic_source")
         self.assertEqual(source["mediaIds"], ["M231"])
-        self.assertEqual(self.tables["media"]["M231"]["mediaType"], "image")
-        self.assertEqual(self.tables["media"]["M231"]["storageType"], "local")
+        self.assertEqual(self.tables["media"]["M231"]["mediaType"], "audio")
+        self.assertEqual(self.tables["media"]["M231"]["storageType"], "external")
 
     def test_arno_upload_does_not_identify_a_unique_take(self):
         source = self.tables["sources"]["SRC0745"]

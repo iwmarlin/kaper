@@ -1,4 +1,4 @@
-import { mountSiteChrome } from "./core.js?v=d1790e534d";
+import { mountSiteChrome } from "./core.js?v=881e3c5f86";
 
 // Every home-page section is printed into the document at build time, so this
 // page makes no data request and reads the same with or without JavaScript.

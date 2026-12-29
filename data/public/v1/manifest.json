@@ -10,7 +10,7 @@
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "covers": "The data and the archive’s own texts. Pictures, documents, sheet music, sound files and quoted passages are not covered."
   },
-  "publicDataUpdatedAt": "2026-12-28",
+  "publicDataUpdatedAt": "2026-12-29",
   "generator": {
     "file": "export_public_data.py",
     "sha256": "f117cb633528e166568a9dfe992373730b5cbfac16d1e08eed16b98606f48536"
@@ -22,7 +22,7 @@
     },
     "overrides": {
       "file": "public_export_overrides.json",
-      "sha256": "3a579a215f6f6e5e70575f25ef1885f2cf40ef9c3873b02116bea27560265df4",
+      "sha256": "4a11a6ec44e6935a5ed02a0689f3f988851dbc99aa86b88af4310ecbf3c72e96",
       "appliedCount": 1177,
       "additionCount": 348,
       "linkAdditionCount": 729,
@@ -84,8 +84,8 @@
     },
     {
       "file": "media.json",
-      "bytes": 772358,
-      "sha256": "95c80b7c889ed071e2c2dcf004bc497835f968084e14e4f3a4db86c4e5887b2b"
+      "bytes": 771906,
+      "sha256": "e74406882ab8a9bd96e4563a5ad4d42c038d18e47dbf53171d353238850637f1"
     },
     {
       "file": "organizations.json",
@@ -119,13 +119,13 @@
     },
     {
       "file": "sources.json",
-      "bytes": 1689744,
-      "sha256": "3630c760e86c2251d96a7bc28fb90cbe555d7505895baa376ffd9c5a01d9315e"
+      "bytes": 1689760,
+      "sha256": "7639a57b57a732352e22390a70e9fac30210537db6a6b50d4172690b313fd9ef"
     },
     {
       "file": "timeline-events.json",
-      "bytes": 100225,
-      "sha256": "bbe71e8b48e6a793f0deecb8795f5ef17651346113a8ada6623d26ac9f022dfd"
+      "bytes": 100209,
+      "sha256": "1de9c20ef6943976cd89ec059f2ed4b337ac15156ff4d9c76c4fd056049ed3be"
     },
     {
       "file": "title-variants.json",
