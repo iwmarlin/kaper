@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1115,
+  "count": 1118,
   "records": [
     {
       "id": "SRC0001",
@@ -19355,30 +19355,6 @@
         "PL042"
       ],
       "primaryUrl": "https://sbc.org.pl/Content/700388/PDF/iii602842-1928-13-0001.pdf"
-    },
-    {
-      "id": "SRC0523",
-      "shortCitation": "Polish Wikipedia, “Morskie Oko (teatr)”",
-      "fullCitation": "Wikipedia contributors. “Morskie Oko (teatr).” Polish Wikipedia. Last modified 20 June 2026.",
-      "sourceType": "wikimedia_article_page",
-      "title": "Morskie Oko (teatr)",
-      "creator": "Wikipedia contributors",
-      "repository": "Polish Wikipedia",
-      "publication": "Polish Wikipedia",
-      "dateRole": "record_update",
-      "dateQualifier": "confirmed",
-      "date": "2026-06-20",
-      "accessDate": "2026-07-10",
-      "reliability": "medium",
-      "sourceStatus": "verified_with_attribution_note",
-      "slug": "src0523-wikipedia-morskie-oko-teatr-jasna-sienkiewicza",
-      "placeIds": [
-        "PL018"
-      ],
-      "primaryUrl": "https://pl.wikipedia.org/wiki/Morskie_Oko_(teatr)",
-      "organizationIds": [
-        "ORG090"
-      ]
     },
     {
       "id": "SRC0524",
@@ -43065,6 +43041,103 @@
       ],
       "contributionIds": [
         "CON-F057-C-P231"
+      ]
+    },
+    {
+      "id": "SRC1230",
+      "shortCitation": "Mościcki, “Teatr Nowoczesny – Morskie Oko,” Spacerownik teatralny",
+      "fullCitation": "Tomasz Mościcki, “Teatr Nowoczesny – Morskie Oko.” Spacerownik teatralny.",
+      "sourceType": "web_page",
+      "title": "Teatr Nowoczesny – Morskie Oko",
+      "creator": "Tomasz Mościcki",
+      "publication": "Spacerownik teatralny",
+      "dateRole": "publication",
+      "dateQualifier": "unknown",
+      "slug": "src1230-moscicki-teatr-nowoczesny-morskie-oko",
+      "primaryUrl": "https://www.spacerownikteatralny.pl/miasta/warszawa/historyczne/teatr-nowoczesny-morskie-oko/",
+      "researchNote": "The article describes the building at Jasna 3, on a corner opposite the Philharmonic. Czesław Przybylski designed it and it opened on 6 December 1913 as Teatr Nowoczesny. Morskie Oko, run by Andrzej Włast, played there from 1928 to 1933. The building later became the Rialto cinema and was destroyed by a bomb in the Second World War.",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "researchNoteType": "evidence_note",
+      "placeIds": [
+        "PL018"
+      ]
+    },
+    {
+      "id": "SRC1231",
+      "shortCitation": "“‚Perskie Oko‘ contra ‚Nowe Perskie Oko‘” — Robotnik, 10 April 1929",
+      "fullCitation": "“‚Perskie Oko‘ contra ‚Nowe Perskie Oko‘.” Robotnik (Warsaw), vol. 35, no. 97, 10 April 1929, p. 5. Jagiellonian Digital Library; copy at the Internet Archive.",
+      "sourceType": "press_item",
+      "title": "“Perskie Oko” contra “Nowe Perskie Oko” — Robotnik, 1929",
+      "repository": "Internet Archive",
+      "publication": "Robotnik",
+      "date": "1929-04-10",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "slug": "src1231-robotnik-1929-04-10-perskie-oko-contra-nowe-perskie-oko",
+      "primaryUrl": "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018617_70411639/page/n4/",
+      "researchNote": "Doner, the owner of the former Perskie Oko, complained that Morskie Oko had for a time called itself Nowe Perskie Oko, with the word “Nowe” in very small letters. The court fined the managers, Trauman and Łaszkiewicz, 1,000 złotys. The listings on the same page give the address of Morskie Oko as Jasna 3.",
+      "organizationIds": [
+        "ORG067"
+      ],
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "researchNoteType": "evidence_note",
+      "placeIds": [
+        "PL018"
+      ]
+    },
+    {
+      "id": "SRC1232",
+      "shortCitation": "Robotnik, 12 November 1927, p. 6 — opening of Perskie Oko at Jasna 3",
+      "fullCitation": "[Advertisement for the opening of Perskie Oko at Jasna 3]. Robotnik (Warsaw), vol. 33, no. 311, 12 November 1927, p. 6. Jagiellonian Digital Library; copy at the Internet Archive.",
+      "title": "Robotnik, 1927 — opening of Perskie Oko at Jasna 3",
+      "date": "1927-11-12",
+      "sourceType": "press_item",
+      "repository": "Internet Archive",
+      "publication": "Robotnik",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "researchNoteType": "evidence_note",
+      "organizationIds": [
+        "ORG067"
+      ],
+      "slug": "src1232-robotnik-1927-11-12-perskie-oko-jasna-3",
+      "primaryUrl": "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018617_70321237/page/n5/",
+      "researchNote": "The advertisement announces the opening of the season that day at Jasna 3 with the revue Miss America. It calls the theatre “Teatr Nowy Perskie Oko”.",
+      "placeIds": [
+        "PL018",
+        "PL046"
+      ]
+    },
+    {
+      "id": "SRC1233",
+      "shortCitation": "Robotnik, 14 March 1928, p. 6 — Nowe Perskie Oko at Jasna 3",
+      "fullCitation": "[Theatre listings]. Robotnik (Warsaw), vol. 34, no. 74, 14 March 1928, p. 6. Jagiellonian Digital Library; copy at the Internet Archive.",
+      "title": "Robotnik, 1928 — theatre listings with Nowe Perskie Oko",
+      "date": "1928-03-14",
+      "sourceType": "press_item",
+      "repository": "Internet Archive",
+      "publication": "Robotnik",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "researchNoteType": "evidence_note",
+      "organizationIds": [
+        "ORG067"
+      ],
+      "slug": "src1233-robotnik-1928-03-14-nowe-perskie-oko-jasna-3",
+      "primaryUrl": "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018617_70409527/page/n5/",
+      "researchNote": "The listing gives the revue Publiczność ma głos at “Nowe Perskie Oko” (Jasna 3). In the issue of 16 April 1928 (no. 106, p. 3) the same revue is playing at Morskie Oko.",
+      "placeIds": [
+        "PL018"
       ]
     }
   ],
