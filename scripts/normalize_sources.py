@@ -70,7 +70,7 @@ def normalized_source(source: dict[str, Any]) -> dict[str, Any]:
         result.get("sourceType") == "filmographic_database"
         or source_hostname(result) in IMDB_HOSTS
         or source_hostname(result) in TCM_HOSTS
-        or result.get("id") in {"SRC0174", "SRC0602"}
+        or result.get("id") == "SRC0602"
     ):
         normalize_filmographic_source(result)
     normalize_video_source(result)

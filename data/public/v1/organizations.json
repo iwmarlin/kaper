@@ -34,7 +34,6 @@
         "SRC0169",
         "SRC0170",
         "SRC0171",
-        "SRC0174",
         "SRC0176",
         "SRC0233",
         "SRC0234",
@@ -3081,7 +3080,10 @@
         "SRC1205",
         "SRC1210",
         "SRC1222",
-        "SRC1225"
+        "SRC1225",
+        "SRC1227",
+        "SRC1228",
+        "SRC1229"
       ],
       "authorizedNameSource": "LCNAF",
       "authorities": [
@@ -3889,7 +3891,6 @@
       "slug": "wikimedia-foundation",
       "nameVariants": "Wikimedia Foundation; Wikimedia Commons; Wikipedia",
       "sourceIds": [
-        "SRC0174",
         "SRC0330",
         "SRC0336",
         "SRC0351",
@@ -3907,13 +3908,11 @@
         "SRC0397",
         "SRC0400",
         "SRC0403",
-        "SRC0405",
         "SRC0410",
         "SRC0411",
         "SRC0412",
         "SRC0413",
         "SRC0414",
-        "SRC0415",
         "SRC0428",
         "SRC0429",
         "SRC0430",
@@ -3934,8 +3933,6 @@
         "SRC0571",
         "SRC0572",
         "SRC0585",
-        "SRC0591",
-        "SRC0592",
         "SRC0593",
         "SRC0594",
         "SRC0595",
@@ -3990,7 +3987,6 @@
         "SRC0838",
         "SRC0840",
         "SRC0860",
-        "SRC0889",
         "SRC0894",
         "SRC0896",
         "SRC0897",
@@ -6579,8 +6575,8 @@
         "W-F057"
       ],
       "sourceIds": [
-        "SRC0889",
-        "SRC0962"
+        "SRC0962",
+        "SRC1227"
       ],
       "authorities": [
         {

@@ -108,6 +108,16 @@ LEGACY_WITHDRAWN_REDIRECTS |= {
     ("media", "M220"): ("media", "M470"),
     ("source", "SRC0537"): ("source", "SRC1004"),
 }
+# Six Wikipedia articles only repeated what better sources already prove. They were
+# withdrawn in December 2026. Each address leads to one of those sources.
+LEGACY_WITHDRAWN_REDIRECTS |= {
+    ("source", "SRC0174"): ("source", "SRC0949"),
+    ("source", "SRC0405"): ("source", "SRC0151"),
+    ("source", "SRC0415"): ("source", "SRC0130"),
+    ("source", "SRC0591"): ("source", "SRC0615"),
+    ("source", "SRC0592"): ("source", "SRC0960"),
+    ("source", "SRC0889"): ("source", "SRC1227"),
+}
 # Each old (kind, id) maps to the (kind, id) whose page replaces it.
 LEGACY_REDIRECTS = (
     {("source", old): ("source", new) for old, new in LEGACY_SOURCE_REDIRECTS.items()}
