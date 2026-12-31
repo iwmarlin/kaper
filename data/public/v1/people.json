@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 198,
+  "count": 201,
   "records": [
     {
       "id": "P001",
@@ -600,7 +600,8 @@
         "SRC1185",
         "SRC1192",
         "SRC1193",
-        "SRC1196"
+        "SRC1196",
+        "SRC1205"
       ],
       "timelineEventIds": [
         "TE0001",
@@ -996,7 +997,10 @@
         "CON-S253-C-P009",
         "CON-S254-C-P009",
         "CON-S255-C-P009",
-        "CON-F055-C-P009"
+        "CON-F055-C-P009",
+        "CON-S256-C-P009",
+        "CON-S257-C-P009",
+        "CON-S258-C-P009"
       ],
       "nameVariantIds": [
         "PNV0001",
@@ -1342,7 +1346,10 @@
         "W-S253",
         "W-S254",
         "W-S255",
-        "W-F055"
+        "W-F055",
+        "W-S256",
+        "W-S257",
+        "W-S258"
       ],
       "birthYear": 1902,
       "deathYear": 1983,
@@ -4473,7 +4480,8 @@
         "SRC1182",
         "SRC1183",
         "SRC1185",
-        "SRC1192"
+        "SRC1192",
+        "SRC1205"
       ],
       "timelineEventIds": [
         "TE0026",
@@ -4722,7 +4730,10 @@
         "CON-S251-C-P077",
         "CON-S252-C-P077",
         "CON-S253-C-P077",
-        "CON-S254-C-P077"
+        "CON-S254-C-P077",
+        "CON-S256-C-P077",
+        "CON-S257-C-P077",
+        "CON-S258-C-P077"
       ],
       "nameVariantIds": [
         "PNV0005",
@@ -4953,7 +4964,10 @@
         "W-S251",
         "W-S252",
         "W-S253",
-        "W-S254"
+        "W-S254",
+        "W-S256",
+        "W-S257",
+        "W-S258"
       ],
       "birthYear": 1903,
       "deathYear": 1971,
@@ -5926,7 +5940,8 @@
       ],
       "sourceIds": [
         "SRC0364",
-        "SRC0491"
+        "SRC0491",
+        "SRC1205"
       ],
       "timelineEventIds": [
         "TE0052",
@@ -10361,6 +10376,60 @@
       "sourceIds": [
         "SRC0481",
         "SRC0979"
+      ]
+    },
+    {
+      "id": "P234",
+      "displayName": "Hanuš Píchal",
+      "sortName": "Píchal, Hanuš",
+      "authorizedName": "Píchal, Hanuš",
+      "authorizedNameSource": "local heading",
+      "slug": "hanus-pichal",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist"
+      ],
+      "contributionIds": [
+        "CON-S256-L-P234"
+      ],
+      "workIds": [
+        "W-S256"
+      ]
+    },
+    {
+      "id": "P235",
+      "displayName": "J. K. Link",
+      "sortName": "Link, J. K.",
+      "authorizedName": "Link, J. K.",
+      "authorizedNameSource": "local heading",
+      "slug": "j-k-link",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist"
+      ],
+      "contributionIds": [
+        "CON-S257-L-P235"
+      ],
+      "workIds": [
+        "W-S257"
+      ]
+    },
+    {
+      "id": "P236",
+      "displayName": "Fred Nora",
+      "sortName": "Nora, Fred",
+      "authorizedName": "Nora, Fred",
+      "authorizedNameSource": "local heading",
+      "slug": "fred-nora",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist"
+      ],
+      "contributionIds": [
+        "CON-S258-L-P236"
+      ],
+      "workIds": [
+        "W-S258"
       ]
     }
   ],

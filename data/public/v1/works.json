@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 322,
+  "count": 325,
   "records": [
     {
       "id": "W-F001",
@@ -7021,7 +7021,8 @@
         "REL0218",
         "REL0219",
         "REL0221",
-        "REL0224"
+        "REL0224",
+        "REL0245"
       ],
       "songIds": [
         "S076"
@@ -7141,7 +7142,8 @@
         "REL0136",
         "REL0198",
         "REL0225",
-        "REL0226"
+        "REL0226",
+        "REL0246"
       ],
       "songIds": [
         "S078"
@@ -9515,7 +9517,8 @@
         "REL0090",
         "REL0166",
         "REL0202",
-        "REL0223"
+        "REL0223",
+        "REL0247"
       ],
       "songIds": [
         "S130"
@@ -14570,6 +14573,133 @@
         "M509",
         "M510"
       ]
+    },
+    {
+      "id": "W-S256",
+      "title": "Ninon",
+      "slug": "ninon-pichal",
+      "sortTitle": "Ninon",
+      "workType": "Song",
+      "year": 1933,
+      "period": "european",
+      "certainty": "confirmed",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1206",
+        "SRC1208",
+        "SRC1210"
+      ],
+      "contributionIds": [
+        "CON-S256-L-P234",
+        "CON-S256-C-P009",
+        "CON-S256-C-P077",
+        "CON-S256-PUB-ORG254",
+        "CON-S256-LAB-ORG255",
+        "CON-S256-LAB-ORG256"
+      ],
+      "personIds": [
+        "P234",
+        "P009",
+        "P077"
+      ],
+      "organizationIds": [
+        "ORG254",
+        "ORG255",
+        "ORG256"
+      ],
+      "relationIds": [
+        "REL0245"
+      ],
+      "songIds": [
+        "S256"
+      ],
+      "periods": [
+        "european"
+      ],
+      "publicNote": "The Czech version by Hanuš Píchal. Its first line is “Na rtech ženy leckdy úsměv zříš”. Zdeněk Vlk published it in Prague in 1933 as a song from “Píseň pro tebe”, the Czech title of Ein Lied für Dich. Zdeněk Knittl recorded it for Ultraphon in September 1933 with R. A. Dvorský and the Melody Boys. Ferry Strom sang it on an Esta disc."
+    },
+    {
+      "id": "W-S257",
+      "title": "Signorino!",
+      "slug": "signorino-link",
+      "sortTitle": "Signorino!",
+      "workType": "Song",
+      "year": 1933,
+      "period": "european",
+      "certainty": "confirmed",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1207",
+        "SRC1210"
+      ],
+      "contributionIds": [
+        "CON-S257-L-P235",
+        "CON-S257-C-P009",
+        "CON-S257-C-P077",
+        "CON-S257-PUB-ORG254",
+        "CON-S257-LAB-ORG256"
+      ],
+      "personIds": [
+        "P235",
+        "P009",
+        "P077"
+      ],
+      "organizationIds": [
+        "ORG254",
+        "ORG256"
+      ],
+      "relationIds": [
+        "REL0246"
+      ],
+      "songIds": [
+        "S257"
+      ],
+      "periods": [
+        "european"
+      ],
+      "publicNote": "The Czech version by J. K. Link. Zdeněk Vlk published it in Prague in 1933 as a serenade from “Píseň pro tebe”, the Czech title of Ein Lied für Dich. A footnote says that “Ó, Madono” can be sung in place of “Signorino”. Ferry Strom sang it on an Esta disc under the title “Signorina!”.",
+      "titleVariantIds": [
+        "TV0330",
+        "TV0331"
+      ]
+    },
+    {
+      "id": "W-S258",
+      "title": "San Francisco",
+      "slug": "san-francisco-nora",
+      "sortTitle": "San Francisco",
+      "workType": "Song",
+      "year": 1937,
+      "period": "hollywood",
+      "certainty": "confirmed",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1209"
+      ],
+      "contributionIds": [
+        "CON-S258-L-P236",
+        "CON-S258-C-P009",
+        "CON-S258-C-P077",
+        "CON-S258-LAB-ORG255"
+      ],
+      "personIds": [
+        "P236",
+        "P009",
+        "P077"
+      ],
+      "organizationIds": [
+        "ORG255"
+      ],
+      "relationIds": [
+        "REL0247"
+      ],
+      "songIds": [
+        "S258"
+      ],
+      "periods": [
+        "hollywood"
+      ],
+      "publicNote": "The Czech version by Fred Nora. Oldřich Kovář recorded it for Ultraphon on 25 March 1937 with a chorus and Dr. Harry Osten’s orchestra."
     }
   ],
   "recordCount": null

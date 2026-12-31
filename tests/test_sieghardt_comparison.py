@@ -225,6 +225,8 @@ class CatalogueLanguageVersionsTest(unittest.TestCase):
             "S238": ("P216", "SRC0999", "W-S078"), "S239": ("P212", "SRC0999", "W-S078"),
             "S244": ("P218", "SRC1114", "W-S133"),
             "S245": ("P220", "SRC1118", "W-S115"), "S246": ("P221", "SRC1119", "W-S053"),
+            "S256": ("P234", "SRC1206", "W-S076"), "S257": ("P235", "SRC1207", "W-S078"),
+            "S258": ("P236", "SRC1209", "W-S130"),
         }
         for song_id, (lyricist, source, original) in expected.items():
             with self.subTest(song=song_id):

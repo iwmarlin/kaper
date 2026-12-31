@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 230,
+  "count": 233,
   "records": [
     {
       "id": "REL0001",
@@ -4142,6 +4142,57 @@
         "SRC1190"
       ],
       "publicNote": "In July 1937 Variety listed the song, as “From Every Lonely Heart”, among three written for the film, then called The Ugly Duckling."
+    },
+    {
+      "id": "REL0245",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "Ninon, lach mir einmal zu",
+      "direction": "source_to_target",
+      "publicNote": "Czech version by Hanuš Píchal.",
+      "certainty": "confirmed",
+      "sourceWorkIds": [
+        "W-S256"
+      ],
+      "targetWorkIds": [
+        "W-S076"
+      ],
+      "sourceIds": [
+        "SRC1206"
+      ]
+    },
+    {
+      "id": "REL0246",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "Oh Madonna!",
+      "direction": "source_to_target",
+      "publicNote": "Czech version by J. K. Link.",
+      "certainty": "confirmed",
+      "sourceWorkIds": [
+        "W-S257"
+      ],
+      "targetWorkIds": [
+        "W-S078"
+      ],
+      "sourceIds": [
+        "SRC1207"
+      ]
+    },
+    {
+      "id": "REL0247",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "San Francisco",
+      "direction": "source_to_target",
+      "publicNote": "Czech version by Fred Nora.",
+      "certainty": "confirmed",
+      "sourceWorkIds": [
+        "W-S258"
+      ],
+      "targetWorkIds": [
+        "W-S130"
+      ],
+      "sourceIds": [
+        "SRC1209"
+      ]
     }
   ]
 }
