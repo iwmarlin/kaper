@@ -109,13 +109,6 @@ class SourceNormalizationTests(unittest.TestCase):
         self.assertEqual("Photographer unidentified", postcard["creator"])
         self.assertIn("Manskopf", postcard["repository"])
 
-        morskie_oko = self.sources["SRC0523"]
-        self.assertEqual(
-            "https://pl.wikipedia.org/wiki/Morskie_Oko_(teatr)",
-            morskie_oko["primaryUrl"],
-        )
-        self.assertNotIn("accessUrl", morskie_oko)
-
         self.assertEqual(
             "Photographer unidentified",
             self.sources["SRC0571"]["creator"],

@@ -108,12 +108,13 @@ LEGACY_WITHDRAWN_REDIRECTS |= {
     ("media", "M220"): ("media", "M470"),
     ("source", "SRC0537"): ("source", "SRC1004"),
 }
-# Six Wikipedia articles only repeated what better sources already prove. They were
+# Seven Wikipedia articles were replaced by better sources. They were
 # withdrawn in December 2026. Each address leads to one of those sources.
 LEGACY_WITHDRAWN_REDIRECTS |= {
     ("source", "SRC0174"): ("source", "SRC0949"),
     ("source", "SRC0405"): ("source", "SRC0151"),
     ("source", "SRC0415"): ("source", "SRC0130"),
+    ("source", "SRC0523"): ("source", "SRC1230"),
     ("source", "SRC0591"): ("source", "SRC0615"),
     ("source", "SRC0592"): ("source", "SRC0960"),
     ("source", "SRC0889"): ("source", "SRC1227"),

@@ -5186,21 +5186,6 @@
           "publication": "IMDb"
         }
       },
-      "SRC0523": {
-        "reason": "Correct the truncated primary URL, remove the duplicate access URL, and classify the cited page consistently as a Polish Wikipedia article while retaining its last-modified date separately from accessDate.",
-        "fields": {
-          "shortCitation": "Polish Wikipedia, “Morskie Oko (teatr)”",
-          "fullCitation": "Wikipedia contributors. “Morskie Oko (teatr).” Polish Wikipedia. Last modified 20 June 2026.",
-          "date": "2026-06-20",
-          "sourceType": "wikimedia_article_page",
-          "repository": "Polish Wikipedia",
-          "publication": "Polish Wikipedia",
-          "primaryUrl": "https://pl.wikipedia.org/wiki/Morskie_Oko_(teatr)"
-        },
-        "removeFields": [
-          "accessUrl"
-        ]
-      },
       "SRC0524": {
         "reason": "Normalize the source type and retain the dataset currency date in date while keeping the separate research access date in accessDate.",
         "fields": {
@@ -17924,7 +17909,6 @@
           "sourceIds": [
             "SRC0362",
             "SRC0501",
-            "SRC0523",
             "SRC0533",
             "SRC0558",
             "SRC0559",

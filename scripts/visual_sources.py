@@ -396,14 +396,6 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
     "SRC0411": {
         "dateRole": "described_item",
     },
-    "SRC0523": {
-        "shortCitation": "Polish Wikipedia, “Morskie Oko (teatr)”",
-        "fullCitation": (
-            "Wikipedia contributors. “Morskie Oko (teatr).” Polish Wikipedia. "
-            "Last modified 20 June 2026."
-        ),
-        "primaryUrl": "https://pl.wikipedia.org/wiki/Morskie_Oko_(teatr)",
-    },
     "SRC0571": {
         "shortCitation": (
             "Photographer unidentified, Hôtel Ritz, Paris, 1900 — Wikimedia "
@@ -452,7 +444,6 @@ VISUAL_SOURCE_FIELD_REMOVALS = {
     "SRC0417": ('publication',),
     "SRC0439": ('publication',),
     "SRC0579": ('creator',),
-    "SRC0523": ("accessUrl",),
 }
 
 # Public creator labels use natural name order and one controlled expression for
