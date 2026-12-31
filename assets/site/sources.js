@@ -6,21 +6,21 @@ import {
   renderError,
   resultsCount,
   safeExternalUrl,
-} from "./core.js?v=250c9e6c09";
-import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=250c9e6c09";
+} from "./core.js?v=f4e393a5d3";
+import { createCatalogueFilters, createListDepth } from "./catalogue-filters.js?v=f4e393a5d3";
 import {
   LIST_SEARCH_TEXT,
   readQuery,
   showCorrection,
   suggestOtherLists,
-} from "./search.js?v=250c9e6c09";
+} from "./search.js?v=f4e393a5d3";
 import {
   dateRoleLabel,
   renderSourceIndexRow,
   sourceTitle,
   sourceTypeLabel,
   sourceYear,
-} from "./catalogue-results.js?v=250c9e6c09";
+} from "./catalogue-results.js?v=f4e393a5d3";
 
 // This page is intentionally not part of NAV_ITEMS yet. It can be reviewed as
 // a direct route without changing the site's established primary pathways.
