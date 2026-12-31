@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1470,
+  "count": 1477,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -28122,6 +28122,155 @@
         "SRC1187"
       ],
       "scopeNote": "Published the song in the United States."
+    },
+    {
+      "id": "CON-S001-P-P230",
+      "role": "performer",
+      "nameAsPrinted": "Zula Pogorzelska",
+      "displayCredit": "Stage performance",
+      "evidenceContext": [
+        "sheet_music"
+      ],
+      "sortOrder": 50,
+      "certainty": "confirmed",
+      "scopeNote": "The printed edition of 1926 names her as the singer at the Perskie Oko theatre.",
+      "workIds": [
+        "W-S001"
+      ],
+      "personIds": [
+        "P230"
+      ],
+      "sourceIds": [
+        "SRC0067"
+      ]
+    },
+    {
+      "id": "CON-S002-P-P230",
+      "role": "performer",
+      "nameAsPrinted": "Zula Pogorzelska",
+      "displayCredit": "Stage performance",
+      "evidenceContext": [
+        "newspaper_or_periodical",
+        "secondary_literature"
+      ],
+      "sortOrder": 50,
+      "certainty": "confirmed",
+      "scopeNote": "Performed it with Tadeusz Olsza in the revue Gdzie djabeł nie może at the Perskie Oko theatre in 1926.",
+      "workIds": [
+        "W-S002"
+      ],
+      "personIds": [
+        "P230"
+      ],
+      "sourceIds": [
+        "SRC0490"
+      ]
+    },
+    {
+      "id": "CON-S006-P-P230",
+      "role": "performer",
+      "nameAsPrinted": "Zula Pogorzelska",
+      "displayCredit": "Stage performance",
+      "evidenceContext": [
+        "sheet_music"
+      ],
+      "sortOrder": 50,
+      "certainty": "confirmed",
+      "scopeNote": "The printed edition of 1927 names her as the singer at the Perskie Oko theatre.",
+      "workIds": [
+        "W-S006"
+      ],
+      "personIds": [
+        "P230"
+      ],
+      "sourceIds": [
+        "SRC0055"
+      ]
+    },
+    {
+      "id": "CON-F057-C-P231",
+      "role": "composer",
+      "nameAsPrinted": "Mischa Spoliansky",
+      "evidenceContext": [
+        "film_credits"
+      ],
+      "sortOrder": 40,
+      "certainty": "confirmed",
+      "scopeNote": "Composer of the score and, with the lyricist Frank Eyton, of the title song.",
+      "workIds": [
+        "W-F057"
+      ],
+      "personIds": [
+        "P231"
+      ],
+      "sourceIds": [
+        "SRC0373",
+        "SRC0889",
+        "SRC0978"
+      ]
+    },
+    {
+      "id": "CON-F045-C-P232",
+      "role": "composer",
+      "nameAsPrinted": "Arthur Benjamin",
+      "evidenceContext": [
+        "film_credits"
+      ],
+      "sortOrder": 42,
+      "certainty": "confirmed",
+      "scopeNote": "Hollywood Spectator prints “music arranged by Arthur Benjamin”. The AFI Catalog and Sieghardt also name him for the music.",
+      "workIds": [
+        "W-F045"
+      ],
+      "personIds": [
+        "P232"
+      ],
+      "sourceIds": [
+        "SRC0373",
+        "SRC0481",
+        "SRC0980"
+      ]
+    },
+    {
+      "id": "CON-F045-MD-P233",
+      "role": "music_director",
+      "nameAsPrinted": "Muir Mathieson",
+      "evidenceContext": [
+        "film_credits"
+      ],
+      "sortOrder": 43,
+      "certainty": "confirmed",
+      "scopeNote": "Named as music director in the copyright registrations and in the AFI Catalog.",
+      "workIds": [
+        "W-F045"
+      ],
+      "personIds": [
+        "P233"
+      ],
+      "sourceIds": [
+        "SRC0481",
+        "SRC0979"
+      ]
+    },
+    {
+      "id": "CON-F055-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "Bronislaw Kaper",
+      "evidenceContext": [
+        "film_song"
+      ],
+      "sortOrder": 40,
+      "certainty": "confirmed",
+      "scopeNote": "Credited for one song in the film, not for the score.",
+      "workIds": [
+        "W-F055"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC0281"
+      ]
     }
   ]
 }

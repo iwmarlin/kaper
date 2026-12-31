@@ -5792,7 +5792,7 @@
         "fields": {
           "date": "1939-06",
           "title": "Dni Krakowa — photograph, June 1939",
-          "fullCitation": "Narodowe Archiwum Cyfrowe, Koncern Ilustrowany Kurier Codzienny — Archiwum Ilustracji, ref. 3/1/0/6/3688, object 3/1/0/6/3688/5: “Dni Krakowa”, photograph of June 1939 described as fragments of the celebrations. Digitized in Szukaj w Archiwach, unit 5909846."
+          "fullCitation": "“Pierwszy koncert Orkiestry Symfonicznej Polskiego Radia na Wawelu. Ewa Bandrowska Turska (w środku) w towarzystwie pianisty Józefa Śmidowicza (z lewej) i dyrygenta Grzegorza Fitelberga (z prawej).” Photograph from the series “Dni Krakowa”, June 1939. Narodowe Archiwum Cyfrowe, Koncern Ilustrowany Kurier Codzienny — Archiwum Ilustracji, ref. 3/1/0/6/3688/5 (former ref. 1-P-3688-5). Szukaj w Archiwach, unit 5909846."
         }
       },
       "SRC0546": {
@@ -7685,7 +7685,7 @@
         "reason": "Classify the Józef Śmidowicz portrait by its function as context for Kaper's Warsaw music-school formation, keep archival identifiers and rights metadata out of the contextual description, and point the external link to the archival object rather than the repository copy.",
         "fields": {
           "period": "warsaw",
-          "description": "Portrait crop of Józef Śmidowicz from the photograph “Dni Krakowa”, June 1939.",
+          "description": "Portrait crop of Józef Śmidowicz. In the full photograph he stands on the left, beside the singer Ewa Bandrowska-Turska and the conductor Grzegorz Fitelberg.",
           "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/5909846/obiekty/374338#opis_obiektu",
           "rightsNote": "Public domain: the source catalogue (Szukaj w Archiwach) marks the rights as expired. The copy shown here is a portrait crop from the archival photograph. Credit Szukaj w Archiwach, “Dni Krakowa,” ref. 3/1/0/6/3688/5."
         }
@@ -11084,6 +11084,7 @@
           "primaryRole": "pianist",
           "roles": [
             "pianist",
+            "bandleader",
             "composer"
           ],
           "sourceIds": [
@@ -11432,7 +11433,7 @@
       "P181": {"reason": "Add Tchaikovsky for the melodies transcribed in Russian Cocktail.", "fields": {"id": "P181", "displayName": "Pyotr Ilyich Tchaikovsky", "authorizedName": "Tchaikovsky, Pyotr Ilyich", "sortName": "Tchaikovsky, Pyotr Ilyich", "slug": "pyotr-ilyich-tchaikovsky", "birthYear": 1840, "deathYear": 1893, "lifeDatesCertainty": "confirmed", "primaryRole": "composer", "roles": ["composer"], "authorityUrl": "Wikidata: https://www.wikidata.org/wiki/Q7315", "workIds": ["W-O016"], "contributionIds": ["CON-O016-C-P181"]}},
       "P182": {"reason": "Add Ray Henderson as the documented composer of Sonny Boy.", "fields": {"id": "P182", "displayName": "Ray Henderson", "authorizedName": "Henderson, Ray", "sortName": "Henderson, Ray", "slug": "ray-henderson", "birthYear": 1896, "deathYear": 1970, "lifeDatesCertainty": "confirmed", "primaryRole": "composer", "roles": ["composer"], "authorityUrl": "Wikidata: https://www.wikidata.org/wiki/Q1980821\nVIAF: https://viaf.org/viaf/37106197\nLCNAF: https://id.loc.gov/authorities/names/n80063358", "sourceIds": ["SRC0777"], "workIds": ["W-O017"], "contributionIds": ["CON-O017-C-P182"]}},
       "P183": {"reason": "Add Irving Berlin for the original music credit documented by the Cocktails catalogue record.", "fields": {"id": "P183", "displayName": "Irving Berlin", "authorizedName": "Berlin, Irving", "sortName": "Berlin, Irving", "slug": "irving-berlin", "birthYear": 1888, "deathYear": 1989, "lifeDatesCertainty": "confirmed", "primaryRole": "composer", "roles": ["composer"], "authorityUrl": "Wikidata: https://www.wikidata.org/wiki/Q128746", "workIds": ["W-O018"], "contributionIds": ["CON-O018-C-P183"]}},
-      "P184": {"reason": "Add Sidney Clare for the music credit printed in the Cocktails score.", "fields": {"id": "P184", "displayName": "Sidney Clare", "authorizedName": "Clare, Sidney", "sortName": "Clare, Sidney", "slug": "sidney-clare", "birthYear": 1892, "deathYear": 1972, "lifeDatesCertainty": "confirmed", "primaryRole": "composer", "roles": ["composer"], "authorityUrl": "Wikidata: https://www.wikidata.org/wiki/Q7508990\nVIAF: https://viaf.org/viaf/63011172", "workIds": ["W-O019"], "contributionIds": ["CON-O019-C-P184"]}},
+      "P184": {"reason": "Add Sidney Clare for the music credit printed in the Cocktails score.", "fields": {"id": "P184", "displayName": "Sidney Clare", "authorizedName": "Clare, Sidney", "sortName": "Clare, Sidney", "slug": "sidney-clare", "birthYear": 1892, "deathYear": 1972, "lifeDatesCertainty": "confirmed", "primaryRole": "composer", "roles": ["composer", "lyricist"], "authorityUrl": "Wikidata: https://www.wikidata.org/wiki/Q7508990\nVIAF: https://viaf.org/viaf/63011172", "workIds": ["W-O019"], "contributionIds": ["CON-O019-C-P184"]}},
       "P185": {"reason": "Add Lew Pollack for the music credit printed in the Cocktails score.", "fields": {"id": "P185", "displayName": "Lew Pollack", "authorizedName": "Pollack, Lew", "sortName": "Pollack, Lew", "slug": "lew-pollack", "birthYear": 1895, "deathYear": 1946, "lifeDatesCertainty": "confirmed", "primaryRole": "composer", "roles": ["composer"], "authorityUrl": "Wikidata: https://www.wikidata.org/wiki/Q1568143\nVIAF: https://viaf.org/viaf/29716551", "workIds": ["W-O019"], "contributionIds": ["CON-O019-C-P185"]}},
       "P186": {"reason": "Add Harry Richman for the music credit printed in the Cocktails score while preserving his principal documented occupation as a singer and actor.", "fields": {"id": "P186", "displayName": "Harry Richman", "authorizedName": "Richman, Harry", "sortName": "Richman, Harry", "slug": "harry-richman", "birthYear": 1895, "deathYear": 1972, "lifeDatesCertainty": "confirmed", "primaryRole": "singer", "roles": ["singer", "actor", "composer"], "authorityUrl": "Wikidata: https://www.wikidata.org/wiki/Q5671934\nVIAF: https://viaf.org/viaf/61975239", "workIds": ["W-O019"], "contributionIds": ["CON-O019-C-P186"]}},
       "P187": {"reason": "Add Jesse Greer for the original music credits documented by the Cocktails catalogue records and complete his identity with the LCNAF heading and authority-supported life dates.", "fields": {"id": "P187", "displayName": "Jesse Greer", "authorizedName": "Greer, Jesse", "authorizedNameSource": "LCNAF", "sortName": "Greer, Jesse", "slug": "jesse-greer", "birthYear": 1896, "deathYear": 1970, "lifeDatesCertainty": "confirmed", "primaryRole": "composer", "roles": ["composer"], "authorityUrl": "LCNAF: https://id.loc.gov/authorities/names/no96063299\nGND: https://d-nb.info/gnd/1067978658\nISNI: https://isni.org/isni/0000000078233358\nWikidata: https://www.wikidata.org/wiki/Q16006764", "sourceIds": ["SRC0813", "SRC0936"], "workIds": ["W-O020", "W-O021"], "contributionIds": ["CON-O020-C-P187", "CON-O021-C-P187"]}},

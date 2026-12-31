@@ -46,7 +46,6 @@
         "CON-S002-P-ORG123"
       ],
       "primaryUrl": "http://www.kppg.waw.pl/2022/record.php?plyta=38213",
-      "personIds": [],
       "researchNote": "The catalogue dates the disc to 1926 and gives the number (a)532a, with 17919 and 17921 for the two sides. It names neither a lyricist nor a publisher of the printed music. The label shown in the Stare Melodie transfer names the orchestra of the Perskie Oko theatre and the conductor Z. Wiehler.",
       "researchNoteType": "discographic_note"
     },
@@ -1398,6 +1397,7 @@
       "contributionIds": [
         "CON-S006-C-P009",
         "CON-S006-L-P003",
+        "CON-S006-P-P230",
         "CON-S006-PUB-ORG051"
       ],
       "nameVariantIds": [
@@ -2033,6 +2033,7 @@
       "contributionIds": [
         "CON-S001-C-P009",
         "CON-S001-L-P003",
+        "CON-S001-P-P230",
         "CON-S001-PUB-ORG034"
       ],
       "nameVariantIds": [
@@ -11059,6 +11060,7 @@
         "REL0153"
       ],
       "contributionIds": [
+        "CON-F055-C-P009",
         "CON-F055-PC-ORG001",
         "CON-S175-C-P009",
         "CON-S175-CC-ORG041",
@@ -14590,6 +14592,7 @@
         "CON-F044-C-P077",
         "CON-F044-D-P013",
         "CON-F044-PC-ORG001",
+        "CON-F045-C-P232",
         "CON-F045-D-P029",
         "CON-F045-PC-ORG026",
         "CON-F046-C-P009",
@@ -14621,6 +14624,7 @@
         "CON-F054-C-P077",
         "CON-F054-D-P092",
         "CON-F054-PC-ORG061",
+        "CON-F057-C-P231",
         "CON-S036-C-P009",
         "CON-S036-C-P077",
         "CON-S036-L-P005",
@@ -16817,7 +16821,7 @@
     {
       "id": "SRC0460",
       "shortCitation": "Narodowe Archiwum Cyfrowe, “Dni Krakowa” (June 1939), ref. 3/1/0/6/3688",
-      "fullCitation": "Narodowe Archiwum Cyfrowe, Koncern Ilustrowany Kurier Codzienny — Archiwum Ilustracji, ref. 3/1/0/6/3688, object 3/1/0/6/3688/5: “Dni Krakowa”, photograph of June 1939 described as fragments of the celebrations. Digitized in Szukaj w Archiwach, unit 5909846.",
+      "fullCitation": "“Pierwszy koncert Orkiestry Symfonicznej Polskiego Radia na Wawelu. Ewa Bandrowska Turska (w środku) w towarzystwie pianisty Józefa Śmidowicza (z lewej) i dyrygenta Grzegorza Fitelberga (z prawej).” Photograph from the series “Dni Krakowa”, June 1939. Narodowe Archiwum Cyfrowe, Koncern Ilustrowany Kurier Codzienny — Archiwum Ilustracji, ref. 3/1/0/6/3688/5 (former ref. 1-P-3688-5). Szukaj w Archiwach, unit 5909846.",
       "sourceType": "archival_photograph",
       "title": "Dni Krakowa — photograph, June 1939",
       "repository": "Narodowe Archiwum Cyfrowe",
@@ -16825,7 +16829,7 @@
       "date": "1939-06",
       "dateRole": "creation",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-07-01",
+      "accessDate": "2026-12-31",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0460-szukaj-w-archiwach-dni-krakowa-jozef-smidowicz-crop-1939",
@@ -17746,12 +17750,16 @@
         "F045"
       ],
       "contributionIds": [
+        "CON-F045-C-P232",
         "CON-F045-D-P029",
+        "CON-F045-MD-P233",
         "CON-F045-PC-ORG026"
       ],
       "primaryUrl": "https://catalog.afi.com/Catalog/moviedetails/2941",
       "personIds": [
-        "P029"
+        "P029",
+        "P232",
+        "P233"
       ],
       "researchNote": "The AFI Catalog gives 19 February 1937 as the release date and dates production to mid-June–mid-August 1936. The year given is that of the release.",
       "researchNoteType": "date_assessment"
@@ -18141,13 +18149,14 @@
       ],
       "contributionIds": [
         "CON-O005-P-P121",
+        "CON-O005-P-P160",
         "CON-O030-C-P009",
         "CON-S001-C-P009",
+        "CON-S002-P-P230",
         "CON-S004-C-P009",
         "CON-S004-C-P020",
         "CON-S004-L-P020",
-        "CON-S080-L-P020",
-        "CON-O005-P-P160"
+        "CON-S080-L-P020"
       ],
       "workIds": [
         "W-F024",
@@ -18280,11 +18289,6 @@
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0492-european-film-fund-kuenste-im-exil",
-      "personIds": [
-        "P125",
-        "P161",
-        "P162"
-      ],
       "organizationIds": [
         "ORG074",
         "ORG110"
@@ -19808,9 +19812,6 @@
       "reliability": "high",
       "sourceStatus": "verified_with_attribution_note",
       "slug": "src0537-ernst-lubitsch-smoking-cigar-wikimedia-commons",
-      "personIds": [
-        "P125"
-      ],
       "mediaIds": [
         "M220"
       ],
@@ -20350,7 +20351,10 @@
       "mediaIds": [
         "M232"
       ],
-      "primaryUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/5934199/obiekty/457897"
+      "primaryUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/5934199/obiekty/457897",
+      "personIds": [
+        "P230"
+      ]
     },
     {
       "id": "SRC0555",
@@ -23962,9 +23966,6 @@
       "reliability": "medium",
       "sourceStatus": "verified_with_attribution_note",
       "slug": "src0676-wikimedia-commons-carl-laemmle-portrait",
-      "personIds": [
-        "P161"
-      ],
       "mediaIds": [
         "M322"
       ],
@@ -23996,9 +23997,6 @@
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0677-wikimedia-commons-paul-kohner-group-photograph-1932",
-      "personIds": [
-        "P162"
-      ],
       "mediaIds": [
         "M323"
       ],
@@ -24027,8 +24025,7 @@
       "sourceStatus": "verified",
       "slug": "src0678-european-film-fund-donor-list-1941-1942",
       "personIds": [
-        "P009",
-        "P162"
+        "P009"
       ],
       "organizationIds": [
         "ORG074",
@@ -30430,31 +30427,6 @@
       ]
     },
     {
-      "dateRole": "described_item",
-      "dateQualifier": "unknown",
-      "accessDate": "2026-09-09",
-      "reliability": "high",
-      "sourceStatus": "verified",
-      "id": "SRC0858",
-      "title": "Paul Kohner",
-      "shortCitation": "filmportal.de, “Paul Kohner”",
-      "fullCitation": "filmportal.de. “Paul Kohner.” DFF – Deutsches Filminstitut & Filmmuseum.",
-      "sourceType": "filmographic_database",
-      "creator": "DFF – Deutsches Filminstitut & Filmmuseum",
-      "repository": "DFF – Deutsches Filminstitut & Filmmuseum / filmportal.de",
-      "publication": "filmportal.de",
-      "primaryUrl": "https://www.filmportal.de/person/paul-kohner_30c888ac7f4b4b9ea7f2fb464dee7559",
-      "slug": "src0858-filmportal-paul-kohner-person-entry",
-      "personIds": [
-        "P162"
-      ],
-      "organizationIds": [
-        "ORG072"
-      ],
-      "researchNote": "filmportal.de gives 29 March 1903 as the date of birth and 16 March 1988 as the date of death. The GND (116308869) gives 29 March 1902, which is used here, and the same date of death.",
-      "researchNoteType": "date_assessment"
-    },
-    {
       "id": "SRC0859",
       "title": "News item on Champagne Lady",
       "shortCitation": "Daily News (Los Angeles), 8 December 1934 — “Champagne Lady”",
@@ -31651,13 +31623,15 @@
         "F057"
       ],
       "personIds": [
-        "P204"
+        "P204",
+        "P231"
       ],
       "organizationIds": [
         "ORG090",
         "ORG167"
       ],
       "contributionIds": [
+        "CON-F057-C-P231",
         "CON-F057-D-P204",
         "CON-F057-PC-ORG167"
       ],
@@ -34490,7 +34464,13 @@
       ],
       "primaryUrl": "https://archive.org/details/boxofficecheckup00quig/page/n89/mode/1up",
       "researchNote": "The table gives, for each picture of 1935, its songs with publisher, composer and lyricist. For My Song for You it lists two songs by Mischa Spoliansky and Frank Eyton and three pieces by Verdi and Schubert, and no song by Kaper or Jurmann.",
-      "researchNoteType": "evidence_note"
+      "researchNoteType": "evidence_note",
+      "personIds": [
+        "P231"
+      ],
+      "contributionIds": [
+        "CON-F057-C-P231"
+      ]
     },
     {
       "id": "SRC0979",
@@ -34529,7 +34509,13 @@
         }
       ],
       "researchNote": "The cumulative catalogue lists the credits recorded with each registration. Both registrations of the film name Muir Mathieson as music director and no composer.",
-      "researchNoteType": "evidence_note"
+      "researchNoteType": "evidence_note",
+      "personIds": [
+        "P233"
+      ],
+      "contributionIds": [
+        "CON-F045-MD-P233"
+      ]
     },
     {
       "id": "SRC0980",
@@ -34559,7 +34545,13 @@
       ],
       "primaryUrl": "https://archive.org/details/hollywoodspectat1112holl/page/n27/mode/1up",
       "researchNote": "The review’s credit block names Arthur Benjamin for the music and no other composer.",
-      "researchNoteType": "evidence_note"
+      "researchNoteType": "evidence_note",
+      "personIds": [
+        "P232"
+      ],
+      "contributionIds": [
+        "CON-F045-C-P232"
+      ]
     },
     {
       "id": "SRC0981",
@@ -35395,9 +35387,6 @@
       "slug": "src1004-salomon-lubitsch-hollywood-1930",
       "organizationIds": [
         "ORG090"
-      ],
-      "personIds": [
-        "P125"
       ],
       "mediaIds": [
         "M470"
@@ -42359,6 +42348,35 @@
         "M111"
       ],
       "primaryUrl": "https://www.posterauctions.com/auctions/2006/05/07/posters-charm/524-casino-de-parismistinguettparis-qui-brille"
+    },
+    {
+      "id": "SRC1201",
+      "shortCitation": "NAC 3/1/0/11/8847/1 — Zula Pogorzelska, portrait photograph",
+      "fullCitation": "Stanisław Brzozowski, photographer. “Zula Pogorzelska.” Portrait photograph, 1920–1935. Narodowe Archiwum Cyfrowe, Koncern Ilustrowany Kurier Codzienny — Archiwum Ilustracji, ref. 3/1/0/11/8847/1. Szukaj w Archiwach.",
+      "sourceType": "archival_photograph",
+      "title": "Zula Pogorzelska — portrait photograph",
+      "creator": "Stanisław Brzozowski",
+      "repository": "Narodowe Archiwum Cyfrowe",
+      "publication": "Szukaj w Archiwach; Koncern Ilustrowany Kurier Codzienny — Archiwum Ilustracji",
+      "date": "1920",
+      "dateEnd": "1935",
+      "dateRole": "creation",
+      "dateQualifier": "approximate",
+      "dateDisplay": "1920–1935",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1201-nac-zula-pogorzelska-portrait",
+      "primaryUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/5911780/obiekty/375815",
+      "personIds": [
+        "P230"
+      ],
+      "organizationIds": [
+        "ORG070"
+      ],
+      "mediaIds": [
+        "M530"
+      ]
     }
   ],
   "recordCount": null

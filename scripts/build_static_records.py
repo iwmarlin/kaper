@@ -93,6 +93,15 @@ LEGACY_WITHDRAWN_REDIRECTS |= {
 # The whole column "Kolonja polska w Berlinie" (M215) and its paragraph on Kaper
 # (M056) were one article on two records until December 2026.
 LEGACY_WITHDRAWN_REDIRECTS[("media", "M215")] = ("media", "M056")
+# The three founders of the European Film Fund (P125, P161, P162) had pages only
+# because Kaper gave to the Fund. No source connects them with him directly, so
+# the pages were withdrawn in December 2026 with SRC0858, which only dated Kohner.
+LEGACY_WITHDRAWN_REDIRECTS |= {
+    (kind, old): ("event", "TE0041")
+    for kind, old in (
+        ("person", "P125"), ("person", "P161"), ("person", "P162"), ("source", "SRC0858"),
+    )
+}
 # Each old (kind, id) maps to the (kind, id) whose page replaces it.
 LEGACY_REDIRECTS = (
     {("source", old): ("source", new) for old, new in LEGACY_SOURCE_REDIRECTS.items()}
@@ -1072,8 +1081,8 @@ def static_page(
         page_title = f"{title} ({label.lower()})"
     browser_title = f"{page_title} | {PAGE_TITLE_SUFFIX}"
     record_id = record["id"]
-    style_version = "c2f0681e2d"
-    record_script_version = "c2f0681e2d"
+    style_version = "1eb7b25294"
+    record_script_version = "1eb7b25294"
     route = f"records/{record_type}/{quote(record_id, safe='')}/"
     canonical = f"{ORIGIN}{route}"
     og_image = og_image_for(record_type, record, tables, image_mapping)
@@ -1111,8 +1120,8 @@ def static_page(
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/kaper-sans.woff2?v=c2f0681e2d" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/kaper-display.woff2?v=c2f0681e2d" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/kaper-sans.woff2?v=1eb7b25294" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/kaper-display.woff2?v=1eb7b25294" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site/styles.css?v={style_version}">
   <title>{esc(browser_title)}</title>
   {ld_json}

@@ -48,7 +48,6 @@ class PersonLifeDateTests(unittest.TestCase):
             "P110": (1904, 1981, "confirmed"),
             "P126": (1899, 1978, "confirmed"),
             "P139": (1903, 1965, "disputed"),
-            "P162": (1902, 1988, "disputed"),
             "P178": (1903, 1979, "confirmed"),
             "P203": (1908, 1994, "disputed"),
         }

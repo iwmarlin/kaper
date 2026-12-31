@@ -44,8 +44,8 @@ import {
   mediaKindBadge,
   typeBadge,
   updateMeta,
-} from "./core.js?v=c2f0681e2d";
-import { markListReturn, RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=c2f0681e2d";
+} from "./core.js?v=1eb7b25294";
+import { markListReturn, RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=1eb7b25294";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -1328,9 +1328,9 @@ function renderMedia(media, data, indexes) {
 // record happened to be typed in — "Kaper (1902–1983)" beside "Włast, Andrzej,
 // 1895–1943" — so they could never display consistently. They are their own
 // fields now and the display string is generated here, which makes the format
-// a property of the code rather than of whoever entered the record. An open
-// end is written as an en dash with nothing after it; a missing birth year as
-// nothing before it.
+// a property of the code rather than of whoever entered the record. A year
+// known alone is written out as "born" or "died": "1909–" would say that the
+// person is still living.
 function lifeDates(person) {
   const { birthYear, deathYear } = person;
   // Fifteen of the hundred and seventy-seven are named once on a sheet and
@@ -1338,7 +1338,10 @@ function lifeDates(person) {
   // tell whether the dates had been looked for and not found, or never looked
   // for. An archive that qualifies its attributions states the gap instead.
   if (!birthYear && !deathYear) return '<span class="fact-absent">Not established</span>';
-  const span = escapeHtml(`${birthYear || ""}\u2013${deathYear || ""}`);
+  const span = escapeHtml(
+    birthYear && deathYear ? `${birthYear}\u2013${deathYear}`
+      : birthYear ? `born ${birthYear}` : `died ${deathYear}`,
+  );
   if (person.lifeDatesCertainty && person.lifeDatesCertainty !== "confirmed") {
     return `${span} ${certaintyBadge(person.lifeDatesCertainty)}`;
   }
@@ -2178,7 +2181,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=c2f0681e2d"),
+      import("./image-derivatives.js?v=1eb7b25294"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);
