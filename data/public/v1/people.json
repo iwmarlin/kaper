@@ -10416,20 +10416,49 @@
     },
     {
       "id": "P236",
-      "displayName": "Fred Nora",
-      "sortName": "Nora, Fred",
-      "authorizedName": "Nora, Fred",
-      "authorizedNameSource": "local heading",
-      "slug": "fred-nora",
+      "displayName": "Norbert Frýd",
+      "sortName": "Frýd, Norbert",
+      "authorizedName": "Frýd, Norbert",
+      "authorizedNameSource": "LCNAF",
+      "slug": "norbert-fryd",
       "primaryRole": "lyricist",
       "roles": [
-        "lyricist"
+        "lyricist",
+        "writer"
       ],
       "contributionIds": [
         "CON-S258-L-P236"
       ],
       "workIds": [
         "W-S258"
+      ],
+      "birthYear": 1913,
+      "deathYear": 1976,
+      "lifeDatesCertainty": "confirmed",
+      "nameVariantIds": [
+        "PNV0098"
+      ],
+      "sourceIds": [
+        "SRC1213",
+        "SRC1214"
+      ],
+      "authorities": [
+        {
+          "scheme": "lcnaf",
+          "url": "https://id.loc.gov/authorities/names/n82088648"
+        },
+        {
+          "scheme": "gnd",
+          "url": "https://d-nb.info/gnd/123562384"
+        },
+        {
+          "scheme": "viaf",
+          "url": "https://viaf.org/viaf/10757363"
+        },
+        {
+          "scheme": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q277403"
+        }
       ]
     }
   ],

@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 89,
+  "count": 90,
   "records": [
     {
       "id": "PNV0001",
@@ -2099,6 +2099,25 @@
       ],
       "sourceIds": [
         "SRC1167"
+      ]
+    },
+    {
+      "id": "PNV0098",
+      "variantName": "Fred Nora",
+      "variantType": "pseudonym",
+      "identityScope": "single_person",
+      "evidenceContext": "other",
+      "attestedWording": "Fred Nora",
+      "certainty": "confirmed",
+      "publicNote": "A pseudonym of Norbert Frýd, who was born Norbert Fried and also signed his books Nora Fried. The Czech words of “San Francisco” are credited to it.",
+      "personIds": [
+        "P236"
+      ],
+      "workIds": [
+        "W-S258"
+      ],
+      "sourceIds": [
+        "SRC1213"
       ]
     }
   ]

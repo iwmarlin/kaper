@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1105,
+  "count": 1107,
   "records": [
     {
       "id": "SRC0001",
@@ -42759,6 +42759,53 @@
         "ORG254"
       ],
       "researchNoteType": "authority_note"
+    },
+    {
+      "id": "SRC1213",
+      "shortCitation": "Filmový přehled, “Norbert Frýd”",
+      "fullCitation": "Národní filmový archiv, Filmový přehled, person record 35331, “Norbert Frýd.”",
+      "sourceType": "filmographic_database",
+      "title": "Norbert Frýd",
+      "creator": "Národní filmový archiv",
+      "repository": "Národní filmový archiv, Prague",
+      "dateRole": "described_item",
+      "dateQualifier": "unknown",
+      "slug": "src1213-filmovy-prehled-norbert-fryd",
+      "primaryUrl": "https://www.filmovyprehled.cz/en/person/35331/norbert-fryd",
+      "nameVariantIds": [
+        "PNV0098"
+      ],
+      "researchNote": "The database of the Czech national film archive lists Fred Nora among Frýd’s other names.",
+      "researchNoteType": "identity_assessment",
+      "reliability": "high",
+      "accessDate": "2026-12-31",
+      "sourceStatus": "verified",
+      "personIds": [
+        "P236"
+      ]
+    },
+    {
+      "id": "SRC1214",
+      "shortCitation": "Biografický slovník českých zemí, “Frýd, Norbert”",
+      "fullCitation": "“Frýd, Norbert.” Biografický slovník českých zemí, vol. 18. Prague, 2015, pp. 466–467.",
+      "sourceType": "online_database",
+      "title": "Biografický slovník českých zemí — Norbert Frýd",
+      "creator": "Historický ústav AV ČR",
+      "repository": "Historický ústav AV ČR",
+      "publication": "Biografický slovník českých zemí, vol. 18",
+      "date": "2015",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "slug": "src1214-biograficky-slovnik-norbert-fryd",
+      "primaryUrl": "https://biography.hiu.cas.cz/wiki/FR%C3%9DD_Norbert_1913%E2%80%931976",
+      "researchNote": "Frýd was born Norbert Fried in České Budějovice on 21 April 1913 and died in Prague on 18 March 1976. From 1936 he was employed as a text writer by the Czechoslovak branch of Metro-Goldwyn-Mayer, and he later moved to RKO Radiofilm.",
+      "researchNoteType": "authority_note",
+      "reliability": "high",
+      "accessDate": "2026-12-31",
+      "sourceStatus": "verified",
+      "personIds": [
+        "P236"
+      ]
     }
   ],
   "recordCount": null
