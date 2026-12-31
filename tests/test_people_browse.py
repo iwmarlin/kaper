@@ -190,7 +190,7 @@ class PersonFunctionFacetTests(unittest.TestCase):
         self.assertGreater(len(without_credits), 0)
         self.assertEqual(self.payload["counts"]["documented"], 1)
         self.assertIn("P131", self.payload["performersFamily"])
-        self.assertIn("P161", self.payload["filmFamily"])
+        self.assertIn("P116", self.payload["filmFamily"])
 
     def test_a_person_is_findable_under_the_names_they_worked_with(self) -> None:
         self.assertIn("P009", self.payload["pseudonym"])

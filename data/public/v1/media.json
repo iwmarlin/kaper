@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 459,
+  "count": 460,
   "records": [
     {
       "id": "M001",
@@ -4202,7 +4202,7 @@
       "mediaType": "image",
       "storageType": "local",
       "period": "warsaw",
-      "description": "Portrait crop of Józef Śmidowicz from the photograph “Dni Krakowa”, June 1939.",
+      "description": "Portrait crop of Józef Śmidowicz. In the full photograph he stands on the left, beside the singer Ewa Bandrowska-Turska and the conductor Grzegorz Fitelberg.",
       "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/5909846/obiekty/374338#opis_obiektu",
       "assetPath": "assets/images/portraits/smidowicz.jpg",
       "assetPaths": [
@@ -4213,7 +4213,7 @@
       "rightsStatus": "public_domain",
       "rightsNote": "Public domain: the source catalogue (Szukaj w Archiwach) marks the rights as expired. The copy shown here is a portrait crop from the archival photograph. Credit Szukaj w Archiwach, “Dni Krakowa,” ref. 3/1/0/6/3688/5.",
       "slug": "jozef-smidowicz-portrait-crop-1939",
-      "publicCaption": "Józef Śmidowicz, who taught Kaper piano at the Chopin Higher School of Music in Warsaw. At the school’s concert in June 1925 Kaper played the first movement of Chopin’s Piano Concerto in F minor. Portrait crop from Dni Krakowa, June 1939.",
+      "publicCaption": "Józef Śmidowicz, who taught Kaper piano at the Chopin Higher School of Music in Warsaw. At the school’s concert in June 1925 Kaper played the first movement of Chopin’s Piano Concerto in F minor. Detail of a photograph taken at the first concert of the Polish Radio Symphony Orchestra on Wawel Hill, Kraków, in June 1939.",
       "publicCreditLine": "Szukaj w Archiwach, “Dni Krakowa,” ref. 3/1/0/6/3688/5; cropped portrait of Józef Śmidowicz.",
       "category": "portrait",
       "galleryStatus": "selected",
@@ -14727,6 +14727,31 @@
       ],
       "heroTimelineEventIds": [
         "TE0038"
+      ]
+    },
+    {
+      "id": "M530",
+      "title": "Zula Pogorzelska — portrait photograph",
+      "slug": "zula-pogorzelska-portrait-m530",
+      "mediaType": "image",
+      "storageType": "local",
+      "assetPath": "assets/images/portraits/zula-pogorzelska.jpg",
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/5911780/obiekty/375815",
+      "category": "portrait",
+      "galleryStatus": "detail_only",
+      "period": "warsaw",
+      "sortOrder": 530,
+      "description": "The Narodowe Archiwum Cyfrowe dates the photograph between 1920 and 1935.",
+      "altText": "Black-and-white studio portrait of a woman with short wavy hair, in a dark felt hat worn at an angle and a dark jacket.",
+      "publicCaption": "Zula Pogorzelska, who sang Kaper’s first printed songs at the Perskie Oko theatre in Warsaw. Portrait by Stanisław Brzozowski.",
+      "publicCreditLine": "Stanisław Brzozowski / Narodowe Archiwum Cyfrowe, ref. 3/1/0/11/8847/1; public domain.",
+      "rightsStatus": "public_domain",
+      "rightsNote": "Public domain. The Narodowe Archiwum Cyfrowe record states that the copyright has expired.",
+      "sourceIds": [
+        "SRC1201"
+      ],
+      "periods": [
+        "warsaw"
       ]
     }
   ],

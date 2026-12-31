@@ -2341,12 +2341,16 @@
         "CON-F045-BM-P009",
         "CON-F045-BM-P077",
         "CON-F045-D-P029",
-        "CON-F045-PC-ORG026"
+        "CON-F045-PC-ORG026",
+        "CON-F045-C-P232",
+        "CON-F045-MD-P233"
       ],
       "personIds": [
         "P009",
         "P029",
-        "P077"
+        "P077",
+        "P232",
+        "P233"
       ],
       "organizationIds": [
         "ORG026"
@@ -2742,10 +2746,12 @@
       ],
       "contributionIds": [
         "CON-F055-D-P095",
-        "CON-F055-PC-ORG001"
+        "CON-F055-PC-ORG001",
+        "CON-F055-C-P009"
       ],
       "personIds": [
-        "P095"
+        "P095",
+        "P009"
       ],
       "organizationIds": [
         "ORG001"
@@ -3688,7 +3694,8 @@
         "CON-S001-L-P003",
         "CON-S001-LAB-ORG132",
         "CON-S001-P-ORG123",
-        "CON-S001-PUB-ORG034"
+        "CON-S001-PUB-ORG034",
+        "CON-S001-P-P230"
       ],
       "nameVariantIds": [
         "PNV0001",
@@ -3697,7 +3704,8 @@
       ],
       "personIds": [
         "P003",
-        "P009"
+        "P009",
+        "P230"
       ],
       "organizationIds": [
         "ORG034",
@@ -3742,7 +3750,8 @@
         "CON-S002-L-P003",
         "CON-S002-LAB-ORG132",
         "CON-S002-P-ORG123",
-        "CON-S002-PUB-ORG034"
+        "CON-S002-PUB-ORG034",
+        "CON-S002-P-P230"
       ],
       "nameVariantIds": [
         "PNV0001",
@@ -3751,7 +3760,8 @@
       ],
       "personIds": [
         "P003",
-        "P009"
+        "P009",
+        "P230"
       ],
       "organizationIds": [
         "ORG034",
@@ -3927,7 +3937,8 @@
       "contributionIds": [
         "CON-S006-C-P009",
         "CON-S006-L-P003",
-        "CON-S006-PUB-ORG051"
+        "CON-S006-PUB-ORG051",
+        "CON-S006-P-P230"
       ],
       "nameVariantIds": [
         "PNV0001",
@@ -3935,7 +3946,8 @@
       ],
       "personIds": [
         "P003",
-        "P009"
+        "P009",
+        "P230"
       ],
       "organizationIds": [
         "ORG051"
@@ -13446,10 +13458,12 @@
       ],
       "contributionIds": [
         "CON-F057-D-P204",
-        "CON-F057-PC-ORG167"
+        "CON-F057-PC-ORG167",
+        "CON-F057-C-P231"
       ],
       "personIds": [
-        "P204"
+        "P204",
+        "P231"
       ],
       "organizationIds": [
         "ORG167"

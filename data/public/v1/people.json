@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 197,
+  "count": 198,
   "records": [
     {
       "id": "P001",
@@ -995,7 +995,8 @@
         "CON-S252-C-P009",
         "CON-S253-C-P009",
         "CON-S254-C-P009",
-        "CON-S255-C-P009"
+        "CON-S255-C-P009",
+        "CON-F055-C-P009"
       ],
       "nameVariantIds": [
         "PNV0001",
@@ -1340,7 +1341,8 @@
         "W-S252",
         "W-S253",
         "W-S254",
-        "W-S255"
+        "W-S255",
+        "W-F055"
       ],
       "birthYear": 1902,
       "deathYear": 1983,
@@ -4117,7 +4119,9 @@
       "slug": "roger-edens",
       "primaryRole": "lyricist",
       "roles": [
-        "lyricist"
+        "lyricist",
+        "composer",
+        "arranger"
       ],
       "contributionIds": [
         "CON-S162-L-P071"
@@ -5031,12 +5035,6 @@
           "scheme": "gnd",
           "url": "https://d-nb.info/gnd/129013846"
         }
-      ],
-      "references": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Edmund_Goulding"
-        }
       ]
     },
     {
@@ -5948,12 +5946,6 @@
           "scheme": "gnd",
           "url": "https://d-nb.info/gnd/119113236"
         }
-      ],
-      "references": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Louis_B._Mayer"
-        }
       ]
     },
     {
@@ -6134,12 +6126,6 @@
           "url": "https://viaf.org/viaf/166883945"
         }
       ],
-      "references": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Henryk_Gold"
-        }
-      ],
       "lifeDatesSourceIds": [
         "SRC0971"
       ],
@@ -6279,46 +6265,6 @@
       ]
     },
     {
-      "id": "P125",
-      "displayName": "Ernst Lubitsch",
-      "sortName": "Lubitsch, Ernst",
-      "authorizedName": "Lubitsch, Ernst",
-      "authorizedNameSource": "LCNAF",
-      "slug": "ernst-lubitsch",
-      "primaryRole": "film director",
-      "roles": [
-        "film director",
-        "producer",
-        "writer",
-        "actor"
-      ],
-      "sourceIds": [
-        "SRC0492",
-        "SRC0537",
-        "SRC1004"
-      ],
-      "timelineEventIds": [
-        "TE0041"
-      ],
-      "birthYear": 1892,
-      "deathYear": 1947,
-      "lifeDatesCertainty": "confirmed",
-      "authorities": [
-        {
-          "scheme": "lcnaf",
-          "url": "https://id.loc.gov/authorities/names/n50043553"
-        },
-        {
-          "scheme": "gnd",
-          "url": "https://d-nb.info/gnd/118729306"
-        },
-        {
-          "scheme": "viaf",
-          "url": "https://viaf.org/viaf/56627503"
-        }
-      ]
-    },
-    {
       "id": "P126",
       "displayName": "Robert Gilbert",
       "sortName": "Gilbert, Robert",
@@ -6423,6 +6369,7 @@
       "primaryRole": "pianist",
       "roles": [
         "pianist",
+        "bandleader",
         "composer"
       ],
       "sourceIds": [
@@ -7920,112 +7867,6 @@
       ]
     },
     {
-      "id": "P161",
-      "displayName": "Carl Laemmle",
-      "sortName": "Laemmle, Carl",
-      "authorizedName": "Laemmle, Carl",
-      "authorizedNameSource": "LCNAF",
-      "slug": "carl-laemmle",
-      "primaryRole": "producer",
-      "roles": [
-        "producer",
-        "studio founder"
-      ],
-      "sourceIds": [
-        "SRC0492",
-        "SRC0676"
-      ],
-      "timelineEventIds": [
-        "TE0041"
-      ],
-      "birthYear": 1867,
-      "deathYear": 1939,
-      "lifeDatesCertainty": "confirmed",
-      "authorities": [
-        {
-          "scheme": "lcnaf",
-          "url": "https://id.loc.gov/authorities/names/n86075524"
-        },
-        {
-          "scheme": "gnd",
-          "url": "https://d-nb.info/gnd/119306336"
-        },
-        {
-          "scheme": "bnf",
-          "url": "https://catalogue.bnf.fr/ark:/12148/cb14647302s"
-        },
-        {
-          "scheme": "viaf",
-          "url": "https://viaf.org/viaf/62355509"
-        },
-        {
-          "scheme": "isni",
-          "url": "https://isni.org/isni/0000000123208849"
-        },
-        {
-          "scheme": "wikidata",
-          "url": "https://www.wikidata.org/wiki/Q61074"
-        }
-      ],
-      "references": [
-        {
-          "label": "filmportal.de",
-          "url": "https://www.filmportal.de/person/carl-laemmle_5223deebdd1f4a8a96ef02994d621b41"
-        }
-      ]
-    },
-    {
-      "id": "P162",
-      "displayName": "Paul Kohner",
-      "sortName": "Kohner, Paul",
-      "authorizedName": "Kohner, Paul",
-      "authorizedNameSource": "LCNAF",
-      "slug": "paul-kohner",
-      "primaryRole": "producer",
-      "roles": [
-        "producer",
-        "talent agent"
-      ],
-      "sourceIds": [
-        "SRC0492",
-        "SRC0677",
-        "SRC0678",
-        "SRC0858"
-      ],
-      "timelineEventIds": [
-        "TE0041"
-      ],
-      "birthYear": 1902,
-      "deathYear": 1988,
-      "lifeDatesCertainty": "disputed",
-      "lifeDatesNote": "The date of birth, 29 March 1902, comes from the GND. filmportal.de gives 29 March 1903. Both give 16 March 1988 as the date of death.",
-      "lifeDatesSourceIds": [
-        "SRC0858"
-      ],
-      "authorities": [
-        {
-          "scheme": "lcnaf",
-          "url": "https://id.loc.gov/authorities/names/no2007147390"
-        },
-        {
-          "scheme": "gnd",
-          "url": "https://d-nb.info/gnd/116308869"
-        },
-        {
-          "scheme": "viaf",
-          "url": "https://viaf.org/viaf/67213739"
-        },
-        {
-          "scheme": "isni",
-          "url": "https://isni.org/isni/0000000010488266"
-        },
-        {
-          "scheme": "wikidata",
-          "url": "https://www.wikidata.org/wiki/Q86560"
-        }
-      ]
-    },
-    {
       "id": "P163",
       "displayName": "Joe Pasternak",
       "sortName": "Pasternak, Joseph",
@@ -8809,7 +8650,8 @@
       "lifeDatesCertainty": "confirmed",
       "primaryRole": "composer",
       "roles": [
-        "composer"
+        "composer",
+        "lyricist"
       ],
       "workIds": [
         "W-O019"
@@ -10361,6 +10203,161 @@
           "scheme": "lcnaf",
           "url": "https://id.loc.gov/authorities/names/no95002533"
         }
+      ]
+    },
+    {
+      "id": "P230",
+      "displayName": "Zula Pogorzelska",
+      "sortName": "Pogorzelska, Zula",
+      "authorizedName": "Pogorzelska, Zula",
+      "authorizedNameSource": "BN",
+      "slug": "zula-pogorzelska",
+      "primaryRole": "singer",
+      "roles": [
+        "singer",
+        "actor"
+      ],
+      "birthYear": 1898,
+      "deathYear": 1936,
+      "lifeDatesCertainty": "confirmed",
+      "authorities": [
+        {
+          "scheme": "bn",
+          "url": "https://dbn.bn.org.pl/descriptor-details/9810582735105606"
+        },
+        {
+          "scheme": "viaf",
+          "url": "https://viaf.org/viaf/301363115"
+        }
+      ],
+      "contributionIds": [
+        "CON-S001-P-P230",
+        "CON-S002-P-P230",
+        "CON-S006-P-P230"
+      ],
+      "workIds": [
+        "W-S001",
+        "W-S002",
+        "W-S006"
+      ],
+      "sourceIds": [
+        "SRC0554",
+        "SRC1201"
+      ],
+      "timelineEventIds": [
+        "TE0014"
+      ]
+    },
+    {
+      "id": "P231",
+      "displayName": "Mischa Spoliansky",
+      "sortName": "Spoliansky, Mischa",
+      "authorizedName": "Spoliansky, Mischa",
+      "authorizedNameSource": "LCNAF",
+      "slug": "mischa-spoliansky",
+      "primaryRole": "composer",
+      "roles": [
+        "composer",
+        "pianist"
+      ],
+      "birthYear": 1898,
+      "deathYear": 1985,
+      "lifeDatesCertainty": "confirmed",
+      "authorities": [
+        {
+          "scheme": "lcnaf",
+          "url": "https://id.loc.gov/authorities/names/n82077860"
+        },
+        {
+          "scheme": "gnd",
+          "url": "https://d-nb.info/gnd/117485578"
+        },
+        {
+          "scheme": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q706508"
+        }
+      ],
+      "contributionIds": [
+        "CON-F057-C-P231"
+      ],
+      "workIds": [
+        "W-F057"
+      ],
+      "sourceIds": [
+        "SRC0889",
+        "SRC0978"
+      ]
+    },
+    {
+      "id": "P232",
+      "displayName": "Arthur Benjamin",
+      "sortName": "Benjamin, Arthur",
+      "authorizedName": "Benjamin, Arthur",
+      "authorizedNameSource": "LCNAF",
+      "slug": "arthur-benjamin",
+      "primaryRole": "composer",
+      "roles": [
+        "composer",
+        "pianist"
+      ],
+      "birthYear": 1893,
+      "deathYear": 1960,
+      "lifeDatesCertainty": "confirmed",
+      "authorities": [
+        {
+          "scheme": "lcnaf",
+          "url": "https://id.loc.gov/authorities/names/n82149138"
+        }
+      ],
+      "contributionIds": [
+        "CON-F045-C-P232"
+      ],
+      "workIds": [
+        "W-F045"
+      ],
+      "sourceIds": [
+        "SRC0481",
+        "SRC0980"
+      ]
+    },
+    {
+      "id": "P233",
+      "displayName": "Muir Mathieson",
+      "sortName": "Mathieson, Muir",
+      "authorizedName": "Mathieson, Muir",
+      "authorizedNameSource": "LCNAF",
+      "slug": "muir-mathieson",
+      "primaryRole": "conductor",
+      "roles": [
+        "conductor",
+        "composer"
+      ],
+      "birthYear": 1911,
+      "deathYear": 1975,
+      "lifeDatesCertainty": "confirmed",
+      "authorities": [
+        {
+          "scheme": "lcnaf",
+          "url": "https://id.loc.gov/authorities/names/n86865340"
+        },
+        {
+          "scheme": "gnd",
+          "url": "https://d-nb.info/gnd/132355043"
+        },
+        {
+          "scheme": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4165875"
+        }
+      ],
+      "contributionIds": [
+        "CON-F045-MD-P233"
+      ],
+      "workIds": [
+        "W-F045"
+      ],
+      "sourceIds": [
+        "SRC0481",
+        "SRC0979"
       ]
     }
   ],
