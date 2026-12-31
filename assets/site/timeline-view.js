@@ -1,4 +1,4 @@
-import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=156b76062b";
+import { IMAGE_DERIVATIVES } from "./image-derivatives.js?v=8270f7aee4";
 import {
   compareEvents,
   escapeHtml,
@@ -10,7 +10,7 @@ import {
   renderMediaDisclosure,
   responsiveImage,
   resultsCount,
-} from "./core.js?v=156b76062b";
+} from "./core.js?v=8270f7aee4";
 
 // The timeline page and the build both render the chronology from this module,
 // so the printed first view and the interactive one cannot describe the same

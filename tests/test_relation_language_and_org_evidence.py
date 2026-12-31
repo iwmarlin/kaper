@@ -72,6 +72,17 @@ class RelationLanguageTests(unittest.TestCase):
                 wrong.append(f"{work['id']}: {marks} language marks, {expected} relations that carry one")
         self.assertEqual(wrong, [], "a language is claimed on a relation that is not a version of this work")
 
+    def test_versions_of_one_title_each_carry_their_own_language(self):
+        """French, English and Polish versions of one song are all called
+        "Adieu". Matched by title alone, all three were labelled English."""
+        text = (ROOT / "records/work/W-S074/index.html").read_text(encoding="utf-8")
+        for work_id, language in (("W-S091", "French"), ("W-S186", "English"), ("W-S249", "Polish")):
+            with self.subTest(work=work_id):
+                self.assertRegex(
+                    text,
+                    rf'records/work/{work_id}/">.{{0,80}}?</a> <span class="badge badge--language" title="{language}">',
+                )
+
     def test_the_language_is_named_and_not_abbreviated(self):
         core = (ROOT / "assets/site/core.js").read_text(encoding="utf-8")
         self.assertIn("export function languageBadge", core)

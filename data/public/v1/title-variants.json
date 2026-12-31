@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 73,
+  "count": 74,
   "records": [
     {
       "id": "TV0002",
@@ -1241,6 +1241,23 @@
       ],
       "sourceIds": [
         "SRC1234"
+      ]
+    },
+    {
+      "id": "TV0333",
+      "variantTitle": "Adieu",
+      "titleAsSource": "Adieu",
+      "variantType": "language_version",
+      "variantTypeAsSource": "Polish version",
+      "language": "pl",
+      "languageStatus": "source",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S074"
+      ],
+      "sourceIds": [
+        "SRC1138",
+        "SRC1148"
       ]
     }
   ]
