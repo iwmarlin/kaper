@@ -64,10 +64,16 @@ LEGACY_WITHDRAWN_REDIRECTS[("organization", "ORG007")] = ("work", "W-F004")
 # Per Silja (P217) and Arne Olovson (P212) proved in December 2026 to be two
 # pseudonyms of the publisher Einar Rosenborg, who keeps the address P212.
 LEGACY_WITHDRAWN_REDIRECTS[("person", "P217")] = ("person", "P212")
-# "Mio Celito" (W-S242) was withdrawn in December 2026: it is probably the
-# tango "Mi cielito" by the Paris composer Henri Chwast, not a work by Kaper.
-# Its address leads to the record of the disc.
-LEGACY_WITHDRAWN_REDIRECTS[("work", "W-S242")] = ("source", "SRC1036")
+# "Mio Celito" (W-S242) is the tango "Mi cielito" by the Paris composer Henri
+# Chwast, not a work by Kaper. It was withdrawn in December 2026 with the sources
+# on Henri Chwast. The addresses lead to Kaper, whose page explains the name Chwast.
+LEGACY_WITHDRAWN_REDIRECTS |= {
+    (kind, old): ("person", "P009")
+    for kind, old in (
+        ("work", "W-S242"), ("source", "SRC1036"), ("source", "SRC1133"),
+        ("source", "SRC1134"),
+    )
+}
 # "Coup de feu à l'aube" (W-F056) and its director Serge de Poligny (P124) were
 # withdrawn in December 2026: no source connects the French version with Kaper.
 # The addresses lead to the German film.
