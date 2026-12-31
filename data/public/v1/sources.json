@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1113,
+  "count": 1116,
   "records": [
     {
       "id": "SRC0001",
@@ -42971,6 +42971,81 @@
       "accessDate": "2026-12-31",
       "sourceStatus": "verified",
       "reliability": "medium"
+    },
+    {
+      "id": "SRC1222",
+      "shortCitation": "Aagaard, Otto Lington Diskografi, part 3 — Durium SC 153, “Ninon, Smil engang endnu”",
+      "fullCitation": "René Aagaard, Otto Lington Diskografi, part 3, Durium. “Ninon, Smil engang endnu” from the film En Sang til dig. Durium Dance Band, London; words by John Ahl-Nielsen. Durium SC 153. Internet Archive.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Otto Lington Diskografi, part 3 — Durium SC 153",
+      "creator": "René Aagaard",
+      "repository": "Internet Archive",
+      "dateRole": "described_item",
+      "dateQualifier": "unknown",
+      "slug": "src1222-aagaard-otto-lington-durium-sc-153",
+      "primaryUrl": "https://archive.org/details/lington-disko-part-3-durium",
+      "organizationIds": [
+        "ORG067"
+      ],
+      "workIds": [
+        "W-S237"
+      ],
+      "songIds": [
+        "S237"
+      ],
+      "contributionIds": [
+        "CON-S237-L-P215"
+      ],
+      "researchNote": "The discography credits the music to Kaper, Jurmann and Rotter and gives the lyricist’s first name, John. The print has only the surname. The singer is not known.",
+      "researchNoteType": "discographic_note",
+      "reliability": "high",
+      "accessDate": "2026-12-31",
+      "sourceStatus": "verified",
+      "personIds": [
+        "P215"
+      ]
+    },
+    {
+      "id": "SRC1223",
+      "shortCitation": "Danish Film Institute, “J. Ahl-Nielsen”",
+      "fullCitation": "Det Danske Filminstitut, Filmdatabasen, person record “J. Ahl-Nielsen.”",
+      "sourceType": "filmographic_database",
+      "title": "J. Ahl-Nielsen",
+      "creator": "Det Danske Filminstitut",
+      "repository": "Det Danske Filminstitut, Copenhagen",
+      "dateRole": "described_item",
+      "dateQualifier": "unknown",
+      "slug": "src1223-danish-film-institute-ahl-nielsen",
+      "primaryUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/person/j-ahl-nielsen",
+      "researchNote": "The database gives John Ahl-Nielsen as the probable full name. It lists the script of the film Det store Hjerte (1925).",
+      "researchNoteType": "identity_assessment",
+      "reliability": "high",
+      "accessDate": "2026-12-31",
+      "sourceStatus": "verified",
+      "personIds": [
+        "P215"
+      ]
+    },
+    {
+      "id": "SRC1224",
+      "shortCitation": "Biografmuseet, Park Teatret in Copenhagen",
+      "fullCitation": "Biografmuseet, “Park Teatret / Park Bio, København.”",
+      "sourceType": "web_page",
+      "title": "Park Teatret / Park Bio, København",
+      "creator": "Biografmuseet",
+      "repository": "Biografmuseet",
+      "dateRole": "described_item",
+      "dateQualifier": "unknown",
+      "slug": "src1224-biografmuseet-park-teatret-ahl-nielsen",
+      "primaryUrl": "https://www.biografmuseet.dk/biografer/1000/2022/p/park/index.htm",
+      "researchNote": "John Ahl Nielsen worked for the film company Fotorama for fourteen years and led the Danish office of Columbia from 1933. He was director of the Park Teatret cinema in Copenhagen from 1935 to 1965. The print of “Ninon, smil engang endnu” calls En Sang for Dig a Fotorama film.",
+      "researchNoteType": "identity_assessment",
+      "reliability": "medium",
+      "accessDate": "2026-12-31",
+      "sourceStatus": "verified",
+      "personIds": [
+        "P215"
+      ]
     }
   ],
   "recordCount": null
