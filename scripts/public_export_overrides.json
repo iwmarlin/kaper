@@ -32,7 +32,7 @@
       "F040": {
         "reason": "Replace database-facing wording and technical source identifiers with a concise, source-specific account of the documented music credits.",
         "fields": {
-          "attributionNote": "The Walter Jurmann catalogue names nine cues for Trouble for Two. Five were used: “Miss Vandeleur”, “Second Deal”, “Suicide Club”, “The Bomb” and “A Trader”. Four were not: “First Deal”, “The Duel”, “The Hideout” and “The Next Morning”. The catalogue describes most of them as written with Kaper and Franz Waxman. Waxman is credited with the score, and IMDb calls the additional music stock music."
+          "attributionNote": "The Walter Jurmann catalogue names nine background cues for the film. Five were used: “Miss Vandeleur”, “Second Deal”, “Suicide Club”, “The Bomb” and “A Trader”. Four were not: “First Deal”, “The Duel”, “The Hideout” and “The Next Morning”. The catalogue describes most of them as written by Jurmann with Kaper and Franz Waxman. Waxman is credited with the score, and IMDb calls the additional music stock music. No document of the time names Kaper, so the attribution is probable."
         }
       },
       "F013": {
@@ -64,7 +64,7 @@
       "REL0178": {
         "reason": "Distinguish the ten titles printed on the original two-booklet Cocktails cover from Fiesta, a later associated issue explicitly headed ‘Ein neuer Cocktail’ in the surviving 1932 score.",
         "fields": {
-          "publicNote": "“Fiesta (Bianca)” was added to the series in 1932 under the heading “Ein neuer Cocktail”. It is not in the two original booklets."
+          "publicNote": "It appeared in 1932, after the two original booklets."
         }
       },
       "REL0196": {
@@ -199,7 +199,7 @@
       "W-O007": {
         "reason": "Distinguish the ten transcriptions printed on the original two-booklet cover from Fiesta, the later 1932 issue headed ‘Ein neuer Cocktail’ and retained as an associated work.",
         "fields": {
-          "publicNote": "The original cover lists ten transcriptions in two booklets of five and credits “Transcriptions by Dr. B. Kaper”. “Fiesta (Bianca)” was added to the series in 1932, under the heading “Ein neuer Cocktail”. It is listed here under Related works."
+          "publicNote": "The original cover lists ten transcriptions in two booklets of five and credits “Transcriptions by Dr. B. Kaper”. “Fiesta (Bianca)” followed in 1932 under the heading “Ein neuer Cocktail” and is listed here under Related works."
         }
       },
       "W-O008": {
@@ -479,7 +479,7 @@
       "O004": {
         "reason": "Retain only the autograph status, which is not expressed by the structured manuscript metadata.",
         "fields": {
-          "publicNote": "The surviving score is an autograph manuscript."
+          "publicNote": "The surviving score is an autograph fragment of little more than one page, headed “written in Warsaw, 1926”. It is kept in the same folder as the Piece for Voice and Orchestra, which Kaper began in Berlin in 1928 with the same opening."
         }
       },
       "O005": {
@@ -499,7 +499,7 @@
       "O007": {
         "reason": "Distinguish the ten transcriptions printed on the original two-booklet cover from Fiesta, the later 1932 issue headed ‘Ein neuer Cocktail’ and retained as an associated work.",
         "fields": {
-          "publicNote": "The original cover lists ten transcriptions in two booklets of five and credits “Transcriptions by Dr. B. Kaper”. “Fiesta (Bianca)” was added to the series in 1932, under the heading “Ein neuer Cocktail”. It is listed here under Related works."
+          "publicNote": "The original cover lists ten transcriptions in two booklets of five and credits “Transcriptions by Dr. B. Kaper”. “Fiesta (Bianca)” followed in 1932 under the heading “Ein neuer Cocktail” and is listed here under Related works."
         }
       },
       "O008": {
@@ -540,12 +540,12 @@
       },
       "O013": {
         "reason": "Replace the catalogue-facing prose with a structured composer contribution for Nacio Herb Brown.",
-        "fields": {"instrumentation": "transcription for two pianos; Cocktails series", "publisherOrHoldingAsPrinted": "Alberti"},
+        "fields": {"instrumentation": "transcription for two pianos", "publisherOrHoldingAsPrinted": "Alberti"},
         "removeFields": ["publicNote"]
       },
       "O014": {
         "reason": "Replace the catalogue-facing prose with a structured composer contribution for Nacio Herb Brown.",
-        "fields": {"instrumentation": "foxtrot transcription for two pianos; Cocktails series", "publisherOrHoldingAsPrinted": "Alberti"},
+        "fields": {"instrumentation": "foxtrot transcription for two pianos", "publisherOrHoldingAsPrinted": "Alberti"},
         "removeFields": ["publicNote"]
       },
       "O015": {
@@ -564,32 +564,32 @@
       },
       "O017": {
         "reason": "Replace the catalogue-facing prose with Ray Henderson's source-backed composer contribution.",
-        "fields": {"instrumentation": "transcription for two pianos; Cocktails series", "publisherOrHoldingAsPrinted": "Alberti", "sourceIds": ["SRC0510", "SRC0774", "SRC1169"]},
+        "fields": {"instrumentation": "transcription for two pianos", "publisherOrHoldingAsPrinted": "Alberti", "sourceIds": ["SRC0510", "SRC0774", "SRC1169"]},
         "removeFields": ["publicNote"]
       },
       "O018": {
         "reason": "Replace the catalogue-facing prose with a structured composer contribution for Irving Berlin.",
-        "fields": {"instrumentation": "slow-foxtrot transcription for two pianos; Cocktails series", "publisherOrHoldingAsPrinted": "Alberti"},
+        "fields": {"instrumentation": "slow-foxtrot transcription for two pianos", "publisherOrHoldingAsPrinted": "Alberti"},
         "removeFields": ["publicNote"]
       },
       "O019": {
         "reason": "Replace catalogue-field commentary with structured composer contributions confirmed by the printed Cocktails score.",
-        "fields": {"instrumentation": "jazz transcription for two pianos; Cocktails series", "publisherOrHoldingAsPrinted": "Alberti"},
+        "fields": {"instrumentation": "jazz transcription for two pianos", "publisherOrHoldingAsPrinted": "Alberti"},
         "removeFields": ["publicNote"]
       },
       "O020": {
         "reason": "Replace the catalogue-facing prose with a structured composer contribution for Jesse Greer.",
-        "fields": {"instrumentation": "foxtrot transcription for two pianos; Cocktails series", "publisherOrHoldingAsPrinted": "Alberti"},
+        "fields": {"instrumentation": "foxtrot transcription for two pianos", "publisherOrHoldingAsPrinted": "Alberti"},
         "removeFields": ["publicNote"]
       },
       "O021": {
         "reason": "Replace the catalogue-facing prose with a structured composer contribution for Jesse Greer.",
-        "fields": {"instrumentation": "waltz transcription for two pianos; Cocktails series", "publisherOrHoldingAsPrinted": "Alberti"},
+        "fields": {"instrumentation": "waltz transcription for two pianos", "publisherOrHoldingAsPrinted": "Alberti"},
         "removeFields": ["publicNote"]
       },
       "O022": {
         "reason": "Replace the catalogue-facing prose with a structured composer contribution for Larry Shay.",
-        "fields": {"instrumentation": "foxtrot transcription for two pianos; Cocktails series", "publisherOrHoldingAsPrinted": "Alberti"},
+        "fields": {"instrumentation": "foxtrot transcription for two pianos", "publisherOrHoldingAsPrinted": "Alberti"},
         "removeFields": ["publicNote"]
       }
     },
@@ -8165,7 +8165,7 @@
           "rightsStatus": "restricted",
           "galleryStatus": "detail_only",
           "rightsNote": "filmportal.de marks this poster “Urheberrechtsschutz” (In Copyright) and gives no open licence for reuse. The copy shown here remains restricted. An independent original publication date for the poster has not been established.",
-          "description": "German poster for Kind, ich freu’ mich auf Dein Kommen (1933), directed by Kurt Gerron and Erich von Neusser, with music by Walter Jurmann and Kaper."
+          "description": "German poster for Kind, ich freu’ mich auf Dein Kommen (1933). It names Kurt Gerron and Erich von Neusser as directors and Hans-Otto Borgmann for the musical arrangement, but not Kaper and Jurmann."
         }
       },
       "M186": {
@@ -9676,21 +9676,19 @@
       "CON-S097-C-P077": {
         "reason": "Identify the published Buxbaum/Sieghardt work catalogue as the primary evidence for the three-composer attribution, with the official Jurmann Songs page retained as online corroboration.",
         "fields": {
-          "scopeNote": "Sieghardt’s opus list and the Walter Jurmann catalogue credit the music to Jurmann, Kaper and André Roubier. No document of the time names the composers.",
           "evidenceLocator": "Sieghardt, opus list, p. 196, entry 099"
         }
       },
       "CON-S097-C-P079": {
         "reason": "Replace reliance on the derivative website alone with the published Buxbaum/Sieghardt catalogue entry that explicitly names André Roubier as a co-composer.",
         "fields": {
-          "scopeNote": "Sieghardt’s opus list and the Walter Jurmann catalogue credit the music to Jurmann, Kaper and André Roubier. No document of the time names the composers.",
           "evidenceLocator": "Sieghardt, opus list, p. 196, entry 099"
         }
       },
       "CON-S116-C-P077": {
         "reason": "Separate the item-level Salabert disc credit from the fuller authorship statement in the published Buxbaum/Sieghardt work catalogue.",
         "fields": {
-          "scopeNote": "Named with Kaper on the Salabert disc. Sieghardt’s opus list and the Walter Jurmann catalogue add André Roubier.",
+          "scopeNote": "Named with Kaper on the Salabert disc.",
           "evidenceLocator": "Sieghardt, opus list, entry “Pourvu qu’on ait vingt ans”"
         }
       },
@@ -9773,7 +9771,7 @@
         "reason": "Describe Kaper's documented contribution to the animated Little Boy Blue at the correct level: background cues jointly catalogued with Walter Jurmann, not an undifferentiated full-score credit.",
         "fields": {
           "evidenceContext": "background_music",
-          "scopeNote": "Background cues for the animated short, documented as a Kaper–Jurmann collaboration."
+          "scopeNote": "Background cues."
         }
       },
       "CON-S196-L-P106": {
@@ -9940,13 +9938,13 @@
       "CON-F021-C-P151": {
         "reason": "Replace archive-facing prose with a direct distinction between the general film-music credit and separately documented song authorship.",
         "fields": {
-          "scopeNote": "filmportal.de lists him under “Musik” beside Kaper and Jurmann. The authors of the individual songs are given on their own records."
+          "scopeNote": "Listed by filmportal.de under “Musik” beside Kaper and Jurmann. The authors of each song are named on its page."
         }
       },
       "CON-F021-C-P152": {
         "reason": "Replace archive-facing prose with a direct distinction between the general film-music credit and separately documented song authorship.",
         "fields": {
-          "scopeNote": "filmportal.de lists him under “Musik” beside Kaper and Jurmann. The authors of the individual songs are given on their own records."
+          "scopeNote": "Listed by filmportal.de under “Musik” beside Kaper and Jurmann. The authors of each song are named on its page."
         }
       },
       "CON-F026-A-P154": {

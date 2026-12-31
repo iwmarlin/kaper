@@ -615,6 +615,10 @@ def validate(root: Path) -> dict:
                             item.get("id"): item
                             for item in payload.get("tables", {}).get("contributions", [])
                         }
+                        work_relations_by_id = {
+                            item.get("id"): item
+                            for item in payload.get("tables", {}).get("workRelations", [])
+                        }
                         title_variants_by_id = {
                             item.get("id"): item
                             for item in payload.get("tables", {}).get("titleVariants", [])
@@ -673,6 +677,17 @@ def validate(root: Path) -> dict:
                                     if escape(
                                         (title_variants_by_id.get(variant_id, {}) or {}).get("variantTitle", "\u0000")
                                     ).lower() not in lowered
+                                ]
+                            if record_type == "work" and field == "relationIds" and '<ol class="series-contents"' in text:
+                                # The parts of a series are linked in its
+                                # contents and not again under related works.
+                                contents = text.split('<ol class="series-contents"', 1)[1].split("</ol>", 1)[0]
+                                linked_ids = [
+                                    relation_id for relation_id in linked_ids
+                                    if not any(
+                                        f"records/work/{part_id}/" in contents
+                                        for part_id in work_relations_by_id.get(relation_id, {}).get("sourceWorkIds") or []
+                                    )
                                 ]
                             if record_type == "source" and field == "contributionIds":
                                 # A source's contributions carry credits for

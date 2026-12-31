@@ -15,6 +15,7 @@ import {
   humanize,
   imageEnlargement,
   languageBadge,
+  languageName,
   linkRecordIds,
   indexById,
   indexText,
@@ -43,8 +44,8 @@ import {
   mediaKindBadge,
   typeBadge,
   updateMeta,
-} from "./core.js?v=250c9e6c09";
-import { markListReturn, RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=250c9e6c09";
+} from "./core.js?v=f4e393a5d3";
+import { markListReturn, RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=f4e393a5d3";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -465,7 +466,7 @@ function contributionList(items, indexes, {
 } = {}) {
   if (!items.length) return "";
   const redundantNoteSet = new Set(redundantNotes.filter(Boolean));
-  return `<ul class="entity-list">${items
+  const credits = items
     .sort((a, b) => Number(a.sortOrder || 999) - Number(b.sortOrder || 999))
     .map((item) => {
       const people = related(item.personIds, indexes.people);
@@ -507,8 +508,28 @@ function contributionList(items, indexes, {
       // printed as written; the two values that named their sources by record
       // id rather than by name were rewritten before this line was added.
       const locator = String(item.evidenceLocator || "").trim();
-      return `<li class="entity-list__noted" data-contribution-role="${escapeHtml(item.role || "unresolved")}"><span><strong>${names.join(" · ") || escapeHtml(item.nameAsPrinted || "Unresolved contributor")}</strong>${printed}</span><span>${typeBadge(item.role)} ${certainty}</span>${note ? `<small>${linkRecordIds(note)}</small>` : ""}${locator ? `<small class="credit-locator">Reference: ${escapeHtml(locator)}</small>` : ""}</li>`;
-    }).join("")}</ul>`;
+      return {
+        role: item.role,
+        names: [`<strong>${names.join(" · ") || escapeHtml(item.nameAsPrinted || "Unresolved contributor")}</strong>${printed}`],
+        certainty,
+        note,
+        locator,
+      };
+    });
+  // Two people who share a role often share the note on it as well, and the
+  // same sentence stood under each name. They now share one row, with the note
+  // once below both names. Credits without a note keep a row each.
+  const rows = [];
+  for (const credit of credits) {
+    const last = rows.at(-1);
+    if (last && (credit.note || credit.locator)
+      && ["role", "certainty", "note", "locator"].every((key) => last[key] === credit[key])) {
+      last.names.push(...credit.names);
+    } else rows.push(credit);
+  }
+  return `<ul class="entity-list">${rows
+    .map(({ role, names, certainty, note, locator }) => `<li class="entity-list__noted" data-contribution-role="${escapeHtml(role || "unresolved")}"><span>${names.join("<br>")}</span><span>${typeBadge(role)} ${certainty}</span>${note ? `<small>${linkRecordIds(note)}</small>` : ""}${locator ? `<small class="credit-locator">Reference: ${escapeHtml(locator)}</small>` : ""}</li>`)
+    .join("")}</ul>`;
 }
 
 function contributionEntityLinks(items, indexes) {
@@ -664,7 +685,7 @@ function otherWorkMaterialSection(subtype, institutionalContributions, indexes) 
 
 function seriesContentsSection(subtype, relations, work, indexes) {
   const seriesRelations = relations.filter((item) => item.relationType === "part_of_series");
-  if (!subtype?.contents || !seriesRelations.length) return "";
+  if (!subtype?.contents || !seriesRelations.length) return { html: "", listed: new Set() };
 
   const entries = String(subtype.contents)
     .split(/\s*;\s*/)
@@ -679,14 +700,14 @@ function seriesContentsSection(subtype, relations, work, indexes) {
       };
     })
     .filter(Boolean);
-  if (!entries.length) return "";
+  if (!entries.length) return { html: "", listed: new Set() };
 
   const relationTargets = seriesRelations
     .map((relation) => {
       const candidateIds = [...getIds(relation, "targetWorkIds"), ...getIds(relation, "sourceWorkIds")]
         .filter((id) => id !== work.id);
       const targetWork = candidateIds.map((id) => indexes.works.get(id)).find(Boolean);
-      const numberMatch = String(relation.publicNote || "").match(/\bis no\.\s*(\d+)\b/i);
+      const numberMatch = String(relation.publicNote || "").match(/\bno\.\s*(\d+)\b/i);
       return { relation, targetWork, number: numberMatch ? Number(numberMatch[1]) : null };
     })
     .filter((item) => item.targetWork);
@@ -721,7 +742,10 @@ function seriesContentsSection(subtype, relations, work, indexes) {
   const heading = work.id === "W-O007"
     ? "Contents of the original two-booklet edition"
     : "Series contents";
-  return section(heading, `<ol class="series-contents">${items}</ol>`);
+  return {
+    html: section(heading, `<ol class="series-contents">${items}</ol>`),
+    listed: usedTargetIds,
+  };
 }
 
 // A relation note earns its place by adding something the badge and the two
@@ -753,7 +777,19 @@ function relationNoteRestatesTheLabel(note, relationTypes) {
 
 const MERGEABLE_RELATION_TYPES = new Set(["language_version_of", "remake_of"]);
 
-function relationList(items, work, indexes, variantsByTitle = new Map()) {
+// A relation is stored once, from the version to its original, from the song to
+// its film, from the part to its series. Read from the other end it needs the
+// other name: on the page of Les nuits moscovites the British film is a remake,
+// not the film it was a remake of.
+const INVERSE_RELATION_TYPES = Object.freeze({
+  language_version_of: "language_version",
+  remake_of: "remake",
+  part_of_series: "in_this_series",
+  associated_with_film: "associated_song",
+  associated_with_revue: "associated_song",
+});
+
+function relationList(items, work, indexes, variantsByTitle = new Map(), about = "") {
   const relationMeta = (item) => {
     const candidateIds = [...getIds(item, "targetWorkIds"), ...getIds(item, "sourceWorkIds")].filter((id) => id !== work.id);
     const targetWork = candidateIds.map((id) => indexes.works.get(id)).find(Boolean);
@@ -764,14 +800,10 @@ function relationList(items, work, indexes, variantsByTitle = new Map()) {
     label: "related works",
     renderItem: (item) => {
       const { targetWork, title } = relationMeta(item);
-      const relationType = getIds(item, "sourceWorkIds").includes(work.id)
+      const isSource = getIds(item, "sourceWorkIds").includes(work.id);
+      const relationType = isSource
         ? item.relationType
-        : item.relationType === "language_version_of"
-          ? "language_version"
-          : item.relationType;
-      const note = relationNoteRestatesTheLabel(item.publicNote, [item.relationType, relationType])
-        ? ""
-        : item.publicNote;
+        : INVERSE_RELATION_TYPES[item.relationType] || item.relationType;
       // Where a title variant carries the same title, its language and its
       // printed form are shown here rather than a second time in a list of
       // names. Only where the related work really is this work under another
@@ -785,6 +817,14 @@ function relationList(items, work, indexes, variantsByTitle = new Map()) {
       const titleContent = variant?.language
         ? languageMarkup(title, variant.language)
         : escapeHtml(title);
+      // The note is left out where the reader has just been told the same: by
+      // the label, by the text about this work, or by the language beside the
+      // title.
+      const note = relationNoteRestatesTheLabel(item.publicNote, [item.relationType, relationType])
+        || (isSource && textCovers(about, item.publicNote))
+        || (variant?.language && item.publicNote === `${languageName(variant.language)} version.`)
+        ? ""
+        : item.publicNote;
       const titleHtml = targetWork
         ? `<a href="${recordUrl("work", targetWork.id)}">${titleContent}</a>`
         : titleContent;
@@ -913,7 +953,14 @@ function renderWork(work, data, indexes) {
     ? contributions.filter((item) => !["publisher", "holding_institution"].includes(item.role)
       && !musicAndArrangementContributions.includes(item))
     : contributions;
-  const relations = related(work.relationIds, indexes.workRelations);
+  const allRelations = related(work.relationIds, indexes.workRelations);
+  const series = isOther
+    ? seriesContentsSection(subtype, allRelations, work, indexes)
+    : { html: "", listed: new Set() };
+  // A piece linked in the contents of its series is not listed a second time
+  // under the related works.
+  const relations = allRelations.filter((relation) => relation.relationType !== "part_of_series"
+    || !getIds(relation, "sourceWorkIds").some((id) => series.listed.has(id)));
   // Title variants are the names of this record; relations are other records.
   // A variant that carries the title of a related work was being printed
   // twice, once as a name and once as a link, on 36 works.
@@ -959,7 +1006,7 @@ function renderWork(work, data, indexes) {
   const main = [
     section("About this work", overview),
     isOther ? otherWorkMaterialSection(subtype, institutionalContributions, indexes) : "",
-    isOther ? seriesContentsSection(subtype, relations, work, indexes) : "",
+    series.html,
     section("Music and arrangement", contributionList(musicAndArrangementContributions, indexes, {
       conciseCredits: true,
       creditLabel: "credited as",
@@ -974,7 +1021,7 @@ function renderWork(work, data, indexes) {
       suppressConfirmedCreatorNotes: isOther,
     })),
     section("Title variants", variantList(variants), "", variants.length),
-    section("Related works and versions", relationList(relations, work, indexes, variantsByRelatedTitle), "", relations.length),
+    section("Related works and versions", relationList(relations, work, indexes, variantsByRelatedTitle, [subtype?.publicNote || work.publicNote, isFilm ? subtype?.attributionNote : ""].filter(Boolean).join(" ")), "", relations.length),
     section("Timeline", entityList(events, "event", (item) => item.displayDate || item.dateStart), "", events.length),
     section("Sources", sourceList(sources, { indexes }), "", sources.length),
   ].join("");
@@ -2131,7 +2178,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=250c9e6c09"),
+      import("./image-derivatives.js?v=f4e393a5d3"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);
