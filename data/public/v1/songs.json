@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 237,
+  "count": 240,
   "records": [
     {
       "id": "S001",
@@ -6505,6 +6505,87 @@
         "M509",
         "M510"
       ]
+    },
+    {
+      "id": "S256",
+      "title": "Ninon",
+      "slug": "ninon-pichal",
+      "year": 1933,
+      "period": "european",
+      "genre": "slow_fox",
+      "lyricistAsPrinted": "Hanuš Píchal",
+      "filmTitleAsSource": "Píseň pro tebe",
+      "jurmannCollaboration": true,
+      "certainty": "confirmed",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S256"
+      ],
+      "sourceIds": [
+        "SRC1206",
+        "SRC1208",
+        "SRC1210"
+      ],
+      "periods": [
+        "european"
+      ],
+      "publicNote": "The Czech version by Hanuš Píchal. Its first line is “Na rtech ženy leckdy úsměv zříš”. Zdeněk Vlk published it in Prague in 1933 as a song from “Píseň pro tebe”, the Czech title of Ein Lied für Dich. Zdeněk Knittl recorded it for Ultraphon in September 1933 with R. A. Dvorský and the Melody Boys. Ferry Strom sang it on an Esta disc.",
+      "publisherAsPrinted": "Zdeněk Vlk"
+    },
+    {
+      "id": "S257",
+      "title": "Signorino!",
+      "slug": "signorino-link",
+      "year": 1933,
+      "period": "european",
+      "genre": "serenade",
+      "lyricistAsPrinted": "J. K. Link",
+      "filmTitleAsSource": "Píseň pro tebe",
+      "jurmannCollaboration": true,
+      "certainty": "confirmed",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S257"
+      ],
+      "sourceIds": [
+        "SRC1207",
+        "SRC1210"
+      ],
+      "periods": [
+        "european"
+      ],
+      "publicNote": "The Czech version by J. K. Link. Zdeněk Vlk published it in Prague in 1933 as a serenade from “Píseň pro tebe”, the Czech title of Ein Lied für Dich. A footnote says that “Ó, Madono” can be sung in place of “Signorino”. Ferry Strom sang it on an Esta disc under the title “Signorina!”.",
+      "publisherAsPrinted": "Zdeněk Vlk",
+      "titleVariantIds": [
+        "TV0330",
+        "TV0331"
+      ]
+    },
+    {
+      "id": "S258",
+      "title": "San Francisco",
+      "slug": "san-francisco-nora",
+      "year": 1937,
+      "period": "hollywood",
+      "genre": "foxtrot",
+      "lyricistAsPrinted": "Fred Nora",
+      "filmTitleAsSource": "San Francisco",
+      "jurmannCollaboration": true,
+      "certainty": "confirmed",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S258"
+      ],
+      "sourceIds": [
+        "SRC1209"
+      ],
+      "periods": [
+        "hollywood"
+      ],
+      "publicNote": "The Czech version by Fred Nora. Oldřich Kovář recorded it for Ultraphon on 25 March 1937 with a chorus and Dr. Harry Osten’s orchestra."
     }
   ],
   "recordCount": null

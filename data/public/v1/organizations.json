@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 241,
+  "count": 244,
   "records": [
     {
       "id": "ORG001",
@@ -3076,7 +3076,9 @@
         "SRC1196",
         "SRC1197",
         "SRC1198",
-        "SRC1199"
+        "SRC1199",
+        "SRC1210",
+        "SRC1205"
       ],
       "authorizedNameSource": "LCNAF",
       "authorities": [
@@ -7310,7 +7312,9 @@
         }
       ],
       "sourceIds": [
-        "SRC0773"
+        "SRC0773",
+        "SRC1208",
+        "SRC1209"
       ]
     },
     {
@@ -8436,6 +8440,89 @@
       ],
       "workIds": [
         "W-S244"
+      ]
+    },
+    {
+      "id": "ORG254",
+      "displayName": "Zdeněk Vlk",
+      "authorizedName": "Zdeněk Vlk (music publisher)",
+      "authorizedNameSource": "local heading",
+      "types": [
+        "publisher"
+      ],
+      "city": [
+        "Prague"
+      ],
+      "country": "Czechoslovakia",
+      "slug": "zdenek-vlk",
+      "nameVariants": "Nakladatelství Zdeňka Vlka",
+      "publicNote": "Prague music publisher of the Czech versions of “Ninon” and “Oh Madonna!” from Ein Lied für Dich, issued in 1933.",
+      "contributionIds": [
+        "CON-S256-PUB-ORG254",
+        "CON-S257-PUB-ORG254"
+      ],
+      "workIds": [
+        "W-S256",
+        "W-S257"
+      ],
+      "sourceIds": [
+        "SRC1206",
+        "SRC1207"
+      ]
+    },
+    {
+      "id": "ORG255",
+      "displayName": "Ultraphon (Prague)",
+      "authorizedName": "Ultraphon (Prague record label)",
+      "authorizedNameSource": "local heading",
+      "types": [
+        "record_label"
+      ],
+      "city": [
+        "Prague"
+      ],
+      "country": "Czechoslovakia",
+      "slug": "ultraphon-prague",
+      "nameVariants": "Ultraphon",
+      "publicNote": "Prague record label that issued the Czech versions of “Ninon” and “San Francisco”. The Berlin label Ultraphon has its own entry.",
+      "contributionIds": [
+        "CON-S256-LAB-ORG255",
+        "CON-S258-LAB-ORG255"
+      ],
+      "workIds": [
+        "W-S256",
+        "W-S258"
+      ],
+      "sourceIds": [
+        "SRC1208",
+        "SRC1209"
+      ]
+    },
+    {
+      "id": "ORG256",
+      "displayName": "Esta",
+      "authorizedName": "Esta (record label)",
+      "authorizedNameSource": "local heading",
+      "types": [
+        "record_label"
+      ],
+      "city": [
+        "Prague"
+      ],
+      "country": "Czechoslovakia",
+      "slug": "esta",
+      "nameVariants": "Esta",
+      "publicNote": "Prague record label founded in 1930. It issued Ferry Strom’s disc with the Czech versions of “Ninon” and “Oh Madonna!”.",
+      "contributionIds": [
+        "CON-S256-LAB-ORG256",
+        "CON-S257-LAB-ORG256"
+      ],
+      "workIds": [
+        "W-S256",
+        "W-S257"
+      ],
+      "sourceIds": [
+        "SRC1210"
       ]
     }
   ]

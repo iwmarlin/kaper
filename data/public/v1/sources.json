@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1097,
+  "count": 1103,
   "records": [
     {
       "id": "SRC0001",
@@ -1035,7 +1035,10 @@
       ],
       "primaryUrl": "https://polona.pl/item-view/9d384c54-56ff-412a-992b-85ade339f122?page=3",
       "researchNote": "The caption under the portrait announces that Metro-Goldwyn-Mayer in the United States has engaged Bronisław Kaper.",
-      "researchNoteType": "evidence_note"
+      "researchNoteType": "evidence_note",
+      "timelineEventIds": [
+        "TE0052"
+      ]
     },
     {
       "id": "SRC0045",
@@ -42470,6 +42473,245 @@
       ],
       "mediaIds": [
         "M533"
+      ]
+    },
+    {
+      "id": "SRC1205",
+      "shortCitation": "“Polak Bronisław Kaper zaangażowany do Metra” — Orędownik",
+      "fullCitation": "“Polak Bronisław Kaper zaangażowany do Metra.” Orędownik (Poznań), Łódź edition, vol. 65, no. 34 bis, 12 February 1935, p. [6], page “Nowiny filmowe”. Wojewódzka Biblioteka Publiczna, Łódź, digital copy in the Internet Archive.",
+      "sourceType": "press_item",
+      "title": "Polak Bronisław Kaper zaangażowany do Metra",
+      "repository": "Internet Archive",
+      "publication": "Orędownik",
+      "date": "1935-02-12",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1205-oredownik-kaper-metro-1935",
+      "primaryUrl": "https://archive.org/details/bc.wbp.lodz.pl.Oredownik1935_nr34bisa_20359/page/n5/mode/1up",
+      "organizationIds": [
+        "ORG067"
+      ],
+      "researchNote": "The notice says that MGM had engaged two well-known European composers for permanent work, Walter Jurmann (printed “Jurman”) from Vienna and Bronisław Kaper from Warsaw. It adds that Louis B. Mayer engaged both during his stay in Europe.",
+      "researchNoteType": "evidence_note",
+      "personIds": [
+        "P009",
+        "P077",
+        "P116"
+      ],
+      "timelineEventIds": [
+        "TE0052"
+      ]
+    },
+    {
+      "id": "SRC1206",
+      "shortCitation": "“Ninon”, Czech words by Hanuš Píchal (Zdeněk Vlk, 1933)",
+      "fullCitation": "B. Kaper and Walter Jurmann, “Ninon.” Slow-fox from the sound film “Píseň pro tebe”; Czech words by Hanuš Píchal. Prague: Zdeněk Vlk, © 1933 Wiener Boheme-Verlag. Melody with words. Copy offered by a Brno bookseller, item 58790.",
+      "sourceType": "sheet_music",
+      "title": "Ninon — Zdeněk Vlk, Prague, 1933",
+      "repository": "Antikvariát Brno, bookseller’s photographs",
+      "publication": "Zdeněk Vlk, Prague",
+      "date": "1933",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1206-vlk-ninon-pichal-1933",
+      "primaryUrl": "https://antikvariat-brno.cz/kniha/58790-ninon-slowfox-z-filmu-pisen-pro-tebe1933",
+      "organizationIds": [
+        "ORG254"
+      ],
+      "researchNote": "Read in the bookseller’s photographs of the cover and the inside pages. The print names Píchal alone as the author of the Czech words. It begins “Na rtech ženy leckdy úsměv zříš”.",
+      "researchNoteType": "evidence_note",
+      "creator": "B. Kaper and Walter Jurmann (music); Hanuš Píchal (Czech words)",
+      "workIds": [
+        "W-S256"
+      ],
+      "songIds": [
+        "S256"
+      ],
+      "workRelationIds": [
+        "REL0245"
+      ],
+      "contributionIds": [
+        "CON-S256-L-P234",
+        "CON-S256-C-P009",
+        "CON-S256-C-P077",
+        "CON-S256-PUB-ORG254"
+      ]
+    },
+    {
+      "id": "SRC1207",
+      "shortCitation": "“Signorino!”, Czech words by J. K. Link (Zdeněk Vlk, 1933)",
+      "fullCitation": "B. Kaper and W. Jurmann, “Signorino! (Ó, Madono).” Serenade from the sound film “Píseň pro tebe”; Czech words by J. K. Link. Prague: Zdeněk Vlk, © 1933 Wiener Boheme-Verlag. Melody with words. Copy offered by a Brno bookseller, item 58791.",
+      "sourceType": "sheet_music",
+      "title": "Signorino! — Zdeněk Vlk, Prague, 1933",
+      "repository": "Antikvariát Brno, bookseller’s photographs",
+      "publication": "Zdeněk Vlk, Prague",
+      "date": "1933",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1207-vlk-signorino-link-1933",
+      "primaryUrl": "https://antikvariat-brno.cz/kniha/58791-signorino-serenada-z-filmu-pisen-pro-tebe",
+      "organizationIds": [
+        "ORG254"
+      ],
+      "researchNote": "Read in the bookseller’s photographs of the cover and the inside pages. The print names Link alone as the author of the Czech words. A footnote says that “Ó, Madono” may be sung in place of “Signorino”.",
+      "researchNoteType": "evidence_note",
+      "creator": "B. Kaper and W. Jurmann (music); J. K. Link (Czech words)",
+      "workIds": [
+        "W-S257"
+      ],
+      "songIds": [
+        "S257"
+      ],
+      "workRelationIds": [
+        "REL0246"
+      ],
+      "contributionIds": [
+        "CON-S257-L-P235",
+        "CON-S257-C-P009",
+        "CON-S257-C-P077",
+        "CON-S257-PUB-ORG254"
+      ],
+      "titleVariantIds": [
+        "TV0330"
+      ]
+    },
+    {
+      "id": "SRC1208",
+      "shortCitation": "National Museum, Prague, discography entry for “Ninon” (Ultraphon, 1933)",
+      "fullCitation": "National Museum, Prague, Discographic Database. “Ninon,” slow-fox from the film Píseň pro tebe. Zdeněk Knittl with R. A. Dvorský and the Melody Boys; music by B. Kaper and Walter Jurmann, words by H. Píchal. Ultraphon 10722 A, matrix 14815, recorded 9 September 1933. Individual recording entry.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Ninon — Ultraphon 10722 A",
+      "repository": "National Museum, Prague",
+      "publication": "Ultraphon",
+      "date": "1933-09-09",
+      "dateRole": "recording",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1208-national-museum-ninon-knittl-1933",
+      "primaryUrl": "https://diskografie.nm.cz/nahravky/ninon-2/",
+      "organizationIds": [
+        "ORG194",
+        "ORG255"
+      ],
+      "researchNote": "A second entry records a repeat of the same matrix on 21 September 1933, with a violin part by V. Frajt.",
+      "researchNoteType": "discographic_note",
+      "additionalLinks": [
+        {
+          "label": "National Museum — the repeat of 21 September 1933",
+          "url": "https://diskografie.nm.cz/nahravky/ninon/",
+          "role": "alternate_access"
+        }
+      ],
+      "workIds": [
+        "W-S256"
+      ],
+      "songIds": [
+        "S256"
+      ],
+      "contributionIds": [
+        "CON-S256-L-P234",
+        "CON-S256-C-P009",
+        "CON-S256-C-P077",
+        "CON-S256-LAB-ORG255"
+      ]
+    },
+    {
+      "id": "SRC1209",
+      "shortCitation": "National Museum, Prague, discography entry for “San Francisco” (Ultraphon, 1937)",
+      "fullCitation": "National Museum, Prague, Discographic Database. “San Francisco,” foxtrot from the film San Francisco. Oldřich Kovář with chorus and Dr. Harry Osten’s orchestra; music by B. Kaper and W. Jurman, words by Fred Nora. Ultraphon 11469 Z, matrix 41111, recorded 25 March 1937. Individual recording entry.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "San Francisco — Ultraphon 11469 Z",
+      "repository": "National Museum, Prague",
+      "publication": "Ultraphon",
+      "date": "1937-03-25",
+      "dateRole": "recording",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1209-national-museum-san-francisco-kovar-1937",
+      "primaryUrl": "https://diskografie.nm.cz/nahravky/san-francisco/",
+      "organizationIds": [
+        "ORG194",
+        "ORG255"
+      ],
+      "researchNote": "The database also lists an unissued Ultraphon recording of 18 March 1937, “Buď mou – San Francisco”, sung by Růžena Urbášková. It credits the whole title to Kaper and Jurmann and does not say which song “Buď mou” is.",
+      "researchNoteType": "discographic_note",
+      "additionalLinks": [
+        {
+          "label": "National Museum — the unissued recording of 18 March 1937",
+          "url": "https://diskografie.nm.cz/nahravky/bud-mou-san-francisco/",
+          "role": "alternate_access"
+        }
+      ],
+      "workIds": [
+        "W-S258"
+      ],
+      "songIds": [
+        "S258"
+      ],
+      "workRelationIds": [
+        "REL0247"
+      ],
+      "contributionIds": [
+        "CON-S258-L-P236",
+        "CON-S258-C-P009",
+        "CON-S258-C-P077",
+        "CON-S258-LAB-ORG255"
+      ]
+    },
+    {
+      "id": "SRC1210",
+      "shortCitation": "Gössel and Šír, Český katalog nahrávek gramofonové firmy Esta, p. 115",
+      "fullCitation": "Gabriel Gössel and Filip Šír, Český katalog nahrávek gramofonové firmy Esta 1930–1946. Brno: Moravská zemská knihovna, 2014, p. 115, disc E 802. Internet Archive.",
+      "sourceType": "sound_recording_catalogue",
+      "title": "Český katalog nahrávek gramofonové firmy Esta 1930–1946",
+      "repository": "Internet Archive",
+      "publication": "Moravská zemská knihovna, Brno",
+      "date": "2014",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1210-gossel-sir-esta-e802",
+      "primaryUrl": "https://archive.org/details/ceskykatalognahravekgramofonove/page/n114/mode/1up",
+      "organizationIds": [
+        "ORG067",
+        "ORG256"
+      ],
+      "researchNote": "Esta E 802 has “Signorina!” (matrix 1222) and “Ninon” (matrix 1225), both sung by Ferry Strom, a pseudonym of Ludvík Roland. The catalogue gives no date for the disc. It credits H. Píchal and J. K. Link together with the words of both songs, while the prints of 1933 name one author for each.",
+      "researchNoteType": "discographic_note",
+      "creator": "Gabriel Gössel; Filip Šír",
+      "workIds": [
+        "W-S256",
+        "W-S257"
+      ],
+      "songIds": [
+        "S256",
+        "S257"
+      ],
+      "contributionIds": [
+        "CON-S256-C-P009",
+        "CON-S256-C-P077",
+        "CON-S256-LAB-ORG256",
+        "CON-S257-C-P009",
+        "CON-S257-C-P077",
+        "CON-S257-LAB-ORG256"
+      ],
+      "titleVariantIds": [
+        "TV0331"
       ]
     }
   ],
