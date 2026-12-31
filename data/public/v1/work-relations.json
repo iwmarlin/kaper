@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 233,
+  "count": 237,
   "records": [
     {
       "id": "REL0001",
@@ -4192,6 +4192,78 @@
       ],
       "sourceIds": [
         "SRC1209"
+      ]
+    },
+    {
+      "id": "REL0248",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "Wie schön ist diese Welt",
+      "direction": "source_to_target",
+      "publicNote": "The Polish title is a literal translation of the German one. The radio programme does not name the original.",
+      "certainty": "probable",
+      "sourceWorkIds": [
+        "W-S259"
+      ],
+      "targetWorkIds": [
+        "W-S075"
+      ],
+      "sourceIds": [
+        "SRC1242",
+        "SRC1245"
+      ]
+    },
+    {
+      "id": "REL0249",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "Ein Lied aus meiner Heimat",
+      "direction": "source_to_target",
+      "publicNote": "The refrain of the German song recalls a mother’s singing and the place where the singer played as a child, which agrees with the Polish title. The radio programme does not name the original.",
+      "certainty": "probable",
+      "sourceWorkIds": [
+        "W-S260"
+      ],
+      "targetWorkIds": [
+        "W-S064"
+      ],
+      "sourceIds": [
+        "SRC1243",
+        "SRC1245"
+      ]
+    },
+    {
+      "id": "REL0250",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "Wie gern’ möcht’ ich dich verwöhnen",
+      "direction": "source_to_target",
+      "publicNote": "The Polish title fits the first line of the German refrain syllable for syllable and is close to it in meaning. The radio programme does not name the original.",
+      "certainty": "probable",
+      "sourceWorkIds": [
+        "W-S261"
+      ],
+      "targetWorkIds": [
+        "W-S060"
+      ],
+      "sourceIds": [
+        "SRC1243",
+        "SRC1245"
+      ]
+    },
+    {
+      "id": "REL0251",
+      "relationType": "language_version_of",
+      "targetWorkTitle": "On n’aime qu’une fois",
+      "direction": "source_to_target",
+      "publicNote": "Polish Radio called the Polish song a tango in 1935. “On n’aime qu’une fois” is the only tango known among the songs of the film. The catalogue does not name the original.",
+      "certainty": "probable",
+      "sourceWorkIds": [
+        "W-S254"
+      ],
+      "targetWorkIds": [
+        "W-S106"
+      ],
+      "sourceIds": [
+        "SRC1244",
+        "SRC0078"
       ]
     }
   ]

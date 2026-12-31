@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1496,
+  "count": 1505,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -28648,6 +28648,182 @@
       "sourceIds": [
         "SRC0315",
         "SRC1225"
+      ]
+    },
+    {
+      "id": "CON-S259-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "Kaper",
+      "evidenceContext": [
+        "newspaper_or_periodical"
+      ],
+      "sortOrder": 10,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S259"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC1242"
+      ]
+    },
+    {
+      "id": "CON-S259-C-P077",
+      "role": "composer",
+      "nameAsPrinted": "Jurman",
+      "evidenceContext": [
+        "newspaper_or_periodical"
+      ],
+      "sortOrder": 11,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S259"
+      ],
+      "personIds": [
+        "P077"
+      ],
+      "sourceIds": [
+        "SRC1242"
+      ]
+    },
+    {
+      "id": "CON-S259-L-P238",
+      "role": "lyricist",
+      "nameAsPrinted": "Stępień",
+      "displayCredit": "Polish words",
+      "evidenceContext": [
+        "newspaper_or_periodical"
+      ],
+      "sortOrder": 20,
+      "certainty": "probable",
+      "workIds": [
+        "W-S259"
+      ],
+      "personIds": [
+        "P238"
+      ],
+      "sourceIds": [
+        "SRC1242"
+      ],
+      "scopeNote": "The programme gives only the surname."
+    },
+    {
+      "id": "CON-S260-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "B. Kaper",
+      "evidenceContext": [
+        "newspaper_or_periodical"
+      ],
+      "sortOrder": 10,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S260"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC1243"
+      ]
+    },
+    {
+      "id": "CON-S260-C-P077",
+      "role": "composer",
+      "nameAsPrinted": "W. Jurman",
+      "evidenceContext": [
+        "newspaper_or_periodical"
+      ],
+      "sortOrder": 11,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S260"
+      ],
+      "personIds": [
+        "P077"
+      ],
+      "sourceIds": [
+        "SRC1243"
+      ]
+    },
+    {
+      "id": "CON-S260-L-P239",
+      "role": "lyricist",
+      "nameAsPrinted": "Fr. Bedlewicz",
+      "displayCredit": "Polish words",
+      "evidenceContext": [
+        "newspaper_or_periodical"
+      ],
+      "sortOrder": 20,
+      "certainty": "probable",
+      "workIds": [
+        "W-S260"
+      ],
+      "personIds": [
+        "P239"
+      ],
+      "sourceIds": [
+        "SRC1243"
+      ],
+      "scopeNote": "The programme gives only the initial. Franciszek Bedlewicz was an opera tenor who often sang on Polish Radio."
+    },
+    {
+      "id": "CON-S261-C-P009",
+      "role": "composer",
+      "nameAsPrinted": "Kaper",
+      "evidenceContext": [
+        "newspaper_or_periodical"
+      ],
+      "sortOrder": 10,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S261"
+      ],
+      "personIds": [
+        "P009"
+      ],
+      "sourceIds": [
+        "SRC1243"
+      ]
+    },
+    {
+      "id": "CON-S261-C-P077",
+      "role": "composer",
+      "nameAsPrinted": "Jurman",
+      "evidenceContext": [
+        "newspaper_or_periodical"
+      ],
+      "sortOrder": 11,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S261"
+      ],
+      "personIds": [
+        "P077"
+      ],
+      "sourceIds": [
+        "SRC1243"
+      ]
+    },
+    {
+      "id": "CON-S261-L-P240",
+      "role": "lyricist",
+      "nameAsPrinted": "Minnicka",
+      "displayCredit": "Polish words",
+      "evidenceContext": [
+        "newspaper_or_periodical"
+      ],
+      "sortOrder": 20,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S261"
+      ],
+      "personIds": [
+        "P240"
+      ],
+      "sourceIds": [
+        "SRC1243"
       ]
     }
   ]

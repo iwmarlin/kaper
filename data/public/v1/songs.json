@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 240,
+  "count": 243,
   "records": [
     {
       "id": "S001",
@@ -1609,7 +1609,8 @@
         "SRC0213",
         "SRC0785",
         "SRC0939",
-        "SRC1171"
+        "SRC1171",
+        "SRC1245"
       ],
       "titleVariantIds": [
         "TV0135"
@@ -1730,7 +1731,8 @@
         "SRC0185",
         "SRC0719",
         "SRC1091",
-        "SRC1171"
+        "SRC1171",
+        "SRC1245"
       ],
       "titleVariantIds": [
         "TV0139"
@@ -2019,7 +2021,8 @@
       ],
       "sourceIds": [
         "SRC0222",
-        "SRC0797"
+        "SRC0797",
+        "SRC1245"
       ],
       "periods": [
         "european"
@@ -6452,7 +6455,8 @@
       ],
       "sourceIds": [
         "SRC1141",
-        "SRC1153"
+        "SRC1153",
+        "SRC1244"
       ],
       "periods": [
         "hollywood"
@@ -6467,6 +6471,7 @@
       "slug": "z-miloscia-tak-juz-bywa",
       "year": 1935,
       "period": "hollywood",
+      "genre": "tango",
       "lyricistAsPrinted": "Jerry",
       "filmTitleAsSource": "Moskiewskie noce",
       "jurmannCollaboration": true,
@@ -6477,7 +6482,8 @@
         "W-S254"
       ],
       "sourceIds": [
-        "SRC1143"
+        "SRC1143",
+        "SRC1244"
       ],
       "periods": [
         "hollywood"
@@ -6592,6 +6598,69 @@
         "hollywood"
       ],
       "publicNote": "The Czech version by Norbert Frýd, under the name Fred Nora. Frýd worked for the Czechoslovak branch of MGM from 1936. Oldřich Kovář recorded the song for Ultraphon on 25 March 1937 with a chorus and Dr. Harry Osten’s orchestra."
+    },
+    {
+      "id": "S259",
+      "title": "Jak piękny jest ten świat",
+      "slug": "jak-piekny-jest-ten-swiat",
+      "year": 1934,
+      "period": "european",
+      "lyricistAsPrinted": "Stępień",
+      "jurmannCollaboration": true,
+      "certainty": "confirmed",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S259"
+      ],
+      "sourceIds": [
+        "SRC1242"
+      ],
+      "periods": [
+        "european"
+      ]
+    },
+    {
+      "id": "S260",
+      "title": "Pieśń z mego dzieciństwa",
+      "slug": "piesn-z-mego-dziecinstwa",
+      "year": 1935,
+      "period": "hollywood",
+      "lyricistAsPrinted": "Fr. Bedlewicz",
+      "jurmannCollaboration": true,
+      "certainty": "confirmed",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S260"
+      ],
+      "sourceIds": [
+        "SRC1243"
+      ],
+      "periods": [
+        "hollywood"
+      ]
+    },
+    {
+      "id": "S261",
+      "title": "Ach! Świat dałabym ci cały",
+      "slug": "ach-swiat-dalabym-ci-caly",
+      "year": 1935,
+      "period": "hollywood",
+      "lyricistAsPrinted": "Minnicka",
+      "jurmannCollaboration": true,
+      "certainty": "confirmed",
+      "lyricistStatus": "lyricist known",
+      "composerStatus": "composer known",
+      "workIds": [
+        "W-S261"
+      ],
+      "sourceIds": [
+        "SRC1243"
+      ],
+      "periods": [
+        "hollywood"
+      ]
     }
   ],
   "recordCount": null
