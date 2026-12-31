@@ -18063,16 +18063,15 @@
     },
     {
       "id": "SRC0490",
-      "shortCitation": "Lindstedt, “Beyond the Prologue,” Roczniki Humanistyczne 74, no. 12 (2026): 35–63",
-      "fullCitation": "Iwona Lindstedt, “Beyond the Prologue: A Source-Based Reconstruction of Bronisław Kaper’s Early Career in Warsaw and Berlin, 1902–1933,” Roczniki Humanistyczne 74, no. 12 (2026): 35–63.",
+      "shortCitation": "Lindstedt, “Beyond the Prologue,” Roczniki Humanistyczne 74, no. 12 (2026): 41–69",
+      "fullCitation": "Iwona Lindstedt, “Beyond the Prologue: A Source-Based Reconstruction of Bronisław Kaper’s Early Career in Warsaw and Berlin, 1902–1933,” Roczniki Humanistyczne 74, no. 12 (2026): 41–69, DOI 10.18290/rh267412.3.",
       "sourceType": "periodical_article",
       "title": "Beyond the Prologue: A Source-Based Reconstruction of Bronisław Kaper’s Early Career in Warsaw and Berlin, 1902–1933",
       "creator": "Iwona Lindstedt",
       "publication": "Roczniki Humanistyczne 74, no. 12",
       "date": "2026",
       "dateRole": "publication",
-      "dateQualifier": "forthcoming",
-      "dateDisplay": "2026 (forthcoming)",
+      "dateQualifier": "confirmed",
       "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0490-beyond-the-prologue-kaper-warsaw-berlin-1902-1933",
@@ -18095,6 +18094,7 @@
         "TE0011",
         "TE0012",
         "TE0013",
+        "TE0014",
         "TE0015",
         "TE0016",
         "TE0019",
@@ -18150,11 +18150,14 @@
         "CON-O005-P-P160"
       ],
       "workIds": [
+        "W-F024",
         "W-O005",
         "W-O006",
         "W-O030",
         "W-S001",
+        "W-S002",
         "W-S004",
+        "W-S005",
         "W-S080",
         "W-S243"
       ],
@@ -18164,15 +18167,28 @@
       ],
       "songIds": [
         "S001",
+        "S002",
         "S004",
+        "S005",
         "S080",
         "S243"
       ],
       "workRelationIds": [
         "REL0227"
       ],
-      "researchNote": "The article is forthcoming. The author supplied the volume, number and pages in December 2026.",
-      "researchNoteType": "evidence_note"
+      "researchNote": "Published on 30 December 2026 in open access under CC BY-NC-ND 4.0.",
+      "researchNoteType": "evidence_note",
+      "accessDate": "2026-12-31",
+      "primaryUrl": "https://czasopisma.tnkul.pl/index.php/rh/article/view/7236",
+      "identifiers": [
+        {
+          "scheme": "doi",
+          "value": "10.18290/rh267412.3"
+        }
+      ],
+      "filmIds": [
+        "F024"
+      ]
     },
     {
       "id": "SRC0491",

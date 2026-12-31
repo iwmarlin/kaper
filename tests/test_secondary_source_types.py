@@ -24,7 +24,7 @@ class SecondarySourceTypeTests(unittest.TestCase):
                 source_id,
             )
 
-    def test_forthcoming_publications_use_their_document_form(self) -> None:
+    def test_journal_articles_by_the_author_use_their_document_form(self) -> None:
         records = sources_by_id()
         for source_id in ("SRC0490", "SRC0491"):
             self.assertEqual(
