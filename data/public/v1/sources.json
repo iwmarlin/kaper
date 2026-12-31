@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1109,
+  "count": 1111,
   "records": [
     {
       "id": "SRC0001",
@@ -42866,6 +42866,57 @@
       "organizationIds": [
         "ORG254"
       ]
+    },
+    {
+      "id": "SRC1217",
+      "shortCitation": "Svenskt författarlexikon 1961–1965, p. 253 (Helge Lundström-Langton)",
+      "fullCitation": "“Lundström-Langton, Helge.” Svenskt författarlexikon, vol. 5, 1961–1965, p. 253. Digitized by Project Runeberg.",
+      "sourceType": "book",
+      "title": "Svenskt författarlexikon 1961–1965 — Helge Lundström-Langton",
+      "repository": "Project Runeberg",
+      "publication": "Svenskt författarlexikon, vol. 5",
+      "dateRole": "described_item",
+      "dateQualifier": "unknown",
+      "slug": "src1217-svenskt-forfattarlexikon-helge-lundstrom-langton",
+      "primaryUrl": "https://runeberg.org/sfl/5/0253.html",
+      "researchNote": "The entry gives 30 September 1904 as the date of birth. Lundström-Langton was a jazz musician from 1929 and toured Finland, Russia, Germany and Denmark. In the 1960s the author lived in Handen and published the sea novel Kapten Törn (1964).",
+      "researchNoteType": "authority_note",
+      "reliability": "high",
+      "accessDate": "2026-12-31",
+      "sourceStatus": "verified",
+      "personIds": [
+        "P219"
+      ]
+    },
+    {
+      "id": "SRC1218",
+      "shortCitation": "Swedish Wikipedia, “Buddy Langton”",
+      "fullCitation": "Swedish Wikipedia, “Buddy Langton,” version of 22 May 2024.",
+      "sourceType": "wikimedia_article_page",
+      "title": "Buddy Langton",
+      "creator": "Wikipedia contributors",
+      "repository": "Swedish Wikipedia",
+      "date": "2024-05-22",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "slug": "src1218-swedish-wikipedia-buddy-langton",
+      "primaryUrl": "https://sv.wikipedia.org/wiki/Buddy_Langton",
+      "organizationIds": [
+        "ORG090"
+      ],
+      "nameVariantIds": [
+        "PNV0101",
+        "PNV0102"
+      ],
+      "researchNote": "The article gives Helge Lundström as the birth name and says that the musician, singer and lyricist Buddy Langton was also active as Helge Langton. It names no source for the date of death, 6 February 1984 in Handen.",
+      "researchNoteType": "identity_assessment",
+      "reliability": "medium",
+      "accessDate": "2026-12-31",
+      "sourceStatus": "verified",
+      "personIds": [
+        "P219"
+      ],
+      "publication": "Swedish Wikipedia"
     }
   ],
   "recordCount": null

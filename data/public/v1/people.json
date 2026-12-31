@@ -9826,7 +9826,8 @@
       "slug": "helge-langton",
       "primaryRole": "lyricist",
       "roles": [
-        "lyricist"
+        "lyricist",
+        "singer"
       ],
       "contributionIds": [
         "CON-S244-L-P219"
@@ -9835,7 +9836,27 @@
         "W-S244"
       ],
       "sourceIds": [
-        "SRC1117"
+        "SRC1117",
+        "SRC1217",
+        "SRC1218"
+      ],
+      "birthYear": 1904,
+      "deathYear": 1984,
+      "lifeDatesCertainty": "probable",
+      "lifeDatesNote": "The date of birth, 30 September 1904, comes from the Svenskt författarlexikon. The date of death, 6 February 1984, comes from Swedish Wikipedia.",
+      "lifeDatesSourceIds": [
+        "SRC1217",
+        "SRC1218"
+      ],
+      "nameVariantIds": [
+        "PNV0101",
+        "PNV0102"
+      ],
+      "authorities": [
+        {
+          "scheme": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5935183"
+        }
       ]
     },
     {

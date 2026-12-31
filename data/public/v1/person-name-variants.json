@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 92,
+  "count": 94,
   "records": [
     {
       "id": "PNV0001",
@@ -2128,7 +2128,7 @@
       "evidenceContext": "other",
       "attestedWording": "Hanuš Píchal",
       "certainty": "confirmed",
-      "publicNote": "A pseudonym of the publisher Zdeněk Vlk. His print of “Ninon” gives it as the author of the Czech words.",
+      "publicNote": "A pseudonym of the publisher Zdeněk Vlk, whose edition of “Ninon” credits the Czech words to Hanuš Píchal.",
       "personIds": [
         "P234"
       ],
@@ -2154,6 +2154,38 @@
       "sourceIds": [
         "SRC1211",
         "SRC1216"
+      ]
+    },
+    {
+      "id": "PNV0101",
+      "variantName": "Helge Lundström",
+      "variantType": "other",
+      "identityScope": "single_person",
+      "evidenceContext": "other",
+      "attestedWording": "Helge Lundström",
+      "certainty": "confirmed",
+      "publicNote": "Birth name of Helge Langton.",
+      "personIds": [
+        "P219"
+      ],
+      "sourceIds": [
+        "SRC1218"
+      ]
+    },
+    {
+      "id": "PNV0102",
+      "variantName": "Buddy Langton",
+      "variantType": "pseudonym",
+      "identityScope": "single_person",
+      "evidenceContext": "other",
+      "attestedWording": "Buddy Langton",
+      "certainty": "confirmed",
+      "publicNote": "The musician and singer, born Helge Lundström, also worked under this name.",
+      "personIds": [
+        "P219"
+      ],
+      "sourceIds": [
+        "SRC1218"
       ]
     }
   ]
