@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1103,
+  "count": 1105,
   "records": [
     {
       "id": "SRC0001",
@@ -42080,6 +42080,8 @@
       "repository": "Library of Congress / Chronicling America",
       "publication": "The Washington Times",
       "date": "1934-11-23",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
       "slug": "src1192-washington-times-1934-11-23",
       "researchNote": "The item reads: “Walter Jurmann and Bronislav Kaper, a couple of Vienna’s favorite composers, have arrived to dish up ditties for MGM.”",
       "researchNoteType": "evidence_note",
@@ -42097,8 +42099,6 @@
       "mediaIds": [
         "M524"
       ],
-      "dateRole": "publication",
-      "dateQualifier": "confirmed",
       "accessDate": "2026-12-28",
       "reliability": "high",
       "sourceStatus": "verified"
@@ -42112,6 +42112,8 @@
       "repository": "Internet Archive",
       "publication": "Variety",
       "date": "1939-07-26",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
       "slug": "src1193-variety-1939-07-26-guns-and-fiddles",
       "primaryUrl": "https://archive.org/details/variety135-1939-07/page/n206/mode/2up",
       "researchNote": "The note reads: “Gus Kahn and Bronsilaw Kaper cleffing songs for ‘Guns and Fiddles,’ Miliza Korjus starrer at Metro.” Jurmann is not named.",
@@ -42130,8 +42132,6 @@
       "mediaIds": [
         "M525"
       ],
-      "dateRole": "publication",
-      "dateQualifier": "confirmed",
       "accessDate": "2026-12-28",
       "reliability": "high",
       "sourceStatus": "verified"
@@ -42146,6 +42146,8 @@
       "repository": "Internet Archive",
       "publication": "Deutsche Bauzeitung",
       "date": "1929-09-14",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
       "slug": "src1194-deutsche-bauzeitung-1929-tonfilmtheater",
       "primaryUrl": "https://archive.org/details/deutschebauzeitu6321unse/page/n188/mode/2up",
       "researchNote": "Figure 12 is captioned “Gloria-Palast (Ufa) Berlin. Architekten: Lessing u. Bremer, Berlin”. No photographer is named.",
@@ -42156,8 +42158,6 @@
       "mediaIds": [
         "M526"
       ],
-      "dateRole": "publication",
-      "dateQualifier": "confirmed",
       "accessDate": "2026-12-28",
       "reliability": "high",
       "sourceStatus": "verified",
@@ -42174,6 +42174,8 @@
       "repository": "Internet Archive",
       "publication": "Berliner Architekturwelt",
       "date": "1903",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
       "slug": "src1195-berliner-architekturwelt-1903-hochschule-fuer-musik",
       "primaryUrl": "https://archive.org/details/berlinerarchitek05vere/page/n418/mode/2up",
       "researchNote": "The printed caption identifies the building. No photographer is named.",
@@ -42184,8 +42186,6 @@
       "mediaIds": [
         "M527"
       ],
-      "dateRole": "publication",
-      "dateQualifier": "confirmed",
       "accessDate": "2026-12-28",
       "reliability": "high",
       "sourceStatus": "verified",
@@ -42202,6 +42202,8 @@
       "repository": "Internet Archive",
       "publication": "Variety",
       "date": "1940-01-31",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
       "slug": "src1196-variety-1940-01-31-kaper-metro-music-staff",
       "primaryUrl": "https://archive.org/details/sim_variety_1940-01-31_137_8/page/n3/mode/2up",
       "researchNote": "The note reads: “Bronislau Kaper signed to Metro’s music staff.” Boxoffice reported the same on 3 February 1940 and called it a term deal.",
@@ -42216,8 +42218,6 @@
       "timelineEventIds": [
         "TE0043"
       ],
-      "dateRole": "publication",
-      "dateQualifier": "confirmed",
       "accessDate": "2026-12-28",
       "reliability": "high",
       "sourceStatus": "verified"
@@ -42713,6 +42713,50 @@
       "titleVariantIds": [
         "TV0331"
       ]
+    },
+    {
+      "id": "SRC1211",
+      "shortCitation": "Přibylová, on Czech cowboy songs (2016), p. 139 — Zdeněk Vlk’s pseudonyms",
+      "fullCitation": "Irena Přibylová, “Je na západ cesta dlouhá: kovbojská písnička v českých zemích 1919–1949,” in the proceedings of the 2016 colloquium of the festival Folkové prázdniny, p. 139, note 15.",
+      "sourceType": "secondary_literature",
+      "title": "Je na západ cesta dlouhá: kovbojská písnička v českých zemích 1919–1949",
+      "creator": "Irena Přibylová",
+      "repository": "Folkové prázdniny",
+      "publication": "Proceedings of the 2016 colloquium",
+      "date": "2016",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "slug": "src1211-pribylova-vlk-pseudonyms",
+      "primaryUrl": "http://image.folkoveprazdniny.cz/2016/kolokvium2016/sbornik2016_15_Pribylova.pdf",
+      "researchNote": "The note quotes Josef Kotek (1998). Kotek says that the publisher used more than a dozen pseudonyms, among them Karel Šlik, Jan Volkov and Jan Záhora, and that he registered other people’s songs and words under them.",
+      "accessDate": "2026-12-31",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "organizationIds": [
+        "ORG254"
+      ],
+      "researchNoteType": "authority_note"
+    },
+    {
+      "id": "SRC1212",
+      "shortCitation": "Bohuslav Martinů Institute, database entry for Zdeněk Vlk",
+      "fullCitation": "Institut Bohuslava Martinů, source database, corporate entry no. 183, “Zdeněk Vlk.”",
+      "sourceType": "online_database",
+      "title": "Zdeněk Vlk",
+      "creator": "Institut Bohuslava Martinů",
+      "dateRole": "described_item",
+      "dateQualifier": "unknown",
+      "repository": "Institut Bohuslava Martinů, Prague",
+      "slug": "src1212-martinu-institute-zdenek-vlk",
+      "primaryUrl": "https://database.martinu.cz/companies/public_view/183",
+      "researchNote": "The entry says that the music publisher was born in 1887 and died in 1954, and that he had his own firm in Prague from 1923 until it was nationalized, possibly in 1949.",
+      "accessDate": "2026-12-31",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "organizationIds": [
+        "ORG254"
+      ],
+      "researchNoteType": "authority_note"
     }
   ],
   "recordCount": null
