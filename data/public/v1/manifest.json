@@ -53,8 +53,8 @@
   "counts": {
     "People": 198,
     "Organizations": 241,
-    "Sources": 1096,
-    "Media": 462,
+    "Sources": 1097,
+    "Media": 463,
     "Works": 322,
     "Films": 55,
     "Songs": 237,
@@ -70,7 +70,7 @@
     {
       "file": "build-report.json",
       "bytes": 114687,
-      "sha256": "9f8b5a9e70a9941f5c46b8eec7203aaaf93df58e93e089522f56112cd8192b42"
+      "sha256": "a4b363e5c3f9cd28edda3a7dcdebff02ca63b16feeab0d9e24f039d9f4df05e1"
     },
     {
       "file": "contributions.json",
@@ -84,13 +84,13 @@
     },
     {
       "file": "media.json",
-      "bytes": 778329,
-      "sha256": "b492c9be4d2fa38b4413485fe0b4d31eb067bfeb6f6558449a1fea0c021a5afd"
+      "bytes": 780285,
+      "sha256": "cc543af7768d5a7bbf6f20bbb08f4530f097d06eeea8d97adb5d5e4ab7b518be"
     },
     {
       "file": "organizations.json",
-      "bytes": 205863,
-      "sha256": "2e38e982b99b68862e08776dd2fbd2f7bfa38f7911ca14258b84015b626be8ee"
+      "bytes": 205882,
+      "sha256": "e97df5ced99d1faeac4822a1435ac20cddcadeaef86c6b8b3a00ef23c26cc1b7"
     },
     {
       "file": "other-works.json",
@@ -99,8 +99,8 @@
     },
     {
       "file": "people.json",
-      "bytes": 239687,
-      "sha256": "a011aff3c55946de31e6e6649f1f9dda4b1ff861ac96acba1783adb3f996d6cf"
+      "bytes": 239706,
+      "sha256": "1973583e99297e634eb617a7096dea800263db26b8f8253c16ed0c97d3ec251f"
     },
     {
       "file": "person-name-variants.json",
@@ -114,13 +114,13 @@
     },
     {
       "file": "songs.json",
-      "bytes": 171588,
-      "sha256": "9ccd064aac8a0381c48e46669815fae3a8dcc9237e5deb853921955bf6a07983"
+      "bytes": 171632,
+      "sha256": "550f5f82caa003a265a0f1f77cca78259c755eb02af1c92fc7469465e71dcca5"
     },
     {
       "file": "sources.json",
-      "bytes": 1696109,
-      "sha256": "3331a0a5aa02518bf90b2a57ca06abdf71c04f19509a5410221110a54caf82e2"
+      "bytes": 1698057,
+      "sha256": "0797b4505dee93bf6b72981a903273bc4557523f5ba57ebca80ea0771d7d3669"
     },
     {
       "file": "timeline-events.json",
@@ -139,8 +139,8 @@
     },
     {
       "file": "works.json",
-      "bytes": 326082,
-      "sha256": "98f61d97a45ac9f395226960e588821f9f16f8bafebad2b573c5014c323179dc"
+      "bytes": 326126,
+      "sha256": "cdd9da6dde4b33a0837aad0ccdfce019c9d73217616dda8f08e4d77781e9b304"
     }
   ]
 }

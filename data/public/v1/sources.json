@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1096,
+  "count": 1097,
   "records": [
     {
       "id": "SRC0001",
@@ -42428,6 +42428,48 @@
       ],
       "mediaIds": [
         "M532"
+      ]
+    },
+    {
+      "id": "SRC1204",
+      "shortCitation": "Mondial Photo-Presse, photograph of the group Tamarii Tahiti, c. 1936 (BnF)",
+      "fullCitation": "Mondial Photo-Presse, Paris. Photograph of the group Tamarii Tahiti, c. 1936, with a pencil note on the back: “Enregistrement de chanteurs tahitiens au Musée de la Parole et présentation comparée des Tahitiens et de leurs disques”. Kept with the disc Pathé PA 865. Bibliothèque nationale de France, digitized in Gallica, ark:/12148/bpt6k10810792.",
+      "sourceType": "archival_photograph",
+      "title": "Tamarii Tahiti — photograph, c. 1936",
+      "creator": "Mondial Photo-Presse",
+      "repository": "Bibliothèque nationale de France / Gallica",
+      "date": "1936",
+      "dateRole": "creation",
+      "dateQualifier": "approximate",
+      "dateDisplay": "c. 1936",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1204-tamarii-tahiti-photograph-1936",
+      "primaryUrl": "https://gallica.bnf.fr/ark:/12148/bpt6k10810792",
+      "researchNote": "The BnF names the musicians as Tihoti, Mootu and Ata, but not in the order in which they stand. It calls the singer Mlle Maéva in some records and Mlle Matai in another. The label of the disc has Mlle Matai. The photograph is not dated. The group’s discs were recorded in Paris in February and March 1936.",
+      "researchNoteType": "identity_assessment",
+      "additionalLinks": [
+        {
+          "label": "BnF record with the note on the photographs",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb42748276h",
+          "role": "catalogue_entry"
+        }
+      ],
+      "identifiers": [
+        {
+          "scheme": "ark",
+          "value": "ark:/12148/bpt6k10810792"
+        }
+      ],
+      "personIds": [
+        "P155"
+      ],
+      "organizationIds": [
+        "ORG062"
+      ],
+      "mediaIds": [
+        "M533"
       ]
     }
   ],
