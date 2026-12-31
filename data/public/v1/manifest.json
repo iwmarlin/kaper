@@ -53,13 +53,13 @@
   "counts": {
     "People": 202,
     "Organizations": 245,
-    "Sources": 1118,
+    "Sources": 1123,
     "Media": 463,
     "Works": 325,
     "Films": 55,
     "Songs": 240,
     "Other Works": 30,
-    "Title Variants": 72,
+    "Title Variants": 74,
     "Work Relations": 233,
     "Timeline Events": 55,
     "Places": 45,
@@ -70,17 +70,17 @@
     {
       "file": "build-report.json",
       "bytes": 114687,
-      "sha256": "c0f656fd8436abaebc5c1dc3f062fdc0d0f2689c5d28f1ee340b58c1c447ad64"
+      "sha256": "7904cf98bd6ae6aff57774c4219f7bbafed39895e874182fdc8c779e6d8a59bd"
     },
     {
       "file": "contributions.json",
-      "bytes": 593161,
-      "sha256": "9b5ba23a3af691a0384350d927df2d3345e5be280a77016985bd3f9c6c9fddf0"
+      "bytes": 594072,
+      "sha256": "54b446954680ea899b8b6f568783128b2c6ad19e52a739b06ccc4739680fee87"
     },
     {
       "file": "films.json",
-      "bytes": 39171,
-      "sha256": "8d4b8da3bb779fbfbbbece72da99ffe55c906d53a886b9fbfc2d3f6b9c2411b3"
+      "bytes": 39372,
+      "sha256": "5bed6aee142e79b50a3d51a215fe3ab3900476fb215f879de5448411502c79a0"
     },
     {
       "file": "media.json",
@@ -89,8 +89,8 @@
     },
     {
       "file": "organizations.json",
-      "bytes": 209175,
-      "sha256": "497d3f18af88857f1088ed1f1eeaf22eaffecf7563846ae4aa2fa99663345814"
+      "bytes": 209384,
+      "sha256": "a27a9098133e3e80c7a34c50b9efe2f01164cdae532c45c8477a469496c9ca5d"
     },
     {
       "file": "other-works.json",
@@ -99,13 +99,13 @@
     },
     {
       "file": "people.json",
-      "bytes": 245185,
-      "sha256": "03157777a90c11f86285164fa67dd4b68c93e83695c27cba45442a16ab2add7f"
+      "bytes": 245375,
+      "sha256": "0cbe63f2d2c7d620612389367e483cffd0ca97a5885581b7d7bd3e44ad635e42"
     },
     {
       "file": "person-name-variants.json",
-      "bytes": 59894,
-      "sha256": "7a6f21bb8eacc649bb75319a626efe56bc5140e9290460b1176c075343b253c1"
+      "bytes": 59962,
+      "sha256": "98b3fb4c44a60f50d6c271c1a036e1f7dd395148ac5c7982f779b25b036ce55f"
     },
     {
       "file": "places.json",
@@ -114,13 +114,13 @@
     },
     {
       "file": "songs.json",
-      "bytes": 174601,
-      "sha256": "f37764358cfe839c810e3b7ba293858e4e4c6b73cec73dedf21db2d876e6bb57"
+      "bytes": 174677,
+      "sha256": "9b88960dd85708027fb9baada4ac07e1b92a6b9c370eb21b642da9663b86e9a3"
     },
     {
       "file": "sources.json",
-      "bytes": 1728708,
-      "sha256": "06545edccbccdb84021378736a7eca67ff721e309ec77e04374cd1c13aeb7305"
+      "bytes": 1737593,
+      "sha256": "bd39aa8d7f93c65b5abe4d52696ff8dac81c7f197c2490663b3d36657c0ef634"
     },
     {
       "file": "timeline-events.json",
@@ -129,18 +129,18 @@
     },
     {
       "file": "title-variants.json",
-      "bytes": 35445,
-      "sha256": "0fd2752702b3158874c7b3f7f97b8c906a19e52c29ef487241d3553336e18e07"
+      "bytes": 36282,
+      "sha256": "b075d5e746c48b27fd0a5430802ec5d72479c101ba1f3df9305ac0a856190e99"
     },
     {
       "file": "work-relations.json",
-      "bytes": 106012,
-      "sha256": "3aec769aa078c0c7c1e6198a31f970264f1995200963c1a1f351e8ed6cd53f53"
+      "bytes": 106004,
+      "sha256": "bb5412012af2702ed5753914daef6e00cb5b6992ab28bc9cb838dcbc21719100"
     },
     {
       "file": "works.json",
-      "bytes": 329993,
-      "sha256": "a92bdba0dddcb8394c61492442b78e2e8f73ddaa783e294206680cb58b11fd87"
+      "bytes": 330216,
+      "sha256": "a2adb9c3dd6d5bc62f33b87826e3b2820e16acd33a1874bad93a321aad9ba8c8"
     }
   ]
 }

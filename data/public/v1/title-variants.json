@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 72,
+  "count": 74,
   "records": [
     {
       "id": "TV0002",
@@ -1225,6 +1225,39 @@
       ],
       "sourceIds": [
         "SRC1210"
+      ]
+    },
+    {
+      "id": "TV0332",
+      "variantTitle": "Three on a Honeymoon",
+      "titleAsSource": "THREE ON A HONEYMOON (VOYAGE DE NOCES)",
+      "variantType": "alternate_title",
+      "variantTypeAsSource": "title in the United States copyright registration",
+      "language": "en",
+      "languageStatus": "source",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-F016"
+      ],
+      "sourceIds": [
+        "SRC1234"
+      ]
+    },
+    {
+      "id": "TV0333",
+      "variantTitle": "Adieu",
+      "titleAsSource": "Adieu",
+      "variantType": "language_version",
+      "variantTypeAsSource": "Polish version",
+      "language": "pl",
+      "languageStatus": "source",
+      "certainty": "confirmed",
+      "workIds": [
+        "W-S074"
+      ],
+      "sourceIds": [
+        "SRC1138",
+        "SRC1148"
       ]
     }
   ]

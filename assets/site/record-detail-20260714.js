@@ -44,8 +44,8 @@ import {
   mediaKindBadge,
   typeBadge,
   updateMeta,
-} from "./core.js?v=156b76062b";
-import { markListReturn, RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=156b76062b";
+} from "./core.js?v=8270f7aee4";
+import { markListReturn, RECORD_INDEXES, recordIndexReturn } from "./catalogue-filters.js?v=8270f7aee4";
 
 // A canonical record route arrives prerendered and renders no image in the
 // browser, so the image map is loaded only where a record is actually rendered:
@@ -813,7 +813,14 @@ function relationList(items, work, indexes, variantsByTitle = new Map(), about =
       // German release title on the row of a song of nearly the same name, and
       // a song's Polish title on the row of the film.
       const sameWorkUnderAnotherTitle = MERGEABLE_RELATION_TYPES.has(item.relationType);
-      const variant = sameWorkUnderAnotherTitle ? variantsByTitle.get(normalizeSearch(title)) : undefined;
+      // Three versions of one song are all called "Adieu", in French, English
+      // and Polish. Where several variants share a title, the one that shares
+      // a source with this relation is the one it is about.
+      const namesakes = sameWorkUnderAnotherTitle ? variantsByTitle.get(normalizeSearch(title)) || [] : [];
+      const relationSources = new Set(getIds(item, "sourceIds"));
+      const variant = namesakes.length > 1
+        ? namesakes.find((entry) => getIds(entry, "sourceIds").some((id) => relationSources.has(id)))
+        : namesakes[0];
       const titleContent = variant?.language
         ? languageMarkup(title, variant.language)
         : escapeHtml(title);
@@ -982,9 +989,12 @@ function renderWork(work, data, indexes) {
     .map((item) => normalizeSearch(item.title)));
   const allVariants = related(work.titleVariantIds, indexes.titleVariants);
   const variants = allVariants.filter((item) => !relatedTitles.has(normalizeSearch(item.variantTitle)));
-  const variantsByRelatedTitle = new Map(allVariants
-    .filter((item) => relatedTitles.has(normalizeSearch(item.variantTitle)))
-    .map((item) => [normalizeSearch(item.variantTitle), item]));
+  const variantsByRelatedTitle = new Map();
+  for (const item of allVariants) {
+    const key = normalizeSearch(item.variantTitle);
+    if (!relatedTitles.has(key)) continue;
+    variantsByRelatedTitle.set(key, [...(variantsByRelatedTitle.get(key) || []), item]);
+  }
   const sources = related(work.sourceIds, indexes.sources);
   const media = related(work.mediaIds, indexes.media);
   const events = related(work.timelineEventIds, indexes.timelineEvents);
@@ -2181,7 +2191,7 @@ async function bootstrapRecordPage() {
     }
     const [data, { IMAGE_DERIVATIVES }] = await Promise.all([
       loadRecordPayload(requestedType, requestedId),
-      import("./image-derivatives.js?v=156b76062b"),
+      import("./image-derivatives.js?v=8270f7aee4"),
     ]);
     registerImageDerivatives(IMAGE_DERIVATIVES);
     const { config, view } = renderRecordView(requestedType, requestedId, data);

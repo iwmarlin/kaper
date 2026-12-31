@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1118,
+  "count": 1123,
   "records": [
     {
       "id": "SRC0001",
@@ -1588,7 +1588,7 @@
       "fullCitation": "Walter Jurmann and Bronisław Kaper, “C’est ton amour” (valse), from the revue Parade de France (Casino de Paris; words by Henri Varna and Louis Poterat). Paris: Éditions Coda, 1934. Bibliothèque nationale de France, ARK ark:/12148/cb43070911g.",
       "sourceType": "sheet_music_catalogue",
       "title": "C’est ton amour",
-      "creator": "Walter Jurmann and Bronisław Kaper (music); Henri Varna and Marc-Cab (words)",
+      "creator": "Walter Jurmann and Bronisław Kaper (music); Henri Varna and Louis Poterat (words)",
       "repository": "Bibliothèque nationale de France / Catalogue général",
       "publication": "Éditions Coda (Paris)",
       "date": "1934",
@@ -1890,7 +1890,7 @@
       "dateRole": "issue",
       "dateQualifier": "confirmed",
       "accessDate": "2026-07-13",
-      "reliability": "medium",
+      "reliability": "high",
       "sourceStatus": "verified",
       "slug": "src0065-parade-de-france-1934",
       "organizationIds": [
@@ -39933,7 +39933,8 @@
         "REL0233"
       ],
       "titleVariantIds": [
-        "TV0329"
+        "TV0329",
+        "TV0333"
       ],
       "contributionIds": [
         "CON-S249-C-P009",
@@ -40337,6 +40338,9 @@
         "CON-S249-C-P077",
         "CON-S249-L-P225",
         "CON-S249-LAB-ORG150"
+      ],
+      "titleVariantIds": [
+        "TV0333"
       ]
     },
     {
@@ -43138,6 +43142,229 @@
       "researchNote": "The listing gives the revue Publiczność ma głos at “Nowe Perskie Oko” (Jasna 3). In the issue of 16 April 1928 (no. 106, p. 3) the same revue is playing at Morskie Oko.",
       "placeIds": [
         "PL018"
+      ]
+    },
+    {
+      "id": "SRC1234",
+      "shortCitation": "CCE Motion Pictures 1912–1939, p. 860 — Three on a Honeymoon (Voyage de noces)",
+      "fullCitation": "U.S. Copyright Office, Catalog of Copyright Entries, Cumulative Series: Motion Pictures 1912–1939. Washington, DC: Library of Congress, Copyright Office, 1951, p. 860. Entry: “THREE ON A HONEYMOON (VOYAGE DE NOCES). 1933. 10 reels, sd. Credits: Supervision, Joe May, E. Schmidt; director, Pierre O’Connell; dialogue, Jean Boyer; music, Walter Jurman, E. Kaper. © Protex Trading Corp.; 4Dec33; LP4438.” Internet Archive.",
+      "sourceType": "copyright_catalogue",
+      "title": "Catalog of Copyright Entries: Three on a Honeymoon (Voyage de noces)",
+      "creator": "Library of Congress. Copyright Office",
+      "repository": "Internet Archive",
+      "publication": "Catalog of Copyright Entries",
+      "date": "1951",
+      "dateRole": "catalogue_volume",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1234-cce-motion-pictures-three-on-a-honeymoon-voyage-de-noces",
+      "organizationIds": [
+        "ORG067",
+        "ORG068"
+      ],
+      "primaryUrl": "https://archive.org/details/motionpict19121939librrich/page/n873/mode/2up",
+      "researchNote": "The film was registered in the United States on 4 December 1933 as Three on a Honeymoon. The entry prints Kaper’s first initial as “E.” and drops the last letter of Jurmann’s name. It lists Pierre O’Connell as director. The German trade press of 1932 names O’Connell as production manager and Erich Schmidt as director.",
+      "researchNoteType": "evidence_note",
+      "personIds": [
+        "P009",
+        "P077"
+      ],
+      "workIds": [
+        "W-F016"
+      ],
+      "filmIds": [
+        "F016"
+      ],
+      "contributionIds": [
+        "CON-F016-C-P009",
+        "CON-F016-C-P077"
+      ],
+      "titleVariantIds": [
+        "TV0332"
+      ],
+      "identifiers": [
+        {
+          "scheme": "usco_registration",
+          "value": "LP4438"
+        }
+      ]
+    },
+    {
+      "id": "SRC1235",
+      "shortCitation": "CCE 1934, no. 12357, four songs from “Le chant du destin”",
+      "fullCitation": "U.S. Copyright Office, Catalog of Copyright Entries, New Series. Part 3: Musical Compositions, 1934, vol. 29, p. 533, entry no. 12357: “Adieu,—Ton sourire apaisé,—Venetia, ville d’amour [and] C’est l’amour qui m’enivre; paroles Steinhoff-Legrand, m Pierre Candel. © May 1, 1934; E for. 35473; Editions Coda.” Internet Archive.",
+      "sourceType": "copyright_catalogue",
+      "title": "Catalog of Copyright Entries: “Adieu” and three other songs",
+      "creator": "U.S. Copyright Office",
+      "repository": "Internet Archive",
+      "publication": "Catalog of Copyright Entries / U.S. Government Printing Office",
+      "date": "1934",
+      "dateRole": "catalogue_volume",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1235-cce-1934-12357-adieu-chant-du-destin",
+      "organizationIds": [
+        "ORG030",
+        "ORG067",
+        "ORG068"
+      ],
+      "primaryUrl": "https://archive.org/details/catalogofcopyrig293libr/page/n576/mode/2up",
+      "researchNote": "The four songs share one registration. It names Pierre Candel alone for the music and does not mention Kaper.",
+      "researchNoteType": "evidence_note",
+      "personIds": [
+        "P032",
+        "P060",
+        "P077"
+      ],
+      "workIds": [
+        "W-S088",
+        "W-S089",
+        "W-S090",
+        "W-S091"
+      ],
+      "songIds": [
+        "S088",
+        "S089",
+        "S090",
+        "S091"
+      ],
+      "contributionIds": [
+        "CON-S088-C-P077",
+        "CON-S088-L-P032",
+        "CON-S088-L-P060",
+        "CON-S088-PUB-ORG030",
+        "CON-S089-C-P077",
+        "CON-S089-L-P032",
+        "CON-S089-L-P060",
+        "CON-S089-PUB-ORG030",
+        "CON-S090-C-P077",
+        "CON-S090-L-P032",
+        "CON-S090-L-P060",
+        "CON-S090-PUB-ORG030",
+        "CON-S091-C-P077",
+        "CON-S091-L-P032",
+        "CON-S091-L-P060",
+        "CON-S091-PUB-ORG030"
+      ],
+      "nameVariantIds": [
+        "PNV0009"
+      ],
+      "identifiers": [
+        {
+          "scheme": "usco_registration",
+          "value": "E for. 35473"
+        }
+      ]
+    },
+    {
+      "id": "SRC1236",
+      "shortCitation": "“Ein Treffer im Erfolgszentrum” — Der Kinematograph, 20 July 1932",
+      "fullCitation": "“Ein Treffer im Erfolgszentrum: ‚Schuß im Morgengrauen‘.” Der Kinematograph (Berlin), vol. 26, no. 140, 20 July 1932, pp. 1–2. Media History Digital Library; digitized by the Internet Archive.",
+      "sourceType": "press_item",
+      "title": "Review of Schuß im Morgengrauen — Der Kinematograph, 1932",
+      "repository": "Internet Archive / Media History Digital Library",
+      "publication": "Der Kinematograph",
+      "date": "1932-07-20",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1236-kinematograph-1932-07-20-schuss-im-morgengrauen",
+      "organizationIds": [
+        "ORG011",
+        "ORG067",
+        "ORG091"
+      ],
+      "primaryUrl": "https://archive.org/details/kinematograph-1932-07/page/n72/",
+      "researchNote": "The review names Ufa as producer and distributor, Alfred Zeisler as director and the U.T. Kurfürstendamm in Berlin as the place of the first showing. It also names the writers, the cameramen, the sound engineers and the set designers, but no composer.",
+      "researchNoteType": "evidence_note",
+      "personIds": [
+        "P002"
+      ],
+      "workIds": [
+        "W-F015"
+      ],
+      "filmIds": [
+        "F015"
+      ],
+      "contributionIds": [
+        "CON-F015-D-P002",
+        "CON-F015-PC-ORG011"
+      ]
+    },
+    {
+      "id": "SRC1237",
+      "shortCitation": "Peter Lorre filmography — L’Écran fantastique, new series, no. 2 (1977)",
+      "fullCitation": "Filmography of Peter Lorre. L’Écran fantastique (Paris: Librairie des Champs-Élysées), new series, no. 2, 4th quarter 1977, p. 64.",
+      "sourceType": "periodical_article",
+      "title": "Filmography of Peter Lorre",
+      "publication": "L’Écran fantastique",
+      "date": "1977",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "low",
+      "sourceStatus": "verified",
+      "slug": "src1237-ecran-fantastique-1977-peter-lorre-filmography",
+      "researchNote": "The entry for the film names “Bronislau Kaper” for the music. It also calls the film Austrian, dates it 1933 and lists Oscar Homolka in the cast, none of which agrees with the review of July 1932.",
+      "researchNoteType": "evidence_note",
+      "personIds": [
+        "P009"
+      ],
+      "workIds": [
+        "W-F015"
+      ],
+      "filmIds": [
+        "F015"
+      ],
+      "contributionIds": [
+        "CON-F015-C-P009"
+      ]
+    },
+    {
+      "id": "SRC1238",
+      "shortCitation": "Advertisement for Hochzeitsreise zu dritt — Der Kinematograph, 25 August 1932",
+      "fullCitation": "[Advertisement for Hochzeitsreise zu dritt, Mondial-Film, Vienna]. Der Kinematograph (Berlin), vol. 26, no. 166, 25 August 1932. Media History Digital Library; digitized by the Internet Archive.",
+      "sourceType": "press_item",
+      "title": "Advertisement for Hochzeitsreise zu dritt — Der Kinematograph, 1932",
+      "repository": "Internet Archive / Media History Digital Library",
+      "publication": "Der Kinematograph",
+      "date": "1932-08-25",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1238-kinematograph-1932-08-25-hochzeitsreise-zu-dritt",
+      "organizationIds": [
+        "ORG016",
+        "ORG067",
+        "ORG091"
+      ],
+      "primaryUrl": "https://archive.org/details/kinematograph-1932-08/page/n109/",
+      "researchNote": "The credits read “Regie: Erich Schmidt / Produktionsleitung: O’Connell / Musik: Walter Jurmann und B. Kaper”. A notice in the issue of the day before says that the two are writing the music.",
+      "researchNoteType": "evidence_note",
+      "personIds": [
+        "P009",
+        "P015",
+        "P077"
+      ],
+      "workIds": [
+        "W-F014"
+      ],
+      "filmIds": [
+        "F014"
+      ],
+      "contributionIds": [
+        "CON-F014-C-P009",
+        "CON-F014-C-P077",
+        "CON-F014-D-P015",
+        "CON-F014-PC-ORG016"
       ]
     }
   ],
