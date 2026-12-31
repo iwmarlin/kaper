@@ -1,4 +1,4 @@
-import { escapeHtml } from "./core.js?v=4f5c9b4541";
+import { escapeHtml } from "./core.js?v=bbe8741909";
 
 const INDEX_RETURN_PREFIX = "kaper:index-return:";
 
@@ -219,6 +219,17 @@ function setFieldValue(field, value) {
   else if (field) field.value = value;
 }
 
+/* The list is readable before its records arrive, so a reader may already have
+   typed a name or chosen an order by the time the address is first read. */
+function changedByReader(field) {
+  if (typeof field?.getValue === "function") return false;
+  if (field?.options) {
+    const printed = [...field.options].findIndex((option) => option.defaultSelected);
+    return field.selectedIndex !== Math.max(printed, 0);
+  }
+  return typeof field?.defaultValue === "string" && field.value !== field.defaultValue;
+}
+
 /* Query state belongs to the view, not to the dataset. Only the keys owned by
    a page are changed, so campaign parameters or a future shared parameter are
    not discarded. replaceState is deliberate: typing a search must not create
@@ -231,9 +242,14 @@ export function createQueryState(fields, {
 } = {}) {
   const entries = Object.entries(fields).filter(([, field]) => field);
 
+  let firstReading = true;
+
   function read() {
     const params = new URLSearchParams(window.location.search);
+    const keepsEntry = firstReading;
+    firstReading = false;
     for (const [key, field] of entries) {
+      if (keepsEntry && changedByReader(field)) continue;
       const defaultValue = String(defaults[key] ?? "");
       const requestedValue = params.has(key) ? params.get(key) : defaultValue;
       setFieldValue(field, requestedValue);

@@ -80,6 +80,11 @@ class ListingFilterContractTests(unittest.TestCase):
         self.assertIn("fieldValue(field) !== requestedValue", self.shared)
         self.assertIn('"(max-width: 56.25em)"', self.shared)
 
+    def test_a_name_typed_before_the_records_arrive_is_kept(self) -> None:
+        # The first reading of the address used to empty the field, so a reader
+        # who typed at once was left with the whole list.
+        self.assertIn("if (keepsEntry && changedByReader(field)) continue;", self.shared)
+
     def test_the_map_keeps_its_state_in_the_url_through_the_same_layer(self) -> None:
         # The map is not a filtered listing — it has no facets to fold — but it
         # holds a search and a chosen place, and those belong in the address
