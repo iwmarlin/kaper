@@ -406,5 +406,19 @@ class MediaProseRepetitionTests(unittest.TestCase):
                 offenders.append(record["id"])
         self.assertEqual(offenders, [], "a rights note repeats the credit line")
 
+class DisplayedNamesTest(unittest.TestCase):
+    def test_letters_with_diacritics_do_not_start_a_new_word(self):
+        node = node_binary()
+        if not node:
+            self.skipTest("Node.js is required to exercise the public renderer")
+        core = ROOT / "assets/site/core.js"
+        names = ["Łódź", "Kraków", "České Budějovice", "Österreichische Nationalbibliothek", "record_label", "film studio"]
+        script = (f"import {{ humanize }} from {json.dumps(core.as_uri())};"
+                  f"console.log(JSON.stringify({json.dumps(names)}.map(humanize)))")
+        shown = json.loads(subprocess.run([node, "--input-type=module", "-e", script],
+                                          capture_output=True, text=True, check=True).stdout)
+        self.assertEqual(shown, names[:4] + ["Record Label", "Film Studio"])
+
+
 if __name__ == "__main__":
     unittest.main()
