@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 95,
+  "count": 96,
   "records": [
     {
       "id": "PNV0001",
@@ -2203,6 +2203,22 @@
       "sourceIds": [
         "SRC1219",
         "SRC1220"
+      ]
+    },
+    {
+      "id": "PNV0104",
+      "variantName": "Brigitte Eva Gisela Schittenhelm",
+      "variantType": "other",
+      "identityScope": "single_person",
+      "evidenceContext": "other",
+      "attestedWording": "Brigitte Eva Gisela Schittenhelm",
+      "certainty": "confirmed",
+      "publicNote": "Name at birth of Brigitte Helm.",
+      "personIds": [
+        "P237"
+      ],
+      "sourceIds": [
+        "SRC1226"
       ]
     }
   ]

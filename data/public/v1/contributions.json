@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1492,
+  "count": 1496,
   "records": [
     {
       "id": "CON-F001-C-P009",
@@ -76,7 +76,8 @@
       ],
       "sourceIds": [
         "SRC0116",
-        "SRC1075"
+        "SRC1075",
+        "SRC1225"
       ]
     },
     {
@@ -112,7 +113,8 @@
         "P146"
       ],
       "sourceIds": [
-        "SRC0116"
+        "SRC0116",
+        "SRC1225"
       ]
     },
     {
@@ -28542,6 +28544,93 @@
       "scopeNote": "Issued the Oldřich Kovář recording as Ultraphon 11469 Z.",
       "evidenceContext": [
         "online_catalogue"
+      ]
+    },
+    {
+      "id": "CON-F002-A-P237",
+      "role": "actor",
+      "nameAsPrinted": "Brigitte Helm",
+      "creditAsPrinted": "Alraune ten Brinken",
+      "evidenceContext": [
+        "film_credits"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "scopeNote": "Plays the title role.",
+      "workIds": [
+        "W-F002"
+      ],
+      "personIds": [
+        "P237"
+      ],
+      "sourceIds": [
+        "SRC0116",
+        "SRC0404",
+        "SRC1225"
+      ]
+    },
+    {
+      "id": "CON-F014-A-P237",
+      "role": "actor",
+      "nameAsPrinted": "Brigitte Helm",
+      "evidenceContext": [
+        "newspaper_or_periodical"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "scopeNote": "Plays the leading role, as in the French version.",
+      "workIds": [
+        "W-F014"
+      ],
+      "personIds": [
+        "P237"
+      ],
+      "sourceIds": [
+        "SRC1097",
+        "SRC1098"
+      ]
+    },
+    {
+      "id": "CON-F016-A-P237",
+      "role": "actor",
+      "nameAsPrinted": "Brigitte Helm",
+      "creditAsPrinted": "Anita Paglioni",
+      "evidenceContext": [
+        "film_credits"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "workIds": [
+        "W-F016"
+      ],
+      "personIds": [
+        "P237"
+      ],
+      "sourceIds": [
+        "SRC0127",
+        "SRC1098"
+      ]
+    },
+    {
+      "id": "CON-S015-P-P237",
+      "role": "performer",
+      "nameAsPrinted": "Brigitte Helm",
+      "evidenceContext": [
+        "newspaper_or_periodical",
+        "online_recording"
+      ],
+      "sortOrder": 60,
+      "certainty": "confirmed",
+      "scopeNote": "Sings the song in Alraune (1930).",
+      "workIds": [
+        "W-S015"
+      ],
+      "personIds": [
+        "P237"
+      ],
+      "sourceIds": [
+        "SRC0315",
+        "SRC1225"
       ]
     }
   ]
