@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1092,
+  "count": 1094,
   "records": [
     {
       "id": "SRC0001",
@@ -19688,7 +19688,7 @@
       "date": "1937",
       "dateRole": "described_item",
       "dateQualifier": "confirmed",
-      "accessDate": "2026-07-12",
+      "accessDate": "2026-12-31",
       "reliability": "medium",
       "sourceStatus": "verified_with_attribution_note",
       "slug": "src0534-thats-my-sheet-music-all-gods-chillun-got-rhythm-cover",
@@ -42288,6 +42288,76 @@
       "primaryUrl": "https://archive.org/details/kinematograph-1930-10/page/n7/mode/2up",
       "researchNote": "The advertisement credits Dr. B. Kaper with the music and quotes newspaper reviews of September 1930.",
       "researchNoteType": "evidence_note"
+    },
+    {
+      "id": "SRC1199",
+      "shortCitation": "CCE 1964 renewals, All God’s Chillun Got Rhythm",
+      "fullCitation": "Catalog of Copyright Entries, Third Series, Part 5: Music, January–June 1964, vol. 18, no. 1, p. 737. Renewal entries for “All God’s Chillun Got Rhythm”: words by Gus Kahn; music by Bronislaw Kaper and Walter Jurmann. Copyright 10 March 1937, EP60842; renewed by Grace Leboy Kahn, Donald Kahn and Irene Atkins, 10 March 1964, R333367, and by Robbins Music Corp. (PWH), 11 March 1964, R333766. Digitized via Internet Archive.",
+      "sourceType": "copyright_catalogue",
+      "title": "All God’s Chillun Got Rhythm — copyright renewal entries",
+      "creator": "U.S. Copyright Office",
+      "repository": "Internet Archive",
+      "publication": "Catalog of Copyright Entries, Third Series / U.S. Government Printing Office",
+      "date": "1964",
+      "dateRole": "catalogue_volume",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "researchNote": "The same page also lists renewals of the two unpublished registrations of 12 January and 3 February 1937 (EU137471 and EU138981).",
+      "researchNoteType": "evidence_note",
+      "slug": "src1199-all-gods-chillun-got-rhythm-copyright-renewals-1964",
+      "organizationIds": [
+        "ORG067",
+        "ORG068"
+      ],
+      "workIds": [
+        "W-S152"
+      ],
+      "songIds": [
+        "S152"
+      ],
+      "mediaIds": [
+        "M217"
+      ],
+      "primaryUrl": "https://archive.org/details/catalogofcopy19643185lib/page/737/mode/2up",
+      "identifiers": [
+        {
+          "scheme": "usco_registration",
+          "value": "EP60842"
+        },
+        {
+          "scheme": "usco_renewal",
+          "value": "R333367"
+        },
+        {
+          "scheme": "usco_renewal",
+          "value": "R333766"
+        }
+      ]
+    },
+    {
+      "id": "SRC1200",
+      "shortCitation": "Poster Auctions International, Paris qui brille, 2006, lot 524",
+      "fullCitation": "Poster Auctions International, New York. Posters Charm, 7 May 2006, lot 524: Zig (Louis Gaudin), “Casino de Paris/Mistinguett/Paris Qui Brille”.",
+      "sourceType": "web_page",
+      "title": "Casino de Paris / Mistinguett / Paris Qui Brille — auction lot",
+      "creator": "Poster Auctions International",
+      "repository": "Poster Auctions International",
+      "publication": "Poster Auctions International",
+      "date": "2006",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "researchNote": "The catalogue describes this copy as the smaller format of the poster.",
+      "researchNoteType": "object_context",
+      "slug": "src1200-poster-auctions-international-paris-qui-brille-2006",
+      "mediaIds": [
+        "M111"
+      ],
+      "primaryUrl": "https://www.posterauctions.com/auctions/2006/05/07/posters-charm/524-casino-de-parismistinguettparis-qui-brille"
     }
   ],
   "recordCount": null
