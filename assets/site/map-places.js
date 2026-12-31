@@ -1,4 +1,4 @@
-import { escapeHtml, humanize, PERIOD_ORDER, periodValues } from "./core.js?v=a1032dd618";
+import { escapeHtml, humanize, PERIOD_ORDER, periodValues } from "./core.js?v=70eb4c25c9";
 
 // The map page and the build both list the documented places from this module,
 // so the list printed for a reader without JavaScript matches the interactive one.

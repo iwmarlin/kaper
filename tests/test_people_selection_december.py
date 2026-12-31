@@ -33,7 +33,7 @@ class PeopleSelectionTests(unittest.TestCase):
         self.assertEqual(table("contributions")["CON-F055-C-P009"]["personIds"], ["P009"])
 
     def test_a_single_known_year_does_not_read_as_an_open_life(self) -> None:
-        for person_id, expected in (("P226", "born 1909"), ("P105", "born 1872"), ("P021", "died 1962"), ("P108", "died 1944")):
+        for person_id, expected in (("P226", "born 1909"), ("P105", "born 1872"), ("P021", "died 1962")):
             with self.subTest(person=person_id):
                 page = (ROOT / "records" / "person" / person_id / "index.html").read_text(encoding="utf-8")
                 self.assertIn(expected, re.sub(r"<[^>]+>", " ", page))

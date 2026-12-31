@@ -5668,7 +5668,9 @@
       "sourceIds": [
         "SRC0373",
         "SRC0549",
-        "SRC1167"
+        "SRC1167",
+        "SRC1219",
+        "SRC1220"
       ],
       "contributionIds": [
         "CON-S198-L-P108",
@@ -5676,7 +5678,8 @@
       ],
       "nameVariantIds": [
         "PNV0029",
-        "PNV0037"
+        "PNV0037",
+        "PNV0103"
       ],
       "workIds": [
         "W-S198",
@@ -5689,6 +5692,12 @@
           "scheme": "bnf",
           "url": "https://catalogue.bnf.fr/ark:/12148/cb165157811"
         }
+      ],
+      "birthYear": 1910,
+      "lifeDatesNote": "The dates, 30 May 1910 – 23 December 1944, come from the Journal officiel. Didier Mauprey died in deportation at Wilhelmshaven in Germany.",
+      "lifeDatesSourceIds": [
+        "SRC1219",
+        "SRC1220"
       ]
     },
     {
@@ -9301,11 +9310,12 @@
       "roles": [
         "singer"
       ],
-      "birthYear": 1908,
+      "birthYear": 1900,
       "deathYear": 1994,
       "lifeDatesCertainty": "disputed",
-      "lifeDatesNote": "The dates, 14 February 1908 – 2 January 1994, come from the Library of Congress. The BnF gives 1910 as the year of birth and cites publications that give 1908 and 1900.",
+      "lifeDatesNote": "The date of birth, 14 February 1900, comes from the birth register of Levallois-Perret as cited by French Wikipedia. The Library of Congress gives 1908 and the BnF 1910. All agree on 2 January 1994 as the date of death.",
       "lifeDatesSourceIds": [
+        "SRC1221",
         "SRC0937"
       ],
       "contributionIds": [
@@ -9318,7 +9328,8 @@
         "SRC0883",
         "SRC0884",
         "SRC0896",
-        "SRC0937"
+        "SRC0937",
+        "SRC1221"
       ],
       "authorities": [
         {
@@ -9745,20 +9756,26 @@
     },
     {
       "id": "P215",
-      "displayName": "Ahl-Nielsen",
-      "sortName": "Ahl-Nielsen",
-      "authorizedName": "Ahl-Nielsen",
+      "displayName": "John Ahl-Nielsen",
+      "sortName": "Ahl-Nielsen, John",
+      "authorizedName": "Ahl-Nielsen, John",
       "authorizedNameSource": "local heading",
-      "slug": "ahl-nielsen",
+      "slug": "john-ahl-nielsen",
       "primaryRole": "lyricist",
       "roles": [
-        "lyricist"
+        "lyricist",
+        "writer"
       ],
       "contributionIds": [
         "CON-S237-L-P215"
       ],
       "workIds": [
         "W-S237"
+      ],
+      "sourceIds": [
+        "SRC1222",
+        "SRC1223",
+        "SRC1224"
       ]
     },
     {

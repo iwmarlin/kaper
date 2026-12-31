@@ -49,7 +49,7 @@ class PersonLifeDateTests(unittest.TestCase):
             "P126": (1899, 1978, "confirmed"),
             "P139": (1903, 1965, "disputed"),
             "P178": (1903, 1979, "confirmed"),
-            "P203": (1908, 1994, "disputed"),
+            "P203": (1900, 1994, "disputed"),
         }
         for person_id, dates in expected.items():
             person = people[person_id]

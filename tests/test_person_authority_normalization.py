@@ -67,7 +67,8 @@ class PersonAuthorityNormalizationTests(unittest.TestCase):
     def test_lys_gauty_keeps_the_conflicting_authority_dates_visible(self):
         gauty = self.people_by_id["P203"]
         self.assertEqual(gauty.get("lifeDatesCertainty"), "disputed")
-        self.assertEqual(gauty.get("lifeDatesSourceIds"), ["SRC0937"])
+        self.assertEqual(gauty.get("birthYear"), 1900)
+        self.assertEqual(gauty.get("lifeDatesSourceIds"), ["SRC1221", "SRC0937"])
         note = gauty.get("lifeDatesNote", "")
         for year in ("1908", "1910", "1900"):
             self.assertIn(year, note)
