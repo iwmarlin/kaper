@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1120,
+  "count": 1123,
   "records": [
     {
       "id": "SRC0001",
@@ -43273,6 +43273,98 @@
         "CON-F014-D-P015",
         "CON-F014-PC-ORG016"
       ]
+    },
+    {
+      "id": "SRC1239",
+      "shortCitation": "ZAiKS, Książka pamiątkowa… (1918–1928), list of members (Polona)",
+      "fullCitation": "Mar, Jan Stanisław, ed. Książka pamiątkowa wydana z okazji dziesięciolecia Związku Autorów i Kompozytorów Scenicznych „Zaiks” (1918–1928). Warszawa: Zaiks, [1928]. 92 pp., ill., 22 cm. List of members. Biblioteka Narodowa, shelfmark 582.101; digitized in Polona, item 19814d8d-9722-4b13-b26b-0035b4c707b8.",
+      "researchNote": "The list of members gives “Chwast Henryk” as a composer with the pseudonym “Asper”.",
+      "researchNoteType": "evidence_note",
+      "sourceType": "digital_collection_item",
+      "title": "Książka pamiątkowa wydana z okazji dziesięciolecia Związku Autorów i Kompozytorów Scenicznych „Zaiks” (1918–1928)",
+      "creator": "Jan Stanisław Mar (ed.)",
+      "repository": "Biblioteka Narodowa / Polona",
+      "date": "1928",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1239-zaiks-anniversary-book-1928-polona",
+      "personIds": [
+        "P009"
+      ],
+      "organizationIds": [
+        "ORG063"
+      ],
+      "nameVariantIds": [
+        "PNV0001",
+        "PNV0011"
+      ],
+      "primaryUrl": "https://polona.pl/item-view/19814d8d-9722-4b13-b26b-0035b4c707b8?page=103",
+      "publication": "Warszawa: Zaiks, [1928]"
+    },
+    {
+      "id": "SRC1240",
+      "shortCitation": "ZAiKS, Lista członków… na 1 września 1933 (Polona)",
+      "fullCitation": "Związek Autorów i Kompozytorów Scenicznych. Lista członków Związku Autorów i Kompozytorów Scenicznych „ZAIKS” na dzień 1 września 1933 r. = Liste des Membres de la Société des Auteurs et Compositeurs Sceniques „ZAIKS” au 1 Septembre 1933. [Warszawa: s.n., 1933] ([Warszawa]: Druk. „Wszechczas”). 15 pp., 22 cm. Biblioteka Narodowa, shelfmark DŻS VIIA 6; digitized in Polona, item cc0b8f43-8ee6-4b38-866f-3ad19aa69b6d.",
+      "researchNote": "The list has entries for both Asper and Chwast, and each refers to the other.",
+      "researchNoteType": "evidence_note",
+      "sourceType": "digital_collection_item",
+      "title": "Lista członków Związku Autorów i Kompozytorów Scenicznych „ZAIKS” na dzień 1 września 1933 r.",
+      "creator": "Związek Autorów i Kompozytorów Scenicznych (ZAiKS)",
+      "repository": "Biblioteka Narodowa / Polona",
+      "date": "1933-09-01",
+      "dateRole": "data_currency",
+      "dateQualifier": "confirmed",
+      "dateDisplay": "1 September 1933 (membership list)",
+      "accessDate": "2026-12-31",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1240-zaiks-member-list-1933-polona",
+      "personIds": [
+        "P009"
+      ],
+      "organizationIds": [
+        "ORG063"
+      ],
+      "nameVariantIds": [
+        "PNV0001",
+        "PNV0011"
+      ],
+      "primaryUrl": "https://polona.pl/item-view/cc0b8f43-8ee6-4b38-866f-3ad19aa69b6d?page=0",
+      "publication": "Warszawa: publisher unidentified, [1933] (Druk. „Wszechczas”)"
+    },
+    {
+      "id": "SRC1241",
+      "shortCitation": "ZAiKS, Spis członków na 1 czerwca 1938 (Polona)",
+      "fullCitation": "Związek Autorów, Kompozytorów i Wydawców „ZAIKS”. ZAIKS: spis członków na 1 czerwca 1938 = liste des members au 1 Juin 1938. [Warszawa: s.n., 1938] (Warszawa: Druk. Społeczna). 60 pp., 22 cm. Biblioteka Narodowa, shelfmark DŻS VIIA 6; digitized in Polona, item 927e73fa-2dbf-47e4-ac74-eef3e96db52d.",
+      "researchNote": "The list has entries for both Asper and Chwast, and each refers to the other.",
+      "researchNoteType": "evidence_note",
+      "sourceType": "digital_collection_item",
+      "title": "ZAIKS: spis członków na 1 czerwca 1938",
+      "creator": "Związek Autorów, Kompozytorów i Wydawców (ZAiKS)",
+      "repository": "Biblioteka Narodowa / Polona",
+      "date": "1938-06-01",
+      "dateRole": "data_currency",
+      "dateQualifier": "confirmed",
+      "dateDisplay": "1 June 1938 (membership list)",
+      "accessDate": "2026-12-31",
+      "reliability": "medium",
+      "sourceStatus": "verified",
+      "slug": "src1241-zaiks-member-list-1938-polona",
+      "personIds": [
+        "P009"
+      ],
+      "organizationIds": [
+        "ORG063"
+      ],
+      "nameVariantIds": [
+        "PNV0001",
+        "PNV0011"
+      ],
+      "primaryUrl": "https://polona.pl/item-view/927e73fa-2dbf-47e4-ac74-eef3e96db52d?page=0",
+      "publication": "Warszawa: publisher unidentified, [1938] (Druk. Społeczna)"
     }
   ],
   "recordCount": null
