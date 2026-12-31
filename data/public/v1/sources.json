@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1127,
+  "count": 1128,
   "records": [
     {
       "id": "SRC0001",
@@ -43532,6 +43532,48 @@
         "REL0249",
         "REL0250"
       ]
+    },
+    {
+      "id": "SRC1246",
+      "shortCitation": "Review of Voyage de noces — Kurjer Polski, 22 January 1933",
+      "fullCitation": "J. B. T. “Podróż poślubna we troje” (Filharmonja). Kurjer Polski (Warsaw), vol. 36, no. 22, 22 January 1933, p. 6. Biblioteka Narodowa / Polona.",
+      "researchNote": "A review of the film at the Filharmonja cinema in Warsaw. The critic finds it weaker than the earlier Joe May comedy with Annabella. The review names Jurmann and Kaper as authors of the music and says that the songs are added numbers which the film could do without. The leading man is Albert Préjean, so this was the French version.",
+      "researchNoteType": "evidence_note",
+      "sourceType": "press_item",
+      "title": "Podróż poślubna we troje — review in Kurjer Polski, 1933",
+      "creator": "J. B. T.",
+      "repository": "Biblioteka Narodowa / Polona",
+      "publication": "Kurjer Polski",
+      "date": "1933-01-22",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1246-kurjer-polski-podroz-poslubna-we-troje-1933",
+      "organizationIds": [
+        "ORG063"
+      ],
+      "personIds": [
+        "P009",
+        "P015",
+        "P077"
+      ],
+      "workIds": [
+        "W-F016"
+      ],
+      "filmIds": [
+        "F016"
+      ],
+      "titleVariantIds": [
+        "TV0334"
+      ],
+      "contributionIds": [
+        "CON-F016-C-P009",
+        "CON-F016-C-P077",
+        "CON-F016-D-P015"
+      ],
+      "primaryUrl": "https://polona.pl/item-view/8eb70221-e924-4dbf-938e-7434ba92b3f3?page=5"
     }
   ],
   "recordCount": null

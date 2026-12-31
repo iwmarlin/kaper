@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 74,
+  "count": 75,
   "records": [
     {
       "id": "TV0002",
@@ -1258,6 +1258,23 @@
       "sourceIds": [
         "SRC1138",
         "SRC1148"
+      ]
+    },
+    {
+      "id": "TV0334",
+      "variantTitle": "Podróż poślubna we troje",
+      "titleAsSource": "Podróż poślubna we troje",
+      "variantType": "language_version",
+      "variantTypeAsSource": "Polish release title",
+      "language": "pl",
+      "languageStatus": "source",
+      "certainty": "confirmed",
+      "note": "Title under which Voyage de noces was shown in Warsaw in January 1933.",
+      "workIds": [
+        "W-F016"
+      ],
+      "sourceIds": [
+        "SRC1246"
       ]
     }
   ]
