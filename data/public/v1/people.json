@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 201,
+  "count": 202,
   "records": [
     {
       "id": "P001",
@@ -601,7 +601,8 @@
         "SRC1192",
         "SRC1193",
         "SRC1196",
-        "SRC1205"
+        "SRC1205",
+        "SRC1225"
       ],
       "timelineEventIds": [
         "TE0001",
@@ -7303,7 +7304,8 @@
       "sourceIds": [
         "SRC0116",
         "SRC0916",
-        "SRC1127"
+        "SRC1127",
+        "SRC1225"
       ],
       "contributionIds": [
         "CON-F002-MD-P146"
@@ -10511,6 +10513,77 @@
         {
           "scheme": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q277403"
+        }
+      ]
+    },
+    {
+      "id": "P237",
+      "displayName": "Brigitte Helm",
+      "sortName": "Helm, Brigitte",
+      "authorizedName": "Helm, Brigitte",
+      "authorizedNameSource": "GND",
+      "slug": "brigitte-helm",
+      "primaryRole": "actor",
+      "roles": [
+        "actor",
+        "singer"
+      ],
+      "birthYear": 1908,
+      "deathYear": 1996,
+      "lifeDatesCertainty": "disputed",
+      "lifeDatesNote": "The date of birth, 17 March 1908, comes from the Library of Congress, which cites a book on Brigitte Helm published in 2008. The GND gives the same date. The BnF gives 1906. All agree on 11 June 1996 as the date of death.",
+      "lifeDatesSourceIds": [
+        "SRC1226"
+      ],
+      "sourceIds": [
+        "SRC0116",
+        "SRC0127",
+        "SRC0315",
+        "SRC0404",
+        "SRC1097",
+        "SRC1098",
+        "SRC1225",
+        "SRC1226"
+      ],
+      "contributionIds": [
+        "CON-F002-A-P237",
+        "CON-F014-A-P237",
+        "CON-F016-A-P237",
+        "CON-S015-P-P237"
+      ],
+      "workIds": [
+        "W-F002",
+        "W-F014",
+        "W-F016",
+        "W-S015"
+      ],
+      "nameVariantIds": [
+        "PNV0104"
+      ],
+      "timelineEventIds": [
+        "TE0049",
+        "TE0051"
+      ],
+      "authorities": [
+        {
+          "scheme": "lcnaf",
+          "url": "https://id.loc.gov/authorities/names/n85183854"
+        },
+        {
+          "scheme": "gnd",
+          "url": "https://d-nb.info/gnd/116690585"
+        },
+        {
+          "scheme": "bnf",
+          "url": "https://data.bnf.fr/ark:/12148/cb13935717m"
+        },
+        {
+          "scheme": "viaf",
+          "url": "https://viaf.org/viaf/46950018"
+        },
+        {
+          "scheme": "isni",
+          "url": "https://isni.org/isni/0000000114719815"
         }
       ]
     }

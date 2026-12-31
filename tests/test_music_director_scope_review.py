@@ -27,7 +27,9 @@ class MusicDirectorScopeReviewTests(unittest.TestCase):
                 self.assertEqual(credit["creditAsPrinted"], "Musikalische Leitung")
                 self.assertEqual(credit["scopeNote"],
                                  "Listed by filmportal.de under “Musikalische Leitung” (musical direction).")
-                self.assertEqual(len(credit["sourceIds"]), 1)
+                # Der Kinematograph (SRC1225) also names Günther for Alraune.
+                extra = ["SRC1225"] if ident == "CON-F002-MD-P146" else []
+                self.assertEqual(credit["sourceIds"][1:], extra)
 
     def test_two_separate_filmportal_headings_are_not_collapsed_into_one(self):
         credits = records("contributions")
