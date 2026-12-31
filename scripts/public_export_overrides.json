@@ -5307,22 +5307,6 @@
         },
         "removeFields": []
       },
-      "SRC0537": {
-        "reason": "Preserve source-specific qualification: platform contributors are not image creators; distinguish unresolved metadata dates, publication dates and attributed authorship.",
-        "fields": {
-          "fullCitation": "Wikimedia Commons. “File: Ernst Lubitsch smoking a cigar.tiff.” Portrait photograph of Ernst Lubitsch smoking a cigar. Photographer unidentified. Arquivo Nacional (Brazil), Fundo Correio da Manhã.",
-          "sourceType": "wikimedia_commons_file",
-          "dateRole": "creation",
-          "dateQualifier": "unknown",
-          "researchNote": "Wikimedia Commons gives 1949 as the date, which cannot be that of the photograph, since Lubitsch died in 1947.",
-          "researchNoteType": "date_assessment"
-        },
-        "removeFields": [
-          "date",
-          "dateEnd",
-          "dateDisplay"
-        ]
-      },
       "SRC0571": {
         "reason": "Complete the item-level provenance from the Wikimedia file page by recording the unidentified photographer and the cited Schweizer Familie reproduction; retain rights analysis exclusively with the linked medium.",
         "fields": {
@@ -7847,12 +7831,6 @@
           "rightsStatus": "restricted",
           "galleryStatus": "detail_only",
           "rightsNote": "The Walter Jurmann cover gallery shows this cover but gives no licence for reuse. The graphic work was still protected in its source country on 1 January 1996 and therefore received restored United States copyright under the URAA. Reuse is not cleared. The copy shown here is reduced to 640 × 800 px."
-        }
-      },
-      "M220": {
-        "reason": "Replace project-supplied-metadata language with the rights statement actually documented on the Wikimedia Commons record.",
-        "fields": {
-          "rightsNote": "Reuse rights are not cleared. The Wikimedia Commons file comes from the Arquivo Nacional (Brazil), Fundo Correio da Manhã (accession BR_RJANRIO_PH_0_FOT_30541_002), and carries the Arquivo Nacional licence template with the PD-Brazil-URAA ground. That template records a faithful reproduction of public-domain material, not a release by the archive, and its ground holds only for a work first published in Brazil. This photograph is a Hollywood studio portrait: the same image, signed by Lubitsch, is reproduced by the Mary Pickford Foundation, so the newspaper’s print was a distributed publicity still rather than a Brazilian first publication. Its United States status turns on when it was published and whether it carried a notice, neither of which is known. The Commons date of 1949 is two years after Lubitsch’s death and was already disputed on Commons. The status is therefore left undetermined. The copy shown here, reduced to 625 × 800 px, serves only to identify the subject."
         }
       },
       "M246": {
@@ -17961,7 +17939,6 @@
             "SRC0501",
             "SRC0523",
             "SRC0533",
-            "SRC0537",
             "SRC0558",
             "SRC0559",
             "SRC0560",

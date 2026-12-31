@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1111,
+  "count": 1113,
   "records": [
     {
       "id": "SRC0001",
@@ -19801,31 +19801,6 @@
       ]
     },
     {
-      "id": "SRC0537",
-      "shortCitation": "Wikimedia Commons, “Ernst Lubitsch smoking a cigar” — Arquivo Nacional portrait",
-      "fullCitation": "Wikimedia Commons. “File: Ernst Lubitsch smoking a cigar.tiff.” Portrait photograph of Ernst Lubitsch smoking a cigar. Photographer unidentified. Arquivo Nacional (Brazil), Fundo Correio da Manhã.",
-      "sourceType": "wikimedia_commons_file",
-      "title": "Ernst Lubitsch — portrait",
-      "creator": "Photographer unidentified",
-      "repository": "Arquivo Nacional (Brazil), Fundo Correio da Manhã; Wikimedia Commons",
-      "publication": "Wikimedia Commons",
-      "dateRole": "creation",
-      "dateQualifier": "unknown",
-      "accessDate": "2026-07-13",
-      "reliability": "high",
-      "sourceStatus": "verified_with_attribution_note",
-      "slug": "src0537-ernst-lubitsch-smoking-cigar-wikimedia-commons",
-      "mediaIds": [
-        "M220"
-      ],
-      "primaryUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Lubitsch_smoking_a_cigar.tiff",
-      "organizationIds": [
-        "ORG090"
-      ],
-      "researchNote": "Wikimedia Commons gives 1949 as the date, which cannot be that of the photograph, since Lubitsch died in 1947.",
-      "researchNoteType": "date_assessment"
-    },
-    {
       "id": "SRC0538",
       "shortCitation": "Walter Jurmann official cover gallery — Ein Lied für Dich (1933)",
       "fullCitation": "“Ein Lied für Dich.” Sheet-music cover for the 1933 film, with Jan Kiepura; texts by Ernst Marischka and Fritz Rotter, music by Walter Jurmann and B. Kaper. Wiener Bohème Verlag, Berlin–Vienna; cover design signed “Herzig”. Digital reproduction: Verein der Freunde und Förderer des Werks von Walter Jurmann, official cover gallery.",
@@ -32983,7 +32958,7 @@
       "accessDate": "2026-10-03",
       "reliability": "high",
       "sourceStatus": "verified",
-      "researchNote": "The Library of Congress gives 14 February 1908 – 2 January 1994, the dates used here. The BnF gives 14 February 1910 and the same date of death, and cites one publication that gives 1908 and Le Monde, which gives 1900.",
+      "researchNote": "The Library of Congress gives 14 February 1908 – 2 January 1994. The BnF gives 14 February 1910 and the same date of death, and cites one publication that gives 1908 and Le Monde, which gives 1900.",
       "researchNoteType": "date_assessment",
       "slug": "src0937-authority-records-lys-gauty-life-dates",
       "personIds": [
@@ -42917,6 +42892,85 @@
         "P219"
       ],
       "publication": "Swedish Wikipedia"
+    },
+    {
+      "id": "SRC1219",
+      "shortCitation": "Journal officiel, 30 September 1987 — Didier Bonthoux (Didier Mauprey)",
+      "fullCitation": "Secrétariat d’État aux anciens combattants. Order of 26 August 1987 on the mention “Mort en déportation.” Journal officiel de la République française, 30 September 1987, pp. 11428–11431, entry “Bonthoux (Didier, Alcan).”",
+      "sourceType": "periodical_article",
+      "title": "Journal officiel, 30 September 1987 — persons who died in deportation",
+      "creator": "Secrétariat d’État aux anciens combattants",
+      "repository": "Les Morts dans les Camps",
+      "publication": "Journal officiel de la République française",
+      "date": "1987-09-30",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "slug": "src1219-journal-officiel-1987-didier-bonthoux",
+      "primaryUrl": "https://www.lesmortsdanslescamps.com/content/1987/JO1987p11428-11431ALL.html",
+      "personIds": [
+        "P108"
+      ],
+      "researchNote": "The entry says that Didier Alcan Bonthoux was born in Paris on 30 May 1910 and died at Wilhelmshaven in Germany on 23 December 1944. The BnF gives the same date of death for Didier Mauprey.",
+      "researchNoteType": "authority_note",
+      "accessDate": "2026-12-31",
+      "sourceStatus": "verified",
+      "reliability": "high",
+      "nameVariantIds": [
+        "PNV0103"
+      ]
+    },
+    {
+      "id": "SRC1220",
+      "shortCitation": "French Wikipedia, “André Mauprey”",
+      "fullCitation": "French Wikipedia, “André Mauprey,” note 7.",
+      "sourceType": "wikimedia_article_page",
+      "title": "André Mauprey",
+      "creator": "Wikipedia contributors",
+      "repository": "French Wikipedia",
+      "publication": "French Wikipedia",
+      "dateRole": "described_item",
+      "dateQualifier": "unknown",
+      "slug": "src1220-french-wikipedia-andre-mauprey",
+      "primaryUrl": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Mauprey",
+      "personIds": [
+        "P108"
+      ],
+      "organizationIds": [
+        "ORG090"
+      ],
+      "nameVariantIds": [
+        "PNV0103"
+      ],
+      "researchNote": "The note says that Didier Mauprey, the son of André Mauprey, was Didier Alcan Bloch or Bonthoux. It gives the same dates and places as the Journal officiel.",
+      "researchNoteType": "identity_assessment",
+      "accessDate": "2026-12-31",
+      "sourceStatus": "verified",
+      "reliability": "medium"
+    },
+    {
+      "id": "SRC1221",
+      "shortCitation": "French Wikipedia, “Lys Gauty”",
+      "fullCitation": "French Wikipedia, “Lys Gauty,” citing the birth register of Levallois-Perret for 1900, no. 150, Archives départementales des Hauts-de-Seine.",
+      "sourceType": "wikimedia_article_page",
+      "title": "Lys Gauty",
+      "creator": "Wikipedia contributors",
+      "repository": "French Wikipedia",
+      "publication": "French Wikipedia",
+      "dateRole": "described_item",
+      "dateQualifier": "unknown",
+      "slug": "src1221-french-wikipedia-lys-gauty",
+      "primaryUrl": "https://fr.wikipedia.org/wiki/Lys_Gauty",
+      "personIds": [
+        "P203"
+      ],
+      "organizationIds": [
+        "ORG090"
+      ],
+      "researchNote": "The article cites the record of birth of Alice Gauthier, born in Levallois-Perret on 14 February 1900, who sang as Lys Gauty.",
+      "researchNoteType": "date_assessment",
+      "accessDate": "2026-12-31",
+      "sourceStatus": "verified",
+      "reliability": "medium"
     }
   ],
   "recordCount": null

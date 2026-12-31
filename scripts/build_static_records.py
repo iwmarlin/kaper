@@ -102,6 +102,12 @@ LEGACY_WITHDRAWN_REDIRECTS |= {
         ("person", "P125"), ("person", "P161"), ("person", "P162"), ("source", "SRC0858"),
     )
 }
+# The second picture of Ernst Lubitsch (M220) had unclear rights and belonged to no
+# record. It was withdrawn in December 2026. Its addresses lead to the free one.
+LEGACY_WITHDRAWN_REDIRECTS |= {
+    ("media", "M220"): ("media", "M470"),
+    ("source", "SRC0537"): ("source", "SRC1004"),
+}
 # Each old (kind, id) maps to the (kind, id) whose page replaces it.
 LEGACY_REDIRECTS = (
     {("source", old): ("source", new) for old, new in LEGACY_SOURCE_REDIRECTS.items()}
@@ -1081,8 +1087,8 @@ def static_page(
         page_title = f"{title} ({label.lower()})"
     browser_title = f"{page_title} | {PAGE_TITLE_SUFFIX}"
     record_id = record["id"]
-    style_version = "a1032dd618"
-    record_script_version = "a1032dd618"
+    style_version = "70eb4c25c9"
+    record_script_version = "70eb4c25c9"
     route = f"records/{record_type}/{quote(record_id, safe='')}/"
     canonical = f"{ORIGIN}{route}"
     og_image = og_image_for(record_type, record, tables, image_mapping)
@@ -1120,8 +1126,8 @@ def static_page(
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/kaper-sans.woff2?v=a1032dd618" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/kaper-display.woff2?v=a1032dd618" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/kaper-sans.woff2?v=70eb4c25c9" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/kaper-display.woff2?v=70eb4c25c9" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site/styles.css?v={style_version}">
   <title>{esc(browser_title)}</title>
   {ld_json}

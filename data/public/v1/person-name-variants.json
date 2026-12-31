@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 94,
+  "count": 95,
   "records": [
     {
       "id": "PNV0001",
@@ -2186,6 +2186,23 @@
       ],
       "sourceIds": [
         "SRC1218"
+      ]
+    },
+    {
+      "id": "PNV0103",
+      "variantName": "Didier Bonthoux",
+      "variantType": "other",
+      "identityScope": "single_person",
+      "evidenceContext": "other",
+      "attestedWording": "Bonthoux (Didier, Alcan)",
+      "certainty": "confirmed",
+      "publicNote": "Civil name of Didier Mauprey in the Journal officiel.",
+      "personIds": [
+        "P108"
+      ],
+      "sourceIds": [
+        "SRC1219",
+        "SRC1220"
       ]
     }
   ]

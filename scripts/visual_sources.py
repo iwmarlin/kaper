@@ -299,10 +299,6 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
     },
     "SRC0752": {"creator": "Photographer unidentified"},
     "SRC0840": {"creator": "Attributed to Émile Reutlinger"},
-    "SRC0537": {
-        "dateRole": "creation",
-        "dateQualifier": "unknown",
-    },
     "SRC0439": {
         "creator": "Creator unidentified",
         # Wien Museum's date is explicitly qualified as Gebrauch (use).
@@ -462,7 +458,6 @@ VISUAL_SOURCE_FIELD_REMOVALS = {
     "SRC0417": ('publication',),
     "SRC0439": ('publication',),
     "SRC0579": ('creator',),
-    "SRC0537": ("date", "dateEnd", "dateDisplay"),
     "SRC0523": ("accessUrl",),
 }
 
@@ -473,7 +468,6 @@ VISUAL_SOURCE_FIELD_REMOVALS = {
 VISUAL_CREATOR_FIELDS = {
     "SRC0350": "Burton Frasher Sr.",
     "SRC0363": "Photographer unidentified",
-    "SRC0537": "Photographer unidentified",
     "SRC0554": "Stanisław Brzozowski",
     "SRC0556": "Photographer unidentified",
     "SRC0562": "Jules Greenbaum",

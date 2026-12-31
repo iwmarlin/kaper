@@ -131,16 +131,6 @@ class VisualPublicationDatesTests(unittest.TestCase):
         self.assertIn("Photographer not credited", source["fullCitation"])
         self.assertEqual(normalized_source(dict(source, creator="Frederick Brothers Agency", dateRole="creation")), source)
 
-    def test_lubitsch_metadata_year_is_not_an_established_photography_date(self):
-        records = json.loads((ROOT / "data/public/v1/sources.json").read_text())["records"]
-        source = next(record for record in records if record["id"] == "SRC0537")
-        self.assertNotIn("date", source)
-        self.assertEqual(source["dateQualifier"], "unknown")
-        self.assertIn("1949", source["researchNote"])
-        self.assertIn("1947", source["researchNote"])
-        self.assertNotIn("1949", source["fullCitation"])
-        self.assertEqual(normalized_source(dict(source, date="1949", dateQualifier="confirmed")), source)
-
     def test_tchaikovsky_attribution_remains_qualified_in_creator_field(self):
         records = json.loads((ROOT / "data/public/v1/sources.json").read_text())["records"]
         source = next(record for record in records if record["id"] == "SRC0840")
