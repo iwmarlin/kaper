@@ -3952,8 +3952,8 @@
       "relationType": "language_version_of",
       "targetWorkTitle": "Natacha",
       "direction": "source_to_target",
-      "publicNote": "Polish song from the same film, translated from French according to the Biblioteka Narodowa. The catalogue does not name the original. The title points to “Natacha”. “Towariszcz Sonia” has the same melody.",
-      "certainty": "probable",
+      "publicNote": "Polish version of “Natacha”, with the same melody. The Biblioteka Narodowa lists it as translated from French and does not name the original.",
+      "certainty": "confirmed",
       "sourceWorkIds": [
         "W-S250"
       ],
@@ -4111,8 +4111,8 @@
       "relationType": "language_version_of",
       "targetWorkTitle": "Natacha",
       "direction": "source_to_target",
-      "publicNote": "The recordings of “Towariszcz Sonia” by Adam Aston and “Nataszka” by Andrzej Bogucki have the same melody. The title “Nataszka” points to “Natacha”.",
-      "certainty": "probable",
+      "publicNote": "“Towariszcz Sonia” has the same melody as “Natacha” and as its other Polish version, “Nataszka”.",
+      "certainty": "confirmed",
       "sourceWorkIds": [
         "W-S253"
       ],
@@ -4120,6 +4120,7 @@
         "W-S104"
       ],
       "sourceIds": [
+        "SRC1141",
         "SRC1153",
         "SRC1156"
       ]
