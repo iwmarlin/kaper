@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1118,
+  "count": 1115,
   "records": [
     {
       "id": "SRC0001",
@@ -6276,42 +6276,6 @@
         "CON-F045-PC-ORG026"
       ],
       "primaryUrl": "https://www.imdb.com/title/tt0029785/soundtrack"
-    },
-    {
-      "id": "SRC0174",
-      "shortCitation": "Wikipedia, “Maytime (1937 film)”",
-      "fullCitation": "Wikipedia contributors. “Maytime (1937 film).” Wikipedia, The Free Encyclopedia.",
-      "sourceType": "wikimedia_article_page",
-      "title": "Maytime (1937 film)",
-      "creator": "Wikipedia contributors",
-      "repository": "English Wikipedia",
-      "publication": "English Wikipedia",
-      "date": "1937",
-      "dateRole": "described_item",
-      "dateQualifier": "confirmed",
-      "accessDate": "2026-07-13",
-      "reliability": "medium",
-      "sourceStatus": "verified_with_attribution_note",
-      "slug": "src0174-wikipedia-maytime-1937",
-      "personIds": [
-        "P009"
-      ],
-      "organizationIds": [
-        "ORG001",
-        "ORG090"
-      ],
-      "workIds": [
-        "W-F047"
-      ],
-      "filmIds": [
-        "F047"
-      ],
-      "contributionIds": [
-        "CON-F047-D-P070",
-        "CON-F047-D-P082",
-        "CON-F047-PC-ORG001"
-      ],
-      "primaryUrl": "https://en.wikipedia.org/wiki/Maytime_(1937_film)"
     },
     {
       "id": "SRC0176",
@@ -15466,30 +15430,6 @@
       ]
     },
     {
-      "id": "SRC0405",
-      "shortCitation": "Wikipedia, “Son altesse l’amour”",
-      "fullCitation": "Wikipedia contributors. “Son Altesse l’amour.” French Wikipedia.",
-      "sourceType": "wikimedia_article_page",
-      "title": "Son altesse l’amour — French Wikipedia article",
-      "creator": "Wikipedia contributors",
-      "repository": "French Wikipedia",
-      "publication": "French Wikipedia",
-      "date": "1931",
-      "dateRole": "described_item",
-      "dateQualifier": "confirmed",
-      "accessDate": "2026-06-23",
-      "reliability": "medium",
-      "sourceStatus": "verified",
-      "slug": "src0405-wikipedia-son-altesse-lamour-french-poster-identification",
-      "organizationIds": [
-        "ORG090"
-      ],
-      "workIds": [
-        "W-F005"
-      ],
-      "primaryUrl": "https://fr.wikipedia.org/wiki/Son_Altesse_l%27amour"
-    },
-    {
       "id": "SRC0406",
       "shortCitation": "Le Chant du destin — Le Film complet du samedi, no. 1619",
       "fullCitation": "Le Chant du destin. Le Film complet du samedi, 14e année, no. 1619, 30 March 1935. 16 pp.; cover featuring Lucien Muratore. Physical copy and matching cover documented in eBay listing no. 302126350044.",
@@ -15676,12 +15616,6 @@
       "filmIds": [
         "F028"
       ],
-      "contributionIds": [
-        "CON-F028-C-P009",
-        "CON-F028-D-P048",
-        "CON-F028-D-P063",
-        "CON-F028-PC-ORG018"
-      ],
       "primaryUrl": "https://fr.wikipedia.org/wiki/Une_femme_au_volant"
     },
     {
@@ -15708,9 +15642,6 @@
       ],
       "mediaIds": [
         "M179"
-      ],
-      "nameVariantIds": [
-        "PNV0009"
       ],
       "primaryUrl": "https://fr.wikipedia.org/wiki/Le_Greluchon_d%C3%A9licat"
     },
@@ -15791,30 +15722,6 @@
         "M077"
       ],
       "primaryUrl": "https://en.wikipedia.org/wiki/File:Three_on_a_Honeymoon.jpg"
-    },
-    {
-      "id": "SRC0415",
-      "shortCitation": "Wikipedia, “L’Homme qui ne sait pas dire non”",
-      "fullCitation": "Wikipedia contributors. “L’Homme qui ne sait pas dire non.” French Wikipedia.",
-      "sourceType": "wikimedia_article_page",
-      "title": "L’Homme qui ne sait pas dire non — French Wikipedia article",
-      "creator": "Wikipedia contributors",
-      "repository": "French Wikipedia",
-      "publication": "French Wikipedia",
-      "date": "1933",
-      "dateRole": "described_item",
-      "dateQualifier": "confirmed",
-      "accessDate": "2026-06-23",
-      "reliability": "medium",
-      "sourceStatus": "verified",
-      "slug": "src0415-wikipedia-lhomme-qui-ne-sait-pas-dire-non-french-poster-identification",
-      "organizationIds": [
-        "ORG090"
-      ],
-      "workIds": [
-        "W-F019"
-      ],
-      "primaryUrl": "https://fr.wikipedia.org/wiki/L%27Homme_qui_ne_sait_pas_dire_non"
     },
     {
       "id": "SRC0416",
@@ -19688,13 +19595,6 @@
       "filmIds": [
         "F024"
       ],
-      "contributionIds": [
-        "CON-F024-C-P009",
-        "CON-F024-C-P077"
-      ],
-      "nameVariantIds": [
-        "PNV0024"
-      ],
       "primaryUrl": "https://de.wikipedia.org/wiki/Kind,_ich_freu%E2%80%99_mich_auf_Dein_Kommen",
       "organizationIds": [
         "ORG090"
@@ -19994,6 +19894,10 @@
       "researchNoteType": "verification_note",
       "organizationIds": [
         "ORG099"
+      ],
+      "contributionIds": [
+        "CON-F024-C-P009",
+        "CON-F024-C-P077"
       ]
     },
     {
@@ -21414,58 +21318,6 @@
           "scheme": "ark",
           "value": "ark:/12148/cb11914372q"
         }
-      ]
-    },
-    {
-      "id": "SRC0591",
-      "shortCitation": "French Wikipedia: André de Badet",
-      "fullCitation": "Wikipedia contributors. “André de Badet.” Wikipédia, l’encyclopédie libre. Gives the nom de plume and the civil-status name Jean Charles André Giot de Badet, citing the état civil.",
-      "sourceType": "wikimedia_article_page",
-      "title": "André de Badet — French Wikipedia article",
-      "creator": "Wikipedia contributors",
-      "repository": "French Wikipedia",
-      "publication": "French Wikipedia",
-      "dateRole": "publication",
-      "dateQualifier": "unknown",
-      "accessDate": "2026-07-31",
-      "reliability": "medium",
-      "sourceStatus": "verified_with_attribution_note",
-      "slug": "src0591-frwiki-andre-de-badet",
-      "personIds": [
-        "P006"
-      ],
-      "primaryUrl": "https://fr.wikipedia.org/wiki/Andr%C3%A9_de_Badet",
-      "nameVariantIds": [
-        "PNV0043"
-      ],
-      "organizationIds": [
-        "ORG090"
-      ]
-    },
-    {
-      "id": "SRC0592",
-      "shortCitation": "French Wikipedia: Henri Varna",
-      "fullCitation": "Wikipedia contributors. “Henri Varna.” Wikipédia, l’encyclopédie libre. Gives the stage name and the civil-status name Henri Eugène Vantard.",
-      "sourceType": "wikimedia_article_page",
-      "title": "Henri Varna — French Wikipedia article",
-      "creator": "Wikipedia contributors",
-      "repository": "French Wikipedia",
-      "publication": "French Wikipedia",
-      "dateRole": "publication",
-      "dateQualifier": "unknown",
-      "accessDate": "2026-07-31",
-      "reliability": "medium",
-      "sourceStatus": "verified_with_attribution_note",
-      "slug": "src0592-frwiki-henri-varna",
-      "personIds": [
-        "P031"
-      ],
-      "primaryUrl": "https://fr.wikipedia.org/wiki/Henri_Varna",
-      "nameVariantIds": [
-        "PNV0044"
-      ],
-      "organizationIds": [
-        "ORG090"
       ]
     },
     {
@@ -25682,9 +25534,6 @@
         "ORG134"
       ],
       "primaryUrl": "https://de.wikipedia.org/wiki/Otto_Dobrindt",
-      "contributionIds": [
-        "CON-S024-CON-P167"
-      ],
       "nameVariantIds": [
         "PNV0064",
         "PNV0065"
@@ -31596,46 +31445,6 @@
       ]
     },
     {
-      "id": "SRC0889",
-      "shortCitation": "Wikipedia, “My Song for You (film)”",
-      "fullCitation": "Wikipedia contributors. “My Song for You (film).” Wikipedia, The Free Encyclopedia. Describes a British musical film of 1934 directed by Maurice Elvey for Gaumont British and Ciné-Alliance, produced by Michael Balcon and Arnold Pressburger, starring Jan Kiepura, Sonnie Hale and Emlyn Williams, adapted from Ernst Marischka and Irma von Cube’s Ein Lied für Dich, with a score by Mischa Spoliansky and the title song by Spoliansky and Frank Eyton.",
-      "sourceType": "wikimedia_article_page",
-      "title": "My Song for You (film)",
-      "creator": "Wikipedia contributors",
-      "repository": "English Wikipedia",
-      "publication": "English Wikipedia",
-      "date": "1934",
-      "dateRole": "described_item",
-      "dateQualifier": "confirmed",
-      "accessDate": "2026-09-23",
-      "reliability": "medium",
-      "sourceStatus": "verified_with_attribution_note",
-      "primaryUrl": "https://en.wikipedia.org/wiki/My_Song_for_You_(film)",
-      "workIds": [
-        "W-F057"
-      ],
-      "filmIds": [
-        "F057"
-      ],
-      "personIds": [
-        "P204",
-        "P231"
-      ],
-      "organizationIds": [
-        "ORG090",
-        "ORG167"
-      ],
-      "contributionIds": [
-        "CON-F057-C-P231",
-        "CON-F057-D-P204",
-        "CON-F057-PC-ORG167"
-      ],
-      "slug": "src0889-my-song-for-you-film",
-      "workRelationIds": [
-        "REL0214"
-      ]
-    },
-    {
       "id": "SRC0890",
       "shortCitation": "Finding Aid, Walter Jurmann Collection — scope note on “The Magic of Springtime”",
       "fullCitation": "Finding Aid for the Walter Jurmann Collection, 1910–1988, Collection APAM-1. UCLA Library, Performing Arts Special Collections, Los Angeles; processed by Juliane Brand, 1989. Scope and Content note: the Papers of Gus Kahn in the Archive of Popular American Music include “an ozalid copy of a presumably unpublished Jurmann/Kaper/Kahn song, ‘The Magic of Springtime’, originally written for but never used in the 1936 MGM film ‘Maytime’”.",
@@ -33843,7 +33652,10 @@
       "researchNote": "The record gives Dobbri, Robert Renard and Frank Sandlers as references and cites the BnF catalogue of 19 March 2008, which then also listed Saxon, Eddie (1886-1963), Harden, Eric, Elsberg, Friedrich, Grundhuber, Xaver and other names. The present BnF record (ark:/12148/cb140036212, June 2025) no longer lists Eddie Saxon.",
       "researchNoteType": "identity_assessment",
       "authoritySubject": "person",
-      "identityRelation": "same"
+      "identityRelation": "same",
+      "contributionIds": [
+        "CON-S024-CON-P167"
+      ]
     },
     {
       "id": "SRC0962",
@@ -43149,6 +42961,111 @@
       "primaryUrl": "https://id.loc.gov/authorities/names/n85183854",
       "authoritySubject": "person",
       "identityRelation": "same"
+    },
+    {
+      "id": "SRC1227",
+      "shortCitation": "Heldt, Music and Levels of Narration in Film (2013), pp. 39 and 269",
+      "fullCitation": "Guido Heldt, Music and Levels of Narration in Film: Steps Across the Border (Bristol and Chicago: Intellect, 2013), pp. 39 and 269. Open access; digitized by the Internet Archive.",
+      "sourceType": "book",
+      "title": "Music and Levels of Narration in Film: Steps Across the Border",
+      "creator": "Guido Heldt",
+      "repository": "Internet Archive",
+      "publication": "Intellect",
+      "date": "2013",
+      "sourceStatus": "verified",
+      "reliability": "high",
+      "accessDate": "2026-12-31",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "workIds": [
+        "W-F057"
+      ],
+      "filmIds": [
+        "F057"
+      ],
+      "slug": "src1227-heldt-music-and-levels-of-narration-in-film-2013",
+      "primaryUrl": "https://archive.org/details/oapen-20.500.12657-31721/page/39/",
+      "researchNote": "The filmography names Ciné-Alliance and Gaumont British as the producers of My Song for You (1934), Maurice Elvey as director and Mischa Spoliansky as composer. Page 39 says that Jan Kiepura plays a famous tenor, Riccardo Gatti.",
+      "researchNoteType": "evidence_note",
+      "personIds": [
+        "P204",
+        "P231"
+      ],
+      "organizationIds": [
+        "ORG067",
+        "ORG167"
+      ],
+      "contributionIds": [
+        "CON-F057-C-P231",
+        "CON-F057-D-P204",
+        "CON-F057-PC-ORG167"
+      ]
+    },
+    {
+      "id": "SRC1228",
+      "shortCitation": "Porter, “All Singing! All Talking! All British!” (2023), pp. 103–104",
+      "fullCitation": "Laraine Porter, “All Singing! All Talking! All British! Musical Moments in Early British Talkies 1929 to 1932,” in When Music Takes Over in Film, edited by Anna K. Windisch, Claus Tieber and Phil Powrie (Cham: Palgrave Macmillan, 2023), pp. 103–104, DOI 10.1007/978-3-030-89155-8_6. Open access; digitized by the Internet Archive.",
+      "sourceType": "secondary_literature",
+      "title": "All Singing! All Talking! All British! Musical Moments in Early British Talkies 1929 to 1932",
+      "creator": "Laraine Porter",
+      "repository": "Internet Archive",
+      "publication": "When Music Takes Over in Film",
+      "date": "2023",
+      "sourceStatus": "verified",
+      "reliability": "high",
+      "accessDate": "2026-12-31",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "workIds": [
+        "W-F057"
+      ],
+      "filmIds": [
+        "F057"
+      ],
+      "slug": "src1228-porter-all-singing-all-talking-all-british-2023",
+      "primaryUrl": "https://archive.org/details/oapen-20.500.12657-63709/page/104/",
+      "researchNote": "Porter lists My Song for You (1934) among three films with Jan Kiepura that were made in several languages. She does not name the German version.",
+      "researchNoteType": "evidence_note",
+      "organizationIds": [
+        "ORG067"
+      ],
+      "workRelationIds": [
+        "REL0214"
+      ]
+    },
+    {
+      "id": "SRC1229",
+      "shortCitation": "Boston Evening American, 17 September 1935, p. 10 — My Song for You",
+      "fullCitation": "[Notice of My Song for You at the Fine Arts]. Boston Evening American, 17 September 1935, p. 10. Digitized by the Internet Archive.",
+      "sourceType": "press_item",
+      "title": "Boston Evening American, 1935 — My Song for You at the Fine Arts",
+      "repository": "Internet Archive",
+      "publication": "Boston Evening American",
+      "date": "1935-09-17",
+      "sourceStatus": "verified",
+      "reliability": "high",
+      "accessDate": "2026-12-31",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "workIds": [
+        "W-F057"
+      ],
+      "filmIds": [
+        "F057"
+      ],
+      "slug": "src1229-boston-evening-american-1935-09-17-my-song-for-you",
+      "primaryUrl": "https://archive.org/details/bostonamerican19350917/page/n9/",
+      "researchNote": "The notice says that Mischa Spoliansky wrote “With All My Heart” and “My Song for You” for the film. It adds that Jan Kiepura sings Schubert’s “Ave Maria” and two pieces by Verdi. It does not mention Kaper or Jurmann.",
+      "researchNoteType": "evidence_note",
+      "personIds": [
+        "P231"
+      ],
+      "organizationIds": [
+        "ORG067"
+      ],
+      "contributionIds": [
+        "CON-F057-C-P231"
+      ]
     }
   ],
   "recordCount": null

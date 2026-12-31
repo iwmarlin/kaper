@@ -739,11 +739,6 @@ REVIEWED_SOURCE_DATES: dict[str, dict[str, str]] = {
         "dateRole": "publication",
         "dateQualifier": "confirmed"
     },
-    "SRC0174": {
-        "date": "1937",
-        "dateRole": "described_item",
-        "dateQualifier": "confirmed",
-    },
     "SRC0212": {
         "date": "1932",
         "dateRole": "catalogue_volume",

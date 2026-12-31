@@ -2873,18 +2873,6 @@
           "researchNoteType": "evidence_note"
         }
       },
-      "SRC0174": {
-        "reason": "Classify the Maytime page as a Wikimedia article rather than a filmographic database and repair its incomplete URL.",
-        "fields": {
-          "shortCitation": "Wikipedia, “Maytime (1937 film)”",
-          "fullCitation": "Wikipedia contributors. “Maytime (1937 film).” Wikipedia, The Free Encyclopedia.",
-          "sourceType": "wikimedia_article_page",
-          "primaryUrl": "https://en.wikipedia.org/wiki/Maytime_(1937_film)"
-        },
-        "removeFields": [
-          "accessUrl"
-        ]
-      },
       "SRC0402": {
         "reason": "Separate the AFI bibliographic citation from the production-company evidence recorded for Last of the Pagans.",
         "fields": {
@@ -17934,7 +17922,6 @@
         "reason": "Synchronize Wikimedia Foundation with every normalized source accessed through Wikimedia Commons or a Wikipedia file/article page; holding institutions remain separately attributed in Source and Media metadata.",
         "fields": {
           "sourceIds": [
-            "SRC0174",
             "SRC0362",
             "SRC0501",
             "SRC0523",
@@ -17948,8 +17935,6 @@
             "SRC0565",
             "SRC0571",
             "SRC0585",
-            "SRC0591",
-            "SRC0592",
             "SRC0593",
             "SRC0594",
             "SRC0595",

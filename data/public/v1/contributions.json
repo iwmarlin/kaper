@@ -1211,7 +1211,6 @@
       "evidenceContext": [
         "secondary_literature"
       ],
-      "evidenceLocator": "en.wikipedia “Three on a Honeymoon (1932 film)” citing Bock & Bergfelder, The Concise Cinegraph, p.192; filmportal.de",
       "sortOrder": 1,
       "certainty": "confirmed",
       "workIds": [
@@ -2319,7 +2318,6 @@
       "evidenceContext": [
         "secondary_literature"
       ],
-      "evidenceLocator": "German Wikipedia; filmportal.de",
       "scopeNote": "Wrote the film’s two songs, “Der Matrose hat das größte Herz der Welt” and “Kind, ich freu’ mich auf Dein Kommen”.",
       "sortOrder": 40,
       "certainty": "confirmed",
@@ -2331,7 +2329,7 @@
       ],
       "sourceIds": [
         "SRC0134",
-        "SRC0533"
+        "SRC0541"
       ],
       "nameVariantIds": [
         "PNV0024"
@@ -2344,7 +2342,6 @@
       "evidenceContext": [
         "secondary_literature"
       ],
-      "evidenceLocator": "German Wikipedia; filmportal.de",
       "scopeNote": "Wrote the film’s two songs, “Der Matrose hat das größte Herz der Welt” and “Kind, ich freu’ mich auf Dein Kommen”.",
       "sortOrder": 41,
       "certainty": "confirmed",
@@ -2356,7 +2353,7 @@
       ],
       "sourceIds": [
         "SRC0134",
-        "SRC0533"
+        "SRC0541"
       ]
     },
     {
@@ -2751,8 +2748,7 @@
       ],
       "sourceIds": [
         "SRC0162",
-        "SRC0373",
-        "SRC0410"
+        "SRC0373"
       ]
     },
     {
@@ -2789,8 +2785,7 @@
       ],
       "sourceIds": [
         "SRC0162",
-        "SRC0373",
-        "SRC0410"
+        "SRC0373"
       ]
     },
     {
@@ -2807,8 +2802,7 @@
       ],
       "sourceIds": [
         "SRC0162",
-        "SRC0373",
-        "SRC0410"
+        "SRC0373"
       ]
     },
     {
@@ -2827,8 +2821,7 @@
       ],
       "sourceIds": [
         "SRC0162",
-        "SRC0373",
-        "SRC0410"
+        "SRC0373"
       ]
     },
     {
@@ -4461,7 +4454,6 @@
         "P070"
       ],
       "sourceIds": [
-        "SRC0174",
         "SRC0373",
         "SRC0949"
       ]
@@ -4479,7 +4471,6 @@
         "P082"
       ],
       "sourceIds": [
-        "SRC0174",
         "SRC0373",
         "SRC0949"
       ],
@@ -4500,7 +4491,6 @@
         "ORG001"
       ],
       "sourceIds": [
-        "SRC0174",
         "SRC0238",
         "SRC0240",
         "SRC0373"
@@ -20897,7 +20887,7 @@
       ],
       "sourceIds": [
         "SRC0716",
-        "SRC0720"
+        "SRC0961"
       ],
       "scopeNote": "The Parlophone label names only the Saxophon Orchester Dobbri, one of the names under which Otto Dobrindt, chief recording manager at Carl Lindström AG, had issued recordings since 1925.",
       "personIds": [
@@ -24935,8 +24925,8 @@
         "P204"
       ],
       "sourceIds": [
-        "SRC0889",
-        "SRC0962"
+        "SRC0962",
+        "SRC1227"
       ]
     },
     {
@@ -24954,8 +24944,8 @@
         "ORG167"
       ],
       "sourceIds": [
-        "SRC0889",
-        "SRC0962"
+        "SRC0962",
+        "SRC1227"
       ]
     },
     {
@@ -28195,7 +28185,8 @@
       "role": "composer",
       "nameAsPrinted": "Mischa Spoliansky",
       "evidenceContext": [
-        "film_credits"
+        "secondary_literature",
+        "newspaper_or_periodical"
       ],
       "sortOrder": 40,
       "certainty": "confirmed",
@@ -28208,8 +28199,9 @@
       ],
       "sourceIds": [
         "SRC0373",
-        "SRC0889",
-        "SRC0978"
+        "SRC0978",
+        "SRC1227",
+        "SRC1229"
       ]
     },
     {

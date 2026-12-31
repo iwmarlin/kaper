@@ -35,7 +35,9 @@ class DigitalCollectionEvidenceTests(unittest.TestCase):
             with self.subTest(source=source_id):
                 self.assertIn(work_id, sources[source_id]["workIds"])
                 self.assertIn(source_id, works[work_id]["sourceIds"])
-                self.assertFalse(sources[source_id].get("contributionIds"))
+                # The cover of 1933 prints Jurmann and Kaper as the composers of the film's songs.
+                printed = {"SRC0541": ["CON-F024-C-P009", "CON-F024-C-P077"]}
+                self.assertEqual(sources[source_id].get("contributionIds") or [], printed.get(source_id, []))
         self.assertFalse(sources["SRC0541"].get("songIds"))
 
     def test_blue_venetian_waters_cover_documents_only_named_credits(self):

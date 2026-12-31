@@ -291,17 +291,3 @@ def normalize_filmographic_source(source: dict[str, Any]) -> None:
             }
         )
         return
-
-    if source_id == "SRC0174":
-        source.update(
-            {
-                "shortCitation": "Wikipedia, “Maytime (1937 film)”",
-                "fullCitation": (
-                    "Wikipedia contributors. “Maytime (1937 film).” "
-                    "Wikipedia, The Free Encyclopedia."
-                ),
-                "sourceType": "wikimedia_article_page",
-                "primaryUrl": "https://en.wikipedia.org/wiki/Maytime_(1937_film)",
-            }
-        )
-        source.pop("accessUrl", None)

@@ -390,16 +390,10 @@ VISUAL_SOURCE_FIELDS: dict[str, dict[str, Any]] = {
         "dateQualifier": "confirmed",
         "slug": "src0366-moritz-mayer-mahr-signed-portrait-postcard-1908",
     },
-    "SRC0405": {
-        "dateRole": "described_item",
-    },
     "SRC0410": {
         "dateRole": "described_item",
     },
     "SRC0411": {
-        "dateRole": "described_item",
-    },
-    "SRC0415": {
         "dateRole": "described_item",
     },
     "SRC0523": {

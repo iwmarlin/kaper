@@ -1270,7 +1270,7 @@ class ExportValidator:
                 )
             is_normalized_filmographic_source = (
                 source.get("sourceType") == "filmographic_database"
-                or source_id in {"SRC0174", "SRC0602"}
+                or source_id == "SRC0602"
             )
             full_citation = str(source.get("fullCitation", ""))
             authority_label = " ".join(
