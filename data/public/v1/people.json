@@ -9826,7 +9826,8 @@
       "slug": "helge-langton",
       "primaryRole": "lyricist",
       "roles": [
-        "lyricist"
+        "lyricist",
+        "singer"
       ],
       "contributionIds": [
         "CON-S244-L-P219"
@@ -9835,7 +9836,27 @@
         "W-S244"
       ],
       "sourceIds": [
-        "SRC1117"
+        "SRC1117",
+        "SRC1217",
+        "SRC1218"
+      ],
+      "birthYear": 1904,
+      "deathYear": 1984,
+      "lifeDatesCertainty": "probable",
+      "lifeDatesNote": "The date of birth, 30 September 1904, comes from the Svenskt författarlexikon. The date of death, 6 February 1984, comes from Swedish Wikipedia.",
+      "lifeDatesSourceIds": [
+        "SRC1217",
+        "SRC1218"
+      ],
+      "nameVariantIds": [
+        "PNV0101",
+        "PNV0102"
+      ],
+      "authorities": [
+        {
+          "scheme": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5935183"
+        }
       ]
     },
     {
@@ -10380,13 +10401,15 @@
     },
     {
       "id": "P234",
-      "displayName": "Hanuš Píchal",
-      "sortName": "Píchal, Hanuš",
-      "authorizedName": "Píchal, Hanuš",
+      "displayName": "Zdeněk Vlk",
+      "sortName": "Vlk, Zdeněk",
+      "authorizedName": "Vlk, Zdeněk",
       "authorizedNameSource": "local heading",
-      "slug": "hanus-pichal",
-      "primaryRole": "lyricist",
+      "slug": "zdenek-vlk",
+      "primaryRole": "publisher",
       "roles": [
+        "publisher",
+        "composer",
         "lyricist"
       ],
       "contributionIds": [
@@ -10394,6 +10417,19 @@
       ],
       "workIds": [
         "W-S256"
+      ],
+      "birthYear": 1887,
+      "deathYear": 1954,
+      "lifeDatesCertainty": "confirmed",
+      "nameVariantIds": [
+        "PNV0099",
+        "PNV0100"
+      ],
+      "sourceIds": [
+        "SRC1211",
+        "SRC1212",
+        "SRC1215",
+        "SRC1216"
       ]
     },
     {
@@ -10416,20 +10452,49 @@
     },
     {
       "id": "P236",
-      "displayName": "Fred Nora",
-      "sortName": "Nora, Fred",
-      "authorizedName": "Nora, Fred",
-      "authorizedNameSource": "local heading",
-      "slug": "fred-nora",
+      "displayName": "Norbert Frýd",
+      "sortName": "Frýd, Norbert",
+      "authorizedName": "Frýd, Norbert",
+      "authorizedNameSource": "LCNAF",
+      "slug": "norbert-fryd",
       "primaryRole": "lyricist",
       "roles": [
-        "lyricist"
+        "lyricist",
+        "writer"
       ],
       "contributionIds": [
         "CON-S258-L-P236"
       ],
       "workIds": [
         "W-S258"
+      ],
+      "birthYear": 1913,
+      "deathYear": 1976,
+      "lifeDatesCertainty": "confirmed",
+      "nameVariantIds": [
+        "PNV0098"
+      ],
+      "sourceIds": [
+        "SRC1213",
+        "SRC1214"
+      ],
+      "authorities": [
+        {
+          "scheme": "lcnaf",
+          "url": "https://id.loc.gov/authorities/names/n82088648"
+        },
+        {
+          "scheme": "gnd",
+          "url": "https://d-nb.info/gnd/123562384"
+        },
+        {
+          "scheme": "viaf",
+          "url": "https://viaf.org/viaf/10757363"
+        },
+        {
+          "scheme": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q277403"
+        }
       ]
     }
   ],

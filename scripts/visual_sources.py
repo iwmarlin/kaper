@@ -60,6 +60,7 @@ WIKIPEDIA_REPOSITORY_BY_HOST = {
     "de.wikipedia.org": "German Wikipedia",
     "en.wikipedia.org": "English Wikipedia",
     "fr.wikipedia.org": "French Wikipedia",
+    "sv.wikipedia.org": "Swedish Wikipedia",
     "pl.wikipedia.org": "Polish Wikipedia",
     "ru.wikipedia.org": "Russian Wikipedia",
 }

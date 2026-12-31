@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1105,
+  "count": 1111,
   "records": [
     {
       "id": "SRC0001",
@@ -42737,7 +42737,13 @@
       "organizationIds": [
         "ORG254"
       ],
-      "researchNoteType": "authority_note"
+      "researchNoteType": "authority_note",
+      "personIds": [
+        "P234"
+      ],
+      "nameVariantIds": [
+        "PNV0100"
+      ]
     },
     {
       "id": "SRC1212",
@@ -42758,7 +42764,159 @@
       "organizationIds": [
         "ORG254"
       ],
-      "researchNoteType": "authority_note"
+      "researchNoteType": "authority_note",
+      "personIds": [
+        "P234"
+      ]
+    },
+    {
+      "id": "SRC1213",
+      "shortCitation": "Filmový přehled, “Norbert Frýd”",
+      "fullCitation": "Národní filmový archiv, Filmový přehled, person record 35331, “Norbert Frýd.”",
+      "sourceType": "filmographic_database",
+      "title": "Norbert Frýd",
+      "creator": "Národní filmový archiv",
+      "repository": "Národní filmový archiv, Prague",
+      "dateRole": "described_item",
+      "dateQualifier": "unknown",
+      "slug": "src1213-filmovy-prehled-norbert-fryd",
+      "primaryUrl": "https://www.filmovyprehled.cz/en/person/35331/norbert-fryd",
+      "nameVariantIds": [
+        "PNV0098"
+      ],
+      "researchNote": "The database of the Czech national film archive lists Fred Nora among Frýd’s other names.",
+      "researchNoteType": "identity_assessment",
+      "reliability": "high",
+      "accessDate": "2026-12-31",
+      "sourceStatus": "verified",
+      "personIds": [
+        "P236"
+      ]
+    },
+    {
+      "id": "SRC1214",
+      "shortCitation": "Biografický slovník českých zemí, “Frýd, Norbert”",
+      "fullCitation": "“Frýd, Norbert.” Biografický slovník českých zemí, vol. 18. Prague, 2015, pp. 466–467.",
+      "sourceType": "online_database",
+      "title": "Biografický slovník českých zemí — Norbert Frýd",
+      "creator": "Historický ústav AV ČR",
+      "repository": "Historický ústav AV ČR",
+      "publication": "Biografický slovník českých zemí, vol. 18",
+      "date": "2015",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "slug": "src1214-biograficky-slovnik-norbert-fryd",
+      "primaryUrl": "https://biography.hiu.cas.cz/wiki/FR%C3%9DD_Norbert_1913%E2%80%931976",
+      "researchNote": "Frýd was born Norbert Fried in České Budějovice on 21 April 1913 and died in Prague on 18 March 1976. From 1936 he was employed as a text writer by the Czechoslovak branch of Metro-Goldwyn-Mayer, and he later moved to RKO Radiofilm.",
+      "researchNoteType": "authority_note",
+      "reliability": "high",
+      "accessDate": "2026-12-31",
+      "sourceStatus": "verified",
+      "personIds": [
+        "P236"
+      ]
+    },
+    {
+      "id": "SRC1215",
+      "shortCitation": "Československý hudební slovník, vol. 2 (1965), p. 885 — Zdeněk Vlk",
+      "fullCitation": "“Vlk, Zdeněk.” Československý hudební slovník osob a institucí, vol. 2. Prague: Státní hudební vydavatelství, 1965, p. 885.",
+      "sourceType": "secondary_literature",
+      "title": "Československý hudební slovník osob a institucí — Zdeněk Vlk",
+      "publication": "Státní hudební vydavatelství, Prague",
+      "date": "1965",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1215-ceskoslovensky-hudebni-slovnik-zdenek-vlk",
+      "organizationIds": [
+        "ORG254"
+      ],
+      "researchNote": "Read in a Czech library’s authority record that cites the dictionary. Vlk was born in Loukovec on 21 February 1887 and died in Prague on 21 July 1954. He trained as a bookseller, founded his firm in Prague in 1923 and wrote several marches and dances.",
+      "researchNoteType": "authority_note",
+      "personIds": [
+        "P234"
+      ]
+    },
+    {
+      "id": "SRC1216",
+      "shortCitation": "Filmový přehled, “Jan Volkov”",
+      "fullCitation": "Národní filmový archiv, Filmový přehled, person record 80194, “Jan Volkov.”",
+      "sourceType": "filmographic_database",
+      "title": "Jan Volkov",
+      "creator": "Národní filmový archiv",
+      "repository": "Národní filmový archiv, Prague",
+      "dateRole": "described_item",
+      "dateQualifier": "unknown",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1216-filmovy-prehled-jan-volkov",
+      "primaryUrl": "https://www.filmovyprehled.cz/cs/person/80194/jan-volkov",
+      "personIds": [
+        "P234"
+      ],
+      "nameVariantIds": [
+        "PNV0099",
+        "PNV0100"
+      ],
+      "researchNote": "The entry gives Zdeněk Vlk (1887–1954) as the birth name of Jan Volkov and lists Hanuš Píchal as another pseudonym.",
+      "researchNoteType": "identity_assessment",
+      "organizationIds": [
+        "ORG254"
+      ]
+    },
+    {
+      "id": "SRC1217",
+      "shortCitation": "Svenskt författarlexikon 1961–1965, p. 253 (Helge Lundström-Langton)",
+      "fullCitation": "“Lundström-Langton, Helge.” Svenskt författarlexikon, vol. 5, 1961–1965, p. 253. Digitized by Project Runeberg.",
+      "sourceType": "book",
+      "title": "Svenskt författarlexikon 1961–1965 — Helge Lundström-Langton",
+      "repository": "Project Runeberg",
+      "publication": "Svenskt författarlexikon, vol. 5",
+      "dateRole": "described_item",
+      "dateQualifier": "unknown",
+      "slug": "src1217-svenskt-forfattarlexikon-helge-lundstrom-langton",
+      "primaryUrl": "https://runeberg.org/sfl/5/0253.html",
+      "researchNote": "The entry gives 30 September 1904 as the date of birth. Lundström-Langton was a jazz musician from 1929 and toured Finland, Russia, Germany and Denmark. In the 1960s the author lived in Handen and published the sea novel Kapten Törn (1964).",
+      "researchNoteType": "authority_note",
+      "reliability": "high",
+      "accessDate": "2026-12-31",
+      "sourceStatus": "verified",
+      "personIds": [
+        "P219"
+      ]
+    },
+    {
+      "id": "SRC1218",
+      "shortCitation": "Swedish Wikipedia, “Buddy Langton”",
+      "fullCitation": "Swedish Wikipedia, “Buddy Langton,” version of 22 May 2024.",
+      "sourceType": "wikimedia_article_page",
+      "title": "Buddy Langton",
+      "creator": "Wikipedia contributors",
+      "repository": "Swedish Wikipedia",
+      "date": "2024-05-22",
+      "dateRole": "described_item",
+      "dateQualifier": "confirmed",
+      "slug": "src1218-swedish-wikipedia-buddy-langton",
+      "primaryUrl": "https://sv.wikipedia.org/wiki/Buddy_Langton",
+      "organizationIds": [
+        "ORG090"
+      ],
+      "nameVariantIds": [
+        "PNV0101",
+        "PNV0102"
+      ],
+      "researchNote": "The article gives Helge Lundström as the birth name and says that the musician, singer and lyricist Buddy Langton was also active as Helge Langton. It names no source for the date of death, 6 February 1984 in Handen.",
+      "researchNoteType": "identity_assessment",
+      "reliability": "medium",
+      "accessDate": "2026-12-31",
+      "sourceStatus": "verified",
+      "personIds": [
+        "P219"
+      ],
+      "publication": "Swedish Wikipedia"
     }
   ],
   "recordCount": null
