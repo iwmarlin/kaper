@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 244,
+  "count": 245,
   "records": [
     {
       "id": "ORG001",
@@ -8525,6 +8525,27 @@
       ],
       "sourceIds": [
         "SRC1210"
+      ]
+    },
+    {
+      "id": "ORG257",
+      "displayName": "South Bohemian Research Library",
+      "authorizedName": "Jihočeská vědecká knihovna v Českých Budějovicích",
+      "authorizedNameSource": "local heading",
+      "types": [
+        "library",
+        "digital_library"
+      ],
+      "city": [
+        "České Budějovice"
+      ],
+      "country": "Czech Republic",
+      "slug": "south-bohemian-research-library",
+      "nameVariants": "Jihočeská vědecká knihovna",
+      "publicNote": "Its digital library has scans of the Czech prints of “Ninon” and “Signorino!”.",
+      "sourceIds": [
+        "SRC1206",
+        "SRC1207"
       ]
     }
   ]

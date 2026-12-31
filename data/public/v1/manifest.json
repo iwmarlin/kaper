@@ -52,7 +52,7 @@
   },
   "counts": {
     "People": 201,
-    "Organizations": 244,
+    "Organizations": 245,
     "Sources": 1105,
     "Media": 463,
     "Works": 325,
@@ -70,7 +70,7 @@
     {
       "file": "build-report.json",
       "bytes": 114687,
-      "sha256": "1454fbc93ae58b2622a68bdb456a2af8b8709ea2af918cd2006c948ea48d5154"
+      "sha256": "de43a386f53e15546dd88c4ee2aac8dd98c138c6433d723007ae1dd2db0bfff0"
     },
     {
       "file": "contributions.json",
@@ -89,8 +89,8 @@
     },
     {
       "file": "organizations.json",
-      "bytes": 208327,
-      "sha256": "9d985e0c1550106ee63030493227e508d273a174bfde893573b8b91b376abd0d"
+      "bytes": 208992,
+      "sha256": "72025159447e6102a2033ccff0d97b5c452c77d62141b23f468f4d5cafd4cd66"
     },
     {
       "file": "other-works.json",
@@ -119,8 +119,8 @@
     },
     {
       "file": "sources.json",
-      "bytes": 1710572,
-      "sha256": "c72cf0a9e78e8ad6aa5a0cb6831dba90e882410cc9157615489fb51e9759e649"
+      "bytes": 1710639,
+      "sha256": "ccdb47f02a50eab643aaf7498bb2dcd3e9804fa4069e1f0d532d66ad6b7f11ac"
     },
     {
       "file": "timeline-events.json",

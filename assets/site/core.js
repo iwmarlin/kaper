@@ -149,10 +149,11 @@ export function linkRecordIds(text = "") {
   });
 }
 
+// Letters are matched as Unicode, so “České Budějovice” keeps its own capitals.
 export function humanize(value = "") {
   return String(value)
     .replaceAll("_", " ")
-    .replace(/\b\w/g, (letter) => letter.toUpperCase());
+    .replace(/(^|[^\p{L}\p{N}_’'])(\p{L})/gu, (_, before, letter) => before + letter.toUpperCase());
 }
 
 export function certaintyBadge(certainty) {
