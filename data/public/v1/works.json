@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 325,
+  "count": 328,
   "records": [
     {
       "id": "W-F001",
@@ -6301,7 +6301,8 @@
         "SRC0213",
         "SRC0785",
         "SRC0939",
-        "SRC1171"
+        "SRC1171",
+        "SRC1245"
       ],
       "titleVariantIds": [
         "TV0135"
@@ -6326,7 +6327,8 @@
       ],
       "relationIds": [
         "REL0028",
-        "REL0135"
+        "REL0135",
+        "REL0250"
       ],
       "songIds": [
         "S060"
@@ -6479,7 +6481,8 @@
         "SRC0185",
         "SRC0719",
         "SRC1091",
-        "SRC1171"
+        "SRC1171",
+        "SRC1245"
       ],
       "titleVariantIds": [
         "TV0139"
@@ -6507,7 +6510,8 @@
       ],
       "relationIds": [
         "REL0032",
-        "REL0140"
+        "REL0140",
+        "REL0249"
       ],
       "songIds": [
         "S064"
@@ -6943,7 +6947,8 @@
       "publicScope": "standalone_page",
       "sourceIds": [
         "SRC0222",
-        "SRC0797"
+        "SRC0797",
+        "SRC1245"
       ],
       "contributionIds": [
         "CON-S075-C-P009",
@@ -6962,7 +6967,8 @@
         "ORG121"
       ],
       "relationIds": [
-        "REL0040"
+        "REL0040",
+        "REL0248"
       ],
       "songIds": [
         "S075"
@@ -8481,7 +8487,8 @@
       ],
       "relationIds": [
         "REL0067",
-        "REL0238"
+        "REL0238",
+        "REL0251"
       ],
       "songIds": [
         "S106"
@@ -14473,7 +14480,8 @@
       "publicScope": "standalone_page",
       "sourceIds": [
         "SRC1141",
-        "SRC1153"
+        "SRC1153",
+        "SRC1244"
       ],
       "contributionIds": [
         "CON-S253-C-P009",
@@ -14517,7 +14525,8 @@
       "certainty": "confirmed",
       "publicScope": "standalone_page",
       "sourceIds": [
-        "SRC1143"
+        "SRC1143",
+        "SRC1244"
       ],
       "contributionIds": [
         "CON-S254-C-P009",
@@ -14536,7 +14545,8 @@
         "ORG132"
       ],
       "relationIds": [
-        "REL0241"
+        "REL0241",
+        "REL0251"
       ],
       "songIds": [
         "S254"
@@ -14544,7 +14554,7 @@
       "periods": [
         "hollywood"
       ],
-      "publicNote": "A Polish song from Les nuits moscovites. The catalogue does not name the French original."
+      "publicNote": "Probably a Polish version of “On n’aime qu’une fois” from Les nuits moscovites. “Bo w życiu można tylko raz jeden kochać się” is another Polish version of the same song."
     },
     {
       "id": "W-S255",
@@ -14728,6 +14738,108 @@
       "nameVariantIds": [
         "PNV0098"
       ]
+    },
+    {
+      "id": "W-S259",
+      "title": "Jak piękny jest ten świat",
+      "slug": "jak-piekny-jest-ten-swiat",
+      "sortTitle": "Jak piękny jest ten świat",
+      "workType": "Song",
+      "year": 1934,
+      "period": "european",
+      "certainty": "confirmed",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1242"
+      ],
+      "contributionIds": [
+        "CON-S259-C-P009",
+        "CON-S259-C-P077",
+        "CON-S259-L-P238"
+      ],
+      "personIds": [
+        "P009",
+        "P077",
+        "P238"
+      ],
+      "relationIds": [
+        "REL0248"
+      ],
+      "songIds": [
+        "S259"
+      ],
+      "periods": [
+        "european"
+      ],
+      "publicNote": "Probably a Polish version of “Wie schön ist diese Welt”."
+    },
+    {
+      "id": "W-S260",
+      "title": "Pieśń z mego dzieciństwa",
+      "slug": "piesn-z-mego-dziecinstwa",
+      "sortTitle": "Pieśń z mego dzieciństwa",
+      "workType": "Song",
+      "year": 1935,
+      "period": "hollywood",
+      "certainty": "confirmed",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1243"
+      ],
+      "contributionIds": [
+        "CON-S260-C-P009",
+        "CON-S260-C-P077",
+        "CON-S260-L-P239"
+      ],
+      "personIds": [
+        "P009",
+        "P077",
+        "P239"
+      ],
+      "relationIds": [
+        "REL0249"
+      ],
+      "songIds": [
+        "S260"
+      ],
+      "periods": [
+        "hollywood"
+      ],
+      "publicNote": "Probably a Polish version of “Ein Lied aus meiner Heimat”."
+    },
+    {
+      "id": "W-S261",
+      "title": "Ach! Świat dałabym ci cały",
+      "slug": "ach-swiat-dalabym-ci-caly",
+      "sortTitle": "Ach! Świat dałabym ci cały",
+      "workType": "Song",
+      "year": 1935,
+      "period": "hollywood",
+      "certainty": "confirmed",
+      "publicScope": "standalone_page",
+      "sourceIds": [
+        "SRC1243"
+      ],
+      "contributionIds": [
+        "CON-S261-C-P009",
+        "CON-S261-C-P077",
+        "CON-S261-L-P240"
+      ],
+      "personIds": [
+        "P009",
+        "P077",
+        "P240"
+      ],
+      "relationIds": [
+        "REL0250"
+      ],
+      "songIds": [
+        "S261"
+      ],
+      "periods": [
+        "hollywood"
+      ],
+      "publicNote": "Probably a Polish version of “Wie gern’ möcht’ ich dich verwöhnen”."
     }
   ],
   "recordCount": null

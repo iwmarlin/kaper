@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 202,
+  "count": 205,
   "records": [
     {
       "id": "P001",
@@ -607,7 +607,8 @@
         "SRC1238",
         "SRC1239",
         "SRC1240",
-        "SRC1241"
+        "SRC1241",
+        "SRC1245"
       ],
       "timelineEventIds": [
         "TE0001",
@@ -726,6 +727,7 @@
         "CON-F051-C-P009",
         "CON-F052-C-P009",
         "CON-F054-C-P009",
+        "CON-F055-C-P009",
         "CON-O001-C-P009",
         "CON-O002-C-P009",
         "CON-O003-C-P009",
@@ -1003,10 +1005,12 @@
         "CON-S253-C-P009",
         "CON-S254-C-P009",
         "CON-S255-C-P009",
-        "CON-F055-C-P009",
         "CON-S256-C-P009",
         "CON-S257-C-P009",
-        "CON-S258-C-P009"
+        "CON-S258-C-P009",
+        "CON-S259-C-P009",
+        "CON-S260-C-P009",
+        "CON-S261-C-P009"
       ],
       "nameVariantIds": [
         "PNV0001",
@@ -1355,7 +1359,10 @@
         "W-F055",
         "W-S256",
         "W-S257",
-        "W-S258"
+        "W-S258",
+        "W-S259",
+        "W-S260",
+        "W-S261"
       ],
       "birthYear": 1902,
       "deathYear": 1983,
@@ -1864,7 +1871,8 @@
         "SRC1130",
         "SRC1131",
         "SRC1132",
-        "SRC1167"
+        "SRC1167",
+        "SRC1245"
       ],
       "timelineEventIds": [
         "TE0016",
@@ -4492,7 +4500,8 @@
         "SRC1205",
         "SRC1234",
         "SRC1235",
-        "SRC1238"
+        "SRC1238",
+        "SRC1245"
       ],
       "timelineEventIds": [
         "TE0026",
@@ -4744,7 +4753,10 @@
         "CON-S254-C-P077",
         "CON-S256-C-P077",
         "CON-S257-C-P077",
-        "CON-S258-C-P077"
+        "CON-S258-C-P077",
+        "CON-S259-C-P077",
+        "CON-S260-C-P077",
+        "CON-S261-C-P077"
       ],
       "nameVariantIds": [
         "PNV0005",
@@ -4978,7 +4990,10 @@
         "W-S254",
         "W-S256",
         "W-S257",
-        "W-S258"
+        "W-S258",
+        "W-S259",
+        "W-S260",
+        "W-S261"
       ],
       "birthYear": 1903,
       "deathYear": 1971,
@@ -10596,6 +10611,96 @@
           "scheme": "isni",
           "url": "https://isni.org/isni/0000000114719815"
         }
+      ]
+    },
+    {
+      "id": "P238",
+      "displayName": "Wacław Stępień",
+      "sortName": "Stępień, Wacław",
+      "authorizedName": "Stępień, Wacław",
+      "authorizedNameSource": "BN",
+      "slug": "waclaw-stepien",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist"
+      ],
+      "birthYear": 1911,
+      "deathYear": 1993,
+      "lifeDatesCertainty": "confirmed",
+      "authorities": [
+        {
+          "scheme": "bn",
+          "url": "https://dbn.bn.org.pl/descriptor-details/9810561742705606"
+        },
+        {
+          "scheme": "viaf",
+          "url": "https://viaf.org/viaf/57974560"
+        }
+      ],
+      "sourceIds": [
+        "SRC1242"
+      ],
+      "contributionIds": [
+        "CON-S259-L-P238"
+      ],
+      "workIds": [
+        "W-S259"
+      ]
+    },
+    {
+      "id": "P239",
+      "displayName": "Franciszek Bedlewicz",
+      "sortName": "Bedlewicz, Franciszek",
+      "authorizedName": "Bedlewicz, Franciszek",
+      "authorizedNameSource": "BN",
+      "slug": "franciszek-bedlewicz",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist",
+        "singer"
+      ],
+      "birthYear": 1888,
+      "deathYear": 1976,
+      "lifeDatesCertainty": "confirmed",
+      "authorities": [
+        {
+          "scheme": "bn",
+          "url": "https://dbn.bn.org.pl/descriptor-details/9810531966205606"
+        },
+        {
+          "scheme": "viaf",
+          "url": "https://viaf.org/viaf/144151776822018012371"
+        }
+      ],
+      "sourceIds": [
+        "SRC1243"
+      ],
+      "contributionIds": [
+        "CON-S260-L-P239"
+      ],
+      "workIds": [
+        "W-S260"
+      ]
+    },
+    {
+      "id": "P240",
+      "displayName": "Z. Minnicka",
+      "sortName": "Minnicka, Z.",
+      "authorizedName": "Minnicka, Z.",
+      "authorizedNameSource": "local heading",
+      "slug": "z-minnicka",
+      "primaryRole": "lyricist",
+      "roles": [
+        "lyricist"
+      ],
+      "sourceIds": [
+        "SRC1243"
+      ],
+      "contributionIds": [
+        "CON-S261-L-P240"
+      ],
+      "workIds": [
+        "W-S261"
       ]
     }
   ],

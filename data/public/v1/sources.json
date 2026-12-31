@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1123,
+  "count": 1127,
   "records": [
     {
       "id": "SRC0001",
@@ -2564,7 +2564,8 @@
         "S106"
       ],
       "workRelationIds": [
-        "REL0067"
+        "REL0067",
+        "REL0251"
       ],
       "contributionIds": [
         "CON-S106-C-P009",
@@ -43307,8 +43308,8 @@
     {
       "id": "SRC1240",
       "shortCitation": "ZAiKS, Lista członków… na 1 września 1933 (Polona)",
-      "fullCitation": "Związek Autorów i Kompozytorów Scenicznych. Lista członków Związku Autorów i Kompozytorów Scenicznych „ZAIKS” na dzień 1 września 1933 r. = Liste des Membres de la Société des Auteurs et Compositeurs Sceniques „ZAIKS” au 1 Septembre 1933. [Warszawa: s.n., 1933] ([Warszawa]: Druk. „Wszechczas”). 15 pp., 22 cm. Biblioteka Narodowa, shelfmark DŻS VIIA 6; digitized in Polona, item cc0b8f43-8ee6-4b38-866f-3ad19aa69b6d.",
-      "researchNote": "The list has entries for both Asper and Chwast, and each refers to the other.",
+      "fullCitation": "Związek Autorów i Kompozytorów Scenicznych. Lista członków Związku Autorów i Kompozytorów Scenicznych „ZAIKS” na dzień 1 września 1933 r. = Liste des Membres de la Société des Auteurs et Compositeurs Sceniques „ZAIKS” au 1 Septembre 1933. [Warszawa: s.n., 1933] ([Warszawa]: Druk. „Wszechczas”). 15 pp., 22 cm. Entries on pp. 3 and 4. Biblioteka Narodowa, shelfmark DŻS VIIA 6; digitized in Polona, item cc0b8f43-8ee6-4b38-866f-3ad19aa69b6d.",
+      "researchNote": "The entries “Asper Bruno” (p. 3) and “Chwast Henryk” (p. 4) refer to each other, and both are marked as composers. There is no entry for Kaper.",
       "researchNoteType": "evidence_note",
       "sourceType": "digital_collection_item",
       "title": "Lista członków Związku Autorów i Kompozytorów Scenicznych „ZAIKS” na dzień 1 września 1933 r.",
@@ -43332,14 +43333,14 @@
         "PNV0001",
         "PNV0011"
       ],
-      "primaryUrl": "https://polona.pl/item-view/cc0b8f43-8ee6-4b38-866f-3ad19aa69b6d?page=0",
+      "primaryUrl": "https://polona.pl/item-view/cc0b8f43-8ee6-4b38-866f-3ad19aa69b6d?page=2",
       "publication": "Warszawa: publisher unidentified, [1933] (Druk. „Wszechczas”)"
     },
     {
       "id": "SRC1241",
       "shortCitation": "ZAiKS, Spis członków na 1 czerwca 1938 (Polona)",
-      "fullCitation": "Związek Autorów, Kompozytorów i Wydawców „ZAIKS”. ZAIKS: spis członków na 1 czerwca 1938 = liste des members au 1 Juin 1938. [Warszawa: s.n., 1938] (Warszawa: Druk. Społeczna). 60 pp., 22 cm. Biblioteka Narodowa, shelfmark DŻS VIIA 6; digitized in Polona, item 927e73fa-2dbf-47e4-ac74-eef3e96db52d.",
-      "researchNote": "The list has entries for both Asper and Chwast, and each refers to the other.",
+      "fullCitation": "Związek Autorów, Kompozytorów i Wydawców „ZAIKS”. ZAIKS: spis członków na 1 czerwca 1938 = liste des members au 1 Juin 1938. [Warszawa: s.n., 1938] (Warszawa: Druk. Społeczna). 60 pp., 22 cm. Entries on pp. 5 and 10. Biblioteka Narodowa, shelfmark DŻS VIIA 6; digitized in Polona, item 927e73fa-2dbf-47e4-ac74-eef3e96db52d.",
+      "researchNote": "The entries “Asper Bruno” (p. 5) and “Chwast Henryk” (p. 10) refer to each other, and both are marked as composers. There is no entry for Kaper.",
       "researchNoteType": "evidence_note",
       "sourceType": "digital_collection_item",
       "title": "ZAIKS: spis członków na 1 czerwca 1938",
@@ -43363,8 +43364,174 @@
         "PNV0001",
         "PNV0011"
       ],
-      "primaryUrl": "https://polona.pl/item-view/927e73fa-2dbf-47e4-ac74-eef3e96db52d?page=0",
+      "primaryUrl": "https://polona.pl/item-view/927e73fa-2dbf-47e4-ac74-eef3e96db52d?page=10",
       "publication": "Warszawa: publisher unidentified, [1938] (Druk. Społeczna)"
+    },
+    {
+      "id": "SRC1242",
+      "shortCitation": "Fala, 29 November 1934 — Stefan Witas on Polish Radio",
+      "fullCitation": "Fala: programy Polskiego Radja (Warsaw: Spółka Wydawnicza “RA”), vol. 1, no. 9 (29 November 1934), p. [2], programme of the Warsaw station for 2 December 1934. Biblioteka Narodowa, shelfmark P.21127 A; digitized in Polona.",
+      "researchNote": "Stefan Witas sang “Jak piękny jest ten świat”, listed under “Jurman i Kaper-Stępień”, with the Polish Radio orchestra under Stanisław Nawrot. The programme gives only the surname of the author of the words. Wacław Stępień wrote the Polish words of many popular songs in the 1930s.",
+      "researchNoteType": "evidence_note",
+      "sourceType": "press_item",
+      "title": "Polish Radio programme for 2 December 1934",
+      "repository": "Biblioteka Narodowa / Polona",
+      "publication": "Fala: programy Polskiego Radja",
+      "date": "1934-11-29",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1242-fala-2-december-1934-witas",
+      "organizationIds": [
+        "ORG063"
+      ],
+      "primaryUrl": "https://polona.pl/item-view/efbf602d-2eeb-4426-ac4a-ee8fe88da031?page=1",
+      "workIds": [
+        "W-S259"
+      ],
+      "songIds": [
+        "S259"
+      ],
+      "personIds": [
+        "P238"
+      ],
+      "workRelationIds": [
+        "REL0248"
+      ],
+      "contributionIds": [
+        "CON-S259-C-P009",
+        "CON-S259-C-P077",
+        "CON-S259-L-P238"
+      ]
+    },
+    {
+      "id": "SRC1243",
+      "shortCitation": "Fala, 9 May 1935 — Sława Bestani on Polish Radio",
+      "fullCitation": "Fala: programy Polskiego Radja (Warsaw: Spółka Wydawnicza “RA”), vol. 2, no. 19 (9 May 1935), p. [10], programme of the Warsaw station for 18 May 1935. Biblioteka Narodowa, shelfmark P.21127 A; digitized in Polona.",
+      "researchNote": "The soprano Sława Bestani sang both songs, with Ludwik Urstein at the piano. The programme names Fr. Bedlewicz and Minnicka as the authors of the Polish words. She sang the first song again on 17 August 1935, as “Pieśń z dzieciństwa” (Fala, vol. 2, no. 32, p. 10). That programme gives Minnicka’s name as Z. Minicka.",
+      "researchNoteType": "evidence_note",
+      "sourceType": "press_item",
+      "title": "Polish Radio programme for 18 May 1935",
+      "repository": "Biblioteka Narodowa / Polona",
+      "publication": "Fala: programy Polskiego Radja",
+      "date": "1935-05-09",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1243-fala-18-may-1935-bestani",
+      "organizationIds": [
+        "ORG063"
+      ],
+      "primaryUrl": "https://polona.pl/item-view/b199c6a0-6c0c-47da-9eb6-e6e2f84c950f?page=9",
+      "workIds": [
+        "W-S260",
+        "W-S261"
+      ],
+      "songIds": [
+        "S260",
+        "S261"
+      ],
+      "additionalLinks": [
+        {
+          "label": "Polona — Fala, 8 August 1935, programme for 17 August",
+          "url": "https://polona.pl/item-view/c286f471-128f-4c65-9d45-c3236e029896?page=9",
+          "role": "alternate_access"
+        }
+      ],
+      "personIds": [
+        "P239",
+        "P240"
+      ],
+      "workRelationIds": [
+        "REL0249",
+        "REL0250"
+      ],
+      "contributionIds": [
+        "CON-S260-C-P009",
+        "CON-S260-C-P077",
+        "CON-S260-L-P239",
+        "CON-S261-C-P009",
+        "CON-S261-C-P077",
+        "CON-S261-L-P240"
+      ]
+    },
+    {
+      "id": "SRC1244",
+      "shortCitation": "Fala, 15 August 1935 — dance records on Polish Radio",
+      "fullCitation": "Fala: programy Polskiego Radja (Warsaw: Spółka Wydawnicza “RA”), vol. 2, no. 33 (15 August 1935), p. 9, programme of the Warsaw station for 23 August 1935. Biblioteka Narodowa, shelfmark P.21127 A; digitized in Polona.",
+      "researchNote": "The programme calls “Towariszcz Sonia” a foxtrot and “Z miłością tak już bywa” a tango, both under Kaper’s name.",
+      "researchNoteType": "evidence_note",
+      "sourceType": "press_item",
+      "title": "Polish Radio programme for 23 August 1935",
+      "repository": "Biblioteka Narodowa / Polona",
+      "publication": "Fala: programy Polskiego Radja",
+      "date": "1935-08-15",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1244-fala-23-august-1935-dance-records",
+      "organizationIds": [
+        "ORG063"
+      ],
+      "primaryUrl": "https://polona.pl/item-view/05cd8042-0973-4a00-83ee-f71b4898990c?page=8",
+      "workIds": [
+        "W-S253",
+        "W-S254"
+      ],
+      "songIds": [
+        "S253",
+        "S254"
+      ],
+      "workRelationIds": [
+        "REL0251"
+      ]
+    },
+    {
+      "id": "SRC1245",
+      "shortCitation": "Jurmann, Veronika, der Lenz ist da (Schott, 2016)",
+      "fullCitation": "Walter Jurmann. Veronika, der Lenz ist da: Schlager der Weimarer Republik, Berlin 1928–1933. Voice and piano. Mainz: Schott, 2016. ED 22561. ISBN 978-3-7957-0990-7. “Ein Lied aus meiner Heimat”, pp. 84–85; “Wie gern möcht’ ich Dich verwöhnen”, pp. 102–103; “Wie schön ist diese Welt”, pp. 150–151.",
+      "sourceType": "sheet_music",
+      "title": "Veronika, der Lenz ist da: Schlager der Weimarer Republik",
+      "creator": "Walter Jurmann",
+      "repository": "Deutsche Nationalbibliothek",
+      "publication": "Mainz: Schott",
+      "date": "2016",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1245-jurmann-veronika-der-lenz-ist-da-schott-2016",
+      "organizationIds": [
+        "ORG074"
+      ],
+      "personIds": [
+        "P009",
+        "P020",
+        "P077"
+      ],
+      "workIds": [
+        "W-S060",
+        "W-S064",
+        "W-S075"
+      ],
+      "songIds": [
+        "S060",
+        "S064",
+        "S075"
+      ],
+      "primaryUrl": "https://d-nb.info/1102165700",
+      "workRelationIds": [
+        "REL0248",
+        "REL0249",
+        "REL0250"
+      ]
     }
   ],
   "recordCount": null
