@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 1107,
+  "count": 1109,
   "records": [
     {
       "id": "SRC0001",
@@ -42737,7 +42737,13 @@
       "organizationIds": [
         "ORG254"
       ],
-      "researchNoteType": "authority_note"
+      "researchNoteType": "authority_note",
+      "personIds": [
+        "P234"
+      ],
+      "nameVariantIds": [
+        "PNV0100"
+      ]
     },
     {
       "id": "SRC1212",
@@ -42758,7 +42764,10 @@
       "organizationIds": [
         "ORG254"
       ],
-      "researchNoteType": "authority_note"
+      "researchNoteType": "authority_note",
+      "personIds": [
+        "P234"
+      ]
     },
     {
       "id": "SRC1213",
@@ -42805,6 +42814,57 @@
       "sourceStatus": "verified",
       "personIds": [
         "P236"
+      ]
+    },
+    {
+      "id": "SRC1215",
+      "shortCitation": "Československý hudební slovník, vol. 2 (1965), p. 885 — Zdeněk Vlk",
+      "fullCitation": "“Vlk, Zdeněk.” Československý hudební slovník osob a institucí, vol. 2. Prague: Státní hudební vydavatelství, 1965, p. 885.",
+      "sourceType": "secondary_literature",
+      "title": "Československý hudební slovník osob a institucí — Zdeněk Vlk",
+      "publication": "Státní hudební vydavatelství, Prague",
+      "date": "1965",
+      "dateRole": "publication",
+      "dateQualifier": "confirmed",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1215-ceskoslovensky-hudebni-slovnik-zdenek-vlk",
+      "organizationIds": [
+        "ORG254"
+      ],
+      "researchNote": "Read in a Czech library’s authority record that cites the dictionary. Vlk was born in Loukovec on 21 February 1887 and died in Prague on 21 July 1954. He trained as a bookseller, founded his firm in Prague in 1923 and wrote several marches and dances.",
+      "researchNoteType": "authority_note",
+      "personIds": [
+        "P234"
+      ]
+    },
+    {
+      "id": "SRC1216",
+      "shortCitation": "Filmový přehled, “Jan Volkov”",
+      "fullCitation": "Národní filmový archiv, Filmový přehled, person record 80194, “Jan Volkov.”",
+      "sourceType": "filmographic_database",
+      "title": "Jan Volkov",
+      "creator": "Národní filmový archiv",
+      "repository": "Národní filmový archiv, Prague",
+      "dateRole": "described_item",
+      "dateQualifier": "unknown",
+      "accessDate": "2026-12-31",
+      "reliability": "high",
+      "sourceStatus": "verified",
+      "slug": "src1216-filmovy-prehled-jan-volkov",
+      "primaryUrl": "https://www.filmovyprehled.cz/cs/person/80194/jan-volkov",
+      "personIds": [
+        "P234"
+      ],
+      "nameVariantIds": [
+        "PNV0099",
+        "PNV0100"
+      ],
+      "researchNote": "The entry gives Zdeněk Vlk (1887–1954) as the birth name of Jan Volkov and lists Hanuš Píchal as another pseudonym.",
+      "researchNoteType": "identity_assessment",
+      "organizationIds": [
+        "ORG254"
       ]
     }
   ],

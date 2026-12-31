@@ -5,7 +5,7 @@
     "endYear": 1939,
     "label": "Bronisław Kaper early career, documented through 1939"
   },
-  "count": 90,
+  "count": 92,
   "records": [
     {
       "id": "PNV0001",
@@ -2118,6 +2118,42 @@
       ],
       "sourceIds": [
         "SRC1213"
+      ]
+    },
+    {
+      "id": "PNV0099",
+      "variantName": "Hanuš Píchal",
+      "variantType": "pseudonym",
+      "identityScope": "single_person",
+      "evidenceContext": "other",
+      "attestedWording": "Hanuš Píchal",
+      "certainty": "confirmed",
+      "publicNote": "A pseudonym of the publisher Zdeněk Vlk. His print of “Ninon” gives it as the author of the Czech words.",
+      "personIds": [
+        "P234"
+      ],
+      "workIds": [
+        "W-S256"
+      ],
+      "sourceIds": [
+        "SRC1216"
+      ]
+    },
+    {
+      "id": "PNV0100",
+      "variantName": "Jan Volkov",
+      "variantType": "pseudonym",
+      "identityScope": "single_person",
+      "evidenceContext": "other",
+      "attestedWording": "Jan Volkov",
+      "certainty": "confirmed",
+      "publicNote": "A pseudonym of the publisher Zdeněk Vlk.",
+      "personIds": [
+        "P234"
+      ],
+      "sourceIds": [
+        "SRC1211",
+        "SRC1216"
       ]
     }
   ]

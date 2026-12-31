@@ -10380,13 +10380,15 @@
     },
     {
       "id": "P234",
-      "displayName": "Hanuš Píchal",
-      "sortName": "Píchal, Hanuš",
-      "authorizedName": "Píchal, Hanuš",
+      "displayName": "Zdeněk Vlk",
+      "sortName": "Vlk, Zdeněk",
+      "authorizedName": "Vlk, Zdeněk",
       "authorizedNameSource": "local heading",
-      "slug": "hanus-pichal",
-      "primaryRole": "lyricist",
+      "slug": "zdenek-vlk",
+      "primaryRole": "publisher",
       "roles": [
+        "publisher",
+        "composer",
         "lyricist"
       ],
       "contributionIds": [
@@ -10394,6 +10396,19 @@
       ],
       "workIds": [
         "W-S256"
+      ],
+      "birthYear": 1887,
+      "deathYear": 1954,
+      "lifeDatesCertainty": "confirmed",
+      "nameVariantIds": [
+        "PNV0099",
+        "PNV0100"
+      ],
+      "sourceIds": [
+        "SRC1211",
+        "SRC1212",
+        "SRC1215",
+        "SRC1216"
       ]
     },
     {
